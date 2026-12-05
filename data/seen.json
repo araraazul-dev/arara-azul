@@ -590,7 +590,10 @@
   "lobaopromo/220388": "2026-12-05T15:47:40.110014+00:00",
   "gatunopromos/139581": "2026-12-05T15:49:05.090502+00:00",
   "lobaopromo/220389": "2026-12-05T15:49:05.684106+00:00",
-  "lobaopromo/220390": "2026-12-05T15:49:05.684123+00:00"
+  "lobaopromo/220390": "2026-12-05T15:49:05.684123+00:00",
+  "gatunopromos/139582": "2026-12-05T15:51:55.626474+00:00",
+  "lobaopromo/220391": "2026-12-05T15:51:56.536963+00:00",
+  "lobaopromo/220392": "2026-12-05T15:51:56.536980+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -902,7 +905,9 @@
   "mercadolivre.com.br|/social/gatuna|69.29": "2026-12-05T15:39:08.503600+00:00",
   "mercadolivre.com.br|/social/agenciarice|69.29": "2026-12-05T15:40:39.217693+00:00",
   "mercadolivre.com.br|/social/gatuna|115.11": "2026-12-05T15:43:22.408156+00:00",
-  "amazon.com.br|/dp/B0DNY5FQY3|47.65": "2026-12-05T15:49:07.750951+00:00"
+  "amazon.com.br|/dp/B0DNY5FQY3|47.65": "2026-12-05T15:49:07.750951+00:00",
+  "mercadolivre.com.br|/social/agenciarice|564.00": "2026-12-05T15:52:00.186118+00:00",
+  "amazon.com.br|/dp/B0C3DMVVVZ|89.90": "2026-12-05T15:52:02.018858+00:00"
  },
  "bootstrap_done": true
 }
