@@ -53,8 +53,7 @@
     "colonia",
     "colônia",
     "eau de toilette",
-    "eau de parfum",
-    "semente"
+    "eau de parfum"
   ],
   "topic_keywords": {
     "farmacia": [
@@ -293,7 +292,5 @@
     "filtro_pais": "BR",
     "notion_table_id": "42b2d8f9-7e68-81c5-ad43-000bbfb75c82"
   },
-  "blacklist_termos": [
-    "semente"
-  ]
+  "blacklist_termos": []
 }
