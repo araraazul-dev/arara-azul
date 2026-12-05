@@ -89,6 +89,36 @@
    "fonte": "https://t.me/promonocontext/154574",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T10:01:45.737487-03:00"
+  },
+  {
+   "ts": "2026-12-05T13:07:11.703967+00:00",
+   "message_id": 218,
+   "titulo": "Tênis Asics Revelation",
+   "texto_original": "Tênis Asics Revelation\n\nDe R$ 500 Por R$ 100 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1UkKkVA",
+   "preco": 100.0,
+   "preco_de": 500.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-freeday-skate-jab-preto-ouro-pto-model-jhony-melhado/up/MLBU5832629725",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154577",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T10:07:58.793073-03:00"
+  },
+  {
+   "ts": "2026-12-05T13:07:49.953056+00:00",
+   "message_id": 229,
+   "titulo": "Calça Alive Jeans Regular Stretch Azul",
+   "texto_original": "Calça Alive Jeans Regular Stretch Azul\n\nDe R$ 339 Por R$ 129 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/1e7di69",
+   "preco": 129.0,
+   "preco_de": 339.0,
+   "link_original": "https://www.mercadolivre.com.br/calca-alive-jeans-regular-stretch-azul/up/MLBU4642268572",
+   "marketplace": "ml",
+   "veredito": "duvida",
+   "topico": "moda",
+   "fonte": "https://t.me/promonocontext/154583",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T10:07:58.793073-03:00"
   }
  ]
 }
