@@ -62,6 +62,7 @@ Regras da operadora (05/12):
 - Divergência de preço entre o post e a página não segura o post: posta com o preço do canal e registra a causa (cupom ou condição especial). Se o preço da página diverge mas continua abaixo do "de", e o "de" é crônico e compatível com outras lojas, posta igual. Se o preço real está abaixo do anunciado, posta.
 - Se o preço de mercado é mais alto e o anúncio só inflou o "de", posta igual, mantendo o "de" do anúncio.
 - Mesma promoção em mais de um marketplace: primeiro critério é a maior comissão; em empate, Mercado Livre, depois Amazon, depois Magalu.
+- Promo do Magalu entra nos posts com o link da loja dela no Magazine Você (magazinevoce.com.br/onsapintada).
 - Duplicados são checados e removidos antes de qualquer envio.
 - O que passa na verificação não sobe para o grupo da operadora: só dúvida e reprovado sobem.
 - Dúvida e reprovado sobem em uma linha só, sem cabeçalho, sem nota longa, sem link: "reprovado: produto, motivo".
