@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Especialista Shopee: acha ofertas na Shopee pelo API de afiliada dela.
 
-Para cada topico (config.json -> topic_keywords), busca ofertas com
-desconto real na Shopee, filtra pelas regras (desconto minimo, preco
-minimo, rating da loja, blacklist) e grava candidatos novos em
-data/candidatos_shopee.json pra entrarem na fila de curadoria.
+Percorre o feed de ofertas da Shopee (productOfferV2 paginado; a busca
+por keyword da API esta quebrada do lado deles, erro 10000) e classifica
+cada produto nos topicos dela casando o nome com as palavras de
+config.json -> topic_keywords. Filtra pelas regras (desconto minimo,
+preco minimo, rating da loja, vendas, blacklist) e grava candidatos
+novos em data/candidatos_shopee.json pra entrarem na fila de curadoria.
 
 Roda no GitHub Actions (workflow especialista.yml). Credenciais da API
 de afiliada em secrets SHOPEE_APP_ID e SHOPEE_SECRET (nunca no codigo).
-Rodizio de palavras: cada run cobre uma fatia das keywords
+Rodizio de paginas: cada run cobre uma fatia do feed
 (estado em data/especialista_shopee_estado.json).
 """
 import hashlib
@@ -29,9 +31,9 @@ APP = os.environ.get("SHOPEE_APP_ID", "").strip()
 SEC = os.environ.get("SHOPEE_SECRET", "").strip()
 GRAPHQL = "https://open-api.affiliate.shopee.com.br/graphql"
 
-KEYWORDS_POR_RUN = 15
-LIMITE_POR_KEYWORD = 5
-MAX_VISTOS = 5000
+PAGINAS_POR_RUN = 10
+LIMITE_POR_PAGINA = 50
+MAX_VISTOS = 20000
 MAX_CANDIDATOS = 2000
 
 
@@ -65,16 +67,25 @@ def num(v, default=0.0):
         return default
 
 
-def busca(keyword):
-    q = ('{ productOfferV2(keyword:%s, limit:%d) { nodes { itemId productName '
-         'price priceMin priceMax priceDiscountRate commission commissionRate '
-         'offerLink productLink imageUrl shopName ratingStar sales } } }'
-         % (json.dumps(keyword), LIMITE_POR_KEYWORD))
+def pagina(page):
+    q = ('{ productOfferV2(sortType:2, page:%d, limit:%d) { nodes { itemId '
+         'productName price priceMin priceMax priceDiscountRate commission '
+         'commissionRate offerLink productLink imageUrl shopName ratingStar '
+         'sales } pageInfo { hasNextPage } } }' % (page, LIMITE_POR_PAGINA))
     r = gql(q)
     if r.get("errors"):
-        print("erro na busca '%s': %s" % (keyword, r["errors"][0].get("message", "?")[:120]))
-        return []
-    return ((r.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
+        print("erro na pagina %d: %s" % (page, r["errors"][0].get("message", "?")[:120]))
+        return [], False
+    po = (r.get("data") or {}).get("productOfferV2") or {}
+    return po.get("nodes") or [], bool((po.get("pageInfo") or {}).get("hasNextPage"))
+
+
+def topico_do(nome_l, topic_kw):
+    for topico, kws in topic_kw.items():
+        for kw in kws:
+            if kw.strip() and kw in nome_l:
+                return topico, kw
+    return None, None
 
 
 def main():
@@ -97,25 +108,32 @@ def main():
     rating_min = float(cfg.get("rating_min", 4.5))
     vendas_min = int(cfg.get("vendas_min", 50))
 
-    # fila plana (topico, keyword) com rodizio por estado
-    fila = [(t, k) for t, kws in topic_kw.items() for k in kws]
-    estado = load_json(ESTADO_PATH, {"cursor": 0, "vistos": []})
-    cursor = int(estado.get("cursor", 0)) % max(len(fila), 1)
+    # rodizio de paginas do feed por estado
+    estado = load_json(ESTADO_PATH, {"pagina": 1, "vistos": []})
+    pagina_ini = int(estado.get("pagina", 1))
     vistos = set(estado.get("vistos", []))
-    fatia = [fila[(cursor + i) % len(fila)] for i in range(min(KEYWORDS_POR_RUN, len(fila)))]
 
     candidatos = load_json(CAND_PATH, [])
     novos = 0
     agora = datetime.now(TZ).isoformat(timespec="seconds")
+    paginas_lidas = 0
+    tem_proxima = True
 
-    for topico, kw in fatia:
-        for n in busca(kw):
+    for i in range(PAGINAS_POR_RUN):
+        if not tem_proxima:
+            break
+        nodes, tem_proxima = pagina(pagina_ini + i)
+        paginas_lidas += 1
+        for n in nodes:
             item = str(n.get("itemId") or "")
             if not item or item in vistos:
                 continue
             nome = (n.get("productName") or "").strip()
             nome_l = nome.lower()
             if any(b in nome_l for b in bloqueadas):
+                continue
+            topico, kw = topico_do(nome_l, topic_kw)
+            if not topico:
                 continue
             desconto = num(n.get("priceDiscountRate"))
             preco = num(n.get("price")) or num(n.get("priceMin"))
@@ -148,9 +166,11 @@ def main():
             })
             vistos.add(item)
             novos += 1
+        if not nodes and not tem_proxima:
+            pagina_ini = 0  # fim do feed: recomeca na proxima run
         time.sleep(1)
 
-    estado = {"cursor": (cursor + len(fatia)) % max(len(fila), 1),
+    estado = {"pagina": pagina_ini + paginas_lidas,
               "vistos": list(vistos)[-MAX_VISTOS:]}
     candidatos = candidatos[-MAX_CANDIDATOS:]
 
@@ -159,8 +179,8 @@ def main():
         json.dump(estado, f, ensure_ascii=False)
     with open(CAND_PATH, "w", encoding="utf-8") as f:
         json.dump(candidatos, f, ensure_ascii=False, indent=1)
-    print("fatia: %d keywords | novos candidatos: %d | total na fila: %d"
-          % (len(fatia), novos, len(candidatos)))
+    print("paginas: %d | novos candidatos: %d | total na fila: %d"
+          % (paginas_lidas, novos, len(candidatos)))
 
 
 if __name__ == "__main__":
