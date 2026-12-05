@@ -181,11 +181,10 @@ Regras de roteamento:
 
 ## 13. Notificações
 
-- O bot de notificações reage aos posts no grupo da onça.
-- Promoção urgente (erro de preço ou últimas unidades): reação 🔥.
-- Promoção com mais de 30% de desconto em produto acima de R$ 10: reação ❤️‍🔥.
-- Ao meio-dia, às 18h e à noite, reage no post de maior desconto do turno (ao meio-dia, no mais barato da manhã).
-- Reação feita por bot não dispara o Oncinha Bot, só a da operadora. Por isso o bot de notificações entrega o aviso direto: encaminha o post ao onsinhabot ou envia o aviso aos inscritos pelo próprio bot, conforme o onsinhabot permitir.
+- A função pedida é só uma: notificação por palavra-chave para cada inscrito. O inscrito cadastra as palavras dele e recebe aviso quando uma promoção bate numa delas.
+- O bot antigo (Render) continua exatamente como estava. A função nova é um módulo mínimo e isolado no GitHub da operadora e não substitui nada do fluxo existente: /start, /onsaronrona, /hot e /all ficam com o bot antigo.
+- O módulo novo testa só com token de teste, nunca com o token do @onsinhabot enquanto o Render estiver ativo. Integração só depois de provado e aprovado pela operadora.
+- Enquanto não houver aprovação, o módulo fica pausado (ativado: false no config).
 
 ## 14. Recaps
 
