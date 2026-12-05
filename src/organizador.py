@@ -10,7 +10,6 @@ Junta as promocoes aprovadas e decide o destino de cada uma:
 
 Fontes:
   data/posted.json    (radar telegram - bots 1/5)
-  data/tabela.json    (bot 3 - zaffari/panvel)
   data/pesquisa.json  (bot 4 - precos em marketplaces) quando existir
 
 Entrega: 15 minutos antes de cada horario do cronograma grava em
@@ -30,7 +29,6 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config.json"
 POSTED = ROOT / "data" / "posted.json"
-TABELA = ROOT / "data" / "tabela.json"
 PESQUISA = ROOT / "data" / "pesquisa.json"
 DIGEST = ROOT / "data" / "digest.json"
 HISTORICO = ROOT / "data" / "digest_historico.json"
@@ -121,7 +119,7 @@ def coletar(topicos):
             "topico": norm(p.get("topico_sugerido")) or "general",
             "fonte": p.get("fonte"),
         })
-    for caminho, origem in ((TABELA, "tabela"), (PESQUISA, "pesquisa")):
+    for caminho, origem in ((PESQUISA, "pesquisa"),):
         dados = load(caminho, {})
         if not isinstance(dados, dict):
             continue
