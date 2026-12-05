@@ -140,3 +140,11 @@ Regras de roteamento:
 - O código (leitura, deduplicação, verificação mecânica, postagem, lembretes, organização) é o mesmo para todos os grupos. Um grupo novo é uma configuração nova, sem alterar o código.
 - Os textos que o bot escreve (veredito, avisos, cabeçalhos) vêm de um dicionário por idioma, com português do Brasil como o primeiro idioma.
 - Os critérios do operador valem em qualquer grupo: promoção é preço abaixo do preço cheio da loja âncora, a seleção final é do operador, e nada é gasto nem criado sem aprovação.
+
+## 11. Organizador
+
+- O organizador coleta as promoções aprovadas, tanto as dos grupos quanto as dos bots de tópico, e decide o destino de cada uma.
+- Erro de preço ou últimas unidades: posta na hora.
+- Todo o resto entra na fila e sai no horário do tópico, conforme o cronograma de 3 turnos em cronograma.md (horário de São Paulo).
+- 15 minutos antes de cada horário, o organizador entrega à Instinct a lista de produtos da categoria, acumulada desde as 23h30 do dia anterior.
+- A Instinct prepara fotos e títulos e faz a postagem, sempre no grupo mutado.
