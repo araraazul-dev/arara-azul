@@ -614,6 +614,21 @@
    "fonte": "https://t.me/gatunopromos/139581",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T12:49:08.698408-03:00"
+  },
+  {
+   "ts": "2026-12-05T15:57:35.388791+00:00",
+   "message_id": null,
+   "titulo": "Tênis Adidas Duramo RC2",
+   "texto_original": "Tênis Adidas Duramo RC2\n\nDe R$ 710 Por R$ 220 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1KkRKax",
+   "preco": 220.0,
+   "preco_de": 710.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/MLBU5183691935",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154672",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T12:57:36.063720-03:00"
   }
  ]
 }
