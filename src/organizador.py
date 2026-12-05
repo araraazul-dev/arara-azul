@@ -1,25 +1,29 @@
 #!/usr/bin/env python3
-"""BOT 6 - ORGANIZADOR: fecha a lista do proximo turno para o posts agent.
+"""BOT 6 - ORGANIZADOR.
 
-Nos horarios fixos (padrao 06:55, 11:55 e 17:55, horario de Sao Paulo)
-junta as saidas dos outros bots:
+Junta as promocoes aprovadas e decide o destino de cada uma:
 
-  - data/posted.json    (radar telegram - bots 1/5)
-  - data/tabela.json    (bot 3 - zaffari/panvel)  quando existir
-  - data/pesquisa.json  (bot 4 - precos em marketplaces) quando existir
+  - erro de preco ou ultimas unidades: vai para data/urgentes.json
+    (postar na hora);
+  - o resto entra na fila do topico e sai no horario do topico no
+    cronograma de 3 turnos (cronograma.md, horario de Sao Paulo).
 
-e grava data/digest.json: os posts do proximo turno, com os mesmos campos
-do posted.json + topico e slot_horario, agrupados por turno. E o unico
-ponto de contato da suite com o posts agent (Instinct), que le o arquivo
-pelo GitHub e programa as postagens com imagem e titulo. Todos os outros
-bots rodam sozinhos.
+Fontes:
+  data/posted.json    (radar telegram - bots 1/5)
+  data/tabela.json    (bot 3 - zaffari/panvel)
+  data/pesquisa.json  (bot 4 - precos em marketplaces) quando existir
 
-Sem flood: cada post do radar entra uma unica vez (controle por
-ultima_geracao em data/organizador_estado.json).
+Entrega: 15 minutos antes de cada horario do cronograma grava em
+data/digest.json a lista dos topicos daquele horario, com tudo que chegou
+desde a entrega anterior de cada topico. Cada entrega tambem fica em
+data/digest_historico.json. A Instinct le o digest, prepara fotos e
+titulos e faz a postagem, sempre no grupo mutado.
 """
 
 import json
-from datetime import datetime
+import re
+import unicodedata
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -29,7 +33,13 @@ POSTED = ROOT / "data" / "posted.json"
 TABELA = ROOT / "data" / "tabela.json"
 PESQUISA = ROOT / "data" / "pesquisa.json"
 DIGEST = ROOT / "data" / "digest.json"
+HISTORICO = ROOT / "data" / "digest_historico.json"
+URGENTES = ROOT / "data" / "urgentes.json"
 ESTADO = ROOT / "data" / "organizador_estado.json"
+
+PALAVRAS_URGENTES = ["ultimas unidades", "ultimas pecas", "ultimos itens",
+                     "poucas unidades", "restam", "ultima unidade",
+                     "estoque limitado", "erro de preco"]
 
 
 def load(path, default):
@@ -39,50 +49,66 @@ def load(path, default):
         return default
 
 
-def hhmm_para_min(s):
-    h, m = s.split(":")
-    return int(h) * 60 + int(m)
+def save(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
+                    encoding="utf-8")
 
 
-def main():
-    cfg = load(CONFIG, {}).get("organizador", {})
-    if not cfg.get("ativado", True):
-        print("organizador desativado no config.json")
-        return
+def T(s, tz):
+    """Instante de um texto ISO (sem fuso = horario de Sao Paulo)."""
+    try:
+        d = datetime.fromisoformat(s)
+    except Exception:
+        return datetime.min.replace(tzinfo=tz)
+    return d if d.tzinfo else d.replace(tzinfo=tz)
 
-    tz = ZoneInfo(cfg.get("timezone", "America/Sao_Paulo"))
-    agora = datetime.now(tz)
-    hoje = agora.date().isoformat()
-    agora_min = agora.hour * 60 + agora.minute
-    horarios = cfg.get("horarios", ["06:55", "11:55", "17:55"])
-    turnos = cfg.get("turnos", {"manha": "07:00", "tarde": "12:00", "noite": "18:00"})
-    nomes = list(turnos.keys())
 
-    estado = load(ESTADO, {})
-    feitos = estado.get("feitos", {}) if estado.get("data") == hoje else {}
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if not unicodedata.combining(c)).lower().strip()
 
-    # primeira rodada do dia cujo horario ja passou e ainda nao rodou
-    idx = None
-    for i, h in enumerate(horarios):
-        if agora_min >= hhmm_para_min(h) and not feitos.get(h):
-            idx = i
-            break
-    if idx is None:
-        return
 
-    nome_turno = nomes[min(idx, len(nomes) - 1)]
-    slot = turnos[nome_turno]
-    desde = estado.get("ultima_geracao") or (hoje + "T00:00:00")
+def ler_cronograma(caminho, topicos):
+    """Devolve [(minuto_do_dia, [topicos na ordem])] a partir do cronograma.md."""
+    slots = []
+    for linha in caminho.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^(\d{1,2})h(\d{2})?\s+(.+)$", linha.strip())
+        if not m:
+            continue
+        minuto = int(m.group(1)) * 60 + int(m.group(2) or 0)
+        nomes = [norm(x) for x in m.group(3).split(">")]
+        nomes = [n for n in nomes if n in topicos]
+        if nomes:
+            slots.append((minuto, nomes))
+    slots.sort(key=lambda x: x[0])
+    return slots
 
-    posts = []
 
-    # radar telegram (bots 1/5): tudo que entrou desde a ultima geracao
+def turno_de(minuto):
+    return "manha" if minuto < 720 else ("tarde" if minuto < 1080 else "noite")
+
+
+def eh_urgente(item, desconto_min, palavras):
+    texto = norm(" ".join(str(item.get(k) or "") for k in ("titulo", "texto_original")))
+    for p in palavras:
+        if p in texto:
+            return "ultimas unidades"
+    try:
+        preco, de = float(item["preco"]), float(item["preco_de"])
+        if de > 0 and (de - preco) / de * 100 >= desconto_min:
+            return "diferenca absurda de preco"
+    except Exception:
+        pass
+    return None
+
+
+def coletar(topicos):
+    """Todos os itens aprovados novos, ja com topico normalizado."""
+    itens = []
     for p in load(POSTED, []):
         if p.get("veredito") == "reprovado":
             continue
-        if p.get("ts", "") <= desde:
-            continue
-        posts.append({
+        itens.append({
             "ts": p.get("ts"),
             "message_id": p.get("message_id"),
             "titulo": p.get("titulo"),
@@ -92,42 +118,110 @@ def main():
             "link_original": p.get("link_original"),
             "marketplace": p.get("marketplace"),
             "veredito": p.get("veredito"),
-            "topico": p.get("topico_sugerido"),
-            "slot_horario": slot,
+            "topico": norm(p.get("topico_sugerido")) or "general",
             "fonte": p.get("fonte"),
         })
-
-    # bots 3 e 4: listas de postaveis geradas hoje depois da ultima geracao
     for caminho, origem in ((TABELA, "tabela"), (PESQUISA, "pesquisa")):
         dados = load(caminho, {})
         if not isinstance(dados, dict):
             continue
-        if dados.get("gerado_em", "") <= desde or not dados.get("gerado_em", "").startswith(hoje):
-            continue
         for p in dados.get("postaveis", []):
             item = dict(p)
-            item.setdefault("topico", "general")
-            item["slot_horario"] = slot
+            item["ts"] = item.get("ts") or dados.get("gerado_em")
+            item["topico"] = norm(item.get("topico")) or "general"
             item["fonte"] = item.get("fonte") or origem
-            posts.append(item)
+            itens.append(item)
+    for it in itens:
+        if it["topico"] not in topicos:
+            it["topico"] = "general"
+    return itens
 
-    posts.sort(key=lambda x: (x.get("topico") or "", x.get("ts") or ""))
 
-    digest = {
-        "gerado_em": agora.isoformat(),
-        "turno": nome_turno,
-        "slot_horario": slot,
-        "posts": posts,
-    }
-    DIGEST.write_text(json.dumps(digest, ensure_ascii=False, indent=1) + "\n",
-                      encoding="utf-8")
+def main():
+    cfg = load(CONFIG, {}).get("organizador", {})
+    if not cfg.get("ativado", True):
+        print("organizador desativado no config.json")
+        return
 
-    feitos[horarios[idx]] = True
-    estado = {"data": hoje, "feitos": feitos,
-              "ultima_geracao": agora.isoformat()}
-    ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n",
-                      encoding="utf-8")
-    print("digest do turno %s (slot %s): %d posts" % (nome_turno, slot, len(posts)))
+    topicos = set(load(CONFIG, {}).get("topics", {}).keys())
+    tz = ZoneInfo(cfg.get("timezone", "America/Sao_Paulo"))
+    agora = datetime.now(tz)
+    hoje = agora.date().isoformat()
+    agora_min = agora.hour * 60 + agora.minute
+    antecedencia = int(cfg.get("antecedencia_min", 15))
+    desconto_min = float(cfg.get("urgente_desconto_pct", 60))
+    palavras = [norm(p) for p in cfg.get("urgente_palavras", PALAVRAS_URGENTES)]
+    slots = ler_cronograma(ROOT / cfg.get("cronograma", "cronograma.md"), topicos)
+
+    estado = load(ESTADO, {})
+    feitos = estado.get("feitos", {}) if estado.get("data") == hoje else {}
+    cursor = estado.get("cursor") or {}
+    padrao = estado.get("ultima_geracao") or (hoje + "T00:00:00-03:00")
+    urgentes_vistos = set(estado.get("urgentes_vistos", []))
+
+    itens = coletar(topicos)
+
+    # 1) erro de preco / ultimas unidades: sai da fila e vai para urgentes
+    urgentes = load(URGENTES, {"itens": []})
+    novos_urgentes = 0
+    fila = []
+    for it in itens:
+        ts = T(it.get("ts") or "", tz)
+        chave = "%s|%s" % (it.get("ts"), it.get("link_original") or it.get("titulo"))
+        motivo = eh_urgente(it, desconto_min, palavras)
+        if motivo:
+            if chave not in urgentes_vistos and ts > T(padrao, tz):
+                it["urgente_motivo"] = motivo
+                it["gerado_em"] = agora.isoformat()
+                urgentes["itens"].append(it)
+                urgentes_vistos.add(chave)
+                novos_urgentes += 1
+            continue
+        if ts > T(cursor.get(it["topico"], padrao), tz):
+            fila.append(it)
+    if novos_urgentes:
+        urgentes["itens"] = urgentes["itens"][-100:]
+        save(URGENTES, urgentes)
+
+    # 2) fila: entrega 15 min antes de cada horario do cronograma
+    entregas = []
+    for minuto, nomes in slots:
+        chave_slot = "%02d:%02d" % divmod(minuto, 60)
+        if feitos.get(chave_slot) or agora_min < minuto - antecedencia:
+            continue
+        posts = []
+        for nome in nomes + ["general"]:
+            desde = T(cursor.get(nome, padrao), tz)
+            for it in fila:
+                if it["topico"] == nome and T(it.get("ts") or "", tz) > desde:
+                    posts.append(dict(it, slot_horario=chave_slot))
+            cursor[nome] = agora.isoformat()
+        cursor["general"] = agora.isoformat()
+        feitos[chave_slot] = True
+        if posts:
+            entregas.append({
+                "gerado_em": agora.isoformat(),
+                "turno": turno_de(minuto),
+                "slot_horario": chave_slot,
+                "topicos": nomes,
+                "posts": sorted(posts, key=lambda x: (
+                    nomes.index(x["topico"]) if x["topico"] in nomes else 99,
+                    x.get("ts") or "")),
+            })
+
+    if entregas:
+        save(DIGEST, {"gerado_em": agora.isoformat(), "entregas": entregas})
+        hist = load(HISTORICO, [])
+        hist.extend(entregas)
+        save(HISTORICO, hist[-60:])
+        for e in entregas:
+            print("entrega %s (%s): %d posts" % (e["slot_horario"], ",".join(e["topicos"]), len(e["posts"])))
+
+    save(ESTADO, {"data": hoje, "feitos": feitos, "cursor": cursor,
+                  "ultima_geracao": estado.get("ultima_geracao") or padrao,
+                  "urgentes_vistos": sorted(urgentes_vistos)[-500:]})
+    if novos_urgentes:
+        print("urgentes novos: %d" % novos_urgentes)
 
 
 if __name__ == "__main__":
