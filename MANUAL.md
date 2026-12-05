@@ -132,7 +132,8 @@ Regras de roteamento:
 - O verificador roda a cada 5 minutos sobre páginas públicas. Evitar varredura em conta logada; se for preciso, no máximo a cada hora.
 - Leituras de grupos de WhatsApp, quando existirem, rodam 3 vezes por dia (9h, 15h e 21h, horário de São Paulo). O operador quer os links dos achados, não um resumo.
 - O programa não gasta dinheiro nem cria assinatura ou conta sem aprovação do operador.
-- A planilha de marcas (tabela do Notion) não faz parte do projeto; nenhum bot a usa como entrada.
+- A planilha de marcas (tabela do Notion) não faz parte do projeto; o conteúdo foi apagado a pedido da operadora e nenhum bot a usa como entrada.
+- A tabela de lojas cresce só por achado incidental: quando um bot checa o preço de uma promoção e outra loja aparece no caminho (ex.: a Drogasil), a loja é anotada. Nada de pesquisa massiva de lojas ou marcas.
 
 ## 10. Reutilização por grupo
 
