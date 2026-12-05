@@ -185,6 +185,7 @@ Regras de roteamento:
 - O bot antigo (Render) continua exatamente como estava. A função nova é um módulo mínimo e isolado no GitHub da operadora e não substitui nada do fluxo existente: /start, /onsaronrona, /hot e /all ficam com o bot antigo.
 - O módulo novo testa só com token de teste, nunca com o token do @onsinhabot enquanto o Render estiver ativo. Integração só depois de provado e aprovado pela operadora.
 - Enquanto não houver aprovação, o módulo fica pausado (ativado: false no config).
+- O módulo novo só entra no lugar do bot antigo quando igualar o /start dele em tudo: foto da onça, mensagem de boas-vindas e todas as funcionalidades (/onsaronrona, /onsinhaonline, /tarot, /ururu, /temis, /malu, /ratazano, /single). Referência visual: docs/referencia/start_bot_antigo.jpg.
 
 ## 14. Recaps
 
