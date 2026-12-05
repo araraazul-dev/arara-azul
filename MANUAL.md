@@ -149,3 +149,17 @@ Regras de roteamento:
 - 15 minutos antes de cada horário, o organizador entrega à Instinct a lista de produtos da categoria, acumulada desde as 23h30 do dia anterior.
 - Cada entrega vai para data/digest.json e fica em data/digest_historico.json. Os urgentes ficam em data/urgentes.json.
 - A Instinct prepara fotos e títulos e faz a postagem, sempre no grupo mutado.
+
+## 12. Lembretes
+
+- O bot de lembretes chama a Instinct em três janelas sorteadas todo dia: entre 5h e 6h, entre 11h e 12h e entre 17h e 18h (horário de São Paulo). Em cada chamada, a Instinct lê os grupos de promoção do WhatsApp e lista tudo que foi postado no turno anterior.
+- O bot também chama a Instinct a cada 15 minutos para recortar fotos dos produtos da próxima entrega.
+- Os recortes aprovados vão para um banco de imagens (TeraBox ou o próprio grupo), e um produto que volta à promoção reaproveita o recorte já aprovado.
+
+## 13. Notificações
+
+- O bot de notificações reage aos posts no grupo da onça.
+- Promoção urgente (erro de preço ou últimas unidades): reação 🔥.
+- Promoção com mais de 30% de desconto em produto acima de R$ 10: reação ❤️‍🔥.
+- Ao meio-dia, às 18h e à noite, reage no post de maior desconto do turno (ao meio-dia, no mais barato da manhã).
+- Reação feita por bot não dispara o Oncinha Bot, só a da operadora. Por isso o bot de notificações entrega o aviso direto: encaminha o post ao onsinhabot ou envia o aviso aos inscritos pelo próprio bot, conforme o onsinhabot permitir.
