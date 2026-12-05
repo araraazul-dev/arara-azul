@@ -551,7 +551,12 @@
   "ClubeKotas/51445": "2026-12-05T15:10:19.260882+00:00",
   "gatunopromos/139571": "2026-12-05T15:10:19.937059+00:00",
   "lobaopromo/220368": "2026-12-05T15:10:20.674991+00:00",
-  "pobres/46839": "2026-12-05T15:10:21.344931+00:00"
+  "pobres/46839": "2026-12-05T15:10:21.344931+00:00",
+  "gatunopromos/139572": "2026-12-05T15:14:41.401114+00:00",
+  "lobaopromo/220369": "2026-12-05T15:14:42.015847+00:00",
+  "lobaopromo/220370": "2026-12-05T15:14:42.015868+00:00",
+  "lobaopromo/220371": "2026-12-05T15:14:42.015872+00:00",
+  "lobaopromo/220372": "2026-12-05T15:14:42.015875+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -837,7 +842,10 @@
   "amazon.com.br|/dp/B0DGMDJPPK|99.00": "2026-12-05T15:01:48.104770+00:00",
   "mercadolivre.com.br|/social/ofcprominho|40.00": "2026-12-05T15:06:10.019730+00:00",
   "amazon.com.br|/dp/B0GWNBN4JX|?": "2026-12-05T15:10:24.639272+00:00",
-  "campanha.riachuelo.com.br|/cadastre-retire-em-lojas-gloss-2026|?": "2026-12-05T15:10:28.668617+00:00"
+  "campanha.riachuelo.com.br|/cadastre-retire-em-lojas-gloss-2026|?": "2026-12-05T15:10:28.668617+00:00",
+  "mercadolivre.com.br|/social/agenciarice|288.00": "2026-12-05T15:14:45.132071+00:00",
+  "mercadolivre.com.br|/social/gatuna|92.65": "2026-12-05T15:14:46.282268+00:00",
+  "mercadolivre.com.br|/social/agenciarice|92.65": "2026-12-05T15:14:46.721891+00:00"
  },
  "bootstrap_done": true
 }
