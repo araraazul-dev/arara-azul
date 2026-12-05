@@ -20,20 +20,21 @@
   "13:30": true,
   "14:00": true,
   "14:30": true,
-  "15:00": true
+  "15:00": true,
+  "15:30": true
  },
  "cursor": {
   "bazar": "2026-12-05T12:19:03.975518-03:00",
   "farmacia": "2026-12-05T11:47:43.707440-03:00",
   "pets": "2026-12-05T11:47:43.707440-03:00",
-  "general": "2026-12-05T14:45:09.882467-03:00",
+  "general": "2026-12-05T15:15:45.748912-03:00",
   "mercado": "2026-12-05T11:47:43.707440-03:00",
   "domesticos": "2026-12-05T12:47:44.683069-03:00",
   "eletronicos": "2026-12-05T13:18:10.798762-03:00",
   "esportes": "2026-12-05T13:48:25.915180-03:00",
   "cosmeticos": "2026-12-05T14:19:03.784048-03:00",
   "livros": "2026-12-05T14:45:09.882467-03:00",
-  "makes": "2026-12-05T09:46:19.372823-03:00",
+  "makes": "2026-12-05T15:15:45.748912-03:00",
   "grow": "2026-12-05T09:46:19.372823-03:00",
   "jardinagem": "2026-12-05T09:46:19.372823-03:00",
   "servicos": "2026-12-05T10:20:01.373033-03:00",
@@ -121,6 +122,7 @@
   "2026-12-05T17:57:57.515018+00:00|https://www.amazon.com.br/dp/B07SBXMSGB",
   "2026-12-05T17:57:58.553914+00:00|https://www.mercadolivre.com.br/bicicleta-ergometrica-spinning-redfin-x11-rdf-al-com-roda-de-inercia-de-6kg-e-display-lcd-fitness/p/MLB64094334",
   "2026-12-05T18:11:22.056980+00:00|https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/MLB70295753",
-  "2026-12-05T18:11:22.638730+00:00|https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/MLB70295753"
+  "2026-12-05T18:11:22.638730+00:00|https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/MLB70295753",
+  "2026-12-05T18:15:42.728575+00:00|https://www.mercadolivre.com.br/kit-2-cameras-seguranca-ip-interna-externa-wifi-icsee-infravermelho-prova-dagua-hw/p/MLB46836439"
  ]
 }
