@@ -16,7 +16,7 @@ grupo privado dela com o veredito. Ela escolhe o que vai pro ar.
 ### 2. Criar o repositorio
 
 1. Logada, abre https://github.com/new
-2. Em "Repository name" bota um nome neutro, por exemplo `radar-promos`.
+2. Em "Repository name" bota um nome neutro, por exemplo `arara-azul`.
 3. Deixa marcado **Public** (importante: no publico o GitHub Actions e
    gratis sem limite pratico; no privado o plano gratis nao aguenta rodar
    de 5 em 5 minutos o mes inteiro).
