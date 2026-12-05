@@ -234,12 +234,13 @@ def classify_host(host, cfg):
 
 
 def signature(final_url, text, por):
-    """Assinatura pra deduplicar a mesma promo postada por varios canais."""
+    """Assinatura pra deduplicar a mesma promo postada por varios canais.
+    Produto (host+caminho da url) + preco. O texto do canal nao entra: cada
+    canal escreve de um jeito e o duplicado escapava (regra dela, 05/12)."""
     host = host_of(final_url)
     path = re.sub(r'^https?://[^/]+', '', final_url).split('?')[0].rstrip('/')
-    words = re.sub(r'[^a-z0-9 ]', '', text.lower())[:60].strip()
     price_key = ("%.2f" % por) if por else "?"
-    return "|".join([host, path[:80], words[:40], price_key])
+    return "|".join([host, path[:80], price_key])
 
 
 def seller_check(page, host, cfg):
@@ -329,13 +330,22 @@ def verify(post, cfg):
     det["final_url"] = final_url
     det["produto_url"] = canonical_url(page, final_url) if page else final_url
 
-    if status in (429, 503):
-        return "duvida", ["loja recusou a leitura automatica (HTTP %s): conferir na mao" % status], det
-    if status == 0 or status >= 400:
-        return "reprovado", ["link nao abre (HTTP %s)" % (status or "sem resposta")], det
-    motivos.append("link abre")
-
     host = host_of(final_url)
+    eh_amazon = "amazon" in host or "amzn" in host
+
+    if status != 200:
+        if eh_amazon:
+            # regra dela (05/12): a Amazon bloqueia robo; quando nao da pra
+            # conferir vendedor/avaliacao, posta mesmo assim
+            motivos.append("amazon nao abre pra robo (HTTP %s): posta mesmo assim, regra da operadora"
+                           % (status or "sem resposta"))
+            page = ""
+        elif status in (429, 503):
+            return "duvida", ["loja recusou a leitura automatica (HTTP %s): conferir na mao" % status], det
+        else:
+            return "reprovado", ["link nao abre (HTTP %s)" % (status or "sem resposta")], det
+    else:
+        motivos.append("link abre")
     kind = classify_host(host, cfg)
     det["host"] = host
     det["host_kind"] = kind
@@ -363,12 +373,19 @@ def verify(post, cfg):
         elif nivel == "fraco":
             motivos.append("VENDEDOR FRACO: %s (abaixo do minimo do config)" % "; ".join(evid))
             vendedor = "fraco"
+        elif eh_amazon:
+            motivos.append("amazon sem como conferir vendedor: posta mesmo assim, regra da operadora")
         else:
-            motivos.append("VENDEDOR NAO VERIFICADO: pagina nao expoe vendas/reputacao")
-            vendedor = "duvida"
+            # regra dela (05/12): anuncio sem comentarios pra validar = descarta
+            return "reprovado", motivos + ["anuncio sem comentarios e vendedor nao verificado: sem comentario descarta"], det
     else:
         motivos.append("LOJA FORA DA BASE CONHECIDA (%s): conferir se e oficial" % host)
         vendedor = "duvida"
+
+    topico = topico_sugerido(post["text"], cfg)
+    det["topico"] = topico
+    if topico == "moda" and "shein" not in host:
+        return "reprovado", motivos + ["roupa so da shein (regra da operadora)"], det
 
     de, por, pct = extract_prices(post["text"])
     det["de"], det["por"], det["pct"] = de, por, pct
@@ -388,9 +405,10 @@ def verify(post, cfg):
             if abs(atual - por) / por <= 0.05:
                 motivos.append("preco na pagina confere com o post (R$%.2f)" % atual)
             elif atual > por * 1.05:
-                motivos.append("PRECO NA PAGINA maior que o do post (R$%.2f vs R$%.2f): promo pode ter acabado"
+                # regra dela (05/12): divergencia nao segura o post; posta com
+                # o preco do canal e registra a causa (cupom/condicao especial)
+                motivos.append("preco na pagina diverge do post (R$%.2f vs R$%.2f): posta com o preco do canal, causa registrada"
                                % (atual, por))
-                preco_ok = False
             else:
                 motivos.append("preco na pagina abaixo do post (R$%.2f): melhor ainda" % atual)
     else:
@@ -551,29 +569,34 @@ def main():
             record_loja(lojas, det, status)
             sig = signature(det.get("final_url") or (post["links"][0] if post["links"] else ""),
                             post["text"], det.get("por"))
-            if sig in sigs_seen and status != "reprovado":
+            if sig in sigs_seen:
                 print("duplicada de outro canal, pulando:", post["url"])
                 continue
             sigs_seen[sig] = datetime.now(timezone.utc).isoformat()
-            ok, message_id = send_telegram(format_message(post, status, motivos, det))
-            if ok:
+            message_id = None
+            if status != "ok":
+                # regra dela (05/12): o que passa nao vai pro grupo dela, so
+                # excecao (duvida/reprovado) sobe; o aprovado so registra
+                ok, message_id = send_telegram(format_message(post, status, motivos, det))
+                if not ok:
+                    continue
                 sent += 1
-                if not DRY_RUN:
-                    posted.append({
-                        "ts": datetime.now(timezone.utc).isoformat(),
-                        "message_id": message_id,
-                        "titulo": post["text"].split("\n")[0][:200] if post["text"] else "",
-                        "texto_original": post["text"][:2000],
-                        "preco": det.get("por"),
-                        "preco_de": det.get("de"),
-                        "link_original": det.get("produto_url") or det.get("final_url")
-                                         or (post["links"][0] if post["links"] else ""),
-                        "marketplace": marketplace_of(det.get("host", "")),
-                        "veredito": status,
-                        "topico_sugerido": topico_sugerido(post["text"], cfg),
-                        "fonte": post["url"],
-                    })
                 time.sleep(1)
+            if not DRY_RUN:
+                posted.append({
+                    "ts": datetime.now(timezone.utc).isoformat(),
+                    "message_id": message_id,
+                    "titulo": post["text"].split("\n")[0][:200] if post["text"] else "",
+                    "texto_original": post["text"][:2000],
+                    "preco": det.get("por"),
+                    "preco_de": det.get("de"),
+                    "link_original": det.get("produto_url") or det.get("final_url")
+                                     or (post["links"][0] if post["links"] else ""),
+                    "marketplace": marketplace_of(det.get("host", "")),
+                    "veredito": status,
+                    "topico_sugerido": det.get("topico") or topico_sugerido(post["text"], cfg),
+                    "fonte": post["url"],
+                })
         print("novos posts avaliados: %d | enviados: %d" % (len(queue), sent))
 
     with open(POSTED_PATH, "w", encoding="utf-8") as f:
