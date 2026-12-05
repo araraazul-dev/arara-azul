@@ -293,7 +293,7 @@
  },
  "blacklist_termos": [],
  "palavras_chave": {
-  "ativado": true,
+  "ativado": false,
   "deal_min_price": 10,
   "deal_min_discount_pct": 30,
   "regular_diario": 5
