@@ -106,9 +106,9 @@ Regras de roteamento:
 ## 6. Foto do post
 
 - Foto de altíssima qualidade, centralizada, sobre o fundo padrão do grupo (arquivo de estampa no repositório).
-- Nunca usar a foto do Mercado Livre. Preferir a foto oficial da marca.
+- A foto é sempre pesquisada no Google, nunca a do anúncio. Escolher a de maior qualidade e alta resolução, oficial da marca quando existir.
 - Sem selo de preço na imagem.
-- Recorte limpo, rente ao contorno do produto, sem halo e sem apagar partes do produto.
+- Recorte limpo, rente ao contorno do produto, sem halo, sem borda branca e sem espaço em branco nos contornos, sem apagar partes do produto.
 - Checagem ampliada (zoom) antes de postar quando:
   - o rótulo é branco ou reflexivo;
   - há sombra na foto;
