@@ -411,7 +411,15 @@
   "promonocontext/154624": "2026-12-05T13:49:36.984301+00:00",
   "promonocontext/154625": "2026-12-05T13:49:36.984302+00:00",
   "urubupromo/44828": "2026-12-05T13:49:37.547091+00:00",
-  "urubupromo/44829": "2026-12-05T13:49:37.547105+00:00"
+  "urubupromo/44829": "2026-12-05T13:49:37.547105+00:00",
+  "gatunopromos/139551": "2026-12-05T13:53:59.950585+00:00",
+  "lobaopromo/220317": "2026-12-05T13:54:00.639108+00:00",
+  "lobaopromo/220318": "2026-12-05T13:54:00.639128+00:00",
+  "lobaopromo/220319": "2026-12-05T13:54:00.639130+00:00",
+  "promonocontext/154626": "2026-12-05T13:54:02.007208+00:00",
+  "promonocontext/154627": "2026-12-05T13:54:02.007226+00:00",
+  "promonocontext/154628": "2026-12-05T13:54:02.007227+00:00",
+  "urubupromo/44830": "2026-12-05T13:54:02.702975+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -587,7 +595,14 @@
   "mercadolivre.com.br|/social/urubupromo|69.18": "2026-12-05T13:49:47.612571+00:00",
   "mercadolivre.com.br|/social/gatuna|107.91": "2026-12-05T13:49:49.802686+00:00",
   "mercadolivre.com.br|/social/agenciarice|107.91": "2026-12-05T13:49:50.369475+00:00",
-  "mercadolivre.com.br|/social/gatuna|268.00": "2026-12-05T13:49:50.892132+00:00"
+  "mercadolivre.com.br|/social/gatuna|268.00": "2026-12-05T13:49:50.892132+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|70.00": "2026-12-05T13:54:03.710689+00:00",
+  "mercadolivre.com.br|/social/urubupromo|122.42": "2026-12-05T13:54:04.357332+00:00",
+  "mercadolivre.com.br|/social/agenciarice|268.00": "2026-12-05T13:54:09.706639+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|233.00": "2026-12-05T13:54:11.105868+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|109.00": "2026-12-05T13:54:11.895274+00:00",
+  "mercadolivre.com.br|/social/agenciarice|64.00": "2026-12-05T13:54:12.693200+00:00",
+  "amazon.com.br|/dp/B0CR4SWQXY|8.63": "2026-12-05T13:54:13.333909+00:00"
  },
  "bootstrap_done": true
 }
