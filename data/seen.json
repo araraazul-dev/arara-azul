@@ -695,7 +695,15 @@
   "promonocontext/154713": "2026-12-05T17:10:05.198413+00:00",
   "promonocontext/154714": "2026-12-05T17:10:05.198417+00:00",
   "promonocontext/154715": "2026-12-05T17:10:05.198420+00:00",
-  "promonocontext/154716": "2026-12-05T17:10:05.198422+00:00"
+  "promonocontext/154716": "2026-12-05T17:10:05.198422+00:00",
+  "gatunopromos/139596": "2026-12-05T17:14:23.223679+00:00",
+  "gatunopromos/139597": "2026-12-05T17:14:23.223706+00:00",
+  "lobaopromo/220420": "2026-12-05T17:14:24.080606+00:00",
+  "lobaopromo/220421": "2026-12-05T17:14:24.080623+00:00",
+  "promonocontext/154717": "2026-12-05T17:14:25.696619+00:00",
+  "promonocontext/154718": "2026-12-05T17:14:25.696636+00:00",
+  "promonocontext/154719": "2026-12-05T17:14:25.696638+00:00",
+  "promonocontext/154720": "2026-12-05T17:14:25.696640+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -1083,7 +1091,14 @@
   "mercadolivre.com.br|/social/agenciarice|176.99": "2026-12-05T17:10:06.431582+00:00",
   "mercadolivre.com.br|/social/ofcprominho|1304.00": "2026-12-05T17:10:07.334833+00:00",
   "mercadolivre.com.br|/social/ofcprominho|176.00": "2026-12-05T17:10:08.282934+00:00",
-  "mercadolivre.com.br|/social/ofcprominho|178.00": "2026-12-05T17:10:09.117703+00:00"
+  "mercadolivre.com.br|/social/ofcprominho|178.00": "2026-12-05T17:10:09.117703+00:00",
+  "mercadolivre.com.br|/social/gatuna|158.59": "2026-12-05T17:14:27.564818+00:00",
+  "mercadolivre.com.br|/social/agenciarice|158.59": "2026-12-05T17:14:28.407288+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|82.00": "2026-12-05T17:14:29.181047+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|158.00": "2026-12-05T17:14:31.012242+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|115.00": "2026-12-05T17:14:31.896334+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|550.00": "2026-12-05T17:14:32.597906+00:00",
+  "mercadolivre.com.br|/social/gatuna|21.99": "2026-12-05T17:14:33.387061+00:00"
  },
  "bootstrap_done": true
 }

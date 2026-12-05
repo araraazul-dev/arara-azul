@@ -899,6 +899,36 @@
    "fonte": "https://t.me/promonocontext/154710",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T14:05:53.319248-03:00"
+  },
+  {
+   "ts": "2026-12-05T17:14:29.181050+00:00",
+   "message_id": null,
+   "titulo": "Tênis Olimp Feminino",
+   "texto_original": "Tênis Olimp Feminino\n\nDe R$ 295 Por R$ 82 💵\nUse o Cupom: MODA 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2ByUJa6",
+   "preco": 82.0,
+   "preco_de": 295.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-feminino-academia-treino-e-caminhada-relogio-digital/up/MLBU5910450747",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154717",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T14:14:33.579469-03:00"
+  },
+  {
+   "ts": "2026-12-05T17:14:33.387063+00:00",
+   "message_id": null,
+   "titulo": "BEICINHO DE CHOCOLATE",
+   "texto_original": "BEICINHO DE CHOCOLATE\n\n💄 Chocochilli Gloss Fran By Franciny Ehlke\n\n🔥 DE 69 | POR 21,99\n🔗 https://meli.la/2j2CHLm",
+   "preco": 21.99,
+   "preco_de": 69.0,
+   "link_original": "https://www.mercadolivre.com.br/chocochilli-gloss-fran-by-franciny-ehlke-acabamento-brilhant/up/MLBU3058178552",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "makes",
+   "fonte": "https://t.me/gatunopromos/139597",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T14:14:33.579469-03:00"
   }
  ]
 }
