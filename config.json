@@ -270,5 +270,20 @@
       "tarde": "12:00",
       "noite": "18:00"
     }
+  },
+  "tabela": {
+    "ativado": true,
+    "timezone": "America/Sao_Paulo",
+    "horarios": [
+      "05:30",
+      "11:30",
+      "17:30"
+    ],
+    "campo_nome": "Name",
+    "campo_topico": "topicos",
+    "campo_tipo": "Produto/Marca",
+    "filtro_tipo": "Produto",
+    "campo_pais": "Países onde é vendido",
+    "filtro_pais": "BR"
   }
 }
