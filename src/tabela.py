@@ -94,7 +94,7 @@ def produtos_arquivo(cfg):
         if not nome:
             continue
         if any(t in nome.lower() for t in bl):
-            continue  # blacklist dela: nunca posta (ex.: sementes)
+            continue  # blacklist dela (hoje vazia no config)
         tipo = p.get("tipo")
         if filtro_tipo and tipo and tipo != filtro_tipo:
             continue
