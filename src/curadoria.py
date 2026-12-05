@@ -233,6 +233,56 @@ def classify_host(host, cfg):
     return "unknown"
 
 
+def nome_produto(post, page):
+    """Nome identificavel do produto (regra dela, 05/12: nunca titulo vago).
+    Prefere o og:title da pagina da loja; senao limpa a primeira linha do post."""
+    if page:
+        m = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)', page)
+        if not m:
+            m = re.search(r'<title[^>]*>([^<]+)</title>', page)
+        if m:
+            nome = re.sub(r"\s+", " ", m.group(1)).strip()
+            nome = re.sub(r"\s*[|\-–—]\s*(mercado livre|amazon|magalu|magazine luiza|shopee|shein).*$",
+                          "", nome, flags=re.I).strip()
+            if len(nome) >= 8:
+                return nome[:80]
+    primeira = post["text"].split("\n")[0] if post["text"] else ""
+    primeira = re.sub(r"[#@]\S+", "", primeira)
+    primeira = re.sub(r"[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F]", "", primeira)
+    primeira = re.sub(r"\s+", " ", primeira).strip(" -–—|")
+    return (primeira[:80] or "(sem nome)")
+
+
+def outros_sites_faixa(query):
+    """Faixa de preco do produto em outros sites (regra dela, 05/12: o bot
+    avalia, ela nao pergunta). Busca publica do Mercado Livre, sem login.
+    Retorna (min, max) dos precos entre o 1o e o 3o quartil, ou None."""
+    slug = re.sub(r"[^a-z0-9]+", "-", query.lower()).strip("-")[:60]
+    if not slug:
+        return None
+    _, st, page = fetch("https://lista.mercadolivre.com.br/" + slug)
+    if st != 200 or not page:
+        return None
+    precos = []
+    for m in re.finditer(r'"price"\s*:\s*([\d.]+)', page):
+        try:
+            v = float(m.group(1))
+        except ValueError:
+            continue
+        if 1 <= v <= 200000:
+            precos.append(v)
+    if len(precos) < 3:
+        return None
+    precos.sort()
+    med = precos[len(precos) // 2]
+    sane = [p for p in precos if 0.3 * med <= p <= 3 * med]
+    if len(sane) < 3:
+        return None
+    q1 = sane[len(sane) // 4]
+    q3 = sane[(3 * len(sane)) // 4]
+    return (q1, q3)
+
+
 def signature(final_url, text, por):
     """Assinatura pra deduplicar a mesma promo postada por varios canais.
     Produto (host+caminho da url) + preco. O texto do canal nao entra: cada
@@ -333,6 +383,7 @@ def verify(post, cfg):
     if afiliado:
         det["produto_url"] = afiliado
         motivos.append("link do magalu convertido pra loja dela no magazine voce")
+    det["nome"] = nome_produto(post, page)
 
     host = host_of(final_url)
     eh_amazon = "amazon" in host or "amzn" in host
@@ -457,13 +508,24 @@ def send_telegram(text):
 
 
 def format_message(post, status, motivos, det):
-    """Uma linha so por item (regra dela, 05/12): sem cabecalho, sem nota
-    longa, sem link. Ex: 'reprovado: kappa run, vendedor falsificado'.
-    O motivo decisivo e o ultimo registrado pela verificacao."""
-    titulo = post["text"].split("\n")[0][:60].strip() if post["text"] else "(sem titulo)"
+    """Uma linha so por item (regra dela, 05/12): produto identificavel,
+    motivo, de/por e faixa em outros sites. Sem cabecalho, sem link.
+    Ex: 'reprovado: kappa run, vendedor fraco | de R$96 por R$48 | outros sites: R$75-90'."""
+    nome = (det.get("nome") or nome_produto(post, "")).lower() or "(sem nome)"
     motivo = re.sub(r"\s+", " ", motivos[-1]).strip() if motivos else "sem motivo registrado"
-    motivo = motivo[:90].rstrip(".,;")
-    return "%s: %s, %s" % (status, titulo.lower(), motivo)
+    motivo = motivo[:70].rstrip(".,;")
+    partes = ["%s: %s, %s" % (status, nome, motivo)]
+    de, por = det.get("de"), det.get("por")
+    if de and por:
+        partes.append("de R$%.2f por R$%.2f" % (de, por))
+    elif por:
+        partes.append("por R$%.2f" % por)
+    faixa = outros_sites_faixa(nome)
+    if faixa:
+        partes.append("outros sites: R$%.0f-%.0f" % faixa)
+    else:
+        partes.append("outros sites: nao achei")
+    return " | ".join(partes)
 
 
 # --------------------------------------------------------------------- main
