@@ -11,13 +11,14 @@
   "09:00": true,
   "09:30": true,
   "10:00": true,
-  "10:30": true
+  "10:30": true,
+  "11:00": true
  },
  "cursor": {
   "bazar": "2026-12-05T09:46:19.372823-03:00",
   "farmacia": "2026-12-05T09:46:19.372823-03:00",
   "pets": "2026-12-05T09:46:19.372823-03:00",
-  "general": "2026-12-05T10:20:01.373033-03:00",
+  "general": "2026-12-05T10:49:51.066991-03:00",
   "mercado": "2026-12-05T09:46:19.372823-03:00",
   "domesticos": "2026-12-05T09:46:19.372823-03:00",
   "eletronicos": "2026-12-05T09:46:19.372823-03:00",
@@ -28,7 +29,10 @@
   "grow": "2026-12-05T09:46:19.372823-03:00",
   "jardinagem": "2026-12-05T09:46:19.372823-03:00",
   "servicos": "2026-12-05T10:20:01.373033-03:00",
-  "hobbies": "2026-12-05T10:20:01.373033-03:00"
+  "hobbies": "2026-12-05T10:20:01.373033-03:00",
+  "viagens": "2026-12-05T10:49:51.066991-03:00",
+  "camping": "2026-12-05T10:49:51.066991-03:00",
+  "carros": "2026-12-05T10:49:51.066991-03:00"
  },
  "ultima_geracao": "2026-12-05T07:16:17.983719-03:00",
  "urgentes_vistos": [
@@ -49,6 +53,10 @@
   "2026-12-05T13:19:55.103719+00:00|https://www.mercadolivre.com.br/tenis-freeday-gravity-lite-unissex-preto-branco-floral/up/MLBU6187251096",
   "2026-12-05T13:20:00.130950+00:00|https://www.mercadolivre.com.br/tenis-freeday-nomade-unissex-preto-branco-branco/up/MLBU6186317726",
   "2026-12-05T13:27:10.040277+00:00|https://www.mercadolivre.com.br/tenis-freeday-sample-unissex-preto-preto/up/MLBU6187345584",
-  "2026-12-05T13:27:11.725791+00:00|https://www.mercadolivre.com.br/tenis-west-coast-original-mascfem-novas-cores-nf/up/MLBU4538644202"
+  "2026-12-05T13:27:11.725791+00:00|https://www.mercadolivre.com.br/tenis-west-coast-original-mascfem-novas-cores-nf/up/MLBU4538644202",
+  "2026-12-05T13:49:38.037002+00:00|https://www.mercadolivre.com.br/tenis-kappa-pulse-evo-masculino-feminino/up/MLBU3971889518",
+  "2026-12-05T13:49:38.506621+00:00|https://www.mercadolivre.com.br/tenis-mormaii-urban-storm-masculino/up/MLBU5778896387",
+  "2026-12-05T13:49:41.152840+00:00|https://www.mercadolivre.com.br/tenis-mizuno-esportivo-space-6-confortavel-treino-caminhada/up/MLBU5104067062",
+  "2026-12-05T13:49:41.787750+00:00|https://www.mercadolivre.com.br/fone-de-ouvido-in-ear-inova-md-12981-bluetooth-com-cancelamento-de-ruido-e-microfone/p/MLB70093028"
  ]
 }
