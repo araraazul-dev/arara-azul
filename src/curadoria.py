@@ -51,7 +51,7 @@ def fetch(url, method="GET", timeout=15, max_redirects=5):
             with opener.open(req, timeout=timeout) as resp:
                 body = b""
                 if method == "GET":
-                    body = resp.read(400000)
+                    body = resp.read(1600000)
                 return current, resp.status, body.decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code in (301, 302, 303, 307, 308) and e.headers.get("Location"):
@@ -170,6 +170,34 @@ def extract_prices(text):
     return de, por, None
 
 
+def canonical_url(page, fallback):
+    """URL limpa do produto (sem tracking), pra etapa seguinte gerar o link
+    de afiliado dela. Prioriza canonical/og:url da pagina."""
+    # Mercado Livre: a pagina /social/ carrega o anuncio real; o primeiro
+    # link /p/ ou /up/ da pagina e o produto principal (validado em amostras)
+    if "mercadolivre" in host_of(fallback):
+        m = re.search(r'https?://(?:www\.)?mercadolivre\.com\.br/[^"\'\\\s&]{5,160}?/(?:p|up)/MLBU?\d+', page)
+        if m:
+            return m.group(0)
+    for pat in (r'<link rel="canonical" href="([^"]+)"',
+                r'property="og:url" content="([^"]+)"',
+                r'content="([^"]+)" property="og:url"'):
+        m = re.search(pat, page)
+        if m and m.group(1).startswith("http"):
+            url = m.group(1)
+            break
+    else:
+        url = fallback
+    # tira query de tracking, mantendo o caminho do produto
+    base = url.split('#')[0]
+    if re.search(r'/(dp|gp/product)/[A-Z0-9]{10}', base):
+        m = re.search(r'(https?://[^?]+?/(?:dp|gp/product)/[A-Z0-9]{10})', base)
+        return m.group(1)
+    if '?' in base and any(k in base for k in ('matt_', 'utm_', 'ascsubtag', 'linkId', 'ref=')):
+        base = base.split('?')[0]
+    return base
+
+
 def page_price(page):
     """Tenta achar o preco atual na pagina do produto (JSON-LD ou meta tags)."""
     for m in re.finditer(r'"price"\s*:\s*"?([\d.]+)"?', page):
@@ -188,7 +216,8 @@ def page_price(page):
 # ----------------------------------------------------------------- veredito
 
 def host_of(url):
-    return re.sub(r'^https?://', '', url).split('/')[0].lower().replace("www.", "")
+    h = re.sub(r'^https?://', '', url).split('/')[0].lower().replace("www.", "")
+    return h.split('?')[0].split('#')[0]
 
 
 def classify_host(host, cfg):
@@ -211,6 +240,71 @@ def signature(final_url, text, por):
     return "|".join([host, path[:80], words[:40], price_key])
 
 
+def seller_check(page, host, cfg):
+    """Regra dela (05/12): loja oficial aprova instantaneo; vendedor terceiro
+    precisa de vendas + reputacao + comentarios. Retorna (nivel, evidencias):
+    nivel = oficial | forte | fraco | desconhecido."""
+    ev = []
+    if not page:
+        return "desconhecido", ev
+
+    min_sales = int(cfg.get("min_seller_sales", 1000))
+    min_rating = float(cfg.get("min_seller_rating", 4.0))
+    min_reviews = int(cfg.get("min_seller_reviews", 50))
+
+    if "mercadolivre" in host:
+        if re.search(r'Loja [Oo]ficial', page) or '"official_store_id":' in page:
+            return "oficial", ["loja oficial no Mercado Livre"]
+        vendas = 0
+        m = re.search(r'\+?([\d.,]+)\s*(mil)?\s*vendidos', page)
+        if m:
+            vendas = int((to_float(m.group(1)) or 0) * (1000 if m.group(2) else 1))
+        for m2 in re.finditer(r'"sales":(\d+)', page):
+            vendas = max(vendas, int(m2.group(1)))
+        if vendas:
+            ev.append("%d vendidos no anuncio" % vendas)
+        m = re.search(r'"ratingValue"\s*:\s*"?([\d.,]+)', page)
+        nota = float(m.group(1).replace(",", ".")) if m else None
+        if nota:
+            ev.append("nota %.1f" % nota)
+        if re.search(r'MercadoL[ií]der', page):
+            ev.append("MercadoLider")
+        if vendas >= min_sales and (nota is None or nota >= min_rating):
+            return "forte", ev
+        if ev:
+            return "fraco", ev
+        return "desconhecido", ev
+
+    if "amazon" in host:
+        if re.search(r'Vendido[^<]{0,60}Amazon', page) or re.search(r'Vendido e entregue por\s*(?:<[^>]*>\s*)*Amazon', page):
+            return "oficial", ["vendido pela Amazon"]
+        m = re.search(r'([\d][.,]\d) de 5 estrelas', page)
+        nota = float(m.group(1).replace(",", ".")) if m else None
+        if nota:
+            ev.append("nota %.1f" % nota)
+        m = re.search(r'"reviewCount"\s*:\s*"?([\d.]+)', page)
+        reviews = int(float(m.group(1))) if m else None
+        if reviews:
+            ev.append("%d avaliacoes" % reviews)
+        if re.search(r'/stores/', page):
+            ev.append("tem loja da marca na Amazon")
+        if nota is not None and nota >= min_rating and (reviews or 0) >= min_reviews:
+            return "forte", ev
+        if (nota is not None and nota < min_rating) or (reviews is not None and reviews < min_reviews):
+            return "fraco", ev
+        return "desconhecido", ev
+
+    if "shopee" in host:
+        m = re.search(r'([\d][.,]\d)\s*de 5', page)
+        if m:
+            ev.append("nota %s" % m.group(1))
+        if re.search(r'[Ll]oja [Oo]ficial|Shopee Mall', page):
+            return "oficial", ["loja oficial na Shopee"]
+        return ("fraco" if ev else "desconhecido"), ev
+
+    return "desconhecido", ev
+
+
 def verify(post, cfg):
     """Verificacao mecanica do MANUAL.md. Retorna (status, motivos, detalhes).
 
@@ -231,7 +325,10 @@ def verify(post, cfg):
     final_url, status, page = fetch(link)
     det["link"] = link
     det["final_url"] = final_url
+    det["produto_url"] = canonical_url(page, final_url) if page else final_url
 
+    if status in (429, 503):
+        return "duvida", ["loja recusou a leitura automatica (HTTP %s): conferir na mao" % status], det
     if status == 0 or status >= 400:
         return "reprovado", ["link nao abre (HTTP %s)" % (status or "sem resposta")], det
     motivos.append("link abre")
@@ -240,14 +337,36 @@ def verify(post, cfg):
     kind = classify_host(host, cfg)
     det["host"] = host
     det["host_kind"] = kind
+
+    path_final = re.sub(r'^https?://[^/?#]+', '', final_url).split('?')[0]
+    if len(path_final) < 2 and re.search(r'/[dp/]', link.replace('https://', '').replace('http://', '')):
+        motivos.append("ATENCAO: o link resolveu pra HOME da loja (promo pode ter saido do ar)")
+
+    # regra dela (05/12): loja oficial aprova instantaneo; vendedor terceiro
+    # precisa de vendas + reputacao + comentarios. Duvida so no ambiguo.
+    vendedor = "ok"
     if kind == "anchor":
-        motivos.append("loja ancora da nossa base (%s)" % host)
+        motivos.append("loja ancora da nossa base (%s): vendedor oficial" % host)
+    elif kind == "store":
+        motivos.append("loja oficial/conhecida (%s): aprovado instantaneo" % host)
     elif kind == "marketplace":
         motivos.append("marketplace (%s)" % host)
-    elif kind == "store":
-        motivos.append("loja conhecida (%s)" % host)
+        nivel, evid = seller_check(page, host, cfg)
+        det["vendedor"] = nivel
+        det["evidencias"] = evid
+        if nivel == "oficial":
+            motivos.append("VENDEDOR: %s (aprova instantaneo)" % "; ".join(evid))
+        elif nivel == "forte":
+            motivos.append("VENDEDOR forte: %s" % "; ".join(evid))
+        elif nivel == "fraco":
+            motivos.append("VENDEDOR FRACO: %s (abaixo do minimo do config)" % "; ".join(evid))
+            vendedor = "fraco"
+        else:
+            motivos.append("VENDEDOR NAO VERIFICADO: pagina nao expoe vendas/reputacao")
+            vendedor = "duvida"
     else:
         motivos.append("LOJA FORA DA BASE CONHECIDA (%s): conferir se e oficial" % host)
+        vendedor = "duvida"
 
     de, por, pct = extract_prices(post["text"])
     det["de"], det["por"], det["pct"] = de, por, pct
@@ -275,7 +394,9 @@ def verify(post, cfg):
     else:
         motivos.append("nao consegui reler o preco na pagina da loja")
 
-    if kind == "unknown" or pct is None or preco_ok is False:
+    if vendedor == "fraco":
+        return "reprovado", motivos, det
+    if vendedor == "duvida" or pct is None or preco_ok is False:
         return "duvida", motivos, det
     return "ok", motivos, det
 
@@ -320,7 +441,8 @@ def format_message(post, status, motivos, det):
         pct = " (-%.0f%%)" % det["pct"] if det.get("pct") else ""
         linhas.append("de R$%.2f por R$%.2f%s" % (det["de"], det["por"], pct))
     linhas.append("")
-    linhas.append(det.get("final_url") or (post["links"][0] if post["links"] else "(sem link)"))
+    linhas.append("link: " + (det.get("produto_url") or det.get("final_url")
+                               or (post["links"][0] if post["links"] else "(sem link)")))
     linhas.append("")
     for mo in motivos:
         linhas.append("- " + mo)
