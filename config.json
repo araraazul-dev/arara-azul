@@ -297,5 +297,12 @@
   "deal_min_price": 10,
   "deal_min_discount_pct": 30,
   "regular_diario": 5
+ },
+ "especialista_shopee": {
+  "ativado": true,
+  "desconto_min_pct": 30,
+  "preco_min": 10,
+  "rating_min": 4.5,
+  "vendas_min": 50
  }
 }
