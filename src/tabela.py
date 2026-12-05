@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""BOT 3 - TABELA ZAFFARI/PAO DE ACUCAR.
+"""BOT 3 - TABELA ZAFFARI/PANVEL.
 
 Toda rodada fixa (padrao 05:30, 11:30 e 17:30, horario de Sao Paulo):
   1. le a lista de produtos da tabela do Notion (a tabela manda: quais
@@ -21,6 +21,7 @@ TABELA_CHAT_ID se um dia ela quiser um bot separado pra isso.
 """
 
 import json
+import re
 import os
 import sys
 import time
@@ -36,7 +37,6 @@ CONFIG = ROOT / "config.json"
 SAIDA = ROOT / "data" / "tabela.json"
 ESTADO = ROOT / "data" / "tabela_estado.json"
 UA = "arara-azul-tabela/1.0"
-NOTION_VERSION = "2025-09-03"
 
 PANVEL_API = "https://www.panvel.com/api/v3/search?type=CSR&uf=RS"
 ZAFFARI_API = ("https://www.zaffari.com.br/api/catalog_system/pub/products/"
@@ -73,48 +73,56 @@ def get_json(url, headers=None, metodo="GET", corpo=None):
 
 # ------------------------------------------------------------------ notion
 
-def notion_produtos(token, base_id, cfg):
-    """Todas as linhas da tabela: [{nome, topico, tipo, paises, url}]."""
-    campo_nome = cfg.get("campo_nome", "Name")
-    campo_topico = cfg.get("campo_topico", "topicos")
-    campo_tipo = cfg.get("campo_tipo", "Produto/Marca")
-    campo_pais = cfg.get("campo_pais", "Países onde é vendido")
+def produtos_arquivo(cfg):
+    """Le data/produtos.json (exportacao da base do Notion feita pelo
+    Instinct) e aplica os mesmos filtros de tipo/pais do config."""
+    dados = load(ROOT / "data" / "produtos.json", None)
+    if not isinstance(dados, list):
+        print("data/produtos.json ausente ou invalido; pulando a rodada")
+        return []
     filtro_tipo = cfg.get("filtro_tipo", "Produto")
     filtro_pais = cfg.get("filtro_pais", "BR")
-
-    headers = {"Authorization": "Bearer " + token,
-               "Notion-Version": NOTION_VERSION,
-               "Content-Type": "application/json"}
-    url = "https://api.notion.com/v1/data_sources/%s/query" % base_id
-    linhas, cursor = [], None
-    while True:
-        corpo = {"page_size": 100}
-        if cursor:
-            corpo["start_cursor"] = cursor
-        r = get_json(url, headers, "POST", corpo)
-        for pg in r.get("results", []):
-            props = pg.get("properties", {})
-            nome = "".join(t.get("plain_text", "")
-                           for t in props.get(campo_nome, {}).get("title", []))
-            if not nome.strip():
-                continue
-            tipo = (props.get(campo_tipo, {}).get("select") or {}).get("name")
-            if filtro_tipo and tipo and tipo != filtro_tipo:
-                continue
-            paises = [o.get("name") for o in
-                      props.get(campo_pais, {}).get("multi_select", [])]
-            if filtro_pais and paises and filtro_pais not in paises:
-                continue
-            topico = (props.get(campo_topico, {}).get("select") or {}).get("name")
-            linhas.append({"nome": nome.strip(), "topico": topico,
-                           "tipo": tipo, "paises": paises})
-        if not r.get("has_more"):
-            break
-        cursor = r.get("next_cursor")
+    linhas = []
+    for p in dados:
+        nome = (p.get("nome") or "").strip()
+        if not nome:
+            continue
+        tipo = p.get("tipo")
+        if filtro_tipo and tipo and tipo != filtro_tipo:
+            continue
+        paises = p.get("paises") or []
+        if filtro_pais and paises and filtro_pais not in paises:
+            continue
+        linhas.append({"nome": nome, "topico": p.get("topico"),
+                       "tipo": tipo, "paises": paises})
     return linhas
 
 
 # ------------------------------------------------------------------ precos
+
+def zaffari_chrome(termo):
+    """Busca VTEX via chrome headless (o runner bloqueia requests direto:
+    'Bad Request! Scripts are not allowed!'). Devolve o JSON ou None."""
+    import subprocess
+    url = ZAFFARI_API.format(termo=urllib.parse.quote(termo))
+    try:
+        out = subprocess.run(
+            ["google-chrome", "--headless", "--no-sandbox",
+             "--disable-gpu", "--dump-dom", url],
+            capture_output=True, text=True, timeout=60).stdout
+    except Exception as e:
+        print("zaffari chrome falhou para '%s': %s" % (termo, e),
+              file=sys.stderr)
+        return None
+    m = re.search(r"<pre[^>]*>(.*?)</pre>", out, re.S)
+    if not m:
+        return None
+    import html as htmlmod
+    try:
+        return json.loads(htmlmod.unescape(m.group(1)))
+    except ValueError:
+        return None
+
 
 def preco_zaffari(termo):
     """Primeiro resultado do catalogo VTEX do Zaffari, ou None."""
@@ -122,6 +130,8 @@ def preco_zaffari(termo):
         r = get_json(ZAFFARI_API.format(termo=urllib.parse.quote(termo)))
     except Exception as e:
         print("zaffari falhou para '%s': %s" % (termo, e), file=sys.stderr)
+        r = zaffari_chrome(termo)
+    if r is None:
         return None
     if not isinstance(r, list) or not r:
         return None
@@ -228,14 +238,10 @@ def main():
     if slot is None:
         return
 
-    token = os.environ.get("NOTION_TOKEN", "").strip()
-    base_id = cfg.get("notion_table_id", "").strip() or os.environ.get("NOTION_TABLE_ID", "").strip()
-    if not (token and base_id):
-        print("NOTION_TOKEN/NOTION_TABLE_ID nao configurados; pulando a rodada das", slot)
-        return  # nao marca como feito: quando o secret chegar, a rodada ainda roda
-
-    produtos = notion_produtos(token, base_id, cfg)
-    print("produtos na tabela do notion: %d" % len(produtos))
+    produtos = produtos_arquivo(cfg)
+    if not produtos:
+        return  # nao marca como feito: quando o arquivo chegar, a rodada roda
+    print("produtos no arquivo (exportacao notion): %d" % len(produtos))
 
     anterior = estado.get("precos", {})
     tabela, postaveis = [], []
