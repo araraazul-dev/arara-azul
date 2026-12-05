@@ -73,11 +73,16 @@ def get_json(url, headers=None, metodo="GET", corpo=None):
 # ------------------------------------------------------------------ notion
 
 def produtos_arquivo(cfg):
-    """Le data/produtos.json (exportacao da base do Notion feita pelo
-    Instinct) e aplica os mesmos filtros de tipo/pais do config."""
-    dados = load(ROOT / "data" / "produtos.json", None)
-    if not isinstance(dados, list):
-        print("data/produtos.json ausente ou invalido; pulando a rodada")
+    """Le data/produtos/parte-*.json (exportacao da base do Notion feita
+    pelo Instinct, em partes pra caber no editor do GitHub) e aplica os
+    mesmos filtros de tipo/pais do config."""
+    dados = []
+    for parte in sorted((ROOT / "data" / "produtos").glob("parte-*.json")):
+        trecho = load(parte, None)
+        if isinstance(trecho, list):
+            dados.extend(trecho)
+    if not dados:
+        print("data/produtos/parte-*.json ausente ou invalido; pulando a rodada")
         return []
     filtro_tipo = cfg.get("filtro_tipo", "Produto")
     filtro_pais = cfg.get("filtro_pais", "BR")
@@ -289,8 +294,11 @@ def main():
     if postaveis:
         linhas = ["\U0001f4cb Postaveis da rodada das %s (Zaffari/Panvel):" % slot, ""]
         for p in postaveis:
+            link = p.get("link_original")
+            if not link:
+                continue  # nunca emitir item sem link (regra dela)
             de = " (de R$%.2f)" % p["preco_de"] if p.get("preco_de") else ""
-            linhas.append("- %s: R$%.2f%s [%s]" % (p["titulo"][:80], p["preco"], de, p["marketplace"]))
+            linhas.append("- %s: R$%.2f%s [%s]\n  %s" % (p["titulo"][:80], p["preco"], de, p["marketplace"], link))
         bot = (os.environ.get("TABELA_BOT_TOKEN", "").strip()
                or os.environ.get("TELEGRAM_BOT_TOKEN", "").strip())
         chat = (os.environ.get("TABELA_CHAT_ID", "").strip()
