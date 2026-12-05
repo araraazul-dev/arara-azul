@@ -13,7 +13,7 @@ Fonte: decisões dela no grupo adm, em ordem cronológica.
 6. Divergência de preço post-vs-ao-vivo NÃO sobe pra ela: posta igual ao post do canal
    (a divergência aparece até no aparelho dela — varia por conta/geo). A causa (cupom/condição)
    é identificada internamente e registrada no item (adm 186-200).
-7. OLHO HUMANO só para: risco de fraude/falsificado/vendedor que não dá pra validar nos comentários (adm 186-200).
+7. SEM "olho humano"/dúvida: decide AUTO-POST ou REJEITADO pela regra mais provável (ordem main 15:18 GMT). Suspeita de falsificado sem validação possível = REJEITADO.
    Em falsificável com vendedor terceiro, checar os COMENTÁRIOS do anúncio antes de subir (adm 169-177).
 8. Dedupe ANTES de mandar qualquer coisa pro adm; o que PASSA na verificação não vai pro adm —
    só exceções (adm 218-220).
