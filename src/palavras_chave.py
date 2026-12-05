@@ -80,8 +80,17 @@ def api(method, payload):
         "https://api.telegram.org/bot%s/%s" % (BOT_TOKEN, method),
         data=json.dumps(payload).encode("utf-8"),
         headers={"Content-Type": "application/json", "User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8", "replace"))
+    ultima = None
+    for tentativa in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8", "replace"))
+        except OSError as e:  # rede transitoria (reset, timeout); HTTPError passa
+            if isinstance(e, urllib.error.HTTPError):
+                raise
+            ultima = e
+            time.sleep(2 * (tentativa + 1))
+    raise ultima
 
 
 def manda(chat_id, texto, html=False):
@@ -223,18 +232,22 @@ def main():
         updates = api("getUpdates", {"offset": offset, "timeout": 25, "limit": 100}).get("result", [])
         total_updates += len(updates)
         for up in updates:
-            offset = max(offset, up["update_id"] + 1)
+            proximo = up["update_id"] + 1
             msg = up.get("message") or up.get("channel_post") or {}
             chat = msg.get("chat") or {}
             bruto = msg.get("text") or msg.get("caption") or ""
             if not bruto:
+                offset = max(offset, proximo)
                 continue
 
             if chat.get("type") == "private":
                 user = users.setdefault(str(chat["id"]), {"modo": None, "palavras": []})
                 resp, html = comando(chat["id"], bruto, user, cfg)
-                if resp:
-                    manda(chat["id"], resp, html)
+                if resp and not manda(chat["id"], resp, html):
+                    # envio falhou de verdade: nao consome o update,
+                    # a proxima rodada/run tenta de novo
+                    break
+                offset = max(offset, proximo)
                 continue
 
             # post em grupo/canal: entrega por assinatura
@@ -266,6 +279,7 @@ def main():
                     if not hit_palavra:
                         user["enviados"] += 1
                     time.sleep(1)
+            offset = max(offset, proximo)
 
         # estado salvo a cada rodada do loop (sobrevive a runner morto)
         os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
