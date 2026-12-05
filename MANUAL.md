@@ -132,3 +132,11 @@ Regras de roteamento:
 - O verificador roda a cada 5 minutos sobre páginas públicas. Evitar varredura em conta logada; se for preciso, no máximo a cada hora.
 - Leituras de grupos de WhatsApp, quando existirem, rodam 3 vezes por dia (9h, 15h e 21h, horário de São Paulo). O operador quer os links dos achados, não um resumo.
 - O programa não gasta dinheiro nem cria assinatura ou conta sem aprovação do operador.
+
+## 10. Reutilização por grupo
+
+- A arquitetura é reutilizável em outros grupos, inclusive gringos. Nada específico de um grupo fica fixo no código; tudo vem de uma configuração por grupo.
+- A configuração de cada grupo define: idioma do texto dos posts, moeda e formato de preço, canais de origem, lojas âncora do "de", domínios de marketplace e de lojas conhecidas, categorias e subitens dos tópicos, token do bot e chat do grupo.
+- O código (leitura, deduplicação, verificação mecânica, postagem, lembretes, organização) é o mesmo para todos os grupos. Um grupo novo é uma configuração nova, sem alterar o código.
+- Os textos que o bot escreve (veredito, avisos, cabeçalhos) vêm de um dicionário por idioma, com português do Brasil como o primeiro idioma.
+- Os critérios do operador valem em qualquer grupo: promoção é preço abaixo do preço cheio da loja âncora, a seleção final é do operador, e nada é gasto nem criado sem aprovação.
