@@ -574,7 +574,12 @@
   "lobaopromo/220380": "2026-12-05T15:31:47.489379+00:00",
   "lobaopromo/220381": "2026-12-05T15:31:47.489381+00:00",
   "pobres/46841": "2026-12-05T15:31:48.213300+00:00",
-  "urubupromo/44839": "2026-12-05T15:31:49.626707+00:00"
+  "urubupromo/44839": "2026-12-05T15:31:49.626707+00:00",
+  "gatunopromos/139578": "2026-12-05T15:36:12.996656+00:00",
+  "lobaopromo/220382": "2026-12-05T15:36:13.648232+00:00",
+  "lobaopromo/220383": "2026-12-05T15:36:13.648254+00:00",
+  "lobaopromo/220384": "2026-12-05T15:36:13.648256+00:00",
+  "urubupromo/44840": "2026-12-05T15:36:15.531727+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -876,7 +881,12 @@
   "mercadolivre.com.br|/social/gatuna|119.00": "2026-12-05T15:31:56.708206+00:00",
   "mercadolivre.com.br|/social/agenciarice|25.00": "2026-12-05T15:32:00.509038+00:00",
   "mercadolivre.com.br|/social/pobredasofertas|288.14": "2026-12-05T15:32:02.462974+00:00",
-  "amazon.com.br|/Eudora-Promopack-Hair-Plastia-Alinha-repara/dp/B0CWB2H5JX|52.11": "2026-12-05T15:32:03.209641+00:00"
+  "amazon.com.br|/Eudora-Promopack-Hair-Plastia-Alinha-repara/dp/B0CWB2H5JX|52.11": "2026-12-05T15:32:03.209641+00:00",
+  "mercadolivre.com.br|/social/agenciarice|44.00": "2026-12-05T15:36:16.364306+00:00",
+  "mercadolivre.com.br|/social/agenciarice|99.00": "2026-12-05T15:36:17.152179+00:00",
+  "mercadolivre.com.br|/social/gatuna|744.37": "2026-12-05T15:36:17.933177+00:00",
+  "mercadolivre.com.br|/social/urubupromo|165.29": "2026-12-05T15:36:18.813526+00:00",
+  "mercadolivre.com.br|/social/agenciarice|744.37": "2026-12-05T15:36:23.095355+00:00"
  },
  "bootstrap_done": true
 }
