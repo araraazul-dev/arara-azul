@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
-"""Lembretes 3x ao dia em minuto aleatorio dentro de janelas fixas.
+"""Lembretes do operador (regra dela, 05/12): turnos sorteados + imagens.
 
-Uma vez por dia (fuso America/Sao_Paulo) sorteia um minuto dentro de cada
-janela configurada em config.json ("lembretes"). A cada execucao do GitHub
-Actions, envia pelo bot os lembretes cujo minuto sorteado ja chegou e que
-ainda nao foram enviados hoje. Se o Actions atrasar, o lembrete sai na
-primeira execucao depois do minuto sorteado (atraso, nunca perda).
+Tres lembretes de turno por dia, em minuto sorteado dentro de cada janela
+do config (5-6h = promos da madrugada, 11-12h = promos da manha, 17-18h =
+promos da tarde, fuso America/Sao_Paulo). Cada lembrete nomeia o turno.
 
-Dois cenarios de bot, sem mexer no codigo:
-  - mesmo bot das promos: nao precisa criar nada novo, o script usa os
-    secrets TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID;
-  - segundo bot so pros lembretes: cria os secrets LEMBRETES_BOT_TOKEN e
-    LEMBRETES_CHAT_ID no repositorio, que ai eles tem prioridade.
+Alem deles, um lembrete de imagens a cada N minutos (padrao 15, config
+lembretes.imagens): chamar pra gerar imagens e manter o banco de imagens
+(src/banco_imagens.py) — o recorte certo entra no banco e se reutiliza.
 
-Sem token/chat_id configurado o script roda em dry-run: sorteia e registra
-o que enviaria, mas NAO marca como enviado (quando o secret for criado, os
-lembretes do dia ainda saem).
+Sorteio unico por dia persistido em data/lembretes.json; se o Actions
+atrasar, o lembrete sai na primeira execucao depois do minuto (atraso,
+nunca perda). Tudo mutado (regra dela). Mesmo esquema de secrets do
+anterior: LEMBRETES_BOT_TOKEN/LEMBRETES_CHAT_ID tem prioridade sobre
+TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID; sem secret, dry-run.
 """
+
+
 
 import json
 import os
@@ -93,6 +93,7 @@ def main():
             sorteado = sorteio.randint(ini, fim - 1)
             estado["janelas"].append({
                 "inicio": j["inicio"], "fim": j["fim"],
+                "turno": j.get("turno", ""),
                 "minuto_sorteado": min_para_hhmm(sorteado),
                 "enviado": False,
             })
@@ -106,15 +107,16 @@ def main():
                or os.environ.get("TELEGRAM_CHAT_ID", "").strip())
     dry_run = not (token and chat_id)
 
-    texto = cfg.get("mensagem", "").strip()
+    turnos = cfg.get("turnos", {})
     for w in estado.get("janelas", []):
         if w.get("enviado"):
             continue
         if agora_min < hhmm_para_min(w["minuto_sorteado"]):
             continue
+        texto = turnos.get(w.get("turno", ""), cfg.get("mensagem", "")).strip()
         if not texto:
-            print("mensagem vazia no config.json; nada a enviar")
-            break
+            print("mensagem vazia pro turno %s; nada a enviar" % w.get("turno"))
+            continue
         if dry_run:
             print("[dry-run] enviaria o lembrete das %s (sem token/chat_id)"
                   % w["minuto_sorteado"])
@@ -126,6 +128,32 @@ def main():
             w["enviado"] = True
             w["message_id"] = mid
             precisa_salvar = True
+
+    # lembrete de imagens a cada N minutos (banco de imagens)
+    img = cfg.get("imagens", {})
+    if img.get("ativado", False):
+        a_cada = int(img.get("a_cada_min", 15))
+        ultimo = estado.get("ultimo_lembrete_imagem")
+        agora_iso = agora.isoformat()
+        manda_img = False
+        if not ultimo:
+            manda_img = True
+        else:
+            try:
+                delta = agora - datetime.fromisoformat(ultimo)
+                manda_img = delta.total_seconds() >= a_cada * 60
+            except Exception:
+                manda_img = True
+        if manda_img:
+            texto_img = img.get("mensagem", "").strip()
+            if dry_run:
+                print("[dry-run] enviaria o lembrete de imagens")
+            elif texto_img:
+                ok, mid = send_telegram(token, chat_id, texto_img)
+                print("lembrete de imagens -> ok=%s message_id=%s" % (ok, mid))
+                if ok:
+                    estado["ultimo_lembrete_imagem"] = agora_iso
+                    precisa_salvar = True
 
     if precisa_salvar:
         ESTADO.parent.mkdir(parents=True, exist_ok=True)
