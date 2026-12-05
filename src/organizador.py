@@ -5,7 +5,7 @@ Nos horarios fixos (padrao 06:55, 11:55 e 17:55, horario de Sao Paulo)
 junta as saidas dos outros bots:
 
   - data/posted.json    (radar telegram - bots 1/5)
-  - data/tabela.json    (bot 3 - zaffari/pao de acucar)  quando existir
+  - data/tabela.json    (bot 3 - zaffari/panvel)  quando existir
   - data/pesquisa.json  (bot 4 - precos em marketplaces) quando existir
 
 e grava data/digest.json: os posts do proximo turno, com os mesmos campos
