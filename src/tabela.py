@@ -38,6 +38,7 @@ ESTADO = ROOT / "data" / "tabela_estado.json"
 UA = "arara-azul-tabela/1.0"
 NOTION_VERSION = "2022-06-28"
 
+PANVEL_API = "https://www.panvel.com/api/v3/search?type=CSR&uf=RS"
 ZAFFARI_API = ("https://www.zaffari.com.br/api/catalog_system/pub/products/"
                "search/?ft={termo}&_from=0&_to=2")
 PAODEACUCAR_BUSCA = "https://www.paodeacucar.com/busca?qt={termo}"
@@ -131,9 +132,45 @@ def preco_zaffari(termo):
         return None
 
 
-def preco_pao_de_acucar(termo):
-    """Pendente: a busca do site e renderizada no cliente. Por ora None."""
-    return None
+def preco_panvel(termo):
+    """Primeiro resultado da busca interna da Panvel (POST /api/v3/search).
+
+    Descoberto via inspecao do front: Angular BFF panvel-ecommerce-bff.
+    ATENCAO: panvel.com tem Akamai; se o runner do GitHub for bloqueado
+    (404/403 HTML em vez de JSON), devolve None e a rodada segue so com
+    as outras lojas.
+    """
+    body = json.dumps({
+        "term": termo, "itemsPerPage": 24, "currentPage": 1,
+        "assortment": "mais relevantes", "filters": [],
+        "searchOffers": False, "searchType": "term",
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        PANVEL_API, data=body, method="POST",
+        headers={"Content-Type": "application/json",
+                 "Accept": "application/json",
+                 "User-Agent": UA,
+                 "user-id": "8601417",   # id anonimo fixo do proprio front
+                 "client-ip": "1",       # o front manda "1" mesmo
+                 "sessionId": str(int(time.time() * 1000))[:10],
+                 "search-new": "A"})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            r = json.loads(resp.read().decode("utf-8", "replace"))
+    except Exception as e:
+        print("panvel falhou para '%s': %s" % (termo, e), file=sys.stderr)
+        return None
+    items = r.get("items") if isinstance(r, dict) else None
+    if not items:
+        return None
+    prod = items[0]
+    p = prod.get("price") or {}
+    preco = p.get("dealPrice")
+    if not preco:
+        return None
+    return {"preco": preco, "preco_de": p.get("originalPrice") or None,
+            "titulo_loja": prod.get("name"),
+            "link": prod.get("link")}
 
 
 # ---------------------------------------------------------------- telegram
@@ -195,12 +232,12 @@ def main():
     tabela, postaveis = [], []
     for p in produtos:
         z = preco_zaffari(p["nome"])
-        pdc = preco_pao_de_acucar(p["nome"])
+        pv = preco_panvel(p["nome"])
         time.sleep(1)  # educado com a loja
         linha = {"nome": p["nome"], "topico": p["topico"],
-                 "zaffari": z, "pao_de_acucar": pdc}
+                 "zaffari": z, "panvel": pv}
         tabela.append(linha)
-        for loja, r in (("zaffari", z), ("pao_de_acucar", pdc)):
+        for loja, r in (("zaffari", z), ("panvel", pv)):
             if not r:
                 continue
             em_promo = r.get("preco_de") and r["preco_de"] > r["preco"]
@@ -217,7 +254,7 @@ def main():
                     "topico": (p["topico"] or "geral").lower(),
                 })
         anterior.setdefault(p["nome"], {})
-        for loja, r in (("zaffari", z), ("pao_de_acucar", pdc)):
+        for loja, r in (("zaffari", z), ("panvel", pv)):
             if r:
                 anterior[p["nome"]][loja] = {"preco": r["preco"],
                                              "preco_de": r.get("preco_de")}
