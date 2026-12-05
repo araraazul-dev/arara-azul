@@ -2,9 +2,7 @@
 """BOT 3 - TABELA ZAFFARI/PANVEL.
 
 Toda rodada fixa (padrao 05:30, 11:30 e 17:30, horario de Sao Paulo):
-  1. le a lista de produtos do arquivo data/produtos/parte-*.json
-     (exportacao da base dela, feita pelo Instinct — o bot NAO chama a
-     API do Notion);
+  1. le a lista de produtos da fonte configurada;
   2. consulta o preco atual de cada um no Zaffari (API publica de
      catalogo VTEX) e na Panvel;
   3. monta a tabela de precos e separa os POSTAVEIS (em promocao: preco
@@ -16,6 +14,9 @@ Toda rodada fixa (padrao 05:30, 11:30 e 17:30, horario de Sao Paulo):
      link, sao so referencia de preco cheio (regras dela);
   5. grava data/tabela.json (ponte pro organizador) e manda a lista dos
      postaveis no grupo do Telegram (mutada, como tudo no grupo).
+
+A fonte da lista de produtos ainda nao esta definida; sem ela, a rodada
+nao roda.
 
 Telegram usa TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID, ou TABELA_BOT_TOKEN/
 TABELA_CHAT_ID se um dia ela quiser um bot separado pra isso.
@@ -69,41 +70,6 @@ def get_json(url, headers=None, metodo="GET", corpo=None):
         print("ERRO HTTP %s em %s" % (e.code, url))
         print("resposta:", corpo_erro)
         raise
-
-
-# ------------------------------------------------------------------ notion
-
-def produtos_arquivo(cfg):
-    """Le data/produtos/parte-*.json (exportacao da base do Notion feita
-    pelo Instinct, em partes pra caber no editor do GitHub) e aplica os
-    mesmos filtros de tipo/pais do config."""
-    dados = []
-    for parte in sorted((ROOT / "data" / "produtos").glob("parte-*.json")):
-        trecho = load(parte, None)
-        if isinstance(trecho, list):
-            dados.extend(trecho)
-    if not dados:
-        print("data/produtos/parte-*.json ausente ou invalido; pulando a rodada")
-        return []
-    filtro_tipo = cfg.get("filtro_tipo", "Produto")
-    filtro_pais = cfg.get("filtro_pais", "BR")
-    linhas = []
-    bl = [t.lower() for t in (cfg.get("blacklist_termos") or [])]
-    for p in dados:
-        nome = (p.get("nome") or "").strip()
-        if not nome:
-            continue
-        if any(t in nome.lower() for t in bl):
-            continue  # blacklist dela (hoje vazia no config)
-        tipo = p.get("tipo")
-        if filtro_tipo and tipo and tipo != filtro_tipo:
-            continue
-        paises = p.get("paises") or []
-        if filtro_pais and paises and filtro_pais not in paises:
-            continue
-        linhas.append({"nome": nome, "topico": p.get("topico"),
-                       "tipo": tipo, "paises": paises})
-    return linhas
 
 
 # ------------------------------------------------------------------ precos
@@ -339,10 +305,10 @@ def main():
     if slot is None:
         return
 
-    produtos = produtos_arquivo(cfg)
+    # sem fonte de produtos definida, a rodada nao roda
+    produtos = []
     if not produtos:
-        return  # nao marca como feito: quando o arquivo chegar, a rodada roda
-    print("produtos no arquivo (exportacao notion): %d" % len(produtos))
+        return
 
     anterior = estado.get("precos", {})
     tabela, postaveis = [], []
