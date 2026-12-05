@@ -286,6 +286,7 @@
     "campo_tipo": "Produto/Marca",
     "filtro_tipo": "Produto",
     "campo_pais": "Países onde é vendido",
-    "filtro_pais": "BR"
+    "filtro_pais": "BR",
+    "notion_table_id": "42b2d8f9-7e68-81c5-ad43-000bbfb75c82"
   }
 }
