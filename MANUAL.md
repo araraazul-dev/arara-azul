@@ -53,6 +53,14 @@ Critério de aprovação (operador, 05/12): promoção = preço abaixo do preço
 
 Queda grande de preço não é suspeita. Vendedor oficial com desconto grande aprova. O que elimina é preço crônico.
 
+Regras da operadora (05/12):
+
+- A Amazon bloqueia robô: quando a página da Amazon não abre para conferir vendedor e avaliações, posta mesmo assim.
+- Anúncio de vendedor terceiro sem comentários para validar: descarta.
+- Divergência de preço entre o post e a página não segura o post: posta com o preço do canal e registra a causa (cupom ou condição especial). Se o preço da página diverge mas continua abaixo do "de", e o "de" é crônico e compatível com outras lojas, posta igual.
+- Origem Telegram é mais confiável: os vendedores suspeitos são os do WhatsApp.
+- O que passa na verificação não vai para o grupo da operadora; só exceções sobem (risco de fraude ou falsificado, causa não identificada). Duplicados são removidos antes de qualquer envio.
+
 Preço e cor/variação devem ser lidos na página do anúncio do link usado, antes de postar. Dados de agregadores podem estar defasados: o preço ao vivo manda.
 
 ## 4. O que não postar
