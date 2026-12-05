@@ -18,7 +18,7 @@ aprovados para postagem.
 1. Varre lobaopromo, gatunopromos, pobres, urubupromo, ClubeKotas, promonocontext.
 2. `merge_sweep.sh` -> `candidates.py`.
 3. Cada candidato: verifica vendedor + preço ao vivo com `ex2.js` e, se falsificável, comentários do anúncio.
-4. Classifica: AUTO-POST (vai pro post) / OLHO HUMANO (só fraude/falsificado não validável) / REJEITADO / silêncio (crônico, repetido, roupa-ML, genérico, abaixo do filtro).
+4. Classifica: AUTO-POST (vai pro post) / REJEITADO / silêncio (crônico, repetido, roupa-ML, genérico, abaixo do filtro). Sem "olho humano": suspeita sem validação possível = REJEITADO (regra 7).
 
 ## Regras vigentes
 
