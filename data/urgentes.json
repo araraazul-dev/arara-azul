@@ -674,6 +674,21 @@
    "fonte": "https://t.me/promonocontext/154676",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T13:04:59.713478-03:00"
+  },
+  {
+   "ts": "2026-12-05T16:09:15.676755+00:00",
+   "message_id": null,
+   "titulo": "Tênis New Balance 9060",
+   "texto_original": "Tênis New Balance 9060\n\nDe R$ 630 Por R$ 177 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/18wg2wb",
+   "preco": 177.0,
+   "preco_de": 630.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-new-lancamento-balance-academia-corrida-treino-crosfit/up/MLBU5783203651",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154679",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T13:09:16.870905-03:00"
   }
  ]
 }
