@@ -147,4 +147,5 @@ Regras de roteamento:
 - Erro de preço ou últimas unidades: posta na hora.
 - Todo o resto entra na fila e sai no horário do tópico, conforme o cronograma de 3 turnos em cronograma.md (horário de São Paulo).
 - 15 minutos antes de cada horário, o organizador entrega à Instinct a lista de produtos da categoria, acumulada desde as 23h30 do dia anterior.
+- Cada entrega vai para data/digest.json e fica em data/digest_historico.json. Os urgentes ficam em data/urgentes.json.
 - A Instinct prepara fotos e títulos e faz a postagem, sempre no grupo mutado.
