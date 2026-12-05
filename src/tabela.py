@@ -88,10 +88,13 @@ def produtos_arquivo(cfg):
     filtro_tipo = cfg.get("filtro_tipo", "Produto")
     filtro_pais = cfg.get("filtro_pais", "BR")
     linhas = []
+    bl = [t.lower() for t in (cfg.get("blacklist_termos") or [])]
     for p in dados:
         nome = (p.get("nome") or "").strip()
         if not nome:
             continue
+        if any(t in nome.lower() for t in bl):
+            continue  # blacklist dela: nunca posta (ex.: sementes)
         tipo = p.get("tipo")
         if filtro_tipo and tipo and tipo != filtro_tipo:
             continue
@@ -287,6 +290,8 @@ def oferta_ml(termo, topico=None):
 def main():
     cfg_all = load(CONFIG, {})
     cfg = cfg_all.get("tabela", {})
+    cfg.setdefault("blacklist_termos", cfg_all.get("blacklist_termos", []))
+    bl = [t.lower() for t in (cfg.get("blacklist_termos") or [])]
     if not cfg.get("ativado", True):
         print("tabela desativada no config.json")
         return
@@ -331,6 +336,8 @@ def main():
                 oferta = oferta_ml(p["nome"], p.get("topico"))
                 if not oferta or not oferta.get("link"):
                     continue  # sem oferta de marketplace, nao posta (regra dela)
+                if any(t in (oferta.get("titulo") or "").lower() for t in bl):
+                    continue  # blacklist: nunca posta
                 preco_ref = r.get("preco_de") or ultimo
                 preco_cmp = oferta.get("preco_unitario") or oferta.get("preco")
                 if (not preco_ref or not preco_cmp
