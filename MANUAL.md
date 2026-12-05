@@ -4,14 +4,15 @@ Regras que o programa aplica a cada achado antes de postar. Este manual descreve
 
 ## 1. Fluxo
 
-1. Ler os grupos de origem (páginas públicas, sem login) a cada 5 minutos.
-2. Para cada achado, rodar a verificação (seção 3).
+1. O bot leitor lê os grupos de origem (páginas públicas, sem login) a cada 5 minutos.
+2. O bot revisor roda a verificação de cada achado (seção 3). A validação não é papel da Instinct.
 3. Passou: posta direto, sem aprovação humana prévia. Passou com ressalva (⚖️): também posta direto.
 4. Reprovou: não posta e registra o motivo.
-5. Todo achado vem com um link de afiliado do operador. Link que o operador já enviou com o código dele serve direto. Se o marketplace permite gerar o link por sessão logada, o programa gera (Mercado Livre). Na Amazon o programa não gera o link: usa só o link enviado pelo operador.
-6. Nunca usar link de afiliado de terceiros. Nunca postar sem link de afiliado do operador.
-7. O link do post é SEMPRE a oferta mais barata da internet (Mercado Livre, Amazon, Shopee, ou Nike via Awin para tênis), com o link de afiliado do operador quando existir. Zaffari, Pão de Açúcar e Panvel servem apenas como referência de preço cheio (o "de"). Nunca linkar zaffari.com.br, paodeacucar.com nem panvel.com nos posts.
-8. Só postar o que o operador selecionou ou o que passou na verificação. Não repassar tudo o que aparece nos grupos.
+5. A Instinct fica só com as etapas finais: foto, título e postagem, sempre no grupo mutado.
+6. Todo achado vem com um link de afiliado do operador. Link que o operador já enviou com o código dele serve direto. Se o marketplace permite gerar o link por sessão logada, o programa gera (Mercado Livre). Na Amazon o programa não gera o link: usa só o link enviado pelo operador.
+7. Nunca usar link de afiliado de terceiros. Nunca postar sem link de afiliado do operador.
+8. O link do post é SEMPRE a oferta mais barata da internet (Mercado Livre, Amazon, Shopee, ou Nike via Awin para tênis), com o link de afiliado do operador quando existir. Zaffari, Pão de Açúcar e Panvel servem apenas como referência de preço cheio (o "de"). Nunca linkar zaffari.com.br, paodeacucar.com nem panvel.com nos posts.
+9. Só postar o que o operador selecionou ou o que passou na verificação. Não repassar tudo o que aparece nos grupos.
 
 ## 2. Âncora do "de" (preço riscado)
 
@@ -32,6 +33,8 @@ Regras da âncora:
 - O "de" que o vendedor inventa no próprio anúncio não vale sozinho.
 
 ## 3. Verificação
+
+Quem executa esta verificação é o bot revisor (não a Instinct).
 
 Reprovar quando:
 
@@ -129,7 +132,7 @@ Regras de roteamento:
 
 ## 9. Operação
 
-- O verificador roda a cada 5 minutos sobre páginas públicas. Evitar varredura em conta logada; se for preciso, no máximo a cada hora.
+- O leitor e o revisor rodam a cada 5 minutos sobre páginas públicas. Evitar varredura em conta logada; se for preciso, no máximo a cada hora.
 - Leituras de grupos de WhatsApp, quando existirem, rodam 3 vezes por dia (9h, 15h e 21h, horário de São Paulo). O operador quer os links dos achados, não um resumo.
 - O programa não gasta dinheiro nem cria assinatura ou conta sem aprovação do operador.
 - A planilha de marcas (tabela do Notion) não faz parte do projeto; o conteúdo foi apagado a pedido da operadora e nenhum bot a usa como entrada.
@@ -154,7 +157,7 @@ Regras de roteamento:
 
 ## 12. Lembretes
 
-- O bot de lembretes chama a Instinct em três janelas sorteadas todo dia: entre 5h e 6h, entre 11h e 12h e entre 17h e 18h (horário de São Paulo). Em cada chamada, a Instinct lê os grupos de promoção do WhatsApp e lista tudo que foi postado no turno anterior.
+- O bot de lembretes lê os grupos de promoção do WhatsApp em três janelas sorteadas todo dia: entre 5h e 6h, entre 11h e 12h e entre 17h e 18h (horário de São Paulo), e lista tudo que foi postado no turno anterior.
 - O bot também chama a Instinct a cada 15 minutos para recortar fotos dos produtos da próxima entrega.
 - Os recortes aprovados vão para um banco de imagens (TeraBox ou o próprio grupo), e um produto que volta à promoção reaproveita o recorte já aprovado.
 
@@ -173,3 +176,20 @@ Regras de roteamento:
 - Recaps baseados nas listas de mercado: a lista semanal (comida, sabonete e itens de uso semanal), a lista quinzenal (pasta de dente, refrigerante e similares) e a lista mensal (shampoos, condicionadores, produtos de limpeza e itens que demoram mais para acabar). O bot posta o recap da semana, o da quinzena e o do mês de cada lista.
 - Em junho e em dezembro, o recap do semestre, somando os descontos das listas mensais do semestre.
 - Em dezembro, o recap anual, somando as doze listas mensais do ano.
+
+## 15. Documentador
+
+- Projeto paralelo, separado da curadoria de promoções.
+- O robô roda na conversa do morcegueta e, a cada 1 hora, documenta só as instruções e ordens de projeto que a operadora der.
+- Não documenta conversa fiada, desabafo, curiosidade ou devaneio.
+- Organiza tudo por projeto.
+- Objetivo: a operadora nunca mais precisar mandar revisar a conversa inteira; qualquer esquecimento se resolve consultando o documento.
+- Destino do documento, fonte dos dados e chave de API: a definir.
+
+## 16. Tabela de preços
+
+- Estrutura simples, 3 colunas: produto, marca, preço. Sem tipos, provas, tópicos ou metadados.
+- Finalidade: referência de preço para comparar os valores do dia; o bot revisor compara o preço do achado contra ela.
+- O bot da tabela atualiza os preços todo dia entre 4h e 5h (horário de São Paulo), antes do post das 5h-6h do cronograma.
+- Depois da atualização, a tabela é entregue a três consumidores: o bot do tópico farmácia, o bot do tópico mercado e o bot revisor.
+- A lista de produtos fica no repo (data/produtos.json); o preço vem das checagens no Zaffari e na Panvel. Sem vínculo com a planilha de marcas do Notion.
