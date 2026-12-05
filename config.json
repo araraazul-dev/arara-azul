@@ -1,283 +1,287 @@
 {
-  "channels": [
-    "ClubeKotas",
-    "gatunopromos",
-    "lobaopromo",
-    "pobres",
-    "promonocontext",
-    "urubupromo"
+ "channels": [
+  "ClubeKotas",
+  "gatunopromos",
+  "lobaopromo",
+  "pobres",
+  "promonocontext",
+  "urubupromo"
+ ],
+ "anchor_domains": {
+  "zaffari": [
+   "zaffari.com.br"
   ],
-  "anchor_domains": {
-    "zaffari": [
-      "zaffari.com.br"
-    ],
-    "paodeacucar": [
-      "paodeacucar.com",
-      "paodeacucar.com.br"
-    ],
-    "panvel": [
-      "panvel.com",
-      "panvel.com.br"
-    ],
-    "sephora": [
-      "sephora.com.br"
-    ]
-  },
-  "marketplace_domains": [
-    "mercadolivre.com.br",
-    "mercadolivre.com",
-    "amazon.com.br",
-    "amazon.com",
-    "shopee.com.br",
-    "magazineluiza.com.br",
-    "magalu.com.br"
+  "paodeacucar": [
+   "paodeacucar.com",
+   "paodeacucar.com.br"
   ],
-  "known_store_domains": [
-    "carrefour.com.br",
-    "atacadao.com.br",
-    "decathlon.com.br",
-    "natura.com.br",
-    "eudora.com.br",
-    "oboticario.com.br",
-    "maxtitanium.com.br",
-    "shein.com.br"
+  "panvel": [
+   "panvel.com",
+   "panvel.com.br"
   ],
-  "min_discount_pct": 0,
-  "max_posts_per_run": 15,
-  "min_seller_sales": 1000,
-  "min_seller_rating": 4.0,
-  "min_seller_reviews": 50,
-  "excluded_keywords": [],
-  "topic_keywords": {
-    "farmacia": [
-      "vitamina",
-      "suplemento",
-      "creatina",
-      "remedio",
-      "remédio",
-      "absorvente",
-      "protetor solar",
-      "dipirona",
-      "omega",
-      "whey",
-      "multivitaminico",
-      "multivitamínico"
-    ],
-    "makes": [
-      "base ",
-      "batom",
-      "gloss",
-      "mascara de cilios",
-      "máscara de cílios",
-      "corretivo",
-      "blush",
-      "iluminador",
-      "paleta",
-      "rimel",
-      "rímel"
-    ],
-    "cosmeticos": [
-      "creme facial",
-      "hidratante",
-      "serum",
-      "sérum",
-      "shampoo",
-      "condicionador",
-      "sabonete",
-      "desodorante",
-      "oleo corporal",
-      "óleo corporal"
-    ],
-    "pets": [
-      "ração",
-      "racao",
-      "petisco",
-      "gato",
-      "cachorro",
-      "pet "
-    ],
-    "mercado": [
-      "oreo",
-      "biscoito",
-      "café",
-      "cafe",
-      "arroz",
-      "feijão",
-      "feijao",
-      "leite",
-      "azeite",
-      "chocolate",
-      "macarrão",
-      "macarrao",
-      "açúcar",
-      "acucar",
-      "suco",
-      "refrigerante",
-      "cerveja",
-      "água",
-      "agua "
-    ],
-    "eletronicos": [
-      "fone",
-      "mouse",
-      "teclado",
-      "smart tv",
-      "iphone",
-      "celular",
-      "carregador",
-      "cabo usb",
-      "smartwatch",
-      "relogio inteligente",
-      "caixa de som",
-      "alexa",
-      "echo ",
-      "tablet",
-      "notebook",
-      "monitor "
-    ],
-    "domesticos": [
-      "panela",
-      "mop",
-      "escova secadora",
-      "organizador",
-      "aspirador",
-      "airfryer",
-      "air fryer",
-      "cafeteira",
-      "liquidificador",
-      "batedeira",
-      "ventilador"
-    ],
-    "bazar": [
-      "pote",
-      "utensilio",
-      "utensílio",
-      "faqueiro",
-      "talher",
-      "garrafa",
-      "copo",
-      "tupperware",
-      "caboide"
-    ],
-    "calcados": [
-      "tênis",
-      "tenis",
-      "chinelo",
-      "sandália",
-      "sandalia",
-      "sapato",
-      "bota "
-    ],
-    "moda": [
-      "bolsa",
-      "camiseta",
-      "vestido",
-      "blusa",
-      "calça",
-      "calca",
-      "short",
-      "jaqueta",
-      "moletom",
-      "meia"
-    ],
-    "livros": [
-      "livro",
-      "box harry",
-      "mangá",
-      "manga"
-    ],
-    "carros": [
-      "carro",
-      "automotivo",
-      "pneu",
-      "bomba de ar"
-    ],
-    "esportes": [
-      "bicicleta",
-      "halter",
-      "caneleira",
-      "camisa de time"
-    ],
-    "camping": [
-      "barraca",
-      "camping",
-      "colchão inflavel",
-      "colchao inflavel"
-    ],
-    "unhas": [
-      "esmalte",
-      "unha",
-      "alicate de cuticula",
-      "alicate de cutícula"
-    ]
-  },
-  "topics": {
-    "general": 1,
-    "mercado": 10,
-    "calcados": 13,
-    "domesticos": 14,
-    "farmacia": 15,
-    "moda": 16,
-    "pets": 17,
-    "camping": 18,
-    "carros": 19,
-    "eletronicos": 20,
-    "viagens": 21,
-    "unhas": 22,
-    "makes": 23,
-    "cosmeticos": 24,
-    "esotericos": 25,
-    "hobbies": 26,
-    "servicos": 27,
-    "livros": 28,
-    "acessorios": 29,
-    "esportes": 30,
-    "bazar": 131,
-    "jardinagem": 35,
-    "grow": 36
-  },
-  "lembretes": {
-    "ativado": true,
-    "timezone": "America/Sao_Paulo",
-    "mensagem": "⏰ Hora de olhar os grupos de WhatsApp! Entra la e lista as promocoes que estao rolando.",
-    "janelas": [
-      {
-        "inicio": "05:00",
-        "fim": "06:00"
-      },
-      {
-        "inicio": "11:00",
-        "fim": "12:00"
-      },
-      {
-        "inicio": "17:00",
-        "fim": "18:00"
-      }
-    ]
-  },
-  "organizador": {
-    "ativado": true,
-    "timezone": "America/Sao_Paulo",
-    "cronograma": "cronograma.md",
-    "antecedencia_min": 15,
-    "urgente_desconto_pct": 60,
-    "urgente_palavras": [
-      "ultimas unidades",
-      "ultimas pecas",
-      "ultimos itens",
-      "poucas unidades",
-      "restam",
-      "ultima unidade",
-      "estoque limitado",
-      "erro de preco"
-    ]
-  },
-  "tabela": {
-    "ativado": true,
-    "timezone": "America/Sao_Paulo",
-    "horarios": [
-      "04:00"
-    ]
-  },
-  "blacklist_termos": []
+  "sephora": [
+   "sephora.com.br"
+  ]
+ },
+ "marketplace_domains": [
+  "mercadolivre.com.br",
+  "mercadolivre.com",
+  "amazon.com.br",
+  "amazon.com",
+  "shopee.com.br",
+  "magazineluiza.com.br",
+  "magalu.com.br"
+ ],
+ "known_store_domains": [
+  "carrefour.com.br",
+  "atacadao.com.br",
+  "decathlon.com.br",
+  "natura.com.br",
+  "eudora.com.br",
+  "oboticario.com.br",
+  "maxtitanium.com.br",
+  "shein.com.br"
+ ],
+ "min_discount_pct": 0,
+ "max_posts_per_run": 15,
+ "min_seller_sales": 1000,
+ "min_seller_rating": 4.0,
+ "min_seller_reviews": 50,
+ "excluded_keywords": [],
+ "topic_keywords": {
+  "farmacia": [
+   "vitamina",
+   "suplemento",
+   "creatina",
+   "remedio",
+   "remédio",
+   "absorvente",
+   "protetor solar",
+   "dipirona",
+   "omega",
+   "whey",
+   "multivitaminico",
+   "multivitamínico"
+  ],
+  "makes": [
+   "base ",
+   "batom",
+   "gloss",
+   "mascara de cilios",
+   "máscara de cílios",
+   "corretivo",
+   "blush",
+   "iluminador",
+   "paleta",
+   "rimel",
+   "rímel"
+  ],
+  "cosmeticos": [
+   "creme facial",
+   "hidratante",
+   "serum",
+   "sérum",
+   "shampoo",
+   "condicionador",
+   "sabonete",
+   "desodorante",
+   "oleo corporal",
+   "óleo corporal"
+  ],
+  "pets": [
+   "ração",
+   "racao",
+   "petisco",
+   "gato",
+   "cachorro",
+   "pet "
+  ],
+  "mercado": [
+   "oreo",
+   "biscoito",
+   "café",
+   "cafe",
+   "arroz",
+   "feijão",
+   "feijao",
+   "leite",
+   "azeite",
+   "chocolate",
+   "macarrão",
+   "macarrao",
+   "açúcar",
+   "acucar",
+   "suco",
+   "refrigerante",
+   "cerveja",
+   "água",
+   "agua "
+  ],
+  "eletronicos": [
+   "fone",
+   "mouse",
+   "teclado",
+   "smart tv",
+   "iphone",
+   "celular",
+   "carregador",
+   "cabo usb",
+   "smartwatch",
+   "relogio inteligente",
+   "caixa de som",
+   "alexa",
+   "echo ",
+   "tablet",
+   "notebook",
+   "monitor "
+  ],
+  "domesticos": [
+   "panela",
+   "mop",
+   "escova secadora",
+   "organizador",
+   "aspirador",
+   "airfryer",
+   "air fryer",
+   "cafeteira",
+   "liquidificador",
+   "batedeira",
+   "ventilador"
+  ],
+  "bazar": [
+   "pote",
+   "utensilio",
+   "utensílio",
+   "faqueiro",
+   "talher",
+   "garrafa",
+   "copo",
+   "tupperware",
+   "caboide"
+  ],
+  "calcados": [
+   "tênis",
+   "tenis",
+   "chinelo",
+   "sandália",
+   "sandalia",
+   "sapato",
+   "bota "
+  ],
+  "moda": [
+   "bolsa",
+   "camiseta",
+   "vestido",
+   "blusa",
+   "calça",
+   "calca",
+   "short",
+   "jaqueta",
+   "moletom",
+   "meia"
+  ],
+  "livros": [
+   "livro",
+   "box harry",
+   "mangá",
+   "manga"
+  ],
+  "carros": [
+   "carro",
+   "automotivo",
+   "pneu",
+   "bomba de ar"
+  ],
+  "esportes": [
+   "bicicleta",
+   "halter",
+   "caneleira",
+   "camisa de time"
+  ],
+  "camping": [
+   "barraca",
+   "camping",
+   "colchão inflavel",
+   "colchao inflavel"
+  ],
+  "unhas": [
+   "esmalte",
+   "unha",
+   "alicate de cuticula",
+   "alicate de cutícula"
+  ]
+ },
+ "topics": {
+  "general": 1,
+  "mercado": 10,
+  "calcados": 13,
+  "domesticos": 14,
+  "farmacia": 15,
+  "moda": 16,
+  "pets": 17,
+  "camping": 18,
+  "carros": 19,
+  "eletronicos": 20,
+  "viagens": 21,
+  "unhas": 22,
+  "makes": 23,
+  "cosmeticos": 24,
+  "esotericos": 25,
+  "hobbies": 26,
+  "servicos": 27,
+  "livros": 28,
+  "acessorios": 29,
+  "esportes": 30,
+  "bazar": 131,
+  "jardinagem": 35,
+  "grow": 36
+ },
+ "lembretes": {
+  "ativado": true,
+  "timezone": "America/Sao_Paulo",
+  "mensagem": "⏰ Hora de olhar os grupos de WhatsApp! Entra la e lista as promocoes que estao rolando.",
+  "janelas": [
+   {
+    "inicio": "05:00",
+    "fim": "06:00"
+   },
+   {
+    "inicio": "11:00",
+    "fim": "12:00"
+   },
+   {
+    "inicio": "17:00",
+    "fim": "18:00"
+   }
+  ]
+ },
+ "organizador": {
+  "ativado": true,
+  "timezone": "America/Sao_Paulo",
+  "cronograma": "cronograma.md",
+  "antecedencia_min": 15,
+  "urgente_desconto_pct": 60,
+  "urgente_palavras": [
+   "ultimas unidades",
+   "ultimas pecas",
+   "ultimos itens",
+   "poucas unidades",
+   "restam",
+   "ultima unidade",
+   "estoque limitado",
+   "erro de preco"
+  ]
+ },
+ "tabela": {
+  "ativado": true,
+  "timezone": "America/Sao_Paulo",
+  "horarios": [
+   "04:00"
+  ]
+ },
+ "blacklist_termos": [],
+ "palavras_chave": {
+  "ativado": false,
+  "palavras": []
+ }
 }
