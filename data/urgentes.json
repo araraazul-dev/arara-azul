@@ -239,6 +239,36 @@
    "fonte": "https://t.me/promonocontext/154604",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T10:20:01.373033-03:00"
+  },
+  {
+   "ts": "2026-12-05T13:27:10.040277+00:00",
+   "message_id": null,
+   "titulo": "Tênis Freeday Último 35",
+   "texto_original": "Tênis Freeday Último 35\n\nDe R$ 199 Por R$ 59 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/1ZRoZpK",
+   "preco": 59.0,
+   "preco_de": 199.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-freeday-sample-unissex-preto-preto/up/MLBU6187345584",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154608",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T10:27:18.518414-03:00"
+  },
+  {
+   "ts": "2026-12-05T13:27:11.725791+00:00",
+   "message_id": null,
+   "titulo": "Tênis West Coast Original Branco",
+   "texto_original": "Tênis West Coast Original Branco\n\nDe R$ 299 Por R$ 99 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/26h2pjr",
+   "preco": 99.0,
+   "preco_de": 299.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-west-coast-original-mascfem-novas-cores-nf/up/MLBU4538644202",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154610",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T10:27:18.518414-03:00"
   }
  ]
 }
