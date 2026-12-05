@@ -10,13 +10,14 @@
   "08:30": true,
   "09:00": true,
   "09:30": true,
-  "10:00": true
+  "10:00": true,
+  "10:30": true
  },
  "cursor": {
   "bazar": "2026-12-05T09:46:19.372823-03:00",
   "farmacia": "2026-12-05T09:46:19.372823-03:00",
   "pets": "2026-12-05T09:46:19.372823-03:00",
-  "general": "2026-12-05T09:46:19.372823-03:00",
+  "general": "2026-12-05T10:20:01.373033-03:00",
   "mercado": "2026-12-05T09:46:19.372823-03:00",
   "domesticos": "2026-12-05T09:46:19.372823-03:00",
   "eletronicos": "2026-12-05T09:46:19.372823-03:00",
@@ -25,7 +26,9 @@
   "livros": "2026-12-05T09:46:19.372823-03:00",
   "makes": "2026-12-05T09:46:19.372823-03:00",
   "grow": "2026-12-05T09:46:19.372823-03:00",
-  "jardinagem": "2026-12-05T09:46:19.372823-03:00"
+  "jardinagem": "2026-12-05T09:46:19.372823-03:00",
+  "servicos": "2026-12-05T10:20:01.373033-03:00",
+  "hobbies": "2026-12-05T10:20:01.373033-03:00"
  },
  "ultima_geracao": "2026-12-05T07:16:17.983719-03:00",
  "urgentes_vistos": [
@@ -38,6 +41,12 @@
   "2026-12-05T13:07:11.703967+00:00|https://www.mercadolivre.com.br/tenis-freeday-skate-jab-preto-ouro-pto-model-jhony-melhado/up/MLBU5832629725",
   "2026-12-05T13:07:49.953056+00:00|https://www.mercadolivre.com.br/calca-alive-jeans-regular-stretch-azul/up/MLBU4642268572",
   "2026-12-05T13:12:55.973586+00:00|https://www.mercadolivre.com.br/tenis-camurca-preto-suede-causal-xl-envio-imediato-24h-full/up/MLBU5971307887",
-  "2026-12-05T13:13:14.265422+00:00|https://www.mercadolivre.com.br/tenis-academia-masculino-corrida-musculacao-caminhada-treino/up/MLBU4745331221"
+  "2026-12-05T13:13:14.265422+00:00|https://www.mercadolivre.com.br/tenis-academia-masculino-corrida-musculacao-caminhada-treino/up/MLBU4745331221",
+  "2026-12-05T13:19:20.940425+00:00|https://www.mercadolivre.com.br/tenis-fila-spry-feminino-original-academia-confortavel/up/MLBU4117250205",
+  "2026-12-05T13:19:26.177658+00:00|https://www.mercadolivre.com.br/tenis-masculino-fresh-foam-arishi-v4-new-balance/up/MLBU4321552349",
+  "2026-12-05T13:19:36.897164+00:00|https://www.mercadolivre.com.br/tenis-freeday-bronx-black-gold-unissex-preto-branco/up/MLBU3804632043",
+  "2026-12-05T13:19:41.875144+00:00|https://www.mercadolivre.com.br/tenis-hocks-pulsus-original-mascfem-varias-cores-nf/up/MLBU4173631772",
+  "2026-12-05T13:19:55.103719+00:00|https://www.mercadolivre.com.br/tenis-freeday-gravity-lite-unissex-preto-branco-floral/up/MLBU6187251096",
+  "2026-12-05T13:20:00.130950+00:00|https://www.mercadolivre.com.br/tenis-freeday-nomade-unissex-preto-branco-branco/up/MLBU6186317726"
  ]
 }
