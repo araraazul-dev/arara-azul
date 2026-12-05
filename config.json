@@ -39,22 +39,15 @@
     "natura.com.br",
     "eudora.com.br",
     "oboticario.com.br",
-    "maxtitanium.com.br"
+    "maxtitanium.com.br",
+    "shein.com.br"
   ],
   "min_discount_pct": 0,
   "max_posts_per_run": 15,
   "min_seller_sales": 1000,
   "min_seller_rating": 4.0,
   "min_seller_reviews": 50,
-  "excluded_keywords": [
-    "boticario",
-    "boticário",
-    "perfume",
-    "colonia",
-    "colônia",
-    "eau de toilette",
-    "eau de parfum"
-  ],
+  "excluded_keywords": [],
   "topic_keywords": {
     "farmacia": [
       "vitamina",
