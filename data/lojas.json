@@ -1,0 +1,20 @@
+{
+ "amazon.com.br": {
+  "checagens": 5,
+  "com_queda": 5,
+  "oficial": 0,
+  "primeira": "2026-12-05T10:45:54.528391+00:00",
+  "reprovadas": 0,
+  "soma_queda_pct": 192.3,
+  "ultima": "2026-12-05T10:46:35.438858+00:00"
+ },
+ "mercadolivre.com.br": {
+  "checagens": 8,
+  "com_queda": 8,
+  "oficial": 8,
+  "primeira": "2026-12-05T10:46:00.435330+00:00",
+  "reprovadas": 0,
+  "soma_queda_pct": 356.3,
+  "ultima": "2026-12-05T10:46:46.856122+00:00"
+ }
+}
