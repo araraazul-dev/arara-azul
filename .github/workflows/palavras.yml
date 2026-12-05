@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write   # pra salvar data/palavras_estado.json (offset)
+  actions: write    # pra auto-cadeia: cada run agenda o proximo
 
 jobs:
   vigia:
@@ -34,3 +35,16 @@ jobs:
           git add data/palavras_estado.json
           git commit -m "estado palavras-chave" || echo "nada pra commitar"
           git push
+
+      - name: Agenda o proximo ciclo (auto-cadeia, sem depender de cron nem de agente)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -c "import json,sys; sys.exit(0 if json.load(open('config.json')).get('palavras_chave',{}).get('ativado') else 1)" || { echo "desativado, sem cadeia"; exit 0; }
+          sleep 240
+          curl -sS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/palavras.yml/dispatches" \
+            -d '{"ref":"main"}'
