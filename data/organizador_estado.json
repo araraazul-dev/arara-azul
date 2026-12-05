@@ -18,18 +18,19 @@
   "12:30": true,
   "13:00": true,
   "13:30": true,
-  "14:00": true
+  "14:00": true,
+  "14:30": true
  },
  "cursor": {
   "bazar": "2026-12-05T12:19:03.975518-03:00",
   "farmacia": "2026-12-05T11:47:43.707440-03:00",
   "pets": "2026-12-05T11:47:43.707440-03:00",
-  "general": "2026-12-05T13:48:25.915180-03:00",
+  "general": "2026-12-05T14:19:03.784048-03:00",
   "mercado": "2026-12-05T11:47:43.707440-03:00",
   "domesticos": "2026-12-05T12:47:44.683069-03:00",
   "eletronicos": "2026-12-05T13:18:10.798762-03:00",
   "esportes": "2026-12-05T13:48:25.915180-03:00",
-  "cosmeticos": "2026-12-05T09:46:19.372823-03:00",
+  "cosmeticos": "2026-12-05T14:19:03.784048-03:00",
   "livros": "2026-12-05T09:46:19.372823-03:00",
   "makes": "2026-12-05T09:46:19.372823-03:00",
   "grow": "2026-12-05T09:46:19.372823-03:00",
@@ -108,6 +109,8 @@
   "2026-12-05T17:05:48.400823+00:00|https://www.mercadolivre.com.br/tenis-mizuno-rider-26-original-corrida-academia-caminhada/up/MLBU6035937326",
   "2026-12-05T17:05:52.148977+00:00|https://www.mercadolivre.com.br/tenis-puma-180-skate-robusto-confortavel-macio-camurca-macio/up/MLBU5667198246",
   "2026-12-05T17:14:29.181050+00:00|https://www.mercadolivre.com.br/tenis-feminino-academia-treino-e-caminhada-relogio-digital/up/MLBU5910450747",
-  "2026-12-05T17:14:33.387063+00:00|https://www.mercadolivre.com.br/chocochilli-gloss-fran-by-franciny-ehlke-acabamento-brilhant/up/MLBU3058178552"
+  "2026-12-05T17:14:33.387063+00:00|https://www.mercadolivre.com.br/chocochilli-gloss-fran-by-franciny-ehlke-acabamento-brilhant/up/MLBU3058178552",
+  "2026-12-05T17:18:51.293682+00:00|https://www.mercadolivre.com.br/chocochilli-gloss-fran-by-franciny-ehlke-acabamento-brilhant/up/MLBU3058178552",
+  "2026-12-05T17:18:57.912691+00:00|https://www.mercadolivre.com.br/luminaria-teto-ledpendente-lustre-moderna-para-quarto-sala/up/MLBU3760089407"
  ]
 }

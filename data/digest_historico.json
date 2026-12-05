@@ -3285,5 +3285,183 @@
     "slot_horario": "14:00"
    }
   ]
+ },
+ {
+  "gerado_em": "2026-12-05T14:19:03.784048-03:00",
+  "turno": "tarde",
+  "slot_horario": "14:30",
+  "topicos": [
+   "cosmeticos"
+  ],
+  "posts": [
+   {
+    "ts": "2026-12-05T13:32:29.751217+00:00",
+    "message_id": 296,
+    "titulo": "KIT PREMIUM PARA O SEU CABELINHO",
+    "texto_original": "KIT PREMIUM PARA O SEU CABELINHO\n\n🫧 Kit Braé Stages Nutrição: Shampoo e Condicionador\n\n🔥 POR 68,16\n🔗 https://meli.la/1vXV7ce",
+    "preco": 68.16,
+    "preco_de": null,
+    "link_original": "https://www.mercadolivre.com.br/kit-brae-stages-nutricao-shampoo-e-condicionador-para-cabelos-ressecados-e-sem-vida/p/MLB38662854",
+    "marketplace": "ml",
+    "veredito": "duvida",
+    "topico": "cosmeticos",
+    "fonte": "https://t.me/gatunopromos/139544",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T13:49:49.802707+00:00",
+    "message_id": null,
+    "titulo": "NÃO TEM MULHER QUE NÃO GOSTE",
+    "texto_original": "NÃO TEM MULHER QUE NÃO GOSTE\n\n🧴 O Boticário Lily Creme Hidratante 250g\n\n🔥 DE 149,90 | POR 107,91 em até 4x\n🎟 CUPOM: MELIXV\n\n🔗 https://meli.la/2vFogYP",
+    "preco": 107.91,
+    "preco_de": 149.9,
+    "link_original": "https://www.mercadolivre.com.br/o-boticario-lily-creme-hidratante-250g/up/MLBU4521133290",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "cosmeticos",
+    "fonte": "https://t.me/gatunopromos/139549",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T13:49:50.369478+00:00",
+    "message_id": null,
+    "titulo": "CHEIRINHO BOM E PELE MACIA DE UMA VEZ 🧴",
+    "texto_original": "CHEIRINHO BOM E PELE MACIA DE UMA VEZ 🧴\n\nO Boticário Lily Creme Hidratante 250g\n\n💵 De R$ 149,90 por R$ 107,91 (-28%) em até 4x\n🎟️ Resgate o cupom: MELIXV\n\n👉 https://meli.la/1WyRDaA",
+    "preco": 107.91,
+    "preco_de": 149.9,
+    "link_original": "https://www.mercadolivre.com.br/o-boticario-lily-creme-hidratante-250g/up/MLBU4521133290",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "cosmeticos",
+    "fonte": "https://t.me/lobaopromo/220316",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T14:29:52.902378+00:00",
+    "message_id": null,
+    "titulo": "SEU CABELO VAI VICIAR",
+    "texto_original": "SEU CABELO VAI VICIAR\n\n✅ Condicionador Wella Professionals Invigo Nutri-Enrich\n\n🔥 DE 214 | POR 139,59\n🎟 CUPOM: MELIXV\n\n🔗 https://meli.la/2b1muan",
+    "preco": 139.59,
+    "preco_de": 214.0,
+    "link_original": "https://www.mercadolivre.com.br/condicionador-wella-professionals-invigo-nutri-enrich-nutricao-de-450ml/p/MLB73979943",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "cosmeticos",
+    "fonte": "https://t.me/gatunopromos/139562",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T14:29:54.015304+00:00",
+    "message_id": null,
+    "titulo": "SEU CABELO VAI AGRADECER ESSE CONDICIONADOR 💈",
+    "texto_original": "SEU CABELO VAI AGRADECER ESSE CONDICIONADOR 💈\n\nCondicionador Wella Professionals Invigo Nutri-Enrich\n\n💵 De R$ 214 por R$ 139,59 (-35%)\n🎟️ Resgate o cupom: MELIXV\n\n👉 https://meli.la/1ftCpF6",
+    "preco": 139.59,
+    "preco_de": 214.0,
+    "link_original": "https://www.mercadolivre.com.br/condicionador-wella-professionals-invigo-nutri-enrich-nutricao-de-450ml/p/MLB73979943",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "cosmeticos",
+    "fonte": "https://t.me/lobaopromo/220340",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T17:10:06.431587+00:00",
+    "message_id": null,
+    "titulo": "CAIU A DESCULPA PRA CABELO SEM VOLUME 💪",
+    "texto_original": "CAIU A DESCULPA PRA CABELO SEM VOLUME 💪\n\nKit Encorpa Haskell Shampoo\n\n💵 De R$ 308 por R$ 176,99 (-43%) em até 5x\n\n👉 https://meli.la/1Qmpzpn",
+    "preco": 176.99,
+    "preco_de": 308.0,
+    "link_original": "https://www.mercadolivre.com.br/kit-encorpa-haskell-sh-cond-masc-500ml-fluido-brinde/p/MLB29376494",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "cosmeticos",
+    "fonte": "https://t.me/lobaopromo/220419",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T16:52:41.594259+00:00",
+    "message_id": null,
+    "titulo": "VC NÃO FICA SEM ESSE",
+    "texto_original": "VC NÃO FICA SEM ESSE\n\nChiclete Trident X Gamers Acid Berry - 6 Unidades\n\nDe R$ 83 Por R$ 47 (7,90 cada) 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/7SsfXS",
+    "preco": 47.0,
+    "preco_de": 83.0,
+    "link_original": "https://www.amazon.com.br/dp/B0DXR1M87B",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/promonocontext/154698",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T17:01:23.509158+00:00",
+    "message_id": null,
+    "titulo": "TROCA ESSE RÁDIO DE 2005 AÍ 📻",
+    "texto_original": "TROCA ESSE RÁDIO DE 2005 AÍ 📻\n\nCentral Multimídia Universal Mp5 2 Din 7\n\n💵 De R$ 249 por R$ 179,44 (-28%)\n\n👉 https://meli.la/2QupRpP",
+    "preco": 179.44,
+    "preco_de": 249.0,
+    "link_original": "https://www.mercadolivre.com.br/central-multimidia-universal-mp5-2-din-7-c-espelhamento-via-cabo-mp5-soundfy-tela-capacitiva/p/MLB28014056",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/lobaopromo/220415",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T17:05:51.117824+00:00",
+    "message_id": null,
+    "titulo": "FAZ MILAGRES",
+    "texto_original": "FAZ MILAGRES\n\n🧴 Kit Encorpa Haskell Sh+ Cond + Másc. 500ml + Fluído + Brinde\n\n🔥 DE 308 | POR 176,99 em até 5x\n🔗 https://meli.la/2uy5F8m",
+    "preco": 176.99,
+    "preco_de": 308.0,
+    "link_original": "https://www.mercadolivre.com.br/kit-encorpa-haskell-sh-cond-masc-500ml-fluido-brinde/p/MLB29376494",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139595",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T17:10:08.282938+00:00",
+    "message_id": null,
+    "titulo": "RESOLVE TUDO",
+    "texto_original": "RESOLVE TUDO\n\nKit Encorpa Haskell Sh+ Cond + Másc. 500ml + Fluído + Brinde\n\nDe R$ 308 Por R$ 176 em até 5x 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2fLJYqD",
+    "preco": 176.0,
+    "preco_de": 308.0,
+    "link_original": "https://www.mercadolivre.com.br/kit-encorpa-haskell-sh-cond-masc-500ml-fluido-brinde/p/MLB29376494",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/promonocontext/154714",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T17:18:58.639992+00:00",
+    "message_id": null,
+    "titulo": "TU TEM Q LANÇAR UM CRONOGRAMA, MIGA",
+    "texto_original": "TU TEM Q LANÇAR UM CRONOGRAMA, MIGA\n\n✅ Kit Cronograma Capilar Be(m) dita Ghee 3 Produtos, Lola Cosmetics\n\n🔥 DE 69 | POR 32,56\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/q17jariG",
+    "preco": 32.56,
+    "preco_de": 69.0,
+    "link_original": "https://www.amazon.com.br/dp/B0DKVJ1HWB",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139598",
+    "slot_horario": "14:30"
+   },
+   {
+    "ts": "2026-12-05T17:19:03.575153+00:00",
+    "message_id": null,
+    "titulo": "TEM QUE TER UMA BOA NOITE DE SONO 🛏️",
+    "texto_original": "TEM QUE TER UMA BOA NOITE DE SONO 🛏️\n\nColchão Casal Luuna Blue, Espuma 20 cm com Bloqueio de Movimento\n\n💵 De R$ 2.852 por R$ 1.529 (-46%) em até 10x sem juros\n\n👉 https://meli.la/2kajtqC",
+    "preco": 1529.0,
+    "preco_de": 2852.0,
+    "link_original": "https://www.mercadolivre.com.br/colchao-casal-luuna-blue-espuma-20-cm-com-bloqueio-de-movimento-10-anos-de-garantia/p/MLB26215871",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/lobaopromo/220427",
+    "slot_horario": "14:30"
+   }
+  ]
  }
 ]
