@@ -618,7 +618,15 @@
   "promonocontext/154682": "2026-12-05T16:13:31.910004+00:00",
   "promonocontext/154683": "2026-12-05T16:13:31.910007+00:00",
   "promonocontext/154684": "2026-12-05T16:13:31.910010+00:00",
-  "urubupromo/44842": "2026-12-05T16:13:32.794533+00:00"
+  "urubupromo/44842": "2026-12-05T16:13:32.794533+00:00",
+  "gatunopromos/139586": "2026-12-05T16:17:55.828020+00:00",
+  "lobaopromo/220399": "2026-12-05T16:17:56.673609+00:00",
+  "lobaopromo/220400": "2026-12-05T16:17:56.673628+00:00",
+  "pobres/46842": "2026-12-05T16:17:57.476634+00:00",
+  "promonocontext/154685": "2026-12-05T16:17:58.268757+00:00",
+  "promonocontext/154686": "2026-12-05T16:17:58.268775+00:00",
+  "promonocontext/154687": "2026-12-05T16:17:58.268778+00:00",
+  "urubupromo/44843": "2026-12-05T16:17:59.058067+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -954,7 +962,14 @@
   "mercadolivre.com.br|/social/ofcprominho|200.00": "2026-12-05T16:13:36.425701+00:00",
   "mercadolivre.com.br|/social/ofcprominho|239.00": "2026-12-05T16:13:37.225842+00:00",
   "mercadolivre.com.br|/social/urubupromo|528.35": "2026-12-05T16:13:38.043783+00:00",
-  "mercadolivre.com.br|/social/ofcprominho|169.00": "2026-12-05T16:13:42.983047+00:00"
+  "mercadolivre.com.br|/social/ofcprominho|169.00": "2026-12-05T16:13:42.983047+00:00",
+  "mercadolivre.com.br|/social/gatuna|113.00": "2026-12-05T16:18:00.307965+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|300.00": "2026-12-05T16:18:01.087978+00:00",
+  "mercadolivre.com.br|/social/agenciarice|113.00": "2026-12-05T16:18:01.854266+00:00",
+  "mercadolivre.com.br|/social/pobredasofertas|55.95": "2026-12-05T16:18:02.530070+00:00",
+  "mercadolivre.com.br|/social/agenciarice|55.95": "2026-12-05T16:18:04.186311+00:00",
+  "mercadolivre.com.br|/social/urubupromo|239.11": "2026-12-05T16:18:05.061749+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|416.00": "2026-12-05T16:18:10.050143+00:00"
  },
  "bootstrap_done": true
 }
