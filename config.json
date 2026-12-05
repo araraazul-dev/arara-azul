@@ -276,7 +276,6 @@
     "ativado": true,
     "timezone": "America/Sao_Paulo",
     "horarios": [
-      "04:15",
       "05:30",
       "11:30",
       "17:30"
