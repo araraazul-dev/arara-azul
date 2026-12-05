@@ -14,13 +14,14 @@
   "10:30": true,
   "11:00": true,
   "11:30": true,
-  "12:00": true
+  "12:00": true,
+  "12:30": true
  },
  "cursor": {
-  "bazar": "2026-12-05T09:46:19.372823-03:00",
+  "bazar": "2026-12-05T12:19:03.975518-03:00",
   "farmacia": "2026-12-05T11:47:43.707440-03:00",
   "pets": "2026-12-05T11:47:43.707440-03:00",
-  "general": "2026-12-05T11:47:43.707440-03:00",
+  "general": "2026-12-05T12:19:03.975518-03:00",
   "mercado": "2026-12-05T11:47:43.707440-03:00",
   "domesticos": "2026-12-05T09:46:19.372823-03:00",
   "eletronicos": "2026-12-05T09:46:19.372823-03:00",
@@ -80,6 +81,7 @@
   "2026-12-05T14:56:45.544464+00:00|https://www.mercadolivre.com.br/kit-2-tapete-de-banheiro-absorvente-antiderrapante-60x40-cm/up/MLBU5497876269",
   "2026-12-05T15:06:10.019733+00:00|https://www.mercadolivre.com.br/capa-impermeavel-para-movel-sob-medida-56c-x-34l-x-116a/up/MLBU5842601266",
   "2026-12-05T15:14:46.282271+00:00|https://www.mercadolivre.com.br/wella-professionals-oil-reflections-light-oleo-100ml-blz/up/MLBU726972413",
-  "2026-12-05T15:14:46.721894+00:00|https://www.mercadolivre.com.br/wella-professionals-oil-reflections-light-oleo-100ml-blz/up/MLBU726972413"
+  "2026-12-05T15:14:46.721894+00:00|https://www.mercadolivre.com.br/wella-professionals-oil-reflections-light-oleo-100ml-blz/up/MLBU726972413",
+  "2026-12-05T15:19:02.863254+00:00|https://www.mercadolivre.com.br/fone-de-ouvido-gamer-headset-rgb-led-com-microfone-headphone-usb-p-pc-ps3-ps4-ps5-xbox-celular-notebook-surround-51-arsecell/p/MLB84330901"
  ]
 }
