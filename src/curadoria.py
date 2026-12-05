@@ -1,0 +1,410 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Radar de promos da Maite.
+
+Le as paginas publicas dos canais de promo no Telegram (t.me/s/<canal>),
+deduplica, faz a verificacao mecanica definida no MANUAL.md e posta as
+promos novas com veredito no grupo privado dela, via bot proprio.
+
+Roda de graca no GitHub Actions (ver .github/workflows/curadoria.yml).
+So usa biblioteca padrao do Python. Nao guarda nenhum segredo no codigo:
+o token do bot e o id do grupo chegam por variaveis de ambiente
+(TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID, configuradas como Secrets).
+
+Rodando local para teste:  CURADORIA_DRY_RUN=1 python3 src/curadoria.py
+"""
+
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG_PATH = os.path.join(ROOT, "config.json")
+STATE_PATH = os.path.join(ROOT, "data", "seen.json")
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+
+BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+DRY_RUN = os.environ.get("CURADORIA_DRY_RUN", "").strip() == "1" or not (BOT_TOKEN and CHAT_ID)
+
+
+# ---------------------------------------------------------------- util http
+
+def fetch(url, method="GET", timeout=15, max_redirects=5):
+    """Baixa uma URL seguindo redirects. Retorna (url_final, status, corpo_texto)."""
+    current = url
+    for _ in range(max_redirects + 1):
+        req = urllib.request.Request(current, method=method,
+                                     headers={"User-Agent": UA,
+                                              "Accept-Language": "pt-BR,pt;q=0.9"})
+        try:
+            opener = urllib.request.build_opener(NoRedirect())
+            with opener.open(req, timeout=timeout) as resp:
+                body = b""
+                if method == "GET":
+                    body = resp.read(400000)
+                return current, resp.status, body.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (301, 302, 303, 307, 308) and e.headers.get("Location"):
+                current = urllib.parse.urljoin(current, e.headers["Location"])
+                continue
+            return current, e.code, ""
+        except Exception:
+            return current, 0, ""
+    return current, 0, ""
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+# ------------------------------------------------------------- t.me/s parse
+
+def parse_channel_page(page_html, channel):
+    """Extrai posts da pagina publica t.me/s/<canal>.
+
+    Retorna lista de dicts: id (ex. 'canal/123'), url do post, data ISO,
+    texto limpo, lista de links (hrefs + urls no texto).
+    """
+    posts = []
+    marks = [m.start() for m in re.finditer(r'data-post="', page_html)]
+    for i, start in enumerate(marks):
+        end = marks[i + 1] if i + 1 < len(marks) else len(page_html)
+        block = page_html[start:end]
+
+        m = re.search(r'data-post="([^"]+)"', block)
+        post_ref = m.group(1) if m else None
+        if not post_ref:
+            continue
+
+        m = re.search(r'<time[^>]*datetime="([^"]+)"', block)
+        when = m.group(1) if m else ""
+
+        text = ""
+        raw_text = ""
+        m = re.search(r'js-message_text[^>]*>(.*?)</div>', block, re.S)
+        if m:
+            raw_text = m.group(1)
+        if raw_text:
+            t = re.sub(r'<br\s*/?>', '\n', raw_text)
+            t = re.sub(r'<[^>]+>', '', t)
+            text = html.unescape(t).strip()
+
+        links = re.findall(r'href="([^"]+)"', block)
+        links += re.findall(r'https?://[^\s<>"\']+', text)
+        clean_links = []
+        for link in links:
+            link = html.unescape(link)
+            host = re.sub(r'^https?://', '', link).split('/')[0].lower()
+            if any(skip in host for skip in ("t.me", "telegram.me", "telegram.org",
+                                             "tg://", "instagram.com", "youtu",
+                                             "clubekotas.com.br")):
+                continue
+            if link not in clean_links:
+                clean_links.append(link)
+
+        posts.append({
+            "ref": post_ref,
+            "url": "https://t.me/" + post_ref,
+            "when": when,
+            "text": text,
+            "links": clean_links,
+        })
+    return posts
+
+
+# ------------------------------------------------------------------ precos
+
+MONEY = re.compile(r'R\$\s*(\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2}|\d+)')
+
+
+NUM = r'(\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?|\d+,\d{1,2}|\d+)'
+
+
+def to_float(s):
+    """Converte numero brasileiro: '2.849' -> 2849, '93,41' -> 93.41, '1.234,56'."""
+    try:
+        if "," in s:
+            return float(s.replace(".", "").replace(",", "."))
+        if re.fullmatch(r'\d{1,3}(\.\d{3})+', s):
+            return float(s.replace(".", ""))
+        return float(s)
+    except ValueError:
+        return None
+
+
+def extract_prices(text):
+    """Acha 'de X por Y' nos formatos dos canais. Retorna (de, por, pct)."""
+    low = text.lower()
+
+    m = re.search(r'de\s*:?\s*(?:r\$\s*)?' + NUM + r'\s*(?:\||\n|\s)+por\s*:?\s*(?:r\$\s*)?' + NUM,
+                  low, re.S)
+    if not m:
+        m = re.search(r'por\s*:?\s*(?:r\$\s*)?' + NUM, low)
+        if m:
+            por = to_float(m.group(1))
+            amounts = [to_float(x) for x in MONEY.findall(text)]
+            amounts = [a for a in amounts if a is not None]
+            de = max(amounts) if amounts else None
+            if de is not None and por is not None and de > por:
+                pct = round((1 - por / de) * 100, 1)
+                return de, por, pct
+            return de, por, None
+        return None, None, None
+
+    de = to_float(m.group(1))
+    por = to_float(m.group(2))
+    if de and por and de > 0:
+        pct = round((1 - por / de) * 100, 1)
+        return de, por, pct
+    return de, por, None
+
+
+def page_price(page):
+    """Tenta achar o preco atual na pagina do produto (JSON-LD ou meta tags)."""
+    for m in re.finditer(r'"price"\s*:\s*"?([\d.]+)"?', page):
+        v = to_float(m.group(1))
+        if v and v > 1:
+            return v
+    m = re.search(r'property="(?:product:price:amount|og:price:amount)"\s*content="([\d.]+)"', page)
+    if m:
+        return to_float(m.group(1))
+    m = re.search(r'content="([\d.]+)"\s*property="(?:product:price:amount|og:price:amount)"', page)
+    if m:
+        return to_float(m.group(1))
+    return None
+
+
+# ----------------------------------------------------------------- veredito
+
+def host_of(url):
+    return re.sub(r'^https?://', '', url).split('/')[0].lower().replace("www.", "")
+
+
+def classify_host(host, cfg):
+    for group in cfg.get("anchor_domains", {}).values():
+        if any(host == d or host.endswith("." + d) for d in group):
+            return "anchor"
+    if any(host == d or host.endswith("." + d) for d in cfg.get("marketplace_domains", [])):
+        return "marketplace"
+    if any(host == d or host.endswith("." + d) for d in cfg.get("known_store_domains", [])):
+        return "store"
+    return "unknown"
+
+
+def signature(final_url, text, por):
+    """Assinatura pra deduplicar a mesma promo postada por varios canais."""
+    host = host_of(final_url)
+    path = re.sub(r'^https?://[^/]+', '', final_url).split('?')[0].rstrip('/')
+    words = re.sub(r'[^a-z0-9 ]', '', text.lower())[:60].strip()
+    price_key = ("%.2f" % por) if por else "?"
+    return "|".join([host, path[:80], words[:40], price_key])
+
+
+def verify(post, cfg):
+    """Verificacao mecanica do MANUAL.md. Retorna (status, motivos, detalhes).
+
+    status: 'ok' | 'duvida' | 'reprovado'
+    """
+    motivos = []
+    det = {}
+
+    low = post["text"].lower()
+    for kw in cfg.get("excluded_keywords", []):
+        if kw in low:
+            return "reprovado", ["fora do perfil do grupo (palavra: %s)" % kw], det
+
+    if not post["links"]:
+        return "reprovado", ["sem link de loja no post"], det
+
+    link = post["links"][0]
+    final_url, status, page = fetch(link)
+    det["link"] = link
+    det["final_url"] = final_url
+
+    if status == 0 or status >= 400:
+        return "reprovado", ["link nao abre (HTTP %s)" % (status or "sem resposta")], det
+    motivos.append("link abre")
+
+    host = host_of(final_url)
+    kind = classify_host(host, cfg)
+    det["host"] = host
+    det["host_kind"] = kind
+    if kind == "anchor":
+        motivos.append("loja ancora da nossa base (%s)" % host)
+    elif kind == "marketplace":
+        motivos.append("marketplace (%s)" % host)
+    elif kind == "store":
+        motivos.append("loja conhecida (%s)" % host)
+    else:
+        motivos.append("LOJA FORA DA BASE CONHECIDA (%s): conferir se e oficial" % host)
+
+    de, por, pct = extract_prices(post["text"])
+    det["de"], det["por"], det["pct"] = de, por, pct
+    if pct is None:
+        motivos.append("nao consegui ler de/por no post: desconto nao calculado")
+        preco_ok = None
+    elif pct <= float(cfg.get("min_discount_pct", 0)):
+        return "reprovado", motivos + ["sem queda real (%.1f%%)" % pct], det
+    else:
+        motivos.append("queda de %.1f%% (de R$%.2f por R$%.2f)" % (pct, de, por))
+        preco_ok = True
+
+    if page:
+        atual = page_price(page)
+        det["preco_na_pagina"] = atual
+        if atual is not None and por is not None:
+            if abs(atual - por) / por <= 0.05:
+                motivos.append("preco na pagina confere com o post (R$%.2f)" % atual)
+            elif atual > por * 1.05:
+                motivos.append("PRECO NA PAGINA maior que o do post (R$%.2f vs R$%.2f): promo pode ter acabado"
+                               % (atual, por))
+                preco_ok = False
+            else:
+                motivos.append("preco na pagina abaixo do post (R$%.2f): melhor ainda" % atual)
+    else:
+        motivos.append("nao consegui reler o preco na pagina da loja")
+
+    if kind == "unknown" or pct is None or preco_ok is False:
+        return "duvida", motivos, det
+    return "ok", motivos, det
+
+
+# ----------------------------------------------------------------- telegram
+
+def send_telegram(text):
+    if DRY_RUN:
+        print("---- mensagem (dry run) ----")
+        print(text)
+        return True
+    api = "https://api.telegram.org/bot%s/sendMessage" % BOT_TOKEN
+    payload = json.dumps({
+        "chat_id": CHAT_ID,
+        "text": text,
+        "disable_web_page_preview": False,
+    }).encode("utf-8")
+    req = urllib.request.Request(api, data=payload,
+                                 headers={"Content-Type": "application/json",
+                                          "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.status == 200
+    except urllib.error.HTTPError as e:
+        print("Telegram recusou:", e.code, e.read()[:300], file=sys.stderr)
+        return False
+    except Exception as e:
+        print("Telegram falhou:", e, file=sys.stderr)
+        return False
+
+
+ICON = {"ok": "\u2705", "duvida": "\u2696\ufe0f", "reprovado": "\u274c"}
+LABEL = {"ok": "PASSA", "duvida": "DUVIOSO: olho humano", "reprovado": "NAO PASSA"}
+
+
+def format_message(post, status, motivos, det):
+    titulo = post["text"].split("\n")[0][:140] if post["text"] else "(post sem texto)"
+    linhas = ["%s %s" % (ICON[status], LABEL[status])]
+    linhas.append("")
+    linhas.append(titulo)
+    if det.get("de") and det.get("por"):
+        pct = " (-%.0f%%)" % det["pct"] if det.get("pct") else ""
+        linhas.append("de R$%.2f por R$%.2f%s" % (det["de"], det["por"], pct))
+    linhas.append("")
+    linhas.append(det.get("final_url") or (post["links"][0] if post["links"] else "(sem link)"))
+    linhas.append("")
+    for mo in motivos:
+        linhas.append("- " + mo)
+    linhas.append("")
+    linhas.append("fonte: %s" % post["url"])
+    return "\n".join(linhas)
+
+
+# --------------------------------------------------------------------- main
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def main():
+    cfg = load_json(CONFIG_PATH, {})
+    state = load_json(STATE_PATH, {"posts": {}, "sigs": {}, "bootstrap_done": False})
+    posts_seen = state.setdefault("posts", {})
+    sigs_seen = state.setdefault("sigs", {})
+    bootstrap_done = state.get("bootstrap_done", False)
+
+    max_send = int(cfg.get("max_posts_per_run", 15))
+    queue = []
+
+    for channel in cfg.get("channels", []):
+        url = "https://t.me/s/" + channel
+        _, status, page = fetch(url)
+        if status != 200 or not page:
+            print("canal %s: falha ao ler (HTTP %s)" % (channel, status), file=sys.stderr)
+            continue
+        for post in parse_channel_page(page, channel):
+            if post["ref"] in posts_seen:
+                continue
+            posts_seen[post["ref"]] = datetime.now(timezone.utc).isoformat()
+            if not bootstrap_done:
+                continue
+            if not post["links"]:
+                continue
+            queue.append((post["when"], post))
+
+    if not bootstrap_done:
+        state["bootstrap_done"] = True
+        print("primeiro run: %d posts antigos marcados como vistos, nada postado."
+              % len(posts_seen))
+    else:
+        queue.sort(key=lambda x: x[0])
+        sent = 0
+        for _, post in queue:
+            if sent >= max_send:
+                break
+            status, motivos, det = verify(post, cfg)
+            sig = signature(det.get("final_url") or (post["links"][0] if post["links"] else ""),
+                            post["text"], det.get("por"))
+            if sig in sigs_seen and status != "reprovado":
+                print("duplicada de outro canal, pulando:", post["url"])
+                continue
+            sigs_seen[sig] = datetime.now(timezone.utc).isoformat()
+            if send_telegram(format_message(post, status, motivos, det)):
+                sent += 1
+                time.sleep(1)
+        print("novos posts avaliados: %d | enviados: %d" % (len(queue), sent))
+
+    # limpeza: guarda no maximo 60 dias de historico
+    cutoff = time.time() - 60 * 24 * 3600
+    for store in (posts_seen, sigs_seen):
+        for key in [k for k, v in store.items()
+                    if _iso_to_ts(v) and _iso_to_ts(v) < cutoff]:
+            del store[key]
+
+    os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
+    with open(STATE_PATH, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=1)
+
+
+def _iso_to_ts(s):
+    try:
+        return datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
+    except Exception:
+        return None
+
+
+if __name__ == "__main__":
+    main()
