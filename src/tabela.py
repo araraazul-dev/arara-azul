@@ -36,7 +36,7 @@ CONFIG = ROOT / "config.json"
 SAIDA = ROOT / "data" / "tabela.json"
 ESTADO = ROOT / "data" / "tabela_estado.json"
 UA = "arara-azul-tabela/1.0"
-NOTION_VERSION = "2022-06-28"
+NOTION_VERSION = "2025-09-03"
 
 PANVEL_API = "https://www.panvel.com/api/v3/search?type=CSR&uf=RS"
 ZAFFARI_API = ("https://www.zaffari.com.br/api/catalog_system/pub/products/"
@@ -79,7 +79,7 @@ def notion_produtos(token, base_id, cfg):
     headers = {"Authorization": "Bearer " + token,
                "Notion-Version": NOTION_VERSION,
                "Content-Type": "application/json"}
-    url = "https://api.notion.com/v1/databases/%s/query" % base_id
+    url = "https://api.notion.com/v1/data_sources/%s/query" % base_id
     linhas, cursor = [], None
     while True:
         corpo = {"page_size": 100}
@@ -144,6 +144,9 @@ def preco_panvel(termo):
         "term": termo, "itemsPerPage": 24, "currentPage": 1,
         "assortment": "mais relevantes", "filters": [],
         "searchOffers": False, "searchType": "term",
+        # regra dela: Panvel e marketplace tambem; so o que a propria
+        # Panvel vende/entrega entra, terceiros ficam de fora
+        "filters": [{"name": "sellers", "values": ["Panvel"]}],
     }).encode("utf-8")
     req = urllib.request.Request(
         PANVEL_API, data=body, method="POST",
