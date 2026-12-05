@@ -5,7 +5,8 @@
       "inicio": "05:00",
       "fim": "06:00",
       "minuto_sorteado": "05:17",
-      "enviado": false
+      "enviado": true,
+      "message_id": 20
     },
     {
       "inicio": "11:00",

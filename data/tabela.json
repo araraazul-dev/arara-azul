@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-05T04:37:56.973697-03:00",
- "slot": "04:15",
+ "gerado_em": "2026-12-05T05:38:55.786704-03:00",
+ "slot": "05:30",
  "tabela": [
   {
    "nome": "Mix De Sementes De Cobertura Plantas Companheiras 5kg",
@@ -4730,33 +4730,5 @@
    "panvel": null
   }
  ],
- "postaveis": [
-  {
-   "titulo": "Leite Condensado Semidesnatado Piracanjuba 395g",
-   "preco": 4.98,
-   "preco_de": 6.29,
-   "link_original": "https://www.zaffari.com.br/leite-condensado-semidesnatado-piracanjuba-395g-1043726/p",
-   "marketplace": "zaffari",
-   "veredito": "ok",
-   "topico": "mercado"
-  },
-  {
-   "titulo": "Farofa de Mandioca Tradicional Temperada El Fogonero 500g",
-   "preco": 5.98,
-   "preco_de": 7.99,
-   "link_original": "https://www.zaffari.com.br/farofa-de-mandioca-tradicional-temperada-el-fogonero-500g-1106851/p",
-   "marketplace": "zaffari",
-   "veredito": "ok",
-   "topico": "mercado"
-  },
-  {
-   "titulo": "Creme de Leite Zero Lactose Piracanjuba Caixa 200g",
-   "preco": 3.99,
-   "preco_de": 5.98,
-   "link_original": "https://www.zaffari.com.br/creme-de-leite-zero-lactose-piracanjuba-caixa-200g-1048878/p",
-   "marketplace": "zaffari",
-   "veredito": "ok",
-   "topico": "mercado"
-  }
- ]
+ "postaveis": []
 }
