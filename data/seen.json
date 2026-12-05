@@ -441,7 +441,16 @@
   "promonocontext/154633": "2026-12-05T14:07:24.092012+00:00",
   "promonocontext/154634": "2026-12-05T14:07:24.092028+00:00",
   "promonocontext/154635": "2026-12-05T14:07:24.092030+00:00",
-  "promonocontext/154636": "2026-12-05T14:07:24.092032+00:00"
+  "promonocontext/154636": "2026-12-05T14:07:24.092032+00:00",
+  "gatunopromos/139557": "2026-12-05T14:11:52.269657+00:00",
+  "gatunopromos/139558": "2026-12-05T14:11:52.269678+00:00",
+  "lobaopromo/220329": "2026-12-05T14:11:53.251956+00:00",
+  "lobaopromo/220330": "2026-12-05T14:11:53.251973+00:00",
+  "lobaopromo/220331": "2026-12-05T14:11:53.251975+00:00",
+  "lobaopromo/220332": "2026-12-05T14:11:53.251977+00:00",
+  "promonocontext/154637": "2026-12-05T14:11:55.142833+00:00",
+  "promonocontext/154638": "2026-12-05T14:11:55.142851+00:00",
+  "promonocontext/154639": "2026-12-05T14:11:55.142852+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -641,7 +650,13 @@
   "mercadolivre.com.br|/social/gatuna|78.90": "2026-12-05T14:07:28.398187+00:00",
   "mercadolivre.com.br|/social/ofcprominho|198.00": "2026-12-05T14:07:29.300660+00:00",
   "mercadolivre.com.br|/social/agenciarice|78.90": "2026-12-05T14:07:30.288846+00:00",
-  "mercadolivre.com.br|/social/ofcprominho|270.00": "2026-12-05T14:07:32.187428+00:00"
+  "mercadolivre.com.br|/social/ofcprominho|270.00": "2026-12-05T14:07:32.187428+00:00",
+  "mercadolivre.com.br|/social/agenciarice|289.00": "2026-12-05T14:11:57.116749+00:00",
+  "mercadolivre.com.br|/social/gatuna|78.99": "2026-12-05T14:11:59.123811+00:00",
+  "mercadolivre.com.br|/social/agenciarice|78.99": "2026-12-05T14:12:00.008135+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|56.00": "2026-12-05T14:12:00.890169+00:00",
+  "mercadolivre.com.br|/social/agenciarice|267.00": "2026-12-05T14:12:02.935819+00:00",
+  "mercadolivre.com.br|/social/gatuna|47.05": "2026-12-05T14:12:04.640053+00:00"
  },
  "bootstrap_done": true
 }
