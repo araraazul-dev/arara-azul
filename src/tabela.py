@@ -220,12 +220,15 @@ def send_telegram(token, chat_id, texto):
 ML_API = "https://api.mercadolibre.com/sites/MLB/search?q={termo}&limit=5"
 
 
-def oferta_ml(termo):
+def oferta_ml(termo, topico=None):
     """Oferta mais barata do Mercado Livre pro termo (API publica, sem
     afiliado — a conversao pro link dela e feita pelo posts agent).
     Regra dela: o link do post NUNCA e Zaffari/Panvel (so referencia de
     preco cheio); e sempre a oferta mais barata da internet. Prefere
-    loja oficial; senao, a mais barata."""
+    loja oficial; senao, a mais barata.
+    Regra dela (mercado/mercearia): pra itens de supermercado, prioriza
+    o canal Full Super (logistica fulfillment / oficial de mercado) —
+    marketplace geral so se nao houver oferta no canal de supermercado."""
     try:
         r = get_json(ML_API.format(termo=urllib.parse.quote(termo)))
     except Exception as e:
@@ -234,8 +237,14 @@ def oferta_ml(termo):
     itens = r.get("results") or []
     if not itens:
         return None
-    oficiais = [i for i in itens if i.get("official_store_id")]
-    escolhido = min(oficiais or itens, key=lambda i: i.get("price") or 1e18)
+    pool = itens
+    if (topico or "").strip().lower() in ("mercado", "mercearia"):
+        full = [i for i in itens
+                if (i.get("shipping") or {}).get("logistic_type") == "fulfillment"]
+        if full:
+            pool = full  # Full Super primeiro; geral so se nao houver
+    oficiais = [i for i in pool if i.get("official_store_id")]
+    escolhido = min(oficiais or pool, key=lambda i: i.get("price") or 1e18)
     if not escolhido.get("permalink"):
         return None
     return {"titulo": escolhido.get("title"), "preco": escolhido.get("price"),
@@ -289,7 +298,7 @@ def main():
             ultimo = (anterior.get(p["nome"], {}).get(loja) or {}).get("preco")
             caiu = ultimo and r["preco"] < ultimo
             if em_promo or caiu:
-                oferta = oferta_ml(p["nome"])
+                oferta = oferta_ml(p["nome"], p.get("topico"))
                 if not oferta or not oferta.get("link"):
                     continue  # sem oferta de marketplace, nao posta (regra dela)
                 preco_ref = r.get("preco_de") or ultimo
