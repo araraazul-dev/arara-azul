@@ -29,6 +29,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_PATH = os.path.join(ROOT, "config.json")
 STATE_PATH = os.path.join(ROOT, "data", "seen.json")
 POSTED_PATH = os.path.join(ROOT, "data", "posted.json")
+LOJAS_PATH = os.path.join(ROOT, "data", "lojas.json")
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -485,6 +486,28 @@ def load_json(path, default):
         return default
 
 
+def record_loja(lojas, det, status):
+    """Acumula por loja (host do link) o que as checagens mostram: quantas
+    vezes, quantas com queda real contra o 'de', queda media e vendedor oficial.
+    Base da tabela de lojas candidatas a programa de afiliado."""
+    host = det.get("host")
+    if not host:
+        return
+    h = lojas.setdefault(host, {"checagens": 0, "com_queda": 0, "soma_queda_pct": 0.0,
+                                "oficial": 0, "reprovadas": 0, "primeira": "", "ultima": ""})
+    agora = datetime.now(timezone.utc).isoformat()
+    h["checagens"] += 1
+    h["primeira"] = h["primeira"] or agora
+    h["ultima"] = agora
+    if det.get("pct") and det["pct"] > 0:
+        h["com_queda"] += 1
+        h["soma_queda_pct"] = round(h["soma_queda_pct"] + det["pct"], 2)
+    if det.get("host_kind") in ("anchor", "store") or det.get("vendedor") == "oficial":
+        h["oficial"] += 1
+    if status == "reprovado":
+        h["reprovadas"] += 1
+
+
 def main():
     cfg = load_json(CONFIG_PATH, {})
     state = load_json(STATE_PATH, {"posts": {}, "sigs": {}, "bootstrap_done": False})
@@ -512,6 +535,7 @@ def main():
             queue.append((post["when"], post))
 
     posted = load_json(POSTED_PATH, [])
+    lojas = load_json(LOJAS_PATH, {})
 
     if not bootstrap_done:
         state["bootstrap_done"] = True
@@ -524,6 +548,7 @@ def main():
             if sent >= max_send:
                 break
             status, motivos, det = verify(post, cfg)
+            record_loja(lojas, det, status)
             sig = signature(det.get("final_url") or (post["links"][0] if post["links"] else ""),
                             post["text"], det.get("por"))
             if sig in sigs_seen and status != "reprovado":
@@ -553,6 +578,8 @@ def main():
 
     with open(POSTED_PATH, "w", encoding="utf-8") as f:
         json.dump(posted[-2000:], f, ensure_ascii=False, indent=1)
+    with open(LOJAS_PATH, "w", encoding="utf-8") as f:
+        json.dump(lojas, f, ensure_ascii=False, indent=1, sort_keys=True)
 
     # limpeza: guarda no maximo 60 dias de historico
     cutoff = time.time() - 60 * 24 * 3600
