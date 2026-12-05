@@ -524,6 +524,21 @@
    "fonte": "https://t.me/lobaopromo/220358",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T11:57:12.458969-03:00"
+  },
+  {
+   "ts": "2026-12-05T15:06:10.019733+00:00",
+   "message_id": null,
+   "titulo": "Por R$ 40 acima de R$ 129 💵",
+   "texto_original": "Por R$ 40 acima de R$ 129 💵\nUse o Cupom: MELIH3 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1T8Xh1W",
+   "preco": 40.0,
+   "preco_de": 129.0,
+   "link_original": "https://www.mercadolivre.com.br/capa-impermeavel-para-movel-sob-medida-56c-x-34l-x-116a/up/MLBU5842601266",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "general",
+   "fonte": "https://t.me/promonocontext/154669",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T12:06:10.201113-03:00"
   }
  ]
 }
