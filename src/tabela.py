@@ -229,7 +229,7 @@ def main():
         return
 
     token = os.environ.get("NOTION_TOKEN", "").strip()
-    base_id = os.environ.get("NOTION_TABLE_ID", "").strip() or cfg.get("notion_table_id", "")
+    base_id = cfg.get("notion_table_id", "").strip() or os.environ.get("NOTION_TABLE_ID", "").strip()
     if not (token and base_id):
         print("NOTION_TOKEN/NOTION_TABLE_ID nao configurados; pulando a rodada das", slot)
         return  # nao marca como feito: quando o secret chegar, a rodada ainda roda
