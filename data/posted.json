@@ -4483,5 +4483,31 @@
   "veredito": "ok",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/lobaopromo/220404"
+ },
+ {
+  "ts": "2026-12-05T16:35:30.319916+00:00",
+  "message_id": null,
+  "titulo": "JA COMPREI P VC QNDO VIR AQUI EM CASA GATINHA",
+  "texto_original": "JA COMPREI P VC QNDO VIR AQUI EM CASA GATINHA\n  \nViva Verde Areia Higiênica Biodegradável 4kg Grãos Finos\n\nde 59,90 por 50,57 no pix\nhttps://link.amazon/B0f9WGRB4",
+  "preco": 50.57,
+  "preco_de": 59.9,
+  "link_original": "https://www.amazon.com.br/Areia-Higi%C3%AAnica-Viva-Verde-Limpeza/dp/B07YP1K82Z",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46844"
+ },
+ {
+  "ts": "2026-12-05T16:35:33.747903+00:00",
+  "message_id": null,
+  "titulo": "VAI FICAR CHEIROSO PRA SUA EX 🧴",
+  "texto_original": "VAI FICAR CHEIROSO PRA SUA EX 🧴\n\nPerfume Effervescent 100 ml\n\n💵 R$ 399 por R$ 155\n\n👉 https://meli.la/1w7N4Uz",
+  "preco": 155.0,
+  "preco_de": 399.0,
+  "link_original": "https://www.mercadolivre.com.br/perfume-compartilhavel-effervescent-100-ml-lab-8-niche/p/MLB79265463",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220407"
  }
 ]

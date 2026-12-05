@@ -644,7 +644,10 @@
   "pobres/46843": "2026-12-05T16:31:06.102736+00:00",
   "promonocontext/154692": "2026-12-05T16:31:06.672630+00:00",
   "promonocontext/154693": "2026-12-05T16:31:06.672646+00:00",
-  "lobaopromo/220405": "2026-12-05T16:31:36.718841+00:00"
+  "lobaopromo/220405": "2026-12-05T16:31:36.718841+00:00",
+  "lobaopromo/220406": "2026-12-05T16:35:26.463620+00:00",
+  "lobaopromo/220407": "2026-12-05T16:35:26.463645+00:00",
+  "pobres/46844": "2026-12-05T16:35:27.265626+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -996,7 +999,9 @@
   "mercadolivre.com.br|/social/agenciarice|56.00": "2026-12-05T16:31:08.505870+00:00",
   "mercadolivre.com.br|/social/ofcprominho|123.00": "2026-12-05T16:31:09.048305+00:00",
   "mercadolivre.com.br|/social/gatuna|56.55": "2026-12-05T16:31:09.742236+00:00",
-  "mercadolivre.com.br|/social/agenciarice|91.00": "2026-12-05T16:31:15.794202+00:00"
+  "mercadolivre.com.br|/social/agenciarice|91.00": "2026-12-05T16:31:15.794202+00:00",
+  "amazon.com.br|/Areia-Higi%C3%AAnica-Viva-Verde-Limpeza/dp/B07YP1K82Z|50.57": "2026-12-05T16:35:30.319913+00:00",
+  "mercadolivre.com.br|/social/agenciarice|155.00": "2026-12-05T16:35:33.747901+00:00"
  },
  "bootstrap_done": true
 }
