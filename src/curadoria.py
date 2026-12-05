@@ -22,6 +22,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -253,24 +254,58 @@ def nome_produto(post, page):
     return (primeira[:80] or "(sem nome)")
 
 
-def outros_sites_faixa(query):
-    """Faixa de preco do produto em outros sites (regra dela, 05/12: o bot
-    avalia, ela nao pergunta). Busca publica do Mercado Livre, sem login.
-    Retorna (min, max) dos precos entre o 1o e o 3o quartil, ou None."""
-    slug = re.sub(r"[^a-z0-9]+", "-", query.lower()).strip("-")[:60]
-    if not slug:
-        return None
-    _, st, page = fetch("https://lista.mercadolivre.com.br/" + slug)
-    if st != 200 or not page:
-        return None
+_PROMO_WORDS = {"promocao", "promoção", "oferta", "desconto", "cupom", "frete", "gratis",
+                "grátis", "apenas", "somente", "imperdivel", "imperdível", "corre", "hoje"}
+
+
+def query_busca(nome):
+    """Marca + modelo primeiro (regra dela, 05/12: WAP e famosa, procura
+    direito). Tira palavra de promo e fica com os primeiros 6 termos."""
+    import unicodedata
+    tokens = []
+    for t in re.split(r"\s+", nome or ""):
+        limpo = re.sub(r"[^\w\-]", "", t, flags=re.UNICODE)
+        if not limpo:
+            continue
+        norm = unicodedata.normalize("NFKD", limpo).encode("ascii", "ignore").decode()
+        if norm.lower() in _PROMO_WORDS or len(norm) < 2:
+            continue
+        tokens.append(norm)
+        if len(tokens) >= 6:
+            break
+    return " ".join(tokens)
+
+
+def _precos_da_pagina(page):
     precos = []
-    for m in re.finditer(r'"price"\s*:\s*([\d.]+)', page):
+    for m in re.finditer(r'"(?:price|bestPrice|salePrice|currentPrice)"\s*:\s*"?([\d.,]+)', page):
         try:
-            v = float(m.group(1))
+            v = float(m.group(1).replace(",", ""))
         except ValueError:
             continue
         if 1 <= v <= 200000:
             precos.append(v)
+    return precos
+
+
+def outros_sites_faixa(nome):
+    """Faixa de preco do produto em outros sites (regra dela, 05/12: o bot
+    avalia, ela nao pergunta). Fontes publicas sem login: Mercado Livre,
+    Buscape e Magalu. Retorna (min, max) entre o 1o e o 3o quartil, ou None."""
+    q = query_busca(nome)
+    if not q:
+        return None
+    slug = re.sub(r"[^a-z0-9]+", "-", q.lower()).strip("-")[:60]
+    precos = []
+    for url in ("https://lista.mercadolivre.com.br/" + slug,
+                "https://www.buscape.com.br/search?q=" + urllib.parse.quote(q),
+                "https://magazineluiza.com.br/busca/" + slug + "/"):
+        try:
+            _, st, page = fetch(url)
+            if st == 200 and page:
+                precos += _precos_da_pagina(page)
+        except Exception:
+            continue
     if len(precos) < 3:
         return None
     precos.sort()
