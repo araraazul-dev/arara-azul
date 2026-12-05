@@ -959,6 +959,36 @@
    "fonte": "https://t.me/lobaopromo/220425",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T14:19:03.784048-03:00"
+  },
+  {
+   "ts": "2026-12-05T17:27:44.772602+00:00",
+   "message_id": null,
+   "titulo": "UM DOS MAIS VENDIDOS",
+   "texto_original": "UM DOS MAIS VENDIDOS\n\n👟 Tênis Casual Kappa Zenit\n\n🔥 DE 229 | POR 78,11\n🔗 https://meli.la/2wMqZwP",
+   "preco": 78.11,
+   "preco_de": 229.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-mormaii-urban-storm-masculino/up/MLBU5831009114",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/gatunopromos/139600",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T14:27:51.871332-03:00"
+  },
+  {
+   "ts": "2026-12-05T17:27:46.382281+00:00",
+   "message_id": null,
+   "titulo": "CASUALZINHO DA KAPPA PRA USAR COM TUDO 👟",
+   "texto_original": "CASUALZINHO DA KAPPA PRA USAR COM TUDO 👟\n\nTênis Casual Kappa Zenit\n\n💵 De R$ 229 por R$ 78,11 (-66%)\n\n👉 https://meli.la/11gUyBJ",
+   "preco": 78.11,
+   "preco_de": 229.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-mormaii-urban-storm-masculino/up/MLBU5831009114",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/lobaopromo/220430",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T14:27:51.871332-03:00"
   }
  ]
 }
