@@ -35,7 +35,7 @@ jobs:
           LEMBRETES_CHAT_ID: ${{ secrets.LEMBRETES_CHAT_ID }}
         run: python3 src/lembretes.py
 
-      - name: Tabela Zaffari/Pao de Acucar (bot 3)
+      - name: Tabela Zaffari/Panvel (bot 3)
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_TABLE_ID: ${{ secrets.NOTION_TABLE_ID }}
