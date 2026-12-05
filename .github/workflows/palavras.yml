@@ -14,6 +14,7 @@ permissions:
 jobs:
   vigia:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
@@ -24,6 +25,7 @@ jobs:
       - name: Checa palavras-chave
         env:
           PALAVRAS_BOT_TOKEN: ${{ secrets.PALAVRAS_BOT_TOKEN }}
+          POLL_SECONDS: "270"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 src/palavras_chave.py
@@ -42,7 +44,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 -c "import json,sys; sys.exit(0 if json.load(open('config.json')).get('palavras_chave',{}).get('ativado') else 1)" || { echo "desativado, sem cadeia"; exit 0; }
-          sleep 240
+          sleep 30
           curl -sS -X POST \
             -H "Authorization: Bearer $GH_TOKEN" \
             -H "Accept: application/vnd.github+json" \
