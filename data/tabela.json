@@ -1,0 +1,4762 @@
+{
+ "gerado_em": "2026-12-05T04:37:56.973697-03:00",
+ "slot": "04:15",
+ "tabela": [
+  {
+   "nome": "Mix De Sementes De Cobertura Plantas Companheiras 5kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Substrato Premium Casca De Arroz Carbonizada 10l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solo Base - Substrato Germinação E Mudas - 1l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Perlita Aeração E Drenagem Para Substratos E Cultivo 10l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mix De Sementes De Cobertura Plantas Companheiras 1kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Trichoderma Harzianum + Bacillus 250g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Farinha De Osso Orgânica Zion Farm 500g para Plantas e Hortaliças",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato Húmico - Ácidos Húmicos 500g - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Trichoderma Harzianum + Bacillus 50g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato Húmico - Ácidos Húmicos 250g - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fertilizante granulado Zion Farm Torta de mamona 1kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gesso Agrícola - Adubo Orgânico 1kg - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato Húmico - Ácidos Húmicos 25g - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato De Babosa + Saponinas - Fertilizante Orgânico 5l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Microrganismos Eficazes Inoculante Biológico 5l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mix De Regeneração Biológica Microbiologia 5kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Algas Ascophyllum Nodosum + Aminoácidos - Amino Boost - 1l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ohn Tintura Herbal Fermentada Para Estímulo E Defesa 1l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Azomite - Pó De Rocha - Adubo Orgânico 5 Kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Jlf Vegetação Algas Marinhas E Boldo Africano 1l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Algas Ascophyllum Nodosum + Aminoácidos - Amino Boost 250ml",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solo Vivo Gynetics Substrato Completo Orgânico Plante 10l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solo Base - Substrato Germinação E Mudas - 10 Litros",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Húmus De Minhoca Adubo Orgânico Com Microrganismos 5kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Silicato De Potássio - Pó De Rocha - 5 Kg Adubo Orgânico",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gesso Agrícola - Adubo Orgânico - 5 Kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bio Citrus - Anti Pragas Orgânico 250ml",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Zion Farm Mix Nutricao Organica Completa 1kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Pegou, Plantou - Substrato Completo + Manutenção - P",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Nutrição Completa 25 Litros - Todos Nutrientes, 1 Só Kit",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terra De Diatomáceas - Defensivo Orgânico - 5kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Pegou, Plantou - Substrato Completo + Manutenção - M",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Pegou, Plantou - Substrato Completo + Floração - P",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Pronto Para Cultivar - Solo Vivo Profissional -50 Litros",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Vegetação - 25 Litros Estimule Crescimento E Brotação",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Basicão - Substrato Completo + Substrato Base 10 Litros",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Termofosfato - Pó De Rocha 500g - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato De Algas Ascophyllum Nodosum - 250g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Preparo Solo Vivo Gynetics 100 Litros - Cultivo Orgânico",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Germinação Perfeita M - Tenha Êxito Em Sementes E Clones",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Controle Biológico De Pragas P - Proteja O Seu Cultivo!",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Renovação De Solo Vivo 50l - Pronto Para O Próximo Ciclo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Preparo Solo Vivo Gynetics 50 Litros - Cultivo Orgânico",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato De Algas Ascophyllum Nodosum - 500g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato De Algas Ascophyllum Nodosum - 1kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Blindagem Completa P Proteção Total Antipragas",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Germinação Perfeita P - Tenha Êxito Em Sementes E Clones",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Termofosfato - Pó De Rocha 1kg - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato Húmico - Ácidos Húmicos 1kg - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Renovação De Solo Vivo 100l- Pronto Para O Próximo Ciclo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Preparo Solo Vivo Gynetics 500 Litros - Cultivo Orgânico",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Preparo Solo Vivo Completo Para 100l - Cultivo Orgânico",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Trichoderma Harzianum + Bacillus 500g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Preparo Solo Vivo Econômico Para 100l - Cultivo Orgânico",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Basicão - Substrato Completo + Substrato Base 25 Litros",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terra De Diatomáceas - Defensivo Orgânico 1 Kg - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terra De Diatomáceas - Defensivo Orgânico 500g - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Floração -25l - Aumente O Tamanho E Sabor Das Colheitas!",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato De Algas Ascophyllum Nodosum - 50g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bokashi - Adubo Orgânico 5 Kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ácido Húmico da Zion Farm para Solo e Plantas 150g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gesso Agrícola - Adubo Orgânico 500g - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Em 5 - Repelente Natural De Pragas - 1l",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fertilizante Biochar Granulado Orgânico Zion Farm 1kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Em 5 - Repelente Natural De Pragas - 250ml",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Azomite - Pó De Rocha - Adubo Orgânico 1 Kg - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Fertilizante Orgânico 50l Npk + Cálcio + Magnésio",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solução Tratamento De Sementes 250ml Knf Germinação Forte",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato De Algas Ascophyllum Nodosum - 25g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bokashi - Adubo Orgânico 1 Kg - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solo Base - Substrato Germinação E Mudas - 25 Litros",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato Húmico - Ácidos Húmicos 50g - Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Biochar - Carvão Ativado - Adubo Orgânico 5 Kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extrato De Babosa + Saponinas - Fertilizante Orgânico 250ml",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Silicato De Potássio - Pó De Rocha - 1 Kg Zion Farm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bokashi de terra 1 kg, linha premium",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Uso geral orgânico 4 em 1, 1 kg",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 28.9,
+    "preco_de": 28.9,
+    "titulo_loja": "Fertilizante Orgânico Misto 4 em 1 Vitaplan 1kg",
+    "link": "https://www.zaffari.com.br/fertilizante-organico-misto-4-em-1-vitaplan-1kg-1138278/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "NPK 10-10-10 líquido concentrado 100 ml",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Osmocote Basacote Plus 16+8+12+2 Mg, 6 meses, 500 g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terra de diatomáceas 500 g",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 7.98,
+    "preco_de": 7.98,
+    "titulo_loja": "Beterraba Orgânica 500g",
+    "link": "https://www.zaffari.com.br/beterraba-organica-500g-1008627/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Húmus de minhoca 1 kg, linha premium",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 8.49,
+    "preco_de": 8.49,
+    "titulo_loja": "Substrato para Plantas Húmus de Minhoca Classe A Verdão 1,5kg",
+    "link": "https://www.zaffari.com.br/substrato-para-plantas-humus-de-minhoca-classe-a-verdao-1-5kg-1017485/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Salitre do Chile 500 g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Farinha de ossos 1 kg",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 29.9,
+    "preco_de": 29.9,
+    "titulo_loja": "Fertilizante Organomineral Mamona e Farinha de Ossos Vitaplan 1kg",
+    "link": "https://www.zaffari.com.br/fertilizante-organomineral-mamona-e-farinha-de-ossos-vitaplan-1kg-1111086/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Torta de mamona e farinha de ossos 1 kg",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 29.9,
+    "preco_de": 29.9,
+    "titulo_loja": "Fertilizante Organomineral Mamona e Farinha de Ossos Vitaplan 1kg",
+    "link": "https://www.zaffari.com.br/fertilizante-organomineral-mamona-e-farinha-de-ossos-vitaplan-1kg-1111086/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Húmus de minhoca (vermicomposto) 2 kg",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ureia 500 g",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 28.9,
+    "preco_de": 28.9,
+    "titulo_loja": "Linguiça Parrillera Resfriada Granberg 500g",
+    "link": "https://www.zaffari.com.br/linguica-parrillera-resfriada-granberg-500g-1097569/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Fertilizante mineral misto 10-10-10 + micros 500 g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fertilizante mineral misto 4-14-8 NPK 500 g",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit fertilizante 10-10-10 + 04-14-08 + foliar + raiz + rosa, 120 ml cada",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit fertilizante mineral concentrado 120 ml, 04-14-08 e 10-10-10",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fertilizante mineral 10.10.10",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 39.9,
+    "preco_de": 39.9,
+    "titulo_loja": "Fertilizante Misto NPK 10.10.10 Vitaplan 1kg",
+    "link": "https://www.zaffari.com.br/fertilizante-misto-npk-10-10-10-vitaplan-1kg-1111084/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Fertilizante líquido 10-10-10 concentrado",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 5.29,
+    "preco_de": 5.29,
+    "titulo_loja": "Fertilizante Especial Concentrado para Orquídeas Ouro Garden Insetimax 5ml",
+    "link": "https://www.zaffari.com.br/fertilizante-especial-concentrado-para-orquideas-ouro-garden-insetimax-5ml-1118122/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Terra Aquatica DualPart Coco Grow",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terra Aquatica Oligo Spectrum",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terra Aquatica Humic",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terra Aquatica NovaMax Grow",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "JLF Vegetação, algas marinhas e boldo africano",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "FFE de Mamão, extrato fermentado para floração",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Floração (nutrição orgânica)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Húmus de minhoca 5 kg",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 8.49,
+    "preco_de": 8.49,
+    "titulo_loja": "Substrato para Plantas Húmus de Minhoca Classe A Verdão 1,5kg",
+    "link": "https://www.zaffari.com.br/substrato-para-plantas-humus-de-minhoca-classe-a-verdao-1-5kg-1017485/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Kit Ciclo Completo",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 69.9,
+    "preco_de": 69.9,
+    "titulo_loja": "Kit Completo para Pintura Antigota Atlas AT1017 6 peças",
+    "link": "https://www.zaffari.com.br/kit-completo-para-pintura-antigota-atlas-at1017-6-pecas-1123168/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Kit Pronto para Cultivar, cama profissional 125 L",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Solo Vivo com Mix",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solo Base, substrato semi inerte para germinação, clonagem e mudas",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solo Vivo Gynetics, substrato completo orgânico (10 L ou 25 L)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solo Completo, substrato vivo orgânico pronto para plantio (10 L ou 25 L)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de feltro BGK",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de feltro Maxxi 11 L, borda reforçada e ilhós",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de feltro 50 L com alças",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de feltro para plantas",
+   "topico": "Grow",
+   "zaffari": {
+    "preco": 17.9,
+    "preco_de": 17.9,
+    "titulo_loja": "Vaso de Vidro Marchand 9cm",
+    "link": "https://www.zaffari.com.br/vaso-de-vidro-marchand-9cm-1114051/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Vaso feltro com alças LST, 4 a 30 L",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 08 vasos feltro 11 L redondo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 06 vasos feltro 11 L redondo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 38 L quadrado",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 27 L quadrado",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 19 L quadrado",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 11 L quadrado",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 38 L redondo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 27 L redondo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 19 L redondo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 11 L redondo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 8 L redondo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de tecido feltro 4 L redondo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Filtro de carvão ativado 100 mm, 300 m³/h",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor Turbo bivolt 150 mm, 75W",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor Turbo bivolt 125 mm, 40W",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor Turbo bivolt 100 mm, 40W",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor Axial Inline MDT 125 mm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor Sicflux MDT 125 mm, 160 m³/h, bivolt",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor MDT 10 bivolt (100 mm)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor compacto de linha MDT10 100 mm, bivolt",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor Axial Inline MDT 100 mm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor Sicflux MDT 100 mm, 100 m³/h, bivolt",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit TS1000 150W + tenda 70x70x160 + exaustor 4\" e filtro",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabine Elite E150 150x150x200",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabine Elite E120 120x120x200",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabine Elite E100 100x100x200",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabine Elite E80 80x80x180",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabine Elite E60 60x60x160",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabine Elite E40 40x40x140",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pro 120x120x200",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Eco 120x120x200",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pro 100x100x200",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Eco 100x100x200",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pro 80x80x160",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Eco 80x80x160",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pro 60x60x160",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Eco 60x60x160",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pro 40x40x120",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Eco 40x40x120",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit estufa 60x60x160 + Quantum Board 65W Samsung LM283B",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit estufa 40x40x120 + Quantum Board 35W Samsung LM283B",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Estufa 100x100x200 Mylar",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Estufa 80x80x180 Mylar",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Estufa 60x60x160 Mylar",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Estufa 40x40x120 Mylar",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Painel LED 1000W/650W/240W Samsung LM301H EVO (anúncio genérico)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Painel LED Quantum Board 40W Samsung LM283B + UV e IR",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Barra tubular LED Grow 18W, 6500K",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Quantum Bar PL1000 dobrável",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Quantum Bar PL720, Epileds 720W",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Quantum Bar PL240, Samsung LM281B",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Quantum Board QB120 (Ledestar 302h + 660 nm)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "LM301H EVO 65W e 120W (barras)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "LM301H EVO 650W, barra com driver TBW",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "LM301H EVO 180W, placa com driver YXO",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "LM301H EVO 85W, placa quântica",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Painel Quantum Barra 240W PRO-MASTER, chips Master Plants",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Painel Quantum Barra 240W PRO-MID, chips Samsung LM283B",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Painel Quantum Board 65W PRO-MID, chips Samsung LM283B",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "FC6500 730W, Bridgelux 3030 + OSRAM",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "FC3000 300W (mesmo modelo)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "FC3000 300W, Bridgelux 3030 + OSRAM 660 nm",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "TSW2000 300W, para tenda 100x100",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "TS1000 150W (mesmo modelo) - marshydro.com.br (coleção Série TS)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "TS1000 150W (mesmo modelo) - Grow House Cultivo",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "TS1000 150W (mesmo modelo)",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "TS1000 150W, espectro completo, Bridgelux, 343 µmol/s",
+   "topico": "Grow",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Secador Cabine Unhas Secagem Rápida 30seg Luz Uv Led",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabine Sun 1s Manicure Led Uv 48w Bivolt Unha Gel 24leds",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Lixas Opi Bumerangue Meia Lua Banana 5 Un Gel De Unha - Top",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pêndulo Testemunho Sextavado Zots Prata",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Hidratante Corporal Hidrata & Repara 200ml Neutrogena Fragrância Neutro Tipo De Embalagem Pote",
+   "topico": "Farmácia",
+   "zaffari": {
+    "preco": 35.99,
+    "preco_de": 35.99,
+    "titulo_loja": "Loção Hidratante Corporal Antissinais Hialurônico 400ml",
+    "link": "https://www.zaffari.com.br/locao-hidratante-corporal-antissinais-hialuronico-400ml-1120266/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Carvão Ativado Vegetal Em Pó 500g - Ingredientes Online",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Detergente Em Pó Cif Para Máquina De Lavar Louças - Original",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 49.9,
+    "preco_de": 49.9,
+    "titulo_loja": "Detergente em Pó para Máquinas de Lavar Louças Advenced Finish 1kg",
+    "link": "https://www.zaffari.com.br/detergente-em-po-para-maquinas-de-lavar-loucas-advenced-finish-1kg-1017167/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Sabão Em Barra Com 5 Unidades Coco E Toque De Aveia 900g Ypê",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bepantriz Dexpantenol Pomada Dermatológica 30g",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Papel Toalha Kitchen 360 Folhas",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 18.95,
+    "preco_de": 18.95,
+    "titulo_loja": "Conjunto com 3 Toalhas de Papel em Rolo Kitchen 19x19cm 120 folhas",
+    "link": "https://www.zaffari.com.br/conjunto-com-3-toalhas-de-papel-em-rolo-kitchen-19x19cm-120-folhas-1135421/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Lã De Aço Bombril - Limpeza Potente E Brilho Duradouro 8un.",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Leite Uht Integral Zero Lactose Nestlé Ninho Forti+ Caixa Com Tampa 1l",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Desodorante Herbissimo Lavanda Creme 55g",
+   "topico": "Farmácia",
+   "zaffari": {
+    "preco": 28.9,
+    "preco_de": 28.9,
+    "titulo_loja": "Desodorante Creme Antitranspirante All Body Lavender & Camomile Dove 75g",
+    "link": "https://www.zaffari.com.br/desodorante-creme-antitranspirante-all-body-lavender---camomile-dove-75g-1127488/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Cápsulas Dolce Gusto Mochaccino Canela 10 Unidades",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 26.9,
+    "preco_de": 26.9,
+    "titulo_loja": "Cápsulas de Café Mochaccino Canela Nescafé Dolce Gusto 10 unidades",
+    "link": "https://www.zaffari.com.br/capsulas-de-cafe-mochaccino-canela-nescafe-dolce-gusto-10-unidades-1104723/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Chá Twinings Frutas Silvestres Em Sachê 20 G 10 U",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 20.9,
+    "preco_de": 20.9,
+    "titulo_loja": "Chá Frutas Silvestres Twinings 10 sachês",
+    "link": "https://www.zaffari.com.br/cha-frutas-silvestres-twinings-10-saches-1043612/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Macarrão De Sêmola Penne Rigate 73 Barilla Caixa 500g",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Farinha Láctea Tradicional Nestlé Pacote 210g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 13.9,
+    "preco_de": 13.9,
+    "titulo_loja": "Farinha Láctea Nestlé 210g",
+    "link": "https://www.zaffari.com.br/farinha-lactea-nestle-210g-1040212/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Arroz Branco Tipo 1 Prato Fino Pacote 5kg",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 13.98,
+    "preco_de": 13.98,
+    "titulo_loja": "Arroz Branco Prato Fino 2kg",
+    "link": "https://www.zaffari.com.br/arroz-branco-prato-fino-2kg-1106524/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Leite Condensado Semidesnatado Piracanjuba Caixa 395g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 4.98,
+    "preco_de": 6.29,
+    "titulo_loja": "Leite Condensado Semidesnatado Piracanjuba 395g",
+    "link": "https://www.zaffari.com.br/leite-condensado-semidesnatado-piracanjuba-395g-1043726/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Biscoito Club Social Original Pacote 288g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 13.65,
+    "preco_de": 13.65,
+    "titulo_loja": "Biscoito Original Club Social 288g",
+    "link": "https://www.zaffari.com.br/biscoito-original-club-social-288g-1033071/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Salgadinho De Batata Sabor Original Tubo 104g Pringles",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 6.99,
+    "preco_de": 6.99,
+    "titulo_loja": "Batata Pringles Original 35g",
+    "link": "https://www.zaffari.com.br/batata-pringles-original-35g-1118908/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Cereal Matinal Original Kellogg's Sucrilhos Caixa 690g",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Batata Palha Tradicional Yoki Sachê 105g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 10.49,
+    "preco_de": 10.49,
+    "titulo_loja": "Batata Palha Tradicional Yoki 105g",
+    "link": "https://www.zaffari.com.br/batata-palha-tradicional-yoki-105g-1086627/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Farofa De Mandioca Tradicional Yoki 400g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 5.98,
+    "preco_de": 7.99,
+    "titulo_loja": "Farofa de Mandioca Tradicional Temperada El Fogonero 500g",
+    "link": "https://www.zaffari.com.br/farofa-de-mandioca-tradicional-temperada-el-fogonero-500g-1106851/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Coco Ralado Sococo",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 6.98,
+    "preco_de": 6.98,
+    "titulo_loja": "Coco Ralado Sococo 100g",
+    "link": "https://www.zaffari.com.br/coco-ralado-sococo-100g-1012148/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Detergente Líquido Coco Ypê 500ml",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 2.89,
+    "preco_de": 2.89,
+    "titulo_loja": "Detergente Líquido Splendo Coco 500ml",
+    "link": "https://www.zaffari.com.br/detergente-liquido-splendo-coco-500ml-1096022/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Mistura Para Bolo Coco Dona Benta Sachê 450g",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Aveia Em Flocos Finos 1 Kg Della Terra",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Achocolatado Nescau 550g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 22.98,
+    "preco_de": 22.98,
+    "titulo_loja": "Achocolatado em Pó Nescau Nestlé Sachê 550g",
+    "link": "https://www.zaffari.com.br/achocolatado-em-po-nescau-nestle-sache-550g-1101617/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Creme De Leite Uht Homogeneizado Zero Lactose Piracanjuba Caixa 200g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 3.99,
+    "preco_de": 5.98,
+    "titulo_loja": "Creme de Leite Zero Lactose Piracanjuba Caixa 200g",
+    "link": "https://www.zaffari.com.br/creme-de-leite-zero-lactose-piracanjuba-caixa-200g-1048878/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Chocolate Bis Branco 100,8gr Lacta",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 7.99,
+    "preco_de": 7.99,
+    "titulo_loja": "Chocolate Bis Lacta Branco 100,8g",
+    "link": "https://www.zaffari.com.br/chocolate-bis-lacta-branco-100-8g-1109282/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Molho De Tomate Tradicional Pomarola Sem Glúten Em Sachê 300 G",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Óleo De Soja Liza Pet 900ml",
+   "topico": "Pets",
+   "zaffari": {
+    "preco": 7.95,
+    "preco_de": 7.95,
+    "titulo_loja": "Óleo de Soja Coamo 900ml",
+    "link": "https://www.zaffari.com.br/oleo-de-soja-coamo-900ml-1097696/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Macarrão De Sêmola Espaguete 7 Barilla Caixa 500g",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pilha Aa Duracell Copper And Black Mn1500 Cilíndrica Kit De 4 Unidades",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Biscoito Recheado Sabor Chocolate Chocolicia 132g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 6.89,
+    "preco_de": 6.89,
+    "titulo_loja": "Biscoito Recheado Chocolate Chocolícia 132g",
+    "link": "https://www.zaffari.com.br/biscoito-recheado-chocolate-chocolicia-132g-1095309/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Queijo Parmesão Ralado",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 6.89,
+    "preco_de": 6.89,
+    "titulo_loja": "Queijo Parmesão Ralado Tutti Giorni 50g",
+    "link": "https://www.zaffari.com.br/queijo-parmesao-ralado-tutti-giorni-50g-1096671/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Bebida Láctea Uht Chocolate Toddynho Caixa 200ml",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 2.98,
+    "preco_de": 2.98,
+    "titulo_loja": "Bebida Láctea Chocolate Toddynho 200ml",
+    "link": "https://www.zaffari.com.br/bebida-lactea-chocolate-toddynho-200ml-1005592/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Leite De Coco Tradicional Sococo Vidro 200ml",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 7.48,
+    "preco_de": 7.48,
+    "titulo_loja": "Leite de Coco Tradicional Tutti Giorni Garrafa 200ml",
+    "link": "https://www.zaffari.com.br/leite-de-coco-tradicional-tutti-giorni-garrafa-200ml-1098988/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Escova De Limpeza Multiuso Oikos Cabo Bambu Limpa E Decora",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Saco Descartável Aspirador Electrolux Equipt Eqp20 Kit C/ 3",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Luminaria Unha Gel Luz Led Uv Cabine Secar Esmalte Manicure",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Chinelo Sandalia Feminino Slide Bold Macio Ipanema Grendene",
+   "topico": "Calçados",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Leitor De Cartão Micro Sd / M2 Adaptador Usb Pendrive",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabo Flex Flat Lcd Main Bord Para Galaxy A72 A725f Com Nfe",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Adaptador Conector Tipo C Para Usb 3.0 Conversor Usb - C",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Molde P/ Unha De Gel Adesivo Alongamento 500uni Profissional",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Carga Refil Caneta Crown Ca12009a Tipo Cross Esfero Azul",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Case Slim P/ Hd Externo Computador Ssd Hdd Sata 2.5 Usb 3.0",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Estilete De Precisão Para Corte Bisturi Arte + 5 Lâminas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Chaves Celular Manutenção 16 Pç Ferramenta Reparo Tablet",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "E-led Brasil Etrang Color Preto Com Madeirado Estante Industrial Ferro E Madeira Laminada Com Metal Preto Escandinavo Moderno",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tesoura Profissionais De Corte Cabelo Desfiadeira Desbaste 6 Cor Inox",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Primer Sem Ácido 10ml Piubella Original Com Nf",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 12 Presilhas Curvatura C Inox Fibra Gel",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Loção De Limpeza Facial Cetaphil 300ml",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Escova Tangle Teezer® Fine Fragile Wet Detangler, 21 Cm, Cor Rosa, Pó",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Difusor Aromatizador Umidificador De Ar E Óleos Essenciais",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 32.85,
+    "preco_de": 32.85,
+    "titulo_loja": "Odorizador Refil para Difusor Elétrico Frescor da Mata Air Wick Bom Ar 16ml",
+    "link": "https://www.zaffari.com.br/odorizador-refil-para-difusor-eletrico-frescor-da-mata-air-wick-bom-ar-16ml-1105204/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Lápis Técnico Grafite Faber Castell 9000 - Hb, 4b, 6b, 8b",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Complemento Alimentar Nestlé Nutren Senior Sem Sabor 740g",
+   "topico": "Farmácia",
+   "zaffari": {
+    "preco": 211.97,
+    "preco_de": 211.97,
+    "titulo_loja": "Suplemento Alimentar sem Sabor Nutren Senior Nestlé 740g",
+    "link": "https://www.zaffari.com.br/suplemento-alimentar-sem-sabor-nutren-senior-nestle-740g-1127053/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Meia 7/8 Sigvaris Antitrombo Sem Ponteira 18-23 Mmhg Estéril",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Raspador Limpador De Língua De Cobre Ayurveda Cobre",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Rolo Pedra De Jade Com Placa Guasha Facial Cor Verde",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Almofada Para Encosto Americanflex Ufa! 43x55x31cm Cor Preto",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mop Slim Com Balde E Esfregão - Simplo",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit De Reposição Do Bong Jah Bless Tubo Downstem + Bowl",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ice Bong De Vidro Jah Bless Filtro Percolator 27cm + Brindes",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "50 Hastes De Limpeza Dobráveis Pipes Bongs Promoção",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bolsa Sacola De Viagem Sacola De Viagem Ggg Sacolão 100l",
+   "topico": "Viagens",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gel Capa Base Piu Bella - Unhas Fibra Gel Blindagem",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Psiu Desidratador Regulador Ph 10ml",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sérum Principia Vitamina C-10 Tipo De Pele Todos",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Nutren Sênior Sem Sabor 740g Nestlé",
+   "topico": "Farmácia",
+   "zaffari": {
+    "preco": 211.97,
+    "preco_de": 211.97,
+    "titulo_loja": "Suplemento Alimentar sem Sabor Nutren Senior Nestlé 740g",
+    "link": "https://www.zaffari.com.br/suplemento-alimentar-sem-sabor-nutren-senior-nestle-740g-1127053/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Parafuso Philips Para Madeira Chipboard Cabeça Chata 6,0 X 60 Caixa 100 Unidades Jomarca",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Grampeador Tapeceiro Profissional 4-14mm Com 200 Grampos",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Grampos 6,8,10 Mm Tipo 53 P/ Grampeador Tapeceiro 1000 Peças Tamanho 14mm",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Carga Carvão Filtro De Ar 125mm G Cultivo Indoor Estufa Grow",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Exaustor Turbo 100mm Sicflux Biv 110m³/h Cultivo Indoor Grow Bivolt",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 4 Álcool Isopropilico 1 Litro Limpa Tela",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Box George Orwell, De Orwell, George. Clássicos Da Literatura Mundial Editorial Ciranda Cultural Editora E Distribuidora Ltda., Capa Mole Em Português, 2021",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Nivea Sabonete Líquido Corporal Óleo De Banho 200ml",
+   "topico": "Farmácia",
+   "zaffari": {
+    "preco": 42.8,
+    "preco_de": 42.8,
+    "titulo_loja": "Sabonete Líquido Nivea Óleo de Banho 200ml",
+    "link": "https://www.zaffari.com.br/sabonete-liquido-nivea-oleo-de-banho-200ml-1026071/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Body Splash Victoria's Secret Love Spell 250ml",
+   "topico": "Cosméticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Adubo Bokashi Organico Farelado 1kg",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "2 Vidros Ambar 500ml Válvula Gatilho Spray Borrifador",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fertilizante Mineral Misto Farinha De Ossos (1kg) Vitaplan",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Teleprompter Portatil 10,5 Handycam Dslr Tele Prompter",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 21 Organizador Multiuso Modular Gavetas Acrílico Cristal",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Rodinha Para Skate 54mm, Rolamento Abec + Chave De Skate",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Truss Professional Night Spa Serum 250 Ml",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Óleo Essencial P/ Sono Dormir Bem Lavanda E Laranja Doce",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Confeiteiro Profissional Lorben Decoração Bolos 106 Pçs",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gel De Unhas Alongamento Tips Sólido P/ Molde F1 - Real Love",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Fantasia Anjo Asa Tiara Festa Halloween Cosplay",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Teste Medidor De Ph E Cloro Para Água De Piscinas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 100 Apliques Patchwork Coração Em Feltro Com 2,5 Cm",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "50 Pavio Para Velas C/ Ilhós Grosso 21cm 100% Algodão",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Botão Coração Kit Com 2 Botões Pressão Descarga Sanitária",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tintura Apraise P/ Cílios Sobrancelha Barba Tinta Coloração Castanho Escuro",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tekbond E6000 Super Pegamento 25ml",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Verniz Acrílico Brilhante 500ml Acrilex",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Suporte Celular Braço Articulado Ajustado P/ Mesa Reforçado",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mascara Facial Respirador Gases Óculos Sky Luva Multitato",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Silicone Acético Branco Vedação Tek Bond 256g Tubo Adesivo Selagem Construção Reparos",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cola Tekbond Cola Permanente Tekbond T600 60g",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 2 Coador De Voal Voil Para Leites Vegetais Sucos Verdes",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Luminária Led Sunset Por Do Sol Luz Noturna Lad Projetor",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Lente P/ Celular Universal Olho De Peixe Panorama Ampla 0.4x",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Estecas Para Cerâmica Kit 48 Ferramentas Argila E Biscuit",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Coletor De Pelos Fiapos Flutuante Máquina Lavar 2 Unidades",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Luminária Astronauta Projetor Led Infantil Galáxia Estrela",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pistola Aplicador De Silicone Cola Pu Tubo Uso Prof Em Aço",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit De Costura Completo Com 96 Pcs Para Reparo Com Estojo",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Oxidante Apraise Tintura Cílios E Sobrancelhas Tint 50ml 3",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 4 Colheres De Pau N1(27cm) N2(33cm) N3(38cm) N4(44cm)",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit C/ 12 Cxs Incenso Shankar Massala Cinnamon (96 Varetas)",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Resina 4002 Epoxi Com Ultra Resistencia Uv Redelease 292 G Cor Transparente",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "3 Garrafa Caixa De Leite Geladeira Água Suco Acrílico 1000ml",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Conjunto 02 Potes Herméticos Para Mantimentos Acrílico",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Carga De Aparelho Para Barbear Gillette Mach3 Sensitive Leve 4 Unidades",
+   "topico": "Farmácia",
+   "zaffari": {
+    "preco": 49.98,
+    "preco_de": 49.98,
+    "titulo_loja": "Carga Gillette Mach 3 Sensitive 4 unidades com Aparelho de Barbear",
+    "link": "https://www.zaffari.com.br/carga-gillette-mach-3-sensitive-4-unidades-com-aparelho-de-barbear-1141162/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Massa De Modelar E Escultura De Cerâmica Fria 500g - Das Cor Branco",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Luminária Led Por Do Sol Marca Lorben Sunset Lamp 16 Cores Rgbw Usb Com Controle Remoto E Rotação 360°",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Renu Fresh Solução Multiuso Para Lentes 355ml 120ml Bausch + Lomb 475 Ml",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cetaphil Loção Hidratante Corporal E Facial 473ml",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Top Coat Blindado Real Love Finalizador Não Risca",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cola Em Gel Tips Real Love 20g",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cola B7000 110ml Multiuso Tela Touch Celular Bico De Ferro",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "24un Flor Seca Natural Encapsulamento Em 2cx Unhas Decoração",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Top Coat Blindado + Base Blindada Finalizador Não Risca",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Escova De Limpeza Multiuso Com Cabo De Bambu - Oikos",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pendulo Agulha Metal 5 Cm Radiestesia Radionica",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 21 Organizador Multiuso Modular Gavetas Acrilico Rebirth",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pipeta Antiparasitário Para Pulga Ceva Vectra Para Gato Até 10kg",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Batedeira Prática Mondial 400w - B-44-b",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Carregador Bateria Np-bn1 Sony Cyber-shot Dsc W530 W560 W570",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Leitor De Cartão De Memória Sd E Micro Sd Para Usb-c E Usb-a Grafite",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pilha Bateria Cr2032 Elgin Moeda 3v Litio Controle",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Água Destilada 5 Litros P/ Autoclave, Cpap- Smile Med",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bateria Elgin Cr1632 3v Pilha Alcalina 01 Cartela 5 Unidades",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Floramax Pasta Pet 14g",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Feliway Friends Difusor + Refil 48ml Educador De Conflitos Cor - - 127/220v",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Calcário Dolomítico Dimy Corretivo De Solo E Fertilizante 3kg",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Muda De Jasmim Estrela - Ideal Para Pergolados",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Muda Jasmim Dos Poetas Jasmim Branco Trepadeira Branco",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Máscara Para Cílios Big No Panda Cherry Bordô Peel Off Bordô",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Máscara De Cílios Lavável, Longa Duração, 9x Mais Volume E Definição, Não Empelota, Cor Preto, The Colossal Volum' Express Maybelline Ny, 8ml",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Truss Sérum Night Spa 250ml - Tratamento Noturno",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 2 Caixas- Clip 200 Unidades P/ Papelaria Escolar Office Prateado 28mm",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Adaptador Usb 3.0 Fêmea P/ Usb Tipo C Macho 5gbps 3a Essager Cinza",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "25 Velas 8 Horas Decoração Casamento Festas Atacado Branco",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Dermotrat Spray 110ml Dermatologico Sabor Sem Branco",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kawahara Chá Verde Em Pó Japonês Matcha 70g",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Whey Protein Smoothie Energy Matcha Latte Sache 38g Dux Matcha Latte",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Castiçal De Vidro Porta Velas Flor De Lótus Decoração 2 Kit Transparente",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Porta Ovos Gaveteiro 2 Andares Organizador De Geladeira 32un Transparente/branco Kilate Store",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Porta 12 Latinhas Organizador Geladeira Refri Cerveja Suco Transparente",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Dermotrat Spray 110ml Tratamento Contra Infecções Pele Pets",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cafe Do Jacu Em Graos Café Da Reportagem Gourmet 150 Gr",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Escova Secadora Mondial Es-01-ir Infrared 1200w Bivolt Rosé 127/220v",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Delineador Líquido Para Olhos Color Trend - Avon Cor Preto Efeito Mate Fosco",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Prensa Francesa Cafeteira 600 Ml Café Gourmet Leite Cremoso Preto",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "06 Potes 200ml Vidro Hermético Tampa Trava Metal Silicone Vidro",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Organizador Geladeira Maquiagem Giratório Armário Multiuso Incolor",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Fazer Queijo Caseiro - Coalho + Cloreto +3 Formas + Tela",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Porta Queijo Queijeira Cor Bambu Com Tampa Em Acrílico 19cm Bambu",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Aa Organizador De Bebidas Para Geladeira - White Aa 4053698239593",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Essência Premium Vollmens Vela Sabonete Sabão Escolha - 100g",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 2 Organizador De Geladeira 3,5l Gaveta Acrílico Multiuso Transparente",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "04 Potes 200ml Vidro Hermético Tampa Trava Metal Silicone Vidro",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 4 Peças Medidor Dourado Culinário Em Aço Inox Xícara Medidora Cabo De Madeira Movex Home",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ekos Sabonetes Esfoliantes Em Barras Caixa 4x100g Natura",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sabonete Líquido Para O Corpo Ekos Pitanga 195 Ml",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Dermotrat Aerosol Antibacteriano Anti-inflamatório 75g 110ml 75ml",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vb Home Organizador Edredom Organizador Tnt Bege",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 2 Caixas Organizadoras 25 Litros Tampa Branca Para Açougue Multiuso Câmara Fria Alimentos Altas Bpa Free Paramount Branco 25 L",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Guia Para Gato Passear Peitoral Com Guia Todos Tamanhos Gato",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 2 Porta Pratos Vertical Suporte Organizador Armário Aço Branco",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "7 Pçs Dados De Jogo Rpg De Acrílico Poliédrico Dice Dnd Board Game",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "3pçs Dados De Resina Multicolorido 12 Lados Astrologia Tarot Constelação Para Crianças",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "1 Caderno De Desenho Cartografia Magic Espaço Galaxia Espiral",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Organizador de Mesa Diagonal - Waleu",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "JOGGER CALÇA XADREZ TENDENCIA FEMININA",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Calça Feminina Xadrez Jogger Bengaline Com Bolso Faca",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cropped canelado/ manga longa/ Cropped gola rolê ou gola alta💕",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Calça Xadrez Flanelada Feminina Joguer Inverno Roupa Feminina",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pingente lua com pentagrama rustico wicca mistico esoterico estrela",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pingente Pentagrama Metal Grande",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Veludo Y2K Cropped Mall Goth Preto Renda Emo Alternativa Crop Tops Mulheres Sem Costas Sexy Alça Tanques",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vintage Preto Renda-V-neck Mini Vestido Sexy Espaguete Alça Cintura Alta Vestidos De Festa Gótico Clube Feminino",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Case Gaveta Externa USB 2.0 para Hds de PC Sata 3,5''",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Potes De Vidro Herméticos - Kit Com 5 - Para Mantimentos Com Tampa De Bambu - Nybc",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "JOGO DE PORTA COPOS REDONDO EM BAMBU 4PCS - MOZCADA",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 3 Pote Vidro Tampa De Bambu Hermética 1100ML 800ML 530ML",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Jogo 5 Potes Tigelas em Inox Alumínio Com Tampa Redondo",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bastão Pau de Selfie Retrátil Bluetooth suporte tripé para celular",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Carregador Universal De Bateria Com USB, Celular Carga Externa Lcd",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Extensão elétrica Extensão de Energia 3 Tomadas com 2 metros 3 metros 5 metros 10 metros",
+   "topico": null,
+   "zaffari": {
+    "preco": 49.8,
+    "preco_de": 49.8,
+    "titulo_loja": "Extensão Elétrica Daneva DN1787 10A 3 Tomadas 5 Metros",
+    "link": "https://www.zaffari.com.br/extensao-eletrica-daneva-dn1787-10a-3-tomadas-5-metros-1140204/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "White Lub 300ML Desengripante Lubrificante Desengraxante Super Orbi Quimica",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Escova/Redonda De Bambu Para Limpeza Molhada Natural/Purificador De Panela/Prato De Cozinha",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Potes de Vidro com Tampa de Madeira Herméticos - 350ml - 500ml - 750ml - 1000ml Potes De Vidro Mantimentos",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Saboneteira para Banheiro Forma de Folha c/ Ventosa - Azul, Rosa ou Roxo",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Escova de Bambu para Limpeza 9cm Com Cordinha Lyor - Multiuso Lavanderia Cozinha",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabide De Aço Inoxidável Secagem Roupa À Prova De Vento 10 Clipes Lavanderia De Meias",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Orelha De Gato De Outono E Inverno Pelúcia",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pulseira À Prova De Um Par De Lavagem Facial E De Pulso Absorve A Água Esportes De Limpeza Do Suor 2pcs Umidade",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Orelhas De Urso De Pelúcia Bonitas Argola De Cabelo Fêmea De Desenho Animado",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabide para Calça Triplo Calceiro Cromado Organização Roupa Armario - Kit com 03 unidades",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "50 Cabides Arame Metal Cromado - Tintureiro",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sob encomenda2 Café Nescafé Solúvel Granulado Descafeinado Sachê 40g Cada",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 14.9,
+    "preco_de": 14.9,
+    "titulo_loja": "Café Solúvel Descafeinado Nescafé sachê 40g",
+    "link": "https://www.zaffari.com.br/cafe-soluvel-descafeinado-nescafe-sache-40g-1111862/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Kit Desodorante Twist Antitranspirante Hibisco Herbissimo 45G c/3 unidades",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tabua De Corte Vidro Reforçado Para Carnes Churrasco Vidro Temperado Resistente A Quedas Premium",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Ar Ventilador A Vapor Portátil Reservatório de água USB Com Led",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Lâmpada Led Grow 28W Cultivo Indoor Estufa Fullspectrum Uvir Para Plantas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Termo Higrometro Medidor Temperatura Umidade Sensor Externo",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cooler Fan 120mm 12cm Gabinete Pc Gamer Ventoinha Preto",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "10X Salgadinho Pipoteca de Milho Manteiga Snack lanche 25g",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 4 Velas Cone Chines-canudos Hopi-limpa Cera Ouvido Saúde",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Aparelho de Massagem Fisioterapia Acupuntura Tens & Fes Portátil Com 4 Eletrodos",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Rodo De Pia Dobravel e Escova De Limpeza Cabo Longo",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Completo Jogo Utensílios de Cozinha Luxo 19 Peças Com Tábua em Silicone Espátula Faca Tesoura",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ball Free Suplemento Para Gatos 70g",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Apoio de Livros Aparador Bibliocanto Suporte Estante Rack Balcão Vitrine - Acrílico - Diversas cores",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "1 Par Corretor Protetor Ortopédico Articulado Para Joanete",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "2Pcs Tala Corretora de Joanete Hallux",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit De Brocas De Unhas De Cerâmica 7pc",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "kit 2 vasos de 20 litros prime cultivo em feltro",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Soquete Com Tomada Para Lampada - Fox Lux",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Timer Digital e Temporizador Tomada Lcd/Visor Programavel Energia Bivolt Tomada Inteligente",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Colchonete Academia Escola Ginastica 100x50x3 Cm D23",
+   "topico": "Esportes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Medidor Ph Solo Umidade Luz Lúmens Plantas Jardinagem 185301",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Herbia Crystal Stone Desodorante Deo Stick",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "4x Pipoteca Salgandinho de Milho Sabor Manteiga Snack 110Gr",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Casquinha Bimbo Marvi 31g-casquinha De Sorvete-display 6un",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "FONTE AJUSTAVEL 3V A 12V 5A BIVOLT BLINDADA COM DISPLAY",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 3 Molduras A5 Para Quadro Foto Poster Acetato 15x21 Cm",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cafeteira Prensa Francesa Tramontina 600 ml em Vidro Coffe",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 49.8,
+    "preco_de": 49.8,
+    "titulo_loja": "Cafeteira Prensa Francesa GS-07B104 Marchand 600ml",
+    "link": "https://www.zaffari.com.br/cafeteira-prensa-francesa-gs-07b104-marchand-600ml-1103377/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Café em grãos Orfeu Intenso 250g",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 29.9,
+    "preco_de": 29.9,
+    "titulo_loja": "Café Torrado e Moído Clássico Orfeu 250g",
+    "link": "https://www.zaffari.com.br/cafe-torrado-e-moido-classico-orfeu-250g-1036082/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Kit Escova de Aço Circular para Furadeira Parafusadeira Jogo 5 Escovas de Limpeza Rotativa com Haste",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Caixa de Vela Palito Branca 30 Unidades 13,5 X 1,1 cm",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "5x Lavitan Cabelos e Unhas - 60 Comprimidos - Cimed",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 6 Suplemento Alimentar Ômega 3 60 Cápsulas - Neo Química",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Medidor Ph Terra Solo Plantas 4 Em 1 Umidade Termômetro",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "65W 120W Samsung LM301H EVO LED Plant Grow Lights Luzes para plantas, legumes e flores para cultivo de plantas em tendas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "kit salgadinho pipoteca manteiga fardo 10x110g pacote grande",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Alisouy 1 Peça Argola Cativa Grande De Aço Inoxidável BCR Sobrancelha Tragus Fechamento Barra De Mamilo Anéis De Nariz P",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cartela Lâmina Gilette Wilkinson",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 7 PEÇAS Arco De Serra Mini Serrote Para Vários Materiais Artesanato Favorito",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Óleo repelente para plantas Dimy Neem",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Biofertilizante Orgânico - Chorume - Adubo Liquido - 100% Natural",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cabo rabicho de força branco 3 x 0,75mm plugue 10 amperes 1,80 metros",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pênis Dildo Em Silicone Maciço com Ventosa YJ-03",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bomba Aeradora Silenciosa Doméstica , Mini De Oxigênio Para Aquário USB , Carregamento , Máquina Pesca",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Carvão Ativado Granulado 500g Para Aquários",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tela Mosquiteiro 1,00mx5m De Fibra De Vidro Porta Janela",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Percarbonato, de sódio 99% pureza 1kg",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "1 Par Duplo Queimado Orelha Plug Túnel De Aço Inoxidável Parafusado Tapers Expansor Kits 3 Em 1 Maca Carne Prata",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sling Bebe Canguru Mamãe Passeio Unissex Varias Cores Pano Para Carregar",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Coleira Peitoral Colete com Guia Para Gatos Pet Animais- R84506",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Essência Aromatizante Ambiente Loja Figo Langerie Harmonia Aromas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Relógio Digital Despertador Medidor Umidade higrômetro Sensor de Temperatura, com função Alarme.",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "KIT Mini Massageador EMS Estimulador Elétrico De Pescoço Portátil Para Alívio Da Dor Muscular Cervical",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Alargador Espiral Branco Grosso 14mm expansão caracol 1 unidade",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "DermaRoller 0,5mm MicroAgulhamento Rolo Agulha System 540 Original Preencher Falha Cabelo e Barba Cicatrizes e Manchas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tripé Profissional Camera, Celular 1,80cm Mtg-3018 + Suporte marca TOMATE",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cera De Coco Para Velas 100% Vegetal - 1kg",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Aparelho Alta Frequência Portátil Para Limpeza De Pele Tratamento Facial e Capilar 4 Eletrodos Eletroterapia Bivolt",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Rede de Scrog em Poliester Tamanho de 40x40cm até 150x150cm cultivo indoor grow",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "60-120X Mini microscópio para crianças",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Caneta de Sombra Rasgada Silkworm à Prova d'Água Não Mancha Perolada Olho Multifuncional",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Caneta Silkworm Monocromático Destaque Flash Ferramenta De Maquiagem Para Sombra De Olhos",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tatuagem Temporária Colorida Dragão Oriental Design Ousado À Prova D'água Para Braço E Clavícula",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Adesivos Artísticos De Tatuagem De Flor De Gueixa , Design De Braço Semipermanente De 15 Dias Para Decoração Corporal",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Com 2 Potes Herméticos Cozinha 4 Litros Porta Mantimentos para grãos arroz ração Resistente",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Incenso Tulasi Massala Nag Champa Pacote Com 10 Caixas",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Depilador de Cristal Reutilizável Indolor Portátil",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Removedor de Cutículas Flash 45gr gel Vefic instantâneo",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kiss New York Aba Adesiva de Unha",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Modelador de Cachos Cabelo Curling Rod Cetim Sem Calor + 2 Scrunchies",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sob encomendaLuvas Longas Festa De Casamento Sem Costura Veludo Transparente Elástico Ultrafino De Cinco Dedos",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Vibrador Feminino Ponto G Golfinho + Vibrador Bullet Sex Shop",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Base de Cereais Puro Hidratado - Veículo Para Aromatizador Perfume Cosméticos 1Lt",
+   "topico": "Cosméticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Limpeza de Ouvido 6 Peças em Aço Inoxidável, Estojo Organizador e Chaveiro",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cinza Vegetal (adubo) 500g",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fertilizante Adubo Mkp Fosfato Monopotássico 500g",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Alisouy 1 Par De Acrílico Espiral Cônico Túnel De Carne Expansor De Maca De Ouvido Plugue De Alongamento Caracol",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Potiche Porta Joia Baleiro em Coração Fabricado em Cristal",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Microcorrente Massajador Facial Mini Instrumento De Beleza Lifting",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Chapéu De Banho Cute Star Dupla Camada À Prova D'água EVA De Poeira Com Suprimentos Elásticos Para Banheiro Banda",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "KIT com 6 Isqueiro Clipper Original Coleção Monster Eye - Recarregável, Pilão e Pedra Substituível",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Máquina de Tosa para Pata Olhos Orelha Pet Cão Gato Profissional Aparador De Pelos Cortador",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Balança Digital De Cozinha Alta Precisão 0,1g Até 2000g",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "KIT 3 Lixas Vidro Cristalina Para Unha Acrigel Gel Fibra Nails",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 5 Boleador Ponta Dupla Para Unhas E Pontilhismo Para Unha",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fitas Tira Medir Ph 1-14 Alta Precisao Com 80",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tesoura Sem Ponta ABDZ Hash X-Pink",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tigela de Silicone Fractal Flúor - Cor Sortida",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "POTE DE VIDRO PREMIUM COM TAMPA RETA HERMETICA ANTI-INSETO P/ ALIMENTOS OU PORTA VELA KIT OU AVULSO",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Facial Massageador Eletrico Lifting Facial EMS Massageador",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ácido Ascórbico Puro (Vitamina C) BellNutry | Original 100g á 1kg",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 5 Pincéis Silicone Decoração Unhas 3D Profissional Nail Art",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Óleo Vegetal de Alecrim 100ML- Crescimento dos Cabelos - Antiqueda, Anti Caspa, Elimina Manchas da pele, 100% Puro e Nat",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Massa Adesiva de Fixação Reutilizavel Multi Tack Pritt - 35g",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "POTE DE VIDRO REDONDO COM TAMPA HERMETICA CORACAO DE PORCELANA",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pompom Pelúcia Com Alça Para Chaveiros, Tiaras e Artesanatos Em Geral 100MM - 2 UNIDADES",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Miçanga Infantil Alfabeto Redondo - Letras - 7mm LILÁS",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Renda de Guipír CHL-592 Por Metro - Varias Cores",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Entremeio Coração Colorido Translucido",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Tinta Acrilica Brilhante 37ml - Acrilex PEDIR AS CORES NO CHAT",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "caviar metal",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pérola var 1.5 2m",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Adesivo Araldite Cola Epóxi secagem rápida para madeira vidro plástico e muito mais em 10 min Hobby 16gr",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Spike~Com~furo~Passante~Para~Costura 8mm e 10mm para customização de roupas e jaquetas",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Entremeio miçanga estrela ABS para artesanato",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "GUIANA Escova De Limpeza 9Em 1 Ajustável Ferramenta Recarregável Multifuncional Casa Banheiro Cozinha Carro",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "5 M/Lote Colares De Aço Inoxidável Cadeias 1.2 2.2 2.4 3.0 4.0 Milímetros A Granel Jóias Cadeia Para DIY Fazer Acessórios Descobertas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "St.kunkka 1 Peça 14.5 * 20.5mm Pingente De Pérola De Liga Estrela Lua É Usado Para Produção De Pulseira De Colar DIY",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "100pçs 4 6 8 10mm Simulação De Vidro Colar De Pérolas Pulseira DIY",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "kit estojo com 12 contas de aço para decoração de unhas - C&S BAZAR -",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Guilhotina Cortador De Papel A4 Portátil Fácil Manuseio Escritório",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Base Corte A3 45x30cm Rosto Dupla-Patchwork Artesanato",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ferramentas De Limpeza Para Animais De Estimação Pá De Aço Inoxidável Rede Areia Répteis Lagarto Tela Fecal Colher",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Régua Aço Inox Metal Medidas Em Centímetros E Milímetros - 3 tamanhos",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Limpa Pisos Concentrado 1L IGUAÇU",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 25.9,
+    "preco_de": 25.9,
+    "titulo_loja": "Limpador Concentrado Limpa Pedras Sanol Pro 1 Litro",
+    "link": "https://www.zaffari.com.br/limpador-concentrado-limpa-pedras-sanol-pro-1-litro-1058775/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Algodão Prensado Coração Removedor Unhas 200Pcs Limpador Paper Pad Não Solta Fiapos",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Charmoso Pingente Estrela Da Lua Butterfly Pendant Corrente De Cintura Dupla Para Jóias Corporais Femininas Biquíni De Verão Festa De Praia Acessórios",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Presente[Gorgeousxx] Simplicidade Moda Mobius Pulseira Para Mulheres Pulseiras Torcidas Irregulares Joias",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Presente[Gorgeousxx] Anel De Abertura Geométrica De Pedras Preciosas Pretas Para Mulheres , Homens , Joias De Anéis De Hip-hop",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Titanic Heart Of Ocean Blue Heart Forever Love Heart Colar Pingente",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Elegante Do Vintage Princesa Black Lace Gothic Colar Apelativo Pulseira Vitoriano Lolita Gargantilha Pingente Cadeia Vampiro",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "INLIS ANA Kit 7 Pecas Bolsa Organizadoras Para Mala Roupas Bagagem Viagem",
+   "topico": "Viagens",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Argila Natural para Artesanato e Modelagem 5KG Barro Macio para Modelagem – Ideal para DIY, Cerâmica e Aulas de Arte etc",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Incenso de Palo Santo Peruano Legítimo - Diversos cotes com tamanhos variados",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "1 Par Suporte Para Proteção De Calcanhar 9cm Pés Equipamentos de Conforto dos Pés Meias Pés Protetora de Calcanhar",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Algema de Metal em Pelúcia BDSM Fetiche Sensual",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Algema Simples de Pelúcia e Metal Onça - Fantasia sexual",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cartela de Strass Estrela Auto Adesiva para Artesanato",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Projetor 4K HD 150 Polegadas Celular, Tv B0x, Xbox, PS, Pc, Wifi e Bluetooth HY300 Magcubic 110/220",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tule Tecido Ilusion Branco Transparente P/ Noivas Vestidos Saias Por Metros",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bobina Espuma 2mm Polietileno Expandido 66cm X 2m",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Plumas e Penas Coloridas 200 uni Branco",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cruz de Porta ou Parede Madeira Clara 23 cm",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Meia Arrastão 7/8 Para Espartilho Perrutextil NO.816",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Depilador Batom Portatil 2 Em 1 Tira pelos Faciais Nariz Buço",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "bolsa de compras dobrável com rodas para feira",
+   "topico": null,
+   "zaffari": {
+    "preco": 219.0,
+    "preco_de": 219.0,
+    "titulo_loja": "Carrinho de Feira Roda Fácil Utimil",
+    "link": "https://www.zaffari.com.br/carrinho-de-feira-roda-facil-utimil-1025691/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Pelúcia Tecido Estampada Animal Print onçinha tigre zebra girafa SM",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "PresenteCaneta Energel Retrátil Infree 0.5mm ou 0.7mm PENTEL - Cores Sortidas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Marcador Brush Sign Pen Touch SES15C PENTEL",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tiara de Orelha de Gato Felino Com Gargantilha Com sininho Orelha pode mover Fantasia Cosplay Sexy",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Luvas de limpeza impermeáveis para trabalhos domésticos, luvas de cozinha, luvas de lavar louça e lavanderia, luvas",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "8 Pacotes De Clipe De Acne Célula Cravo De Aço Inoxidável Limpador De Poros Beleza Ferramentas De Cuidados Com A Pele",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Paleta De Sombras Brilhantes De 9 Cores DIKALU – Espumante Snowflake Glam Para Aparências De Natal E Festas",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Paleta De Sombras De Floco De Neve De Natal Com Brilho De 9 Cores DIKALU-Maquiagem Para Olhos Totalmente Pérola E Diaman",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Brincos De Elfo Borboleta Com Agulha De Prata , 2 Peças , Joias Personalizadas De Estilo Frio Para Mulheres",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Herorange Cute Color Air Glaze Matte Cushion Lip Cream Clareamento Facial Vermelho Tijolo Outono Inverno",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Dragon Ranee Sombra Em Bastão De 4 Cores-Fosco E Brilhante , À Prova D'água Altamente Pigmentado",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "7 Pares De Cílios-Aparência Natural 3D Grosso Fofo Cravado Anime E Cosplay",
+   "topico": "Makes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Conjunto De Grampos De Cabelo Estrela Prateada-Presilha De Franja De Metal Oco , Grampo Bico De Pato De Linha Reta",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Chinelo De Palha Japonês Zori Conforto Todos Tipo de Pés cor Preto tamanho 37/38",
+   "topico": "Calçados",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "7 Cores Led Máscara Fóton Terapia Para Cuidados Com A Pele Endurecimento Anti-Envelhecimento Beleza Facial Ferramentas D",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Europeu americano acessórios de moda lua Multi-camada Metal corrente cintura cinto Hip Hop Punk sol crescente corpo corr",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Conjunto De Colar Com Pingente De Coração De 3 Camadas Para Mulheres , Gargantilha De Corrente Grossa Removível , Presen",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Charms de Ouro Brilhante para Unhas e Gems de Unhas Prata 3D Fofas, Acessórios para Arte de Unhas Y2K, Rivets Metálicos",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gargantilha De Veludo Colar Feminino Vintage Cameo Pingente Elegante Clavícula Jóias",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Adesivos de tatuagem temporários à prova d'água com duração de 15 dias, máscara de gueixa Prajna tatuagem braço homens m",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "1PC Floral Tatuagem Temporária Adesivo À Prova Dwaterproof Água De Longa Duração Falso Arte Do Corpo Para Mulheres Menin",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Versão Coreana Luva Longa Braço Capa Atacado Cospla Anime Preto E Branco Listrado Algodão Longo De Pulso Com Dedos",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Armação De Óculos Com Estampa De Leopardo YUKUASDO , Retrô Harajuku Hello Kitty Kawaii Y2K",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Chaleira Bule De Vidro Com Infusor Chá Direto Ao Fogo Resistente Ao Calor 800ml",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "kit 20 Saco Saquinho Tecido Organza 7x9cm Colorido estampado de lua e estrela em dourado para Lembrancinha e Semi joias",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terço São Bento Hematita aço inoxidável / Com Fecho e Vidro Tesouro Religioso",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Terço Perfumado Com Cheiro De Rosas Maria / Nossa Senhora Aparecida",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bolsa de armazenamento de viagem sete em um, mala de organização, roupas, roupas íntimas, bolsa de armazenamento luna",
+   "topico": "Viagens",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Organizador De Mala De Bagagem Viagem Kit 6 Necessaire Bolsa",
+   "topico": "Viagens",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "UHC Creme Branqueador Corporal 100g Rejuvenescimento Branco Melhora O Leite Hidratante De Amônia Baça/100g Brilhante",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tampa De Crescimento De Cabelo Com Luz Vermelha Lâmpada Infravermelha Led Dispositivos De Terapia De Relaxar Cérebro Tra",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mulheres Homens Capa De Chuva Longa Corpo Inteiro Adulto Bicicleta Elétrica",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Caixa c/ 450 Unhas Soft Gel Fosco Almond",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Unhas Postiças Softgel Stiletto Gecika Mesmo Fabricante Softgel D&Z Soft Gel Sioux",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 3 Formas Assadeira Com Fundo Removível Antiaderente Bolos Tortas Condução De Calor Alta Qualidade Premium",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Luva ORIGINAL Ranhurada Volk - Modelo 2024 Com CA",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "TERÇO DE CRISTAL ROSA NOSSA SENHORA APARECIDA",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "KIT 3 Caixa de armazenamento dobrável multiuso com tampa, adequada para guardar roupas e brinquedos para evitar poeira",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Placa, gráfico Regulador hormonal 25x25cm, 20x20 cm, 17x17cm e 14x14cm -pvc - radiestesia - radiônica",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Placa, Nove circulo, piramide, programador fisico pvc 20x20,17x17 ou 14x14cm radiestesia, radiônica",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Placa, gráfico Selo do Sete Arcanjo, Pantaculo Contra Espiritos Malignos Magia radiestesia radiônica",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Placa, grafico Decagono, hexagrama, justiça divina, gráfico em pvc 20x20cm, 17x17 cm e 14x14 cm Portal da Radiestesia",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Feltro Santa Fé Liso Recorte 50cm x 70cm Catálogo Completo Artesanato Boneca Costura Patchwork",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "EYESHARE 1 Par Lentes De Contato Coloridas Para Os Olhos Azul Anualmente Belas Alunos Moda Verde",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "EYESHARE Brasilgirl Series Lentes De Contato De Cor Natural 14.0 Mm Beleza Ocular Eliminação Anual",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "EYESHARE Lentes De Contato Coloridas 2pcs Contatos Coloridos Para Maquiagem De Cosméticos Brown Eyes",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Máquina de Lavar Roupas Panos Toalhas no Balde Portátil Ultrassônica Lavanderia USB Lava Louças Branco com USB",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Peso De Porta Artesanal Em Tecido Formato De Galinha",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Potes de Vidro com Tampa de Madeira 350, 500, 750 e 1000 ml",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 33.9,
+    "preco_de": 33.9,
+    "titulo_loja": "Pote de Vidro Redondo Multiuso Canelado com Tampa Verde Marchand 500ml",
+    "link": "https://www.zaffari.com.br/pote-de-vidro-redondo-multiuso-canelado-com-tampa-verde-marchand-500ml-1118620/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Rolha para Garrafinha leite de coco - Encaixe perfeito",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Queratina Hidrolisada 100ml - Uso Cosmético",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 8 Ganchos Inox Adesivo 3m Cabide De Parede Autocolante pronto entrega",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini alto-falante karaokê portátil de áudio sem fio Bluetooth k12-2, K12-1",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Colas E6000 Silicone ultra forte 29,5 ml",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "20 Cabides Tintureiro Adulto Metal Cromado Reforçado Resistente Envio Imediato",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gota Milagrosa Original Natty Vita 30ml - Envio Imediato",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Balde Retrátil Dobrável 26L Silicone Retangular Powermaid",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "PresentePisca Pisca Branco Quente Cordão Natalina Natal 100 Leds 8 Função 8 M Luzes Fio Verde 110V",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Árvore de Natal Verde 2,10m com 1550 Galhos | Pinheiro Luxo Cheio Premium Decorativo para Casa e Festas 🎄",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pisca Pisca 100 LEDs 10M 110V Natalino Multicolorido Fio Verde ou Transparente Decorativo",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ponteira Natalina Estrela Dourada 17x15cm | Ref. BN0446",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sob encomendaRefil Pólen Quadriculado de binder/fichario 6 furos - A5 A6 e A7",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Forma De Gelo Silicone Com Tampa 24 Cubos Flexível Livre de BPA Cores Variadas",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "refil fichário binder 50 folhas de 90g pontilhadas quadriculadas brancas pautadas polen bullet journal a7 a6 a5 a4",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "A7 A6 A5 Transparente Folha Solta Fichário Caderno De Notas Do Núcleo Interno Planificador De Diário De Escritório Suprimentos De Papelaria Apenas a concha",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Escova Removedora de Pelos para Cães e Gatos – Multifuncional, Tira Pelos de Roupas e Remove Pó",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "8 Pçs Bonito Dos Desenhos Animados Pato Amarelo Profissional Vestir-Se DIY Quebra-Cabeça Adesivos Feitos À Mão Das Crian",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Adesivos Golden Star De 300pcs Para Recompensa , Planejador Estudantil E Material Escolar Professores , 0,6 Polegadas De Diâmetro",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "10 Folhas/Pacote De Adesivo Infantil Banhado A Ouro Com Glitter Para Professores/Mães/Rótulos",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "3L/3.5L/5L Saco De Irrigação Por Gotejamento De Plantas Sistema Automático De Rega De Árvores Liberação Lenta Ajustável",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Sanduicheira Elétrica Grill Gaabor 600W Antiaderente Grelha Removível Portátil Fácil de Limpar Compacta 110v",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "ESCOVA DE DENTE ADULTO 2UN PRO SLIM MACIA - JADEPRO",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "KIT 5 Caixa de armazenamento dobrável multiuso com tampa, adequada para guardar roupas e brinquedos, à prova de poeira",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "2 Travesseiros Antialérgico 50x70Cm Extra Macio GranSoft",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sementes Grama Pet Gato Cachorro para Plantio Hidropônico ou Solo/Terra Mix Aveia Trigo e Azevem",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Limpeza De Vãos Ákora Limpa Box E Blindex Cinza",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sutiã adesivo sem alças oculto Sexy adesivos de peito de Silicone feminino Push-Up vestido de casamento vestido estiling",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Tigela de Vidro Marinex Preparo Saladeira 4 Litros Bowl Grande",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Filtro de Linha 3 Metros de Cabo Branco Varios Tamanhos Regua Eletrica Bivolt Tripolar 10A",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fonte Carregador Bivolt compatível com Aspirador Robô Wap Wsmart",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Tratamento de Unhas Anita Espátula Plástica Dupla + Redutor de Cutículas + Sérum + Cerinha",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sob encomendaCriativo 1/3/5 Minutos De Madeira Areia Vidro Ampulheta Temporizador Relógio Decoração Para Casa Ferramentas Cozinha Pre",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Solvente Acrilex – Diluente para Vernizes e Limpeza de Pincéis",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Deo Colônia Cebolinha 25ml - Jequiti",
+   "topico": "Cosméticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Chinelo Havaianas Ipê",
+   "topico": "Calçados",
+   "zaffari": {
+    "preco": 59.7,
+    "preco_de": 59.7,
+    "titulo_loja": "Chinelo Havaianas Brasil Preto 37/38",
+    "link": "https://www.zaffari.com.br/chinelo-havaianas-brasil-preto-37-38-1084700/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "kit salgadinho pipoteca manteiga fardo 10x110g pacote grande lanche criança escola",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Crescent2 Conjunto 10 Anéis Unhas Abertos Cobre Para Jóias",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gancho Cabide Para Porta Armário Com 7 Ganchos Pendurar Multiuso",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Placa Radiestesia Anti Magia - Energia Renovada Equilíbrio e Bem-Estar no Lar Decoração Zen Perfeita",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Placa Radiestesia Vitalidade - Energia Renovada, Equilíbrio e Bem-Estar no Lar! Decoração Zen. Linda",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Limpador Automático De Pincéis De Maquiagem 3 em 1 – Lava, Seca e Armazena USB Recarregável",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Limpador Ultrassonico de Oculos Joias Pincel de Maquiagem Alta Frequencia Pequeno Portatil Multiuso",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Vaso de Feltro Com Alças Para Plantas e Flores Varias Cores e Tamanhos - King Pot",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Redutor de PH para Hidroponia e Aquaponia (Ácido Fosfórico 85%) 100ml",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "REDE ELASTICA RT 60X60 6 PRESILHAS DE FERRO (RD011)",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ventilador Portátil Dobrável 4 Velocidades Recarregável USB Retrátil Mesa Coluna Forte Silencioso",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 6 Toalhas Pano de Copa Prato Cozinha Buddemeyer Branco",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Medidor De pH Visor Digital Portátil Calibração Automática Brinde 3 soluções",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Medidor de pH em Tiras (1 a 14) + Tabela de Cores | Teste de PH Fita PH Papel Ph Medir Ph",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "[Jello Jello] Easy Soak Off One Kill Remove & Peel Off Base Gel Set, Repair Gel, Glossy Top Gel, Fixer base Gel, Real Matt Top Gel Conjunto De Gel De Remoção E Descascamento Fácil De Molhar , Reparo Topo Brilhante base Fixadora Real Mate",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Luminaria De Mesa Com Garra Presilha Bivolt Para Leitura Estante Quarto Maquiagem Manicure",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Relógio de Decoração para Escritório, Relógio De Parede, Relógio de Pilha",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Caixa de Areia Fechada para Gato Banheiro Sanitário Oval Grande c/ Pá Higiênica",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "KIT 2 Escovinha de Unhas de Plástico - BARATO enviar rápido",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Manta Para Sofá Gigante Luxo Grande 3.00x2.25m 2,40X1,80m Premium Algodão Capa Decorativa Protetora",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 3 Cestos Organizadores Multiuso Premium (Banheiro Quarto Cozinha Closet)",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 2 Varal Espiral Inox Secagem Fácil Cabide Redondo Lençol",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Casa Limpa SCOTCH Brite 9 Esponjas",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit com 3 Esponjas Sanitaria Branca e Rosa SCOTCH Brite 3M",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Agulha Derma Roller Stamp Microneedle Cuidados Com A Pele Terapia De Rugas Anti Envelhecimento",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Novo conjunto de pó para unhas com glitter - 6 cores de pó espelho mágico e brilho intenso em ouro champanhe.",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Máquina Para Tosar Pet + Tesoura + Pente + Lixa Máquina Profissional Para Cachorro & Gato",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Arranhador Para Gato Parede 50x20 Grande Brinquedo Pet",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fonte de Água Automática Ecológica para Animais de Estimação com Display LCD e Configuração de Tempo para Gatos e Cães",
+   "topico": "Pets",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Pulverizador Manual Pressão 2 Litros Compressão Borrifador",
+   "topico": null,
+   "zaffari": {
+    "preco": 44.7,
+    "preco_de": 44.7,
+    "titulo_loja": "Pulverizador com Pressão Branco e Verde TG7601005 Marchand 2 Litros",
+    "link": "https://www.zaffari.com.br/pulverizador-com-pressao-branco-e-verde-tg7601005-marchand-2-litros-1127658/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Extensão elétrica 2 Metros Extensão de Energia 3 Tomadas com 3 metros 5 metros 10 metros",
+   "topico": null,
+   "zaffari": {
+    "preco": 49.8,
+    "preco_de": 49.8,
+    "titulo_loja": "Extensão Elétrica Daneva DN1787 10A 3 Tomadas 5 Metros",
+    "link": "https://www.zaffari.com.br/extensao-eletrica-daneva-dn1787-10a-3-tomadas-5-metros-1140204/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Tônico Cresce Cabelo - Anti Caspa - 10 Ativos - Alecrim, Aloe Vera, Juá, Goiabeira. PODEROSO TONIFICANTE, Antiqueda",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bola Pilates Feijão Rolo Massagem Foam Roller Liberação Miofascial Soltura Yoga",
+   "topico": "Esportes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Controle Remoto Bluetooth Shutter 3.0 Android Ios Self",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Encrespadores De Cabelo (Com Clipes) 31 Peças/Conjunto , Vários Tamanhos , De Modelador Natural , Ferramentas De Beleza",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Blusinha do Brasil - Cropped feminino Para copa Veste 36 ao 40",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bob Modelador De Cabelo Com Capa N⁰4 Marylu",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Turíbulo Defumação Médio em Alumínio e Corrente 14 cm",
+   "topico": "Esotéricos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sob encomendaSailor moon manicure Material pacote água gelo lua manicure jóias 2022 novo estilo influenciador diamante jóias liga ver",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "BOLONI 30 Folhas De Decoração De Pôsteres De Quarto , Kit De Colagem De Parede De Planta Borboleta INS , Cartões Postais",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Conjunto de 3 castiçais de mesa vintage elegantes de metal e alumínio, aniversário de casamento, decoração",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Sérum Para Crescimento De Cílios",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "PresentePresilha Curvatura C Unha de Gel Pct com/6 Unidades",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Fibra Unha De Vidro Inteira Cuccio Tramada 90 cm Alongamento",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "OKDEALS Adesivos Para Unhas , Folhas De Pretas E Brancas Com Estampa De Leopardo , Decalques De Manicure Design De Renda",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Bob Sem Capa para Cabelo com 12 Unidades",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Feltro Santa Fé Liso 50cm x 70cm Artesanato",
+   "topico": "Hobbies",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Gel Insignia Ecoline Nails 21 16g - 10 Cores Disponíveis",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit 100 Esponjas + Aplicador metálico De Unha Cubo Coloridas E Brancas Com Ferramenta Profissional",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "2 Pcs Nail Art Adesivos 3D Sliver Moon Star Y2K Autoadesivo Para Decoração De Unhas",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "2 peças pincéis de limpeza de unhas transparentes, cabo de plástico, multifuncional, escova limpadora",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Anúncio Caderno Caligrafia Brochura Grande/Pequeno Capa Dura Pautado 96 Folhas",
+   "topico": null,
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Adegree 5 Pçs De Borracha Brocas De Polimento De Unhas Broca De Silicone Rebarba Rotativa Cutícula Arquivo Limpo Para Sa",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "OKDEALS 2.5 * 60 cm Nail Art , Envelopes Adesivos De Renda Para Unhas , Decalques De Transferência De Folhas Preto E Bra",
+   "topico": "Unhas",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Cropped Brasil Regata Babylook Top Feminina Estampa BrazilCore Y2k, Amarela Azul e verde Suplex Grosso estilo gringa",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Óleo De Alecrim - 500ml - Vegetal",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "KODAK M35 35mm Câmera de filme reutilizável com Kodak dourado Kodak colorplus Kodak ultramax",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Caneca 3D 300ML Personalizada Insetos Joaninha Presente Criativa Mulher Divertida",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Caneca Serenatta Cerâmica Bege 350ml -L Hermitage",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Copo Caneca de Vidro Groove Canelado Com Tampa e Canudo 500ml Vedação Hermética Capuccino Água Suco",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Jogo de Taças Diamante Copo Vidro Transparente Bico De Jaca 330ml",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Jarra De Vidro Com Alça Cozinha 1200 ML",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Jogo de Xícaras COM PIRES 6 Peças 220ML Perola Cafe Cha 3 XÍCARAS + 3 PIRES",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Kit Com 6 Copos Conjunto Canelado Transparente 290ml Vidro Resistente Pesado Elegante Whisky Bebidas",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Garrafa Licoreira Quadrada 1 Litro Vidro Bebidas Whisky Vinho Com Tampa Vedação Luxo",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Abajur Recarregável Telescópico Touch Luminária Retrátil Em Aço Luz Led Branco Quente Ajustável USB",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Garrafa De Vidro Licoreira 1L Cristal",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 12.9,
+    "preco_de": 12.9,
+    "titulo_loja": "Garrafa de Vidro com Tampa Marchand 1 Litro",
+    "link": "https://www.zaffari.com.br/garrafa-de-vidro-com-tampa-marchand-1-litro-1094789/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Manivela , Batedor Giratório De Aço Inoxidável De Cabeça Dupla Portátil",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Esponja Nao Risca PETS SCOTCH Brite Gato",
+   "topico": null,
+   "zaffari": {
+    "preco": 11.85,
+    "preco_de": 11.85,
+    "titulo_loja": "Conjunto com 4 Esponjas Não Risca Laranja Scotch-Brite",
+    "link": "https://www.zaffari.com.br/conjunto-com-4-esponjas-nao-risca-laranja-scotch-brite-1139793/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "Forma De Gelo Formato Bola Bolinha 33 Cavidades Forma Para Drinks Bebidas Doces Sucos Frutas",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Mini Bandejas Para Cubos De Gelo Em Forma De Coração , Silicone Moldes Flexíveis De Fácil Liberação Reutilizáveis",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Hello Kitty Moldes De Silicone , Molde De Gelo , Bandeja De Chocolate Para Sugarcraft , Decoração De Bolo De Aniversário",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "DAGUAN Caixa De Cubo De Gelo , Molde Longo De Silicone Antiaderente 4Grades De Qualidade Alimentar Com Tampa",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "whey / proteína",
+   "topico": "Esportes",
+   "zaffari": {
+    "preco": 10.48,
+    "preco_de": 10.48,
+    "titulo_loja": "Barra de Proteína Doce de Leite Whey Grego Havanna Nutrata 40g",
+    "link": "https://www.zaffari.com.br/barra-de-proteina-doce-de-leite-whey-grego-havanna-nutrata-40g-1101215/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "shampoo / condicionador / tratamento capilar",
+   "topico": "Cosméticos",
+   "zaffari": {
+    "preco": 46.5,
+    "preco_de": 46.5,
+    "titulo_loja": "Condicionador TRESemmé Detox Capilar 650ml",
+    "link": "https://www.zaffari.com.br/condicionador-tresemme-detox-capilar-650ml-1111576/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "sabonete",
+   "topico": "Farmácia",
+   "zaffari": {
+    "preco": 24.9,
+    "preco_de": 24.9,
+    "titulo_loja": "Porta Sabonete Líquido de Vidro Verde Marchand",
+    "link": "https://www.zaffari.com.br/porta-sabonete-liquido-de-vidro-verde-marchand-1126845/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "starlink / internet",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "micro-ondas",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 17.9,
+    "preco_de": 17.9,
+    "titulo_loja": "Pote de Plástico Retangular com Travas na Tampa SR1763/61 Sanremo 330ml",
+    "link": "https://www.zaffari.com.br/pote-de-plastico-retangular-com-travas-na-tampa-sr1763-61-sanremo-330ml-1120230/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "meias",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "massageador",
+   "topico": "Eletrônicos",
+   "zaffari": {
+    "preco": 49.8,
+    "preco_de": 49.8,
+    "titulo_loja": "Arnica Sports Gelo em Spray D'agua Natural 280ml",
+    "link": "https://www.zaffari.com.br/arnica-sports-gelo-em-spray-d-agua-natural-280ml-1057599/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "lavadora / lava e seca",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 7990.0,
+    "preco_de": 7990.0,
+    "titulo_loja": "Lava e Seca Samsung Black Inox 18kg Smart Digital Inverter WD18T 127V",
+    "link": "https://www.zaffari.com.br/lava-e-seca-samsung-black-inox-18kg-smart-digital-inverter-wd18t-127v-1132076/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "lava-louças",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 30.98,
+    "preco_de": 30.98,
+    "titulo_loja": "Detergente Gel para Máquinas Lava-Louças Jimo 500g",
+    "link": "https://www.zaffari.com.br/detergente-gel-para-maquinas-lava-loucas-jimo-500g-1040563/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "toalha / lençol / cama",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 169.8,
+    "preco_de": 169.8,
+    "titulo_loja": "Jogo de Cama Casal Maquinetado Rosa Marchand 4 peças",
+    "link": "https://www.zaffari.com.br/jogo-de-cama-casal-maquinetado-rosa-marchand-4-pecas-1136092/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "panelas",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 849.0,
+    "preco_de": 849.0,
+    "titulo_loja": "Conjunto de Panelas Rochedo Sand 2100137880 Tefal 5 peças",
+    "link": "https://www.zaffari.com.br/conjunto-de-panelas-rochedo-sand-2100137880-tefal-5-pecas-1128363/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "hidratante / creme corporal",
+   "topico": "Cosméticos",
+   "zaffari": {
+    "preco": 21.9,
+    "preco_de": 21.9,
+    "titulo_loja": "Creme Hidratante Nivea 56g",
+    "link": "https://www.zaffari.com.br/creme-hidratante-nivea-56g-1072943/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "potes herméticos",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 49.8,
+    "preco_de": 49.8,
+    "titulo_loja": "Pote de Vidro Quadrado Hermético com Tampa de Plástico Marchand 1200ml",
+    "link": "https://www.zaffari.com.br/pote-de-vidro-quadrado-hermetico-com-tampa-de-plastico-marchand-1200ml-1109426/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "molhos / mercearia",
+   "topico": "Mercado",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "amaciante / sabão / detergente",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 38.99,
+    "preco_de": 38.99,
+    "titulo_loja": "Conjunto Lava-roupas Líquido Vida Macia Glicerina & Erva Doce 1 Litro + Amaciante 1 Litro",
+    "link": "https://www.zaffari.com.br/conjunto-lava-roupas-liquido-vida-macia-glicerina---erva-doce-1-litro---amaciante-1-litro-1081622/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "garrafa / copo térmico",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 69.9,
+    "preco_de": 69.9,
+    "titulo_loja": "Copo Térmico com Tampa Inox Marchand 600ml",
+    "link": "https://www.zaffari.com.br/copo-termico-com-tampa-inox-marchand-600ml-1124634/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "furadeira / parafusadeira / ferramenta",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 229.8,
+    "preco_de": 229.8,
+    "titulo_loja": "Parafusadeira e Furadeira de Impacto com 11 Peças WAP 700K10 220V",
+    "link": "https://www.zaffari.com.br/parafusadeira-e-furadeira-de-impacto-com-11-pecas-wap-700k10-220v-1121607/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "sanduicheira / cafeteira / eletroportáteis",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "geladeira",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 9.98,
+    "preco_de": 9.98,
+    "titulo_loja": "Neutralizador de Odores Neutralize Geladeira Secar",
+    "link": "https://www.zaffari.com.br/neutralizador-de-odores-neutralize-geladeira-secar-1009971/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "desodorante",
+   "topico": "Farmácia",
+   "zaffari": {
+    "preco": 11.99,
+    "preco_de": 11.99,
+    "titulo_loja": "Desodorante Aerossol Antitranspirante Axe Urban 152ml",
+    "link": "https://www.zaffari.com.br/desodorante-aerossol-antitranspirante-axe-urban-152ml-1042065/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "tapete / banheiro",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 84.9,
+    "preco_de": 84.9,
+    "titulo_loja": "Toalha de Piso Fio Egípcio Cinza 18960051 Buddemeyer 48x85cm",
+    "link": "https://www.zaffari.com.br/toalha-de-piso-fio-egipcio-cinza-18960051-buddemeyer-48x85cm-1130824/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "fitness / academia",
+   "topico": "Esportes",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "ar-condicionado / ventilador",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "refrigerante",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 1.69,
+    "preco_de": 1.69,
+    "titulo_loja": "Refrigerante Sprite 200ml",
+    "link": "https://www.zaffari.com.br/refrigerante-sprite-200ml-1080960/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "chicletes / doces / chocolate",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 4.98,
+    "preco_de": 4.98,
+    "titulo_loja": "Chocolate Snickers 40g",
+    "link": "https://www.zaffari.com.br/chocolate-snickers-40g-1136306/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "camiseta",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "café",
+   "topico": "Mercado",
+   "zaffari": {
+    "preco": 49.8,
+    "preco_de": 49.8,
+    "titulo_loja": "Dosador para Café Dourado Inox Marchand",
+    "link": "https://www.zaffari.com.br/dosador-para-cafe-dourado-inox-marchand-1104898/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "cadeira",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 69.9,
+    "preco_de": 69.9,
+    "titulo_loja": "Cadeira Infantil de Plástico Dobrável Azul Marchand 46cm",
+    "link": "https://www.zaffari.com.br/cadeira-infantil-de-plastico-dobravel-azul-marchand-46cm-1117060/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "videogame / jogos",
+   "topico": "Eletrônicos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "pandora / acessório",
+   "topico": "Acessórios",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "cueca / boxer",
+   "topico": "Moda",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "fogão / cooktop",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 599.9,
+    "preco_de": 599.9,
+    "titulo_loja": "Fogão Cooktop Consul 4 Queimadores CD060BE Bivolt",
+    "link": "https://www.zaffari.com.br/fogao-cooktop-consul-4-queimadores-cd060be-bivolt-1132967/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "power bank / carregador",
+   "topico": "Eletrônicos",
+   "zaffari": {
+    "preco": 69.9,
+    "preco_de": 69.9,
+    "titulo_loja": "Carregador de Tomada USB C e USB A 2 Saídas Power 20W Preto Intelbras",
+    "link": "https://www.zaffari.com.br/carregador-de-tomada-usb-c-e-usb-a-2-saidas-power-20w-preto-intelbras-1112180/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "aspirador",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 599.7,
+    "preco_de": 599.7,
+    "titulo_loja": "Aspirador de Pó Philco Robô PAS23 Bivolt",
+    "link": "https://www.zaffari.com.br/aspirador-de-po-philco-robo-pas23-bivolt-1124985/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "árvore de natal",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 99.9,
+    "preco_de": 99.9,
+    "titulo_loja": "Árvore de Natal Slim Marchand 120cm",
+    "link": "https://www.zaffari.com.br/arvore-de-natal-slim-marchand-120cm-1134833/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "perfume",
+   "topico": "Cosméticos",
+   "zaffari": {
+    "preco": 21.9,
+    "preco_de": 21.9,
+    "titulo_loja": "Protetor Diário Intimus sem Perfume 80 unidades",
+    "link": "https://www.zaffari.com.br/protetor-diario-intimus-sem-perfume-80-unidades-1030875/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "louça / aparelho de jantar",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "aparador / barbeador",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "air fryer / fritadeira",
+   "topico": "Domésticos",
+   "zaffari": {
+    "preco": 34.5,
+    "preco_de": 34.5,
+    "titulo_loja": "Tapete de Silicone para Air Fryer Redondo Verde Marchand",
+    "link": "https://www.zaffari.com.br/tapete-de-silicone-para-air-fryer-redondo-verde-marchand-1124307/p"
+   },
+   "panvel": null
+  },
+  {
+   "nome": "purificador / bebedouro",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Escova de Dente Bitufo Class Soft Extramacia com 1 protetor de cerdas",
+   "topico": "Farmácia",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Ypê x L'Occitane",
+   "topico": "Domésticos",
+   "zaffari": null,
+   "panvel": null
+  },
+  {
+   "nome": "Neve",
+   "topico": null,
+   "zaffari": {
+    "preco": 9.98,
+    "preco_de": 9.98,
+    "titulo_loja": "Pãozinho de Neve Rio Branco 200g",
+    "link": "https://www.zaffari.com.br/paozinho-de-neve-rio-branco-200g-1039324/p"
+   },
+   "panvel": null
+  }
+ ],
+ "postaveis": [
+  {
+   "titulo": "Leite Condensado Semidesnatado Piracanjuba 395g",
+   "preco": 4.98,
+   "preco_de": 6.29,
+   "link_original": "https://www.zaffari.com.br/leite-condensado-semidesnatado-piracanjuba-395g-1043726/p",
+   "marketplace": "zaffari",
+   "veredito": "ok",
+   "topico": "mercado"
+  },
+  {
+   "titulo": "Farofa de Mandioca Tradicional Temperada El Fogonero 500g",
+   "preco": 5.98,
+   "preco_de": 7.99,
+   "link_original": "https://www.zaffari.com.br/farofa-de-mandioca-tradicional-temperada-el-fogonero-500g-1106851/p",
+   "marketplace": "zaffari",
+   "veredito": "ok",
+   "topico": "mercado"
+  },
+  {
+   "titulo": "Creme de Leite Zero Lactose Piracanjuba Caixa 200g",
+   "preco": 3.99,
+   "preco_de": 5.98,
+   "link_original": "https://www.zaffari.com.br/creme-de-leite-zero-lactose-piracanjuba-caixa-200g-1048878/p",
+   "marketplace": "zaffari",
+   "veredito": "ok",
+   "topico": "mercado"
+  }
+ ]
+}
