@@ -287,6 +287,33 @@ def oferta_ml(termo, topico=None):
 
 # -------------------------------------------------------------------- main
 
+
+TOPICOS_ZAFFARI = ("mercado", "mercearia", "farmacia", "farmácia")
+STOP = {"de","da","do","com","para","em","e","a","o","kit","un","g","kg","ml","l","x"}
+
+
+def _toks(s):
+    import unicodedata
+    s = unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode().lower()
+    return {t for t in re.findall(r"[a-z]{3,}", s) if t not in STOP}
+
+
+def zaffari_ok(nome, topico):
+    """So mercado/farmacia; exige que >=60% das palavras do termo apareçam
+    no titulo achado (evita 'terra de diatomaceas' virar 'beterraba')."""
+    if (topico or "").strip().lower() not in TOPICOS_ZAFFARI:
+        return None
+    z = preco_zaffari(nome)
+    if not z:
+        return None
+    a = _toks(nome)
+    if not a:
+        return None
+    if len(a & _toks(z.get("titulo_loja"))) / len(a) < 0.6:
+        return None
+    return z
+
+
 def main():
     cfg_all = load(CONFIG, {})
     cfg = cfg_all.get("tabela", {})
@@ -320,8 +347,8 @@ def main():
     anterior = estado.get("precos", {})
     tabela, postaveis = [], []
     for p in produtos:
-        z = preco_zaffari(p["nome"])
-        pv = preco_panvel(p["nome"])
+        z = zaffari_ok(p["nome"], p.get("topico"))
+        pv = None  # Panvel bloqueia Actions (Akamai); bot 4 assume
         time.sleep(1)  # educado com a loja
         linha = {"nome": p["nome"], "topico": p["topico"],
                  "zaffari": z, "panvel": pv}
