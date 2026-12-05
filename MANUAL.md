@@ -57,6 +57,7 @@ Preço e cor/variação devem ser lidos na página do anúncio do link usado, an
 
 ## 4. O que não postar
 
+- Roupas do Mercado Livre. Roupa só da Shein.
 - Itens sem link de afiliado do operador.
 - Itens reprovados na verificação.
 
