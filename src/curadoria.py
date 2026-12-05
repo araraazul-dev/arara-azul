@@ -28,6 +28,7 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_PATH = os.path.join(ROOT, "config.json")
 STATE_PATH = os.path.join(ROOT, "data", "seen.json")
+POSTED_PATH = os.path.join(ROOT, "data", "posted.json")
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -404,10 +405,11 @@ def verify(post, cfg):
 # ----------------------------------------------------------------- telegram
 
 def send_telegram(text):
+    """Retorna (ok, message_id)."""
     if DRY_RUN:
         print("---- mensagem (dry run) ----")
         print(text)
-        return True
+        return True, None
     api = "https://api.telegram.org/bot%s/sendMessage" % BOT_TOKEN
     payload = json.dumps({
         "chat_id": CHAT_ID,
@@ -419,13 +421,15 @@ def send_telegram(text):
                                           "User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=20) as resp:
-            return resp.status == 200
+            body = json.loads(resp.read().decode("utf-8", "replace"))
+            mid = (body.get("result") or {}).get("message_id")
+            return resp.status == 200, mid
     except urllib.error.HTTPError as e:
         print("Telegram recusou:", e.code, e.read()[:300], file=sys.stderr)
-        return False
+        return False, None
     except Exception as e:
         print("Telegram falhou:", e, file=sys.stderr)
-        return False
+        return False, None
 
 
 ICON = {"ok": "\u2705", "duvida": "\u2696\ufe0f", "reprovado": "\u274c"}
@@ -452,6 +456,25 @@ def format_message(post, status, motivos, det):
 
 
 # --------------------------------------------------------------------- main
+
+def marketplace_of(host):
+    if "mercadolivre" in host:
+        return "ml"
+    if "amazon" in host:
+        return "amazon"
+    if "shopee" in host:
+        return "shopee"
+    return "outro"
+
+
+def topico_sugerido(texto, cfg):
+    low = texto.lower()
+    for topico, kws in cfg.get("topic_keywords", {}).items():
+        for kw in kws:
+            if kw in low:
+                return topico
+    return "general"
+
 
 def load_json(path, default):
     try:
@@ -487,6 +510,8 @@ def main():
                 continue
             queue.append((post["when"], post))
 
+    posted = load_json(POSTED_PATH, [])
+
     if not bootstrap_done:
         state["bootstrap_done"] = True
         print("primeiro run: %d posts antigos marcados como vistos, nada postado."
@@ -504,10 +529,29 @@ def main():
                 print("duplicada de outro canal, pulando:", post["url"])
                 continue
             sigs_seen[sig] = datetime.now(timezone.utc).isoformat()
-            if send_telegram(format_message(post, status, motivos, det)):
+            ok, message_id = send_telegram(format_message(post, status, motivos, det))
+            if ok:
                 sent += 1
+                if not DRY_RUN:
+                    posted.append({
+                        "ts": datetime.now(timezone.utc).isoformat(),
+                        "message_id": message_id,
+                        "titulo": post["text"].split("\n")[0][:200] if post["text"] else "",
+                        "texto_original": post["text"][:2000],
+                        "preco": det.get("por"),
+                        "preco_de": det.get("de"),
+                        "link_original": det.get("produto_url") or det.get("final_url")
+                                         or (post["links"][0] if post["links"] else ""),
+                        "marketplace": marketplace_of(det.get("host", "")),
+                        "veredito": status,
+                        "topico_sugerido": topico_sugerido(post["text"], cfg),
+                        "fonte": post["url"],
+                    })
                 time.sleep(1)
         print("novos posts avaliados: %d | enviados: %d" % (len(queue), sent))
+
+    with open(POSTED_PATH, "w", encoding="utf-8") as f:
+        json.dump(posted[-2000:], f, ensure_ascii=False, indent=1)
 
     # limpeza: guarda no maximo 60 dias de historico
     cutoff = time.time() - 60 * 24 * 3600
