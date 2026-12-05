@@ -900,7 +900,12 @@
   "lobaopromo/220502": "2026-12-05T19:59:31.555290+00:00",
   "promonocontext/154766": "2026-12-05T19:59:32.788369+00:00",
   "lobaopromo/220503": "2026-12-05T20:03:47.640168+00:00",
-  "promonocontext/154767": "2026-12-05T20:03:49.368770+00:00"
+  "promonocontext/154767": "2026-12-05T20:03:49.368770+00:00",
+  "gatunopromos/139643": "2026-12-05T20:08:04.170731+00:00",
+  "gatunopromos/139644": "2026-12-05T20:08:04.170756+00:00",
+  "lobaopromo/220504": "2026-12-05T20:08:04.952661+00:00",
+  "urubupromo/44861": "2026-12-05T20:08:07.133868+00:00",
+  "urubupromo/44862": "2026-12-05T20:08:07.133889+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -1428,7 +1433,9 @@
   "mercadolivre.com.br|/social/agenciarice|189.91": "2026-12-05T19:55:18.759006+00:00",
   "mercadolivre.com.br|/social/agenciarice|60.89": "2026-12-05T19:59:35.192358+00:00",
   "mercadolivre.com.br|/social/ofcprominho|91.00": "2026-12-05T20:03:51.415286+00:00",
-  "amazon.com.br|/dp/B07G7KBWBW|69.95": "2026-12-05T20:03:54.371992+00:00"
+  "amazon.com.br|/dp/B07G7KBWBW|69.95": "2026-12-05T20:03:54.371992+00:00",
+  "mercadolivre.com.br|/social/urubupromo|189.91": "2026-12-05T20:08:09.439631+00:00",
+  "amazon.com.br|/Pacotes-Caf%C3%A9-Especial-Gr%C3%A3os-Coffee/dp/B0CHSHN67G|102.76": "2026-12-05T20:08:13.576006+00:00"
  },
  "bootstrap_done": true
 }
