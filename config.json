@@ -265,16 +265,19 @@
   "organizador": {
     "ativado": true,
     "timezone": "America/Sao_Paulo",
-    "horarios": [
-      "06:55",
-      "11:55",
-      "17:55"
-    ],
-    "turnos": {
-      "manha": "07:00",
-      "tarde": "12:00",
-      "noite": "18:00"
-    }
+    "cronograma": "cronograma.md",
+    "antecedencia_min": 15,
+    "urgente_desconto_pct": 60,
+    "urgente_palavras": [
+      "ultimas unidades",
+      "ultimas pecas",
+      "ultimos itens",
+      "poucas unidades",
+      "restam",
+      "ultima unidade",
+      "estoque limitado",
+      "erro de preco"
+    ]
   },
   "tabela": {
     "ativado": true,
