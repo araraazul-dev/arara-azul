@@ -119,8 +119,21 @@
   "urubupromo/44820": "2026-12-05T06:09:52.618127+00:00",
   "urubupromo/44821": "2026-12-05T06:09:52.618129+00:00",
   "urubupromo/44822": "2026-12-05T06:09:52.618130+00:00",
-  "urubupromo/44823": "2026-12-05T06:09:52.618132+00:00"
+  "urubupromo/44823": "2026-12-05T06:09:52.618132+00:00",
+  "gatunopromos/139474": "2026-12-05T10:16:03.760425+00:00",
+  "gatunopromos/139475": "2026-12-05T10:16:03.760446+00:00",
+  "lobaopromo/220201": "2026-12-05T10:16:04.298289+00:00",
+  "lobaopromo/220202": "2026-12-05T10:16:04.298308+00:00",
+  "lobaopromo/220203": "2026-12-05T10:16:04.298310+00:00",
+  "pobres/46816": "2026-12-05T10:16:04.809385+00:00"
  },
- "sigs": {},
+ "sigs": {
+  "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
+  "mercadolivre.com.br|/social/agenciarice|vitamina pra quem vive de energia de ene|39.90": "2026-12-05T10:16:08.119187+00:00",
+  "amazon.com.br|/dp/B0GQJ6B8LB|sesso da tarde no ser mais a mesma pipoq|?": "2026-12-05T10:16:09.836089+00:00",
+  "amazon.com.br|/dp/B0GQJ6B8LB|chega de queimar pipoca no microondas pi|132.63": "2026-12-05T10:16:12.891456+00:00",
+  "mercadolivre.com.br|/social/gatuna|esse lustre  chique demaiss lustre pende|78.19": "2026-12-05T10:16:14.605671+00:00",
+  "mercadolivre.com.br|/social/agenciarice|troca essa lmpada pelada do teto lustre |78.19": "2026-12-05T10:16:16.333948+00:00"
+ },
  "bootstrap_done": true
 }
