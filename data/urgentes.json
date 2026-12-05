@@ -629,6 +629,21 @@
    "fonte": "https://t.me/promonocontext/154672",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T12:57:36.063720-03:00"
+  },
+  {
+   "ts": "2026-12-05T16:00:34.500018+00:00",
+   "message_id": null,
+   "titulo": "Tênis Olympikus Academia Unissex",
+   "texto_original": "Tênis Olympikus Academia Unissex\n\nDe R$ 350 Por R$ 102 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2WdbCCF",
+   "preco": 102.0,
+   "preco_de": 350.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-olympikus-unissex-dia-a-dia-academia/up/MLBU5886364191",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154673",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T13:00:39.546071-03:00"
   }
  ]
 }
