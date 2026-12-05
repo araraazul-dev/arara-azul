@@ -1,5 +1,5 @@
 {
- "atualizado": "5 dez 2026, 14h02 GMT",
+ "atualizado": "5 dez 2026, 14h58 GMT",
  "temas": {
   "Bots e funções": [
    {
@@ -85,6 +85,34 @@
     "ref": "5 dez 10:58:59; 4 dez 2:11:00",
     "status": "não confirmado",
     "depende": "Main"
+   },
+   {
+    "decisao": "Lista oficial dos 9 bots (a que ela acompanha): 1 Organizador, 2 Tabela, 3 Especialistas por tópico (Shopee primeiro), 4 Revisor, 5 Lembretes, 6 Notificações, 7 Recaps, 8 Documentador, 9 Repost inglês",
+    "literal": "lista colada por ela (Telegram 14:42:50 GMT)",
+    "ref": "Telegram 14:42:50; adm 272",
+    "status": "feito (lista definida; status marcado: 4 e 5 feitos, 6 em andamento)",
+    "depende": "builder/Main implementam o resto"
+   },
+   {
+    "decisao": "Status dos 9 bots a cada 10 min: tachado = feito, negrito = fazendo, normal = falta",
+    "literal": "\"quero atualizaçao desses bots acima\" / \"a cada 10 minutos\" / \"vai deixar tachado oq ja foi feito, negrito oq ta fazendo e normal oq ainda falta\"",
+    "ref": "morcegueta 262/263; Telegram 14:42:14",
+    "status": "feito (1º status novo formato: adm 272)",
+    "depende": "Main"
+   },
+   {
+    "decisao": "Render onsabots antigo fica LIGADO: era ele quem postava no @promosdaonsa (suspender parou os posts); bot novo do GitHub pausado (ativado:false, run cancelada), código guardado, reativa com ativado:true + 1 dispatch",
+    "literal": "\"volta meu bot ao que tava antes e vai fazer os especialistas\" / \"pq nenhum post ta sendo feito mais?\" / \"ele tava perfeito antes\"",
+    "ref": "adm 273/268; saga 14:00-14:54 GMT",
+    "status": "feito (Render Live e em poll 14:54; free tinha dormido)",
+    "depende": "Main"
+   },
+   {
+    "decisao": "Especialistas por tópico, Shopee primeiro: próximo trabalho depois de restaurado o bot antigo",
+    "literal": "\"vai fazer os especialistas\"",
+    "ref": "adm 273; item 3 da lista 14:42:50",
+    "status": "fazendo (builder, 14:54 GMT)",
+    "depende": "builder"
    }
   ],
   "Regras de curadoria": [
@@ -199,6 +227,13 @@
     "ref": "5 dez 12:53",
     "status": "feito",
     "depende": "pipeline"
+   },
+   {
+    "decisao": "Linha de veredito: não responder \"não achei em outros sites\" sem pesquisar direito",
+    "literal": "\"como nao achou em outros sotes? wap é famosa. procura direito\"",
+    "ref": "adm 261",
+    "status": "feito",
+    "depende": "pipeline; melhoria proposta (Buscapé/Google Shopping público) é leitura da Main, pend"
    }
   ],
   "Afiliados": [
@@ -335,6 +370,20 @@
     "ref": "11:32:06 GMT",
     "status": "não confirmado",
     "depende": "Main"
+   },
+   {
+    "decisao": "Autonomia: confirmar rápido o que precisa dela; não esperar aprovação no que dá para fazer sozinha",
+    "literal": "\"oq eh p eu confirmar vc nao confirma\" / \"oq vc pode fazer sozinha vc fica 5h esperando minha aprovação\" / \"enfia no cu essas duvidas\"",
+    "ref": "Telegram 13:50:23/13:50:36; adm 274",
+    "status": "feito (regra permanente)",
+    "depende": "Main/agentes"
+   },
+   {
+    "decisao": "REVOGADO: NÃO enviar relatório de erro para a Instinct, a menos que ela peça de novo (antes: escrever relatório quando ela explodir)",
+    "literal": "\"nao quero\" (resposta à pergunta se enviava relatório)",
+    "ref": "Telegram 63629937, 14:03 GMT (revoga 13:50:54/13:51:10)",
+    "status": "revogado",
+    "depende": "Main"
    }
   ],
   "Pendências": [
@@ -369,8 +418,8 @@
    {
     "decisao": "Lista de bots com funções para apresentar a ela",
     "literal": "\"tu vai listar aquela lista de bots que eu te falei para a gente fazer?\"",
-    "ref": "11:32:20 GMT",
-    "status": "pendente",
+    "ref": "11:32:20 GMT; link da página dos bots postado no morcegueta (msg 275, reply à 265, 14:54 GMT)",
+    "status": "aparentemente resolvido",
     "depende": "Main entrega"
    },
    {
