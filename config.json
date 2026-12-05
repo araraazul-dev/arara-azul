@@ -44,6 +44,23 @@
     "eau de toilette",
     "eau de parfum"
   ],
+  "topic_keywords": {
+    "farmacia": ["vitamina", "suplemento", "creatina", "remedio", "remédio", "absorvente", "protetor solar", "dipirona", "omega", "whey", "multivitaminico", "multivitamínico"],
+    "makes": ["base ", "batom", "gloss", "mascara de cilios", "máscara de cílios", "corretivo", "blush", "iluminador", "paleta", "rimel", "rímel"],
+    "cosmeticos": ["creme facial", "hidratante", "serum", "sérum", "shampoo", "condicionador", "sabonete", "desodorante", "oleo corporal", "óleo corporal"],
+    "pets": ["ração", "racao", "petisco", "gato", "cachorro", "pet "],
+    "mercado": ["oreo", "biscoito", "café", "cafe", "arroz", "feijão", "feijao", "leite", "azeite", "chocolate", "macarrão", "macarrao", "açúcar", "acucar", "suco", "refrigerante", "cerveja", "água", "agua "],
+    "eletronicos": ["fone", "mouse", "teclado", "smart tv", "iphone", "celular", "carregador", "cabo usb", "smartwatch", "relogio inteligente", "caixa de som", "alexa", "echo ", "tablet", "notebook", "monitor "],
+    "domesticos": ["panela", "mop", "escova secadora", "organizador", "aspirador", "airfryer", "air fryer", "cafeteira", "liquidificador", "batedeira", "ventilador"],
+    "bazar": ["pote", "utensilio", "utensílio", "faqueiro", "talher", "garrafa", "copo", "tupperware", "caboide"],
+    "calcados": ["tênis", "tenis", "chinelo", "sandália", "sandalia", "sapato", "bota "],
+    "moda": ["bolsa", "camiseta", "vestido", "blusa", "calça", "calca", "short", "jaqueta", "moletom", "meia"],
+    "livros": ["livro", "box harry", "mangá", "manga"],
+    "carros": ["carro", "automotivo", "pneu", "bomba de ar"],
+    "esportes": ["bicicleta", "halter", "caneleira", "camisa de time"],
+    "camping": ["barraca", "camping", "colchão inflavel", "colchao inflavel"],
+    "unhas": ["esmalte", "unha", "alicate de cuticula", "alicate de cutícula"]
+  },
   "topics": {
     "general": 1,
     "mercado": 10,
