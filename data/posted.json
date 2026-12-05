@@ -7460,5 +7460,31 @@
   "veredito": "ok",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/gatunopromos/139662"
+ },
+ {
+  "ts": "2026-12-05T21:55:46.723920+00:00",
+  "message_id": null,
+  "titulo": "JÁ SAI DO BANHO COM PELE MACIA E HIDRATADA",
+  "texto_original": "JÁ SAI DO BANHO COM PELE MACIA E HIDRATADA\n\nSabonete Líquido Dove Óleo de Banho 240ml‍\n\nde 42,34 por 26,05 no pix\nhttps://link.amazon/B0cvKTtca",
+  "preco": 26.05,
+  "preco_de": 42.34,
+  "link_original": "https://www.amazon.com.br/Dove-Sabonete-L%C3%ADquido-Banho-Glicerina/dp/B0DC74428B",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/pobres/46854"
+ },
+ {
+  "ts": "2026-12-05T21:56:02.921164+00:00",
+  "message_id": null,
+  "titulo": "ADEUS GAMBIARRA 🔌",
+  "texto_original": "ADEUS GAMBIARRA 🔌\n\nExtensão Elétrica Tomadas Usb Type-c Bivolt 2m Chave Liga\n\n💵 De R$ 79 por R$ 27 (-66%)\n🎟️ Cupom VALEAGORA30 ou TOPACHADO\n\n👉 https://meli.la/2HzFaNE",
+  "preco": 27.0,
+  "preco_de": 79.0,
+  "link_original": "https://www.mercadolivre.com.br/extensao-eletrica-tomadas-usb-type-c-bivolt-2m-chave-liga/up/MLBU4319551132",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220544"
  }
 ]
