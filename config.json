@@ -1,0 +1,69 @@
+{
+  "channels": [
+    "ClubeKotas",
+    "gatunopromos",
+    "lobaopromo",
+    "pobres",
+    "promonocontext",
+    "urubupromo"
+  ],
+  "anchor_domains": {
+    "zaffari": ["zaffari.com.br"],
+    "panvel": ["panvel.com.br"],
+    "sephora": ["sephora.com.br"]
+  },
+  "marketplace_domains": [
+    "mercadolivre.com.br",
+    "mercadolivre.com",
+    "amazon.com.br",
+    "amazon.com",
+    "shopee.com.br",
+    "magazineluiza.com.br",
+    "magalu.com.br"
+  ],
+  "known_store_domains": [
+    "carrefour.com.br",
+    "atacadao.com.br",
+    "decathlon.com.br",
+    "natura.com.br",
+    "eudora.com.br",
+    "oboticario.com.br",
+    "maxtitanium.com.br"
+  ],
+  "min_discount_pct": 0,
+  "max_posts_per_run": 15,
+  "excluded_keywords": [
+    "boticario",
+    "boticário",
+    "perfume",
+    "colonia",
+    "colônia",
+    "eau de toilette",
+    "eau de parfum"
+  ],
+  "topics": {
+    "general": 1,
+    "mercado": 10,
+    "calcados": 13,
+    "domesticos": 14,
+    "farmacia": 15,
+    "moda": 16,
+    "pets": 17,
+    "camping": 18,
+    "carros": 19,
+    "eletronicos": 20,
+    "viagens": 21,
+    "unhas": 22,
+    "makes": 23,
+    "cosmeticos": 24,
+    "esotericos": 25,
+    "hobbies": 26,
+    "servicos": 27,
+    "livros": 28,
+    "acessorios": 29,
+    "esportes": 30,
+    "bazar": 131,
+    "jardinagem": 35,
+    "grow": 36
+  }
+}
