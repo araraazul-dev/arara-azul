@@ -4899,5 +4899,57 @@
   "veredito": "ok",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/154710"
+ },
+ {
+  "ts": "2026-12-05T17:10:06.431587+00:00",
+  "message_id": null,
+  "titulo": "CAIU A DESCULPA PRA CABELO SEM VOLUME 💪",
+  "texto_original": "CAIU A DESCULPA PRA CABELO SEM VOLUME 💪\n\nKit Encorpa Haskell Shampoo\n\n💵 De R$ 308 por R$ 176,99 (-43%) em até 5x\n\n👉 https://meli.la/1Qmpzpn",
+  "preco": 176.99,
+  "preco_de": 308.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-encorpa-haskell-sh-cond-masc-500ml-fluido-brinde/p/MLB29376494",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/lobaopromo/220419"
+ },
+ {
+  "ts": "2026-12-05T17:10:07.334837+00:00",
+  "message_id": null,
+  "titulo": "ACHADINHO ALEATÓRIO",
+  "texto_original": "ACHADINHO ALEATÓRIO\n\nSmart TV AIWA 43\"\n\nDe R$ 1.899 Por R$ 1.304 💵\nUse o Cupom: LARCONECTADO 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1wug3VR",
+  "preco": 1304.0,
+  "preco_de": 1899.0,
+  "link_original": "https://www.mercadolivre.com.br/smart-tv-aiwa-43-android-full-hd-borda-ultrafina-hdr10-dolby-audio-aws-tv-43-bl-02-a/p/MLB20662382",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/154712"
+ },
+ {
+  "ts": "2026-12-05T17:10:08.282938+00:00",
+  "message_id": null,
+  "titulo": "RESOLVE TUDO",
+  "texto_original": "RESOLVE TUDO\n\nKit Encorpa Haskell Sh+ Cond + Másc. 500ml + Fluído + Brinde\n\nDe R$ 308 Por R$ 176 em até 5x 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2fLJYqD",
+  "preco": 176.0,
+  "preco_de": 308.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-encorpa-haskell-sh-cond-masc-500ml-fluido-brinde/p/MLB29376494",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/154714"
+ },
+ {
+  "ts": "2026-12-05T17:10:11.948434+00:00",
+  "message_id": 374,
+  "titulo": "PRA QUEM CARREGA TUDO NAS COSTAS",
+  "texto_original": "PRA QUEM CARREGA TUDO NAS COSTAS\n\nMochila Cargueira Impermeável Trilha Camping Viagem Reforcada 65+5l Joyfox\n\nPor R$ 178 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2msg8uR",
+  "preco": 178.0,
+  "preco_de": 178.0,
+  "link_original": "https://www.mercadolivre.com.br/mochila-cargueira-impermeavel-trilha-camping-viagem-reforcada-655l-cor-laranja-desenho-do-tecido-nylon-joyfox/p/MLB61821833",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "topico_sugerido": "camping",
+  "fonte": "https://t.me/promonocontext/154716"
  }
 ]
