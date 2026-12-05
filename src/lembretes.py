@@ -31,7 +31,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config.json"
 ESTADO = ROOT / "data" / "lembretes.json"
-UA = "radar-promos-lembretes/1.0"
+UA = "arara-azul-lembretes/1.0"
 
 
 def hhmm_para_min(s):
