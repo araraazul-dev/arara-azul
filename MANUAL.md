@@ -13,6 +13,7 @@ Regras que o programa aplica a cada achado antes de postar. Este manual descreve
 7. Nunca usar link de afiliado de terceiros. Nunca postar sem link de afiliado do operador.
 8. O link do post é SEMPRE a oferta mais barata da internet (Mercado Livre, Amazon, Shopee, ou Nike via Awin para tênis), com o link de afiliado do operador quando existir. Zaffari, Pão de Açúcar e Panvel servem apenas como referência de preço cheio (o "de"). Nunca linkar zaffari.com.br, paodeacucar.com nem panvel.com nos posts.
 9. Só postar o que o operador selecionou ou o que passou na verificação. Não repassar tudo o que aparece nos grupos.
+10. A mesma promoção em mais de um marketplace: primeiro critério é a maior comissão de afiliado. Em empate, a preferência é Mercado Livre (melhor frete), depois Amazon, por último Magalu.
 
 ## 2. Âncora do "de" (preço riscado)
 
@@ -57,7 +58,6 @@ Preço e cor/variação devem ser lidos na página do anúncio do link usado, an
 ## 4. O que não postar
 
 - Produtos do Boticário.
-- Perfumes em geral (inclui perfumes da Natura).
 - Itens sem link de afiliado do operador.
 - Itens reprovados na verificação.
 
@@ -95,6 +95,7 @@ O programa precisa de uma tabela configurável nome do tópico para id da thread
 
 Regras de roteamento:
 
+- Perfumes vão em cosméticos.
 - Escova secadora e ferramentas elétricas de cabelo vão em domésticos, não em makes.
 - Ração e itens de pet vão em pets.
 - Suplementos e vitaminas vão em farmácia.
