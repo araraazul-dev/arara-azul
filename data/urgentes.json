@@ -1019,6 +1019,51 @@
    "fonte": "https://t.me/lobaopromo/220434",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T14:40:51.765744-03:00"
+  },
+  {
+   "ts": "2026-12-05T17:57:55.950192+00:00",
+   "message_id": null,
+   "titulo": "TU SABE QUE NA FARMÁCIA É CARO",
+   "texto_original": "TU SABE QUE NA FARMÁCIA É CARO\n\n💧 Argan Óleo Reparador 50ml Lola Cosmetics\n\n🔥 DE 44 | POR 17,09\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/Ols4PoWj",
+   "preco": 17.09,
+   "preco_de": 44.0,
+   "link_original": "https://www.amazon.com.br/dp/B07SBXMSGB",
+   "marketplace": "amazon",
+   "veredito": "ok",
+   "topico": "general",
+   "fonte": "https://t.me/gatunopromos/139607",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T14:58:15.152875-03:00"
+  },
+  {
+   "ts": "2026-12-05T17:57:57.515018+00:00",
+   "message_id": null,
+   "titulo": "VC SABE QUE NA FARMÁCIA ISSO CUSTA MAIS",
+   "texto_original": "VC SABE QUE NA FARMÁCIA ISSO CUSTA MAIS\n\nArgan Óleo Reparador 50ml Lola Cosmetics\n\nDe R$ 44 Por R$ 17 💵\nSelecione \"programe e poupe\". Cancele quando quiser. 📌\n\nLoja na Amazon:\nhttps://amazn.pro/r/hj8vUj",
+   "preco": 17.0,
+   "preco_de": 44.0,
+   "link_original": "https://www.amazon.com.br/dp/B07SBXMSGB",
+   "marketplace": "amazon",
+   "veredito": "ok",
+   "topico": "general",
+   "fonte": "https://t.me/promonocontext/154737",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T14:58:15.152875-03:00"
+  },
+  {
+   "ts": "2026-12-05T17:57:58.553914+00:00",
+   "message_id": null,
+   "titulo": "Bicicleta Ergométrica Spinning Redfin com Roda de Inércia de 6kg",
+   "texto_original": "Bicicleta Ergométrica Spinning Redfin com Roda de Inércia de 6kg\n\nDe R$ 1.199 Por R$ 349 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1YpFrZB",
+   "preco": 349.0,
+   "preco_de": 1199.0,
+   "link_original": "https://www.mercadolivre.com.br/bicicleta-ergometrica-spinning-redfin-x11-rdf-al-com-roda-de-inercia-de-6kg-e-display-lcd-fitness/p/MLB64094334",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "esportes",
+   "fonte": "https://t.me/promonocontext/154738",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T14:58:15.152875-03:00"
   }
  ]
 }

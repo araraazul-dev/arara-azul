@@ -1,12 +1,12 @@
 {
  "amazon.com.br": {
-  "checagens": 63,
-  "com_queda": 45,
+  "checagens": 68,
+  "com_queda": 50,
   "oficial": 3,
   "primeira": "2026-12-05T10:45:54.528391+00:00",
   "reprovadas": 5,
-  "soma_queda_pct": 1902.6,
-  "ultima": "2026-12-05T17:32:07.022759+00:00"
+  "soma_queda_pct": 2174.6,
+  "ultima": "2026-12-05T17:57:58.721628+00:00"
  },
  "lobaodaspromocoes.com": {
   "checagens": 1,
@@ -18,13 +18,13 @@
   "ultima": "2026-12-05T15:01:40.323165+00:00"
  },
  "mercadolivre.com.br": {
-  "checagens": 440,
-  "com_queda": 309,
-  "oficial": 439,
+  "checagens": 445,
+  "com_queda": 310,
+  "oficial": 444,
   "primeira": "2026-12-05T10:46:00.435330+00:00",
-  "reprovadas": 85,
-  "soma_queda_pct": 14367.5,
-  "ultima": "2026-12-05T17:53:40.803576+00:00"
+  "reprovadas": 89,
+  "soma_queda_pct": 14438.4,
+  "ultima": "2026-12-05T17:58:14.947778+00:00"
  },
  "shopee.com.br": {
   "checagens": 1,
