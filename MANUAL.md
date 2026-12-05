@@ -126,6 +126,7 @@ Regras de roteamento:
 
 ## 8. Correções e apagar
 
+- Correção de foto: sempre editar e substituir a mídia por uma nova, nunca apagar e repostar.
 - Correção de foto ou legenda é edição da mensagem existente. Não apagar e repostar, salvo pedido explícito do operador.
 - Mover um post de tópico é: copiar ao novo tópico e apagar o original, só por pedido do operador.
 - Nada é apagado sem confirmação do operador.
@@ -193,3 +194,8 @@ Regras de roteamento:
 - O bot da tabela atualiza os preços todo dia entre 4h e 5h (horário de São Paulo), antes do post das 5h-6h do cronograma.
 - Depois da atualização, a tabela é entregue a três consumidores: o bot do tópico farmácia, o bot do tópico mercado e o bot revisor.
 - A lista de produtos fica no repo (data/produtos.json); o preço vem das checagens no Zaffari e na Panvel. Sem vínculo com a planilha de marcas do Notion.
+
+## 17. Moda
+
+- O bot de moda checa as lojas listadas nos favoritos da Shein da operadora (data/lojas_shein.json), 3 vezes ao dia.
+- Cada checagem roda em horário sorteado, até 1 hora antes de cada slot de posts de moda do cronograma (os posts de moda saem 15 minutos antes do horário de postagem).
