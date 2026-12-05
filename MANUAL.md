@@ -10,7 +10,8 @@ Regras que o programa aplica a cada achado antes de postar. Este manual descreve
 4. Reprovou: não posta e registra o motivo.
 5. Todo achado vem com um link de afiliado do operador. Link que o operador já enviou com o código dele serve direto. Se o marketplace permite gerar o link por sessão logada, o programa gera (Mercado Livre). Na Amazon o programa não gera o link: usa só o link enviado pelo operador.
 6. Nunca usar link de afiliado de terceiros. Nunca postar sem link de afiliado do operador.
-7. Só postar o que o operador selecionou ou o que passou na verificação. Não repassar tudo o que aparece nos grupos.
+7. O link do post é SEMPRE a oferta mais barata da internet (Mercado Livre, Amazon, Shopee, ou Nike via Awin para tênis), com o link de afiliado do operador quando existir. Zaffari e Panvel servem apenas como referência de preço cheio (o "de"). Nunca linkar zaffari.com.br nem panvel.com nos posts.
+8. Só postar o que o operador selecionou ou o que passou na verificação. Não repassar tudo o que aparece nos grupos.
 
 ## 2. Âncora do "de" (preço riscado)
 
@@ -24,8 +25,8 @@ Lojas aleatórias não servem de âncora. Atacadão e outros atacarejos não sã
 
 Regras da âncora:
 
-- Zaffari e Panvel entram só como preço cheio, nunca com promoção deles. Servem de comparativo, nunca de link.
-- A Panvel também funciona como marketplace: só vale produto vendido e entregue pela própria Panvel. Terceiros dentro da Panvel ficam de fora (o bot 3 já filtra isso na busca).
+- Zaffari e Panvel entram só como preço cheio, nunca com promoção deles. Servem apenas como referência do "de", nunca de link do post.
+- A Panvel só vale pelo que é vendido pela própria Panvel (não pelo marketplace dela).
 - Se o Zaffari não vende o produto (ex.: embalagem grande), a âncora Zaffari não existe. Usar loja oficial ou marketplace.
 - Em maquiagem, o "de" riscado é o preço cheio da Sephora. A promoção da Sephora não elimina o item; conta só o preço cheio.
 - O "de" que o vendedor inventa no próprio anúncio não vale sozinho.
@@ -40,13 +41,9 @@ Reprovar quando:
 - a autenticidade do vendedor não é clara (conferir selo de loja oficial, número de vendas, avaliações e reclamações);
 - a mesma oferta já está mais barata na loja oficial ou na Amazon com o mesmo modelo.
 
-Regra de decisão do vendedor (operador, 05/12):
-
-- Loja oficial (selo de loja oficial no marketplace ou site oficial da marca): aprova instantâneo.
-- Vendedor terceiro: analisar quantidade de vendas, reputação e comentários. Passa se vendas >= min_seller_sales, nota >= min_seller_rating e avaliações >= min_seller_reviews (parâmetros no config.json). Evidência abaixo do mínimo: reprova.
-- ⚖️ só para o que ficar ambíguo: página que não expõe vendas/reputação, loja fora da base conhecida, preço ilegível.
-
 Aprovar com ressalva (⚖️) quando o anúncio é o mais barato mas o vendedor é terceiro sem histórico ruim. A ressalva é registrada.
+
+Só posta quando a oferta linkada está realmente mais barata que a referência de preço cheio (o "de"). Se o marketplace está mais caro que o Zaffari (ou Panvel, ou loja oficial), não é promoção e o item não entra.
 
 Sem percentual mínimo de desconto. Se a queda é real, passa, mesmo com 9% ou 20%. O percentual inflado do anúncio não importa; importa o preço contra a âncora.
 
@@ -117,7 +114,7 @@ Regras de roteamento:
 
 ## 7. Texto do post
 
-- Título de uma linha, explicativo e objetivo, nome do produto mais a marca, em minúsculas, com o prefixo ☆.
+- Título de uma linha, explicativo e objetivo, com o NOME GENÉRICO/categoria que a pessoa pesquisa (ex.: "fertilizante", "exaustor", "substrato"), em minúsculas, com o prefixo ☆. A marca não vai no título; ela é detalhe interno. Produtos do mesmo tipo entram na mesma categoria (ex.: farinha de ossos é fertilizante).
 - Linha de preço: valor "de" riscado e valor atual, com o comparativo da âncora. Queda percentual entre parênteses só quando fizer sentido. Cupom indicado quando o preço depende dele.
 - Nome do marketplace sem parênteses, seguido do emoji fixo do grupo (configurável).
 - Sem copy, sem hashtag.
