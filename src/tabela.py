@@ -217,6 +217,32 @@ def send_telegram(token, chat_id, texto):
         return False
 
 
+ML_API = "https://api.mercadolibre.com/sites/MLB/search?q={termo}&limit=5"
+
+
+def oferta_ml(termo):
+    """Oferta mais barata do Mercado Livre pro termo (API publica, sem
+    afiliado — a conversao pro link dela e feita pelo posts agent).
+    Regra dela: o link do post NUNCA e Zaffari/Panvel (so referencia de
+    preco cheio); e sempre a oferta mais barata da internet. Prefere
+    loja oficial; senao, a mais barata."""
+    try:
+        r = get_json(ML_API.format(termo=urllib.parse.quote(termo)))
+    except Exception as e:
+        print("ml falhou para '%s': %s" % (termo, e), file=sys.stderr)
+        return None
+    itens = r.get("results") or []
+    if not itens:
+        return None
+    oficiais = [i for i in itens if i.get("official_store_id")]
+    escolhido = min(oficiais or itens, key=lambda i: i.get("price") or 1e18)
+    if not escolhido.get("permalink"):
+        return None
+    return {"titulo": escolhido.get("title"), "preco": escolhido.get("price"),
+            "link": escolhido.get("permalink"),
+            "oficial": bool(escolhido.get("official_store_id"))}
+
+
 # -------------------------------------------------------------------- main
 
 def main():
@@ -263,12 +289,17 @@ def main():
             ultimo = (anterior.get(p["nome"], {}).get(loja) or {}).get("preco")
             caiu = ultimo and r["preco"] < ultimo
             if em_promo or caiu:
+                oferta = oferta_ml(p["nome"])
+                if not oferta or not oferta.get("link"):
+                    continue  # sem oferta de marketplace, nao posta (regra dela)
                 postaveis.append({
                     "titulo": r.get("titulo_loja") or p["nome"],
                     "preco": r["preco"],
                     "preco_de": r.get("preco_de") or ultimo,
-                    "link_original": r.get("link"),
-                    "marketplace": loja,
+                    "link_original": oferta["link"],
+                    "oferta_ml": oferta,
+                    "referencia_preco": loja,
+                    "marketplace": "mercado livre",
                     "veredito": "ok",
                     "topico": (p["topico"] or "geral").lower(),
                 })
