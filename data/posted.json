@@ -6745,5 +6745,31 @@
   "veredito": "ok",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/lobaopromo/220502"
+ },
+ {
+  "ts": "2026-12-05T20:03:51.415290+00:00",
+  "message_id": null,
+  "titulo": "Tênis West Coast Branco",
+  "texto_original": "Tênis West Coast Branco\n\nDe R$ 299 Por R$ 91 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/1J78czt",
+  "preco": 91.0,
+  "preco_de": 299.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-west-coast-143-nevada-white-black-branco-preto/up/MLBU4823110179",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154767"
+ },
+ {
+  "ts": "2026-12-05T20:03:54.371995+00:00",
+  "message_id": null,
+  "titulo": "VAI DIZER QUE NÃO QUER UM DOCINHO 💪",
+  "texto_original": "VAI DIZER QUE NÃO QUER UM DOCINHO 💪\ne ainda tem proteína\n\nIntegralmedica Whey Crisp Bar Trufa Avelã - 12 Unidades\n\n💵 De R$ 112 por R$ 69,95 (-38%) no Pix (5,83 cada)\n\n👉 https://amzlink.to/az0jZCsYL0vVK",
+  "preco": 69.95,
+  "preco_de": 112.0,
+  "link_original": "https://www.amazon.com.br/Integralmedica-Crisp-Trufa-Avel%C3%A3-Unidades/dp/B07G7KBWBW",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/220503"
  }
 ]
