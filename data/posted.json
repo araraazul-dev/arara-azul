@@ -7863,5 +7863,31 @@
   "veredito": "ok",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/154791"
+ },
+ {
+  "ts": "2026-12-05T23:58:22.793349+00:00",
+  "message_id": null,
+  "titulo": "Boné Tommy Hilfiger Classic",
+  "texto_original": "Boné Tommy Hilfiger Classic\n\nDe R$ 319 Por R$ 132 no Pix 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1ASoqAL",
+  "preco": 132.0,
+  "preco_de": 319.0,
+  "link_original": "https://www.mercadolivre.com.br/bone-tommy-hilfiger-masculino-classic-cap-flag-tape-vermelho/up/MLBU3379478063",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/154793"
+ },
+ {
+  "ts": "2026-12-05T23:58:28.065058+00:00",
+  "message_id": 466,
+  "titulo": "TELA CURVA PRA VOCÊ PARAR DE CULPAR O LAG 🖥️",
+  "texto_original": "TELA CURVA PRA VOCÊ PARAR DE CULPAR O LAG 🖥️\n\nMonitor Gamer Curvo ASUS TUF 34\" WQHD 250Hz 0.5ms Fast VA FreeSync\n\n💵 De R$ 2.114 por R$ 1.625 (-23%)\n\n👉 https://s.shopee.com.br/6q2pHhPVIt?lp=aff",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://shopee.com.br/opaanlp/1930141978/22699879214",
+  "marketplace": "shopee",
+  "veredito": "reprovado",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/220578"
  }
 ]
