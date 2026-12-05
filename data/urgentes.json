@@ -644,6 +644,21 @@
    "fonte": "https://t.me/promonocontext/154673",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T13:00:39.546071-03:00"
+  },
+  {
+   "ts": "2026-12-05T16:01:53.193341+00:00",
+   "message_id": null,
+   "titulo": "Tênis Puma Suede XL",
+   "texto_original": "Tênis Puma Suede XL\n\nDe R$ 400 Por R$ 81 💵\nUse o Cupom: MODODIVA 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1hNoJvt",
+   "preco": 81.0,
+   "preco_de": 400.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-puma-suede-xl-academia-skatista-treino-leve-promocao/up/MLBU5592248271",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154674",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T13:01:53.437720-03:00"
   }
  ]
 }

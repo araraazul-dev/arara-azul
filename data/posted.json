@@ -4067,5 +4067,31 @@
   "veredito": "reprovado",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/220394"
+ },
+ {
+  "ts": "2026-12-05T16:01:51.907670+00:00",
+  "message_id": 360,
+  "titulo": "LOLA MILAGROSO",
+  "texto_original": "LOLA MILAGROSO\n\n🧴 Milagre Creme para Pentear 450g Lola Cosmetics\n\n🔥 POR 22,49\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/UE37cVwS",
+  "preco": 22.49,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B07GTMGKY1",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139584"
+ },
+ {
+  "ts": "2026-12-05T16:01:53.193341+00:00",
+  "message_id": null,
+  "titulo": "Tênis Puma Suede XL",
+  "texto_original": "Tênis Puma Suede XL\n\nDe R$ 400 Por R$ 81 💵\nUse o Cupom: MODODIVA 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1hNoJvt",
+  "preco": 81.0,
+  "preco_de": 400.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-puma-suede-xl-academia-skatista-treino-leve-promocao/up/MLBU5592248271",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154674"
  }
 ]
