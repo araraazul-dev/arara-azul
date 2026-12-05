@@ -61,8 +61,14 @@ def get_json(url, headers=None, metodo="GET", corpo=None):
     hdrs.update(headers or {})
     dados = json.dumps(corpo).encode("utf-8") if corpo is not None else None
     req = urllib.request.Request(url, data=dados, headers=hdrs, method=metodo)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8", "replace"))
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.loads(resp.read().decode("utf-8", "replace"))
+    except urllib.error.HTTPError as e:
+        corpo_erro = e.read().decode("utf-8", "replace")[:500]
+        print("ERRO HTTP %s em %s" % (e.code, url))
+        print("resposta:", corpo_erro)
+        raise
 
 
 # ------------------------------------------------------------------ notion
