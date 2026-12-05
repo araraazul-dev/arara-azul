@@ -36,18 +36,18 @@ Regras da âncora:
 Reprovar quando:
 
 - o preço é crônico: o "de" nunca foi praticado e o preço atual é o normal do produto;
-- não é o anúncio mais barato do mesmo produto no marketplace;
 - o produto é genérico sem marca, vendedor terceiro suspeito, ou há indício de réplica;
-- a autenticidade do vendedor não é clara (conferir selo de loja oficial, número de vendas, avaliações e reclamações);
-- a mesma oferta já está mais barata na loja oficial ou na Amazon com o mesmo modelo.
+- a autenticidade do vendedor não é clara (conferir selo de loja oficial, número de vendas, avaliações e reclamações).
 
-Aprovar com ressalva (⚖️) quando o anúncio é o mais barato mas o vendedor é terceiro sem histórico ruim. A ressalva é registrada.
+Aprovar com ressalva (⚖️) quando o vendedor é terceiro sem histórico ruim. A ressalva é registrada.
 
 Só posta quando a oferta linkada está realmente mais barata que a referência de preço cheio (o "de"). Se o marketplace está mais caro que o Zaffari (ou Panvel, ou loja oficial), não é promoção e o item não entra.
 
 Sem percentual mínimo de desconto. Se a queda é real, passa, mesmo com 9% ou 20%. O percentual inflado do anúncio não importa; importa o preço contra a âncora.
 
-Promoção real é promoção mesmo se outra loja vende igual ou mais barato em promoção própria. O que elimina é preço crônico ou não ser o mais barato do marketplace.
+Critério de aprovação (operador, 05/12): promoção = preço abaixo do preço cheio da loja âncora. Não exige ser o mais barato entre lojas nem o anúncio mais barato do marketplace. Se a mesma oferta existe mais barata em outra loja confiável, o item continua aprovado e o post sai com o link da oferta mais barata (regra 7).
+
+Queda grande de preço não é suspeita. Vendedor oficial com desconto grande aprova. O que elimina é preço crônico.
 
 Preço e cor/variação devem ser lidos na página do anúncio do link usado, antes de postar. Dados de agregadores podem estar defasados: o preço ao vivo manda.
 
