@@ -8,9 +8,15 @@
     "urubupromo"
   ],
   "anchor_domains": {
-    "zaffari": ["zaffari.com.br"],
-    "panvel": ["panvel.com.br"],
-    "sephora": ["sephora.com.br"]
+    "zaffari": [
+      "zaffari.com.br"
+    ],
+    "panvel": [
+      "panvel.com.br"
+    ],
+    "sephora": [
+      "sephora.com.br"
+    ]
   },
   "marketplace_domains": [
     "mercadolivre.com.br",
@@ -45,21 +51,167 @@
     "eau de parfum"
   ],
   "topic_keywords": {
-    "farmacia": ["vitamina", "suplemento", "creatina", "remedio", "remédio", "absorvente", "protetor solar", "dipirona", "omega", "whey", "multivitaminico", "multivitamínico"],
-    "makes": ["base ", "batom", "gloss", "mascara de cilios", "máscara de cílios", "corretivo", "blush", "iluminador", "paleta", "rimel", "rímel"],
-    "cosmeticos": ["creme facial", "hidratante", "serum", "sérum", "shampoo", "condicionador", "sabonete", "desodorante", "oleo corporal", "óleo corporal"],
-    "pets": ["ração", "racao", "petisco", "gato", "cachorro", "pet "],
-    "mercado": ["oreo", "biscoito", "café", "cafe", "arroz", "feijão", "feijao", "leite", "azeite", "chocolate", "macarrão", "macarrao", "açúcar", "acucar", "suco", "refrigerante", "cerveja", "água", "agua "],
-    "eletronicos": ["fone", "mouse", "teclado", "smart tv", "iphone", "celular", "carregador", "cabo usb", "smartwatch", "relogio inteligente", "caixa de som", "alexa", "echo ", "tablet", "notebook", "monitor "],
-    "domesticos": ["panela", "mop", "escova secadora", "organizador", "aspirador", "airfryer", "air fryer", "cafeteira", "liquidificador", "batedeira", "ventilador"],
-    "bazar": ["pote", "utensilio", "utensílio", "faqueiro", "talher", "garrafa", "copo", "tupperware", "caboide"],
-    "calcados": ["tênis", "tenis", "chinelo", "sandália", "sandalia", "sapato", "bota "],
-    "moda": ["bolsa", "camiseta", "vestido", "blusa", "calça", "calca", "short", "jaqueta", "moletom", "meia"],
-    "livros": ["livro", "box harry", "mangá", "manga"],
-    "carros": ["carro", "automotivo", "pneu", "bomba de ar"],
-    "esportes": ["bicicleta", "halter", "caneleira", "camisa de time"],
-    "camping": ["barraca", "camping", "colchão inflavel", "colchao inflavel"],
-    "unhas": ["esmalte", "unha", "alicate de cuticula", "alicate de cutícula"]
+    "farmacia": [
+      "vitamina",
+      "suplemento",
+      "creatina",
+      "remedio",
+      "remédio",
+      "absorvente",
+      "protetor solar",
+      "dipirona",
+      "omega",
+      "whey",
+      "multivitaminico",
+      "multivitamínico"
+    ],
+    "makes": [
+      "base ",
+      "batom",
+      "gloss",
+      "mascara de cilios",
+      "máscara de cílios",
+      "corretivo",
+      "blush",
+      "iluminador",
+      "paleta",
+      "rimel",
+      "rímel"
+    ],
+    "cosmeticos": [
+      "creme facial",
+      "hidratante",
+      "serum",
+      "sérum",
+      "shampoo",
+      "condicionador",
+      "sabonete",
+      "desodorante",
+      "oleo corporal",
+      "óleo corporal"
+    ],
+    "pets": [
+      "ração",
+      "racao",
+      "petisco",
+      "gato",
+      "cachorro",
+      "pet "
+    ],
+    "mercado": [
+      "oreo",
+      "biscoito",
+      "café",
+      "cafe",
+      "arroz",
+      "feijão",
+      "feijao",
+      "leite",
+      "azeite",
+      "chocolate",
+      "macarrão",
+      "macarrao",
+      "açúcar",
+      "acucar",
+      "suco",
+      "refrigerante",
+      "cerveja",
+      "água",
+      "agua "
+    ],
+    "eletronicos": [
+      "fone",
+      "mouse",
+      "teclado",
+      "smart tv",
+      "iphone",
+      "celular",
+      "carregador",
+      "cabo usb",
+      "smartwatch",
+      "relogio inteligente",
+      "caixa de som",
+      "alexa",
+      "echo ",
+      "tablet",
+      "notebook",
+      "monitor "
+    ],
+    "domesticos": [
+      "panela",
+      "mop",
+      "escova secadora",
+      "organizador",
+      "aspirador",
+      "airfryer",
+      "air fryer",
+      "cafeteira",
+      "liquidificador",
+      "batedeira",
+      "ventilador"
+    ],
+    "bazar": [
+      "pote",
+      "utensilio",
+      "utensílio",
+      "faqueiro",
+      "talher",
+      "garrafa",
+      "copo",
+      "tupperware",
+      "caboide"
+    ],
+    "calcados": [
+      "tênis",
+      "tenis",
+      "chinelo",
+      "sandália",
+      "sandalia",
+      "sapato",
+      "bota "
+    ],
+    "moda": [
+      "bolsa",
+      "camiseta",
+      "vestido",
+      "blusa",
+      "calça",
+      "calca",
+      "short",
+      "jaqueta",
+      "moletom",
+      "meia"
+    ],
+    "livros": [
+      "livro",
+      "box harry",
+      "mangá",
+      "manga"
+    ],
+    "carros": [
+      "carro",
+      "automotivo",
+      "pneu",
+      "bomba de ar"
+    ],
+    "esportes": [
+      "bicicleta",
+      "halter",
+      "caneleira",
+      "camisa de time"
+    ],
+    "camping": [
+      "barraca",
+      "camping",
+      "colchão inflavel",
+      "colchao inflavel"
+    ],
+    "unhas": [
+      "esmalte",
+      "unha",
+      "alicate de cuticula",
+      "alicate de cutícula"
+    ]
   },
   "topics": {
     "general": 1,
@@ -85,5 +237,24 @@
     "bazar": 131,
     "jardinagem": 35,
     "grow": 36
+  },
+  "lembretes": {
+    "ativado": true,
+    "timezone": "America/Sao_Paulo",
+    "mensagem": "⏰ Hora de olhar os grupos de WhatsApp! Entra la e lista as promocoes que estao rolando.",
+    "janelas": [
+      {
+        "inicio": "05:00",
+        "fim": "06:00"
+      },
+      {
+        "inicio": "11:00",
+        "fim": "12:00"
+      },
+      {
+        "inicio": "17:00",
+        "fim": "18:00"
+      }
+    ]
   }
 }
