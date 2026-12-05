@@ -7720,5 +7720,44 @@
   "veredito": "ok",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/154786"
+ },
+ {
+  "ts": "2026-12-05T22:58:47.665557+00:00",
+  "message_id": null,
+  "titulo": "Relógio Analógico Dumont Berlim",
+  "texto_original": "Relógio Analógico Dumont Berlim\n\nDe R$ 279 Por R$ 129 em 4x 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1xEgBCY",
+  "preco": 129.0,
+  "preco_de": 279.0,
+  "link_original": "https://www.mercadolivre.com.br/relogio-dumont-berlim-analogico-masculino-de-aco-prata-e-preto/p/MLB19976235",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/154787"
+ },
+ {
+  "ts": "2026-12-05T22:58:48.650255+00:00",
+  "message_id": null,
+  "titulo": "Tênis Tesla Flow Black Gold",
+  "texto_original": "Tênis Tesla Flow Black Gold\n\nDe R$ 349 Por R$ 237 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/2Waqyv2",
+  "preco": 237.0,
+  "preco_de": 349.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-tesla-flow-black-gold-unissex-preto-bege/up/MLBU3802265015",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154788"
+ },
+ {
+  "ts": "2026-12-05T22:58:54.219035+00:00",
+  "message_id": 461,
+  "titulo": "NIKE NO PEITO",
+  "texto_original": "NIKE NO PEITO\n\n✔️ Camiseta Nike Sportswear Icon Futura\n\n🔥 DE 129,99 | POR 59,99 no Pix\n🔗 https://tidd.ly/3XicBVK",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.nike.com.br/camiseta-nike-sportswear-icon-futura-masculina-016388.html?aw_affid=903943&awc=17652_1796511529_a0ff308d6ecf058254261b11468c358b&utm_source=Zanox&utm_medium=903943&utm_campaign=Gatuna+-+Geral&utm_content=GATUNO-SPLIT&utm_term=Social+Content&af_channel=903943",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/gatunopromos/139673"
  }
 ]
