@@ -49,6 +49,7 @@ def send_telegram(token, chat_id, texto):
         "chat_id": chat_id,
         "text": texto,
         "disable_web_page_preview": True,
+        "disable_notification": True,   # regra dela: tudo no grupo chega mutado
     }).encode("utf-8")
     req = urllib.request.Request(api, data=payload,
                                  headers={"Content-Type": "application/json",
