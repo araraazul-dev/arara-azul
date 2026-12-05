@@ -5195,5 +5195,57 @@
     "slot_horario": "18:00"
    }
   ]
+ },
+ {
+  "gerado_em": "2026-12-05T18:17:25.427507-03:00",
+  "turno": "noite",
+  "slot_horario": "18:30",
+  "topicos": [
+   "bazar"
+  ],
+  "posts": [
+   {
+    "ts": "2026-12-05T15:23:21.086515+00:00",
+    "message_id": null,
+    "titulo": "BUNITINHO ESSE",
+    "texto_original": "BUNITINHO ESSE\n\n✅ Copo Stanley Quencher Cream 591ml\n\n🔥 DE 289 | POR 115,82 em 4x\n🎟 Resgate o cupom: IMPERDIVEL30\n\n🔗 https://amzn.divulgador.link/8l0usGxn\n\n🔹 Oferta exclusiva membros Amazon Prime",
+    "preco": 115.82,
+    "preco_de": 289.0,
+    "link_original": "https://www.amazon.com.br/dp/B0GT25X4FT?tag=gatuna.tel-20",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "bazar",
+    "fonte": "https://t.me/gatunopromos/139574",
+    "slot_horario": "18:30"
+   },
+   {
+    "ts": "2026-12-05T20:59:57.495440+00:00",
+    "message_id": null,
+    "titulo": "NÃO GRUDE OS OVOS",
+    "texto_original": "NÃO GRUDE OS OVOS\n\n🍳 Frigideira de Indução em Alumínio LYOR Granilite Bege 20cm\n\n🔥 DE 67,40 | POR 49,01\n🔗 https://amzn.divulgador.link/aBRMqwfn",
+    "preco": 49.01,
+    "preco_de": 67.4,
+    "link_original": "https://www.amazon.com.br/Frigideira-Alum%C3%ADnio-Revestimento-Cer%C3%A2mico-Granilite/dp/B0C7DNNYVL",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139653",
+    "slot_horario": "18:30"
+   },
+   {
+    "ts": "2026-12-05T21:17:05.606953+00:00",
+    "message_id": null,
+    "titulo": "FICA USANDO PRETO PARA NÃO LAVAR ROUPA",
+    "texto_original": "FICA USANDO PRETO PARA NÃO LAVAR ROUPA\n\nSabão em pó Omo  2Kg\n\nde 35,53 por 24,99 à vista\nPuro Cuidado: https://link.amazon/B0geepgCZ\nTodo Ciclo: https://link.amazon/B06KJc2B6",
+    "preco": 24.99,
+    "preco_de": 35.53,
+    "link_original": "https://www.amazon.com.br/Lava-Roupas-Omo-Puro-Cuidado-Caixa/dp/B0HD2DR2YP",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/pobres/46852",
+    "slot_horario": "18:30"
+   }
+  ]
  }
 ]
