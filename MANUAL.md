@@ -57,7 +57,6 @@ Preço e cor/variação devem ser lidos na página do anúncio do link usado, an
 - Perfumes em geral (inclui perfumes da Natura).
 - Itens sem link de afiliado do operador.
 - Itens reprovados na verificação.
-- Sementes (o termo "semente" é bloqueado, em especial no tópico grow).
 
 Duplicatas: de produtos não luxo, postar só a mais barata. Postar só quando o preço é realmente mais barato.
 
