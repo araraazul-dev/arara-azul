@@ -39,6 +39,12 @@ Reprovar quando:
 - a autenticidade do vendedor não é clara (conferir selo de loja oficial, número de vendas, avaliações e reclamações);
 - a mesma oferta já está mais barata na loja oficial ou na Amazon com o mesmo modelo.
 
+Regra de decisão do vendedor (operador, 05/12):
+
+- Loja oficial (selo de loja oficial no marketplace ou site oficial da marca): aprova instantâneo.
+- Vendedor terceiro: analisar quantidade de vendas, reputação e comentários. Passa se vendas >= min_seller_sales, nota >= min_seller_rating e avaliações >= min_seller_reviews (parâmetros no config.json). Evidência abaixo do mínimo: reprova.
+- ⚖️ só para o que ficar ambíguo: página que não expõe vendas/reputação, loja fora da base conhecida, preço ilegível.
+
 Aprovar com ressalva (⚖️) quando o anúncio é o mais barato mas o vendedor é terceiro sem histórico ruim. A ressalva é registrada.
 
 Sem percentual mínimo de desconto. Se a queda é real, passa, mesmo com 9% ou 20%. O percentual inflado do anúncio não importa; importa o preço contra a âncora.
