@@ -1,0 +1,399 @@
+{
+ "atualizado": "5 dez 2026, 14h02 GMT",
+ "temas": {
+  "Bots e funções": [
+   {
+    "decisao": "Bot 1, leitor dos grupos de promoção: lê os 6 canais t.me a cada 5 min e checa preço/vendedor/comentário",
+    "literal": "\"a gente já tá fazendo então o que vai ficar lendo os grupos de promoções\"",
+    "ref": "5 dez 6:18 GMT",
+    "status": "feito",
+    "depende": "GitHub dela"
+   },
+   {
+    "decisao": "Bot 2, lembretes no grupo 3x/dia",
+    "literal": "\"mandar lá naquele grupo um lembrete para ti três vezes ao dia\"",
+    "ref": "5 dez 6:18:51 GMT",
+    "status": "feito",
+    "depende": "GitHub dela; DIVERGÊNCIA A CONFIRMAR: spec da morcegueta (83-96) diz 4 lembretes com turnos sorteados 5-6h/11-12h/17-18h + 15 min de imagens + banco de imagens"
+   },
+   {
+    "decisao": "Bot 3, tabela de preços Zaffari/Panvel toda manhã, lista às 5:30",
+    "literal": "\"O terceiro bot, ele vai todas as manhãs fazer uma tabela de preços dos produtos do Zafari e da Panvel... te mandar uma lista às 5:30 da manhã\"",
+    "ref": "5 dez 6:19:59 GMT",
+    "status": "feito",
+    "depende": "GitHub dela; confirmar se o \"tabela 4h\" implementado bate com a lista das 5:30"
+   },
+   {
+    "decisao": "Bot 4, pesquisa nos grupos e marketplaces com chave API da Shopee (Amazon em breve)",
+    "literal": "\"ele vai fazer uma pesquisa tanto nos grupos de promoções quanto nos marketplaces em geral. Na Shopee a gente tem chave API\"",
+    "ref": "5 dez 6:21:37 GMT",
+    "status": "feito parcial",
+    "depende": "GitHub dela; confirmar chave da Amazon quando sair"
+   },
+   {
+    "decisao": "Bot 5, produtos do Telegram sem relação com Zaffari/Pão de Açúcar (carros e o resto)",
+    "literal": "\"mais um bot rodando pegando os produtos do Telegram que não tem relação com o Zafari\"",
+    "ref": "5 dez 6:22:46 GMT",
+    "status": "feito",
+    "depende": "GitHub dela"
+   },
+   {
+    "decisao": "Bot 6, organizador: organiza outputs por tópico e horário, 3 turnos, listas prontas 6:55/11:55/17:55, chama ela",
+    "literal": "\"ele pega todos os outputs de todos esses bots... organizado por tópico... Às 6:55 esse bot tem que ter uma lista de tudo que ele vai postar no próximo turno\"",
+    "ref": "5 dez 6:23:57 e 6:24:32 GMT",
+    "status": "feito",
+    "depende": "GitHub dela"
+   },
+   {
+    "decisao": "Bot de notificações 🔥/❤️‍🔥 e notificação por reação para produtos em negrito",
+    "literal": "\"Eu quero criar uma reação, então, para todos os produtos que a gente deixa em negrito\"",
+    "ref": "morcegueta 83-96; 4 dez 12:20:55 GMT",
+    "status": "pendente",
+    "depende": "Main"
+   },
+   {
+    "decisao": "Bot de recaps: 4 posts/dia, semana, quinzena, mês, semestre (jun/dez), anual (dez)",
+    "literal": "spec da morcegueta",
+    "ref": "morcegueta 83-96",
+    "status": "pendente",
+    "depende": "Main; regras: só uma variante por produto (4 dez 11:44:14); semanal só mercado/farmácia/bazar (3 dez 13:36); só posta quando a economia somada supera o mercado (2 dez 4:52:32); comparativo pelo preço cheio (4 dez 2:21:17)"
+   },
+   {
+    "decisao": "Bot de notificação por palavra-chave: POR INSCRITO, cada inscrito envia a própria palavra-chave ao bot e recebe os posts com ela",
+    "literal": "\"A pessoa que define a palavra-chave, meu amor... ela fala uma palavra-chave para o bot e o bot fica encaminhando todos os posts que tem aquela palavra-chave\" / \"Eu não tenho palavras-chave... Cada inscrito vai enviar a palavra-chave que quer monitorar\"",
+    "ref": "áudios 13:44:28 e 13:48:59 GMT; origem 2 dez 6:58 e 13:17-13:21",
+    "status": "errado",
+    "depende": "Main (o palavras_chave.py de hoje está com lista pré-programada; refazer por inscrito)"
+   },
+   {
+    "decisao": "Bot de revisão horária da conversa: de hora em hora revisa e documenta tudo",
+    "literal": "\"eu vou fazer um grupo, tu vai colocar um bot nesse grupo para de uma em uma hora revisar a nossa conversa\" / \"O bot que revisa toda a nossa conversa a cada uma hora e documenta tudo que é importante\"",
+    "ref": "13:46:32 e 11:00:39 GMT",
+    "status": "feito por agente Instinct, não no GitHub",
+    "depende": "Main; ela vai criar o grupo; meta: migrar para bot no GitHub"
+   },
+   {
+    "decisao": "Bot conversor de links em afiliado com mensagem de boas-vindas; converter é UM comando dentro dele",
+    "literal": "\"Tu não consegue fazer um bot no Telegram que converte os links para mim?\" / \"transformar um link em um desconto vai ser um comando dentro dele e não a única coisa que ele faz\"",
+    "ref": "4 dez 2:14:08; 2 dez 3:00:05 e 5:15:27",
+    "status": "não confirmado",
+    "depende": "Main (código do onsinhabot não localizado)"
+   },
+   {
+    "decisao": "Paridade PT/EN: toda atualização sai no OncinhaBot (PT) e no OncinhasBot (EN); o bot gringo é exatamente igual ao brasileiro",
+    "literal": "\"toda atualização no OncinhaBot a gente posta na versão português... e na versão em inglês\" / \"Tudo que tu faz no brasileiro, tu faz no gringo também.\"",
+    "ref": "5 dez 10:58:59; 4 dez 2:11:00",
+    "status": "não confirmado",
+    "depende": "Main"
+   }
+  ],
+  "Regras de curadoria": [
+   {
+    "decisao": "Só posta com link de afiliada dela; nunca link de afiliado de terceiros",
+    "literal": "\"tu nao ta postando sem meus links ne\"",
+    "ref": "voz 58784306",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "O link do post é a oferta mais barata; Zaffari/Pão de Açúcar só referência do \"de\", nunca linkados",
+    "literal": "\"estar em promoção\" = abaixo do preço cheio da âncora",
+    "ref": "58926875",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Preço crônico descarta; desconto grande não é suspeita; promoção de outra loja não elimina",
+    "literal": "\"nao eh so pq a magalu vende q nao eh promo real\"",
+    "ref": "61774977",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Magalu: loja dela criada, links convertidos para magazinevoce.com.br/onsapintada; \"agora entra\" nos posts (A CONFIRMAR)",
+    "literal": "\"agora entra\"",
+    "ref": "adm 251; loja 13:15 GMT",
+    "status": "pendente de confirmação",
+    "depende": "ela confirma; Main aplica"
+   },
+   {
+    "decisao": "Perfume POSTA, tópico cosméticos (veto cancelado); Boticário/Natura/Eudora/Siàge liberados",
+    "literal": "\"PASSA PERFUME SIM KRLH\"",
+    "ref": "adm 230; veto cancelado adm 169-182 12:55; revogação 12:24",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Roupa do Mercado Livre não posta; roupa só da Shein",
+    "literal": "\"nao posta roupa do ML\" / \"so da shein\"",
+    "ref": "adm 212/214",
+    "status": "feito",
+    "depende": "pipeline; pend: tênis entram? (leitura: não)"
+   },
+   {
+    "decisao": "Anúncio sem comentários para validar o vendedor: descarta",
+    "literal": "\"sem comentario descarta\"",
+    "ref": "adm 239",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Amazon bloqueia robô: quando não der para conferir vendedor/avaliação, posta mesmo assim (ela só clica em vendedor oficial)",
+    "literal": "\"pode postar mesmo assim, que todos os que eu estou clicando são vendedor oficial\"",
+    "ref": "adm 139",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Origem Telegram = vendedores decentes; suspeita maior nos de WhatsApp",
+    "literal": "\"Os mais suspeitos são do WhatsApp, esses do Telegram eles colocam tudo vendedor decente.\"",
+    "ref": "adm 140",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Divergência de preço canal x ao vivo: posta com o preço do canal, não sobe para ela; se diverge mas segue abaixo do \"de\" crônico compatível com outras lojas, posta igual",
+    "literal": "\"posta igual a pessoa postou\" / \"Tu posta igual, caralho.\"",
+    "ref": "adm 186-200; áudio 236",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "\"De\" inflado: se o preço final está abaixo do mercado, posta mantendo o \"de\" do anúncio",
+    "literal": "\"pode postar igual porque é promoção igual\" / \"e mantém o antes do anúncio\"",
+    "ref": "adm 161/162",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Prioridade de marketplace: 1º maior comissão; empate ML, depois Amazon, depois Magalu (frete)",
+    "literal": "áudios adm 169-182",
+    "ref": "5 dez 12:55 GMT",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Falsificável: checar comentários do anúncio antes de subir dúvida",
+    "literal": "áudios adm 169-182",
+    "ref": "5 dez 12:55 GMT",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Avaliação mostra o \"de\" e o preço em outros sites; título tem que identificar o produto",
+    "literal": "\"quanto era antes?\" / \"e qto ta em outros sites\" / \"isso q vc tem q avaliar\" / \"kit premium pra cabelinho eu nem sei oq é\"",
+    "ref": "adm 255-258",
+    "status": "pendente de formato",
+    "depende": "Main propõe, ela confirma"
+   },
+   {
+    "decisao": "Vereditos sobem em UMA linha: \"reprovado: produto, motivo\"; o que passa não sobe, só exceções; dedupe antes",
+    "literal": "\"eu ja disse q post q nao passa eh uma linha so q mands\" / \"so o motivo e o produto\"",
+    "ref": "adm 245/246/219/220",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Não divulga remédio; cupom GANHE120 (Nike) não comissionado, proibido com link de afiliada",
+    "literal": "status Awin 12:53 GMT",
+    "ref": "5 dez 12:53",
+    "status": "feito",
+    "depende": "pipeline"
+   }
+  ],
+  "Afiliados": [
+   {
+    "decisao": "Awin: Nike BR APROVADA 04/12; Azul BR e Panvel BR rejeitadas; pendentes adidas BR, PUMA BR, Decathlon BR, L'Occitane BR, SHEIN UK, SHEIN US; Rakuten sem novidade",
+    "literal": "relato da Main lido do Gmail + painel",
+    "ref": "5 dez 12:53 GMT",
+    "status": "feito (status)",
+    "depende": "Main monitora e-mails"
+   },
+   {
+    "decisao": "Parceiro Magalu: loja criada (nome sem acento, área Utilidades domésticas); MEI não serve, só PF; dados de recebimento pendentes (mínimo R$50, pagamento dias 4 e 19, INSS 11%)",
+    "literal": "\"Então faz o cadastro para mim como afiliada na Magalu.\"",
+    "ref": "morcegueta 166; loja 13:15 GMT",
+    "status": "feito (loja); pendente (recebimento)",
+    "depende": "ela passa PIS/conta quando tiver"
+   },
+   {
+    "decisao": "Aprovações Awin/Rakuten chegam por e-mail: ler o Gmail dela",
+    "literal": "\"awin e rakuten é só ler no email\"",
+    "ref": "morcegueta 165",
+    "status": "feito",
+    "depende": "Main lê o Gmail"
+   }
+  ],
+  "Lojas e âncoras": [
+   {
+    "decisao": "Âncoras do \"de\": loja oficial da marca, Zaffari (mercado), Panvel (farmácia), o próprio marketplace; em makes, preço cheio Sephora",
+    "literal": "regra registrada",
+    "ref": "seção Âncora do MANUAL",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Atacadão e atacarejos NÃO servem de referência de mercado",
+    "literal": "regra registrada",
+    "ref": "MANUAL seção 2",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Drogasil é boa fonte de fotos",
+    "literal": "\"a Drogasil tem fotos muito boas\"",
+    "ref": "voz 59046610",
+    "status": "feito",
+    "depende": "pipeline"
+   }
+  ],
+  "Fotos": [
+   {
+    "decisao": "A foto é sempre pesquisada no Google, nunca a do anúncio; maior qualidade e alta resolução, oficial da marca quando existir",
+    "literal": "regra permanente de fonte de imagem",
+    "ref": "63475940; redação final 13:18 GMT",
+    "status": "feito",
+    "depende": "Main (foto Google + recorte ainda depende dela)"
+   },
+   {
+    "decisao": "Recorte limpo: atentar a contornos e espaços brancos (perfumes saíram com caixas bugadas); sem halo; sem apagar partes; zoom em rótulo branco/reflexivo, sombra, alça, vidro",
+    "literal": "regras de foto",
+    "ref": "63474617/63475112/63475405",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Foto centralizada no fundo padrão, sem selo de preço; correção sempre por edição, nunca apagar o post",
+    "literal": "regras permanentes",
+    "ref": "áudio 114 e regras de post",
+    "status": "feito",
+    "depende": "pipeline"
+   },
+   {
+    "decisao": "Caso Veja: a foto boa de ontem era do anúncio da Amazon em alta resolução; linha Pro Line não existe no site da marca",
+    "literal": "\"veja qual foi sua fonte ontem\"",
+    "ref": "adm 150-155",
+    "status": "feito (resolvido)",
+    "depende": "regra nova \"nunca do anúncio\" supera esse caso"
+   }
+  ],
+  "Notificações": [
+   {
+    "decisao": "3 a 5 notificações por dia, o sistema escolhe",
+    "literal": "\"Coloca para o sistema escolher entre três a cinco notificações por dia.\"",
+    "ref": "2 dez 4:00:58",
+    "status": "não confirmado",
+    "depende": "Main"
+   },
+   {
+    "decisao": "Notificação por palavra-chave é por inscrito (ver Bots); notificação por reação para negrito; opção de melhores ofertas do dia",
+    "literal": "\"a pessoa seleciona as melhores ofertas do dia\"",
+    "ref": "4 dez 12:20:55",
+    "status": "pendente",
+    "depende": "Main"
+   },
+   {
+    "decisao": "Notificações por palavra-chave do onsinhabot têm que estar num bot do GitHub",
+    "literal": "\"as notificações por palavra chave do @onsinhabot tbm tem q estar num bot do github\"",
+    "ref": "morcegueta 253",
+    "status": "pendente",
+    "depende": "Main (bot criado, modelo errado, refazer)"
+   }
+  ],
+  "Quem faz o quê": [
+   {
+    "decisao": "Main (Instinct) lê e responde as mensagens dela; bots do GitHub NÃO leem nem respondem ela",
+    "literal": "\"ler as minhas mensagens e me responder é o que tu que tem que fazer\"",
+    "ref": "13:46:07 GMT",
+    "status": "feito",
+    "depende": "Main"
+   },
+   {
+    "decisao": "Status só do andamento dos códigos; ler grupos, vigiar ofertas e varredura não podem depender da Main",
+    "literal": "\"o status deveria ser do andamento dos codigos so\" / \"ler os grupos nao pode depender de vc\"",
+    "ref": "13:37:45 GMT",
+    "status": "em migração",
+    "depende": "Main → GitHub"
+   },
+   {
+    "decisao": "TUDO que puder ficar no GitHub dela fica lá: código, script, config e automação, novo ou existente, commitado e documentado; nada só em disco/sandbox",
+    "literal": "regra permanente",
+    "ref": "áudio 63609185, 13:54 GMT",
+    "status": "em migração",
+    "depende": "builder inventaria e sobe"
+   },
+   {
+    "decisao": "Independência mínima de IA/tokens: \"eu não posso depender de ti para isso\"",
+    "literal": "\"eu te mandei fazer tudo isso pra nao queimar\"",
+    "ref": "13:48:06; 13:29 GMT; morcegueta 254",
+    "status": "em migração",
+    "depende": "Main; ainda dependem: WhatsApp, foto Google, meli.la, e-mails Awin/Rakuten"
+   },
+   {
+    "decisao": "12 horas por dia programando os bots",
+    "literal": "\"tu vai aumentar a quantia de horas para 12\"",
+    "ref": "11:32:06 GMT",
+    "status": "não confirmado",
+    "depende": "Main"
+   }
+  ],
+  "Pendências": [
+   {
+    "decisao": "\"agora entra\": promo do Magalu entra nos posts com o link dela?",
+    "literal": "\"agora entra\"",
+    "ref": "adm 251",
+    "status": "pendente",
+    "depende": "ela confirma"
+   },
+   {
+    "decisao": "\"Pausado\": o que está pausado (11:15)?",
+    "literal": "\"isso daí está pausado. Está pausado.\"",
+    "ref": "5 dez 11:15:02 GMT",
+    "status": "pendente",
+    "depende": "ela/Main esclarecem"
+   },
+   {
+    "decisao": "Tênis entram na regra \"roupa só da Shein\"?",
+    "literal": "interpretação: não (ela aprovou fila/puma)",
+    "ref": "adm 212/214",
+    "status": "pendente",
+    "depende": "ela confirma"
+   },
+   {
+    "decisao": "Formato estendido da linha de veredito com \"de\" + outros sites",
+    "literal": "proposta da Main",
+    "ref": "adm 255-258",
+    "status": "pendente",
+    "depende": "ela confirma"
+   },
+   {
+    "decisao": "Lista de bots com funções para apresentar a ela",
+    "literal": "\"tu vai listar aquela lista de bots que eu te falei para a gente fazer?\"",
+    "ref": "11:32:20 GMT",
+    "status": "pendente",
+    "depende": "Main entrega"
+   },
+   {
+    "decisao": "Código do onsinhabot não localizado; token dedicado para o bot de palavra-chave",
+    "literal": "relatos da Main",
+    "ref": "13:36 GMT",
+    "status": "pendente",
+    "depende": "ela passa código/token"
+   },
+   {
+    "decisao": "Ordem dos turnos 2 e 3 do organizador; \"cancel/cancela\" 61-65; listas de moda e geral; tabela de tipos de produto (desfazer mudanças da Main?)",
+    "literal": "pends antigos do doc",
+    "ref": "pends 11:54-12:34",
+    "status": "pendente",
+    "depende": "Main/ela"
+   },
+   {
+    "decisao": "Como o bot de notificações avisa sem reação de bot",
+    "literal": "pend antigo",
+    "ref": "adm 111-133",
+    "status": "pendente",
+    "depende": "Main"
+   }
+  ]
+ }
+}
