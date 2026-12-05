@@ -55,11 +55,17 @@ Queda grande de preço não é suspeita. Vendedor oficial com desconto grande ap
 
 Regras da operadora (05/12):
 
+- Perfume posta, no tópico cosméticos. Boticário, Natura, Eudora e Siàge estão liberados.
+- Roupas: só da Shein. Roupa do Mercado Livre não posta.
+- Anúncio sem comentários para validar o vendedor: descarta. Batendo dúvida de vendedor, checa comentário.
 - A Amazon bloqueia robô: quando a página da Amazon não abre para conferir vendedor e avaliações, posta mesmo assim.
-- Anúncio de vendedor terceiro sem comentários para validar: descarta.
-- Divergência de preço entre o post e a página não segura o post: posta com o preço do canal e registra a causa (cupom ou condição especial). Se o preço da página diverge mas continua abaixo do "de", e o "de" é crônico e compatível com outras lojas, posta igual.
+- Divergência de preço entre o post e a página não segura o post: posta com o preço do canal e registra a causa (cupom ou condição especial). Se o preço da página diverge mas continua abaixo do "de", e o "de" é crônico e compatível com outras lojas, posta igual. Se o preço real está abaixo do anunciado, posta.
+- Se o preço de mercado é mais alto e o anúncio só inflou o "de", posta igual, mantendo o "de" do anúncio.
+- Mesma promoção em mais de um marketplace: primeiro critério é a maior comissão; em empate, Mercado Livre, depois Amazon, depois Magalu.
+- Duplicados são checados e removidos antes de qualquer envio.
+- O que passa na verificação não sobe para o grupo da operadora: só dúvida e reprovado sobem.
+- Dúvida e reprovado sobem em uma linha só, sem cabeçalho, sem nota longa, sem link: "reprovado: produto, motivo".
 - Origem Telegram é mais confiável: os vendedores suspeitos são os do WhatsApp.
-- O que passa na verificação não vai para o grupo da operadora; só exceções sobem (risco de fraude ou falsificado, causa não identificada). Duplicados são removidos antes de qualquer envio.
 
 Preço e cor/variação devem ser lidos na página do anúncio do link usado, antes de postar. Dados de agregadores podem estar defasados: o preço ao vivo manda.
 
