@@ -22,13 +22,15 @@
   "14:30": true,
   "15:00": true,
   "15:30": true,
-  "16:00": true
+  "16:00": true,
+  "16:30": true,
+  "17:00": true
  },
  "cursor": {
   "bazar": "2026-12-05T12:19:03.975518-03:00",
   "farmacia": "2026-12-05T11:47:43.707440-03:00",
   "pets": "2026-12-05T11:47:43.707440-03:00",
-  "general": "2026-12-05T15:45:56.720073-03:00",
+  "general": "2026-12-05T16:55:20.488963-03:00",
   "mercado": "2026-12-05T11:47:43.707440-03:00",
   "domesticos": "2026-12-05T12:47:44.683069-03:00",
   "eletronicos": "2026-12-05T13:18:10.798762-03:00",
@@ -38,11 +40,11 @@
   "makes": "2026-12-05T15:15:45.748912-03:00",
   "grow": "2026-12-05T15:45:56.720073-03:00",
   "jardinagem": "2026-12-05T15:45:56.720073-03:00",
-  "servicos": "2026-12-05T10:20:01.373033-03:00",
-  "hobbies": "2026-12-05T10:20:01.373033-03:00",
-  "viagens": "2026-12-05T10:49:51.066991-03:00",
-  "camping": "2026-12-05T10:49:51.066991-03:00",
-  "carros": "2026-12-05T10:49:51.066991-03:00",
+  "servicos": "2026-12-05T16:55:20.488963-03:00",
+  "hobbies": "2026-12-05T16:55:20.488963-03:00",
+  "viagens": "2026-12-05T16:55:20.488963-03:00",
+  "camping": "2026-12-05T16:55:20.488963-03:00",
+  "carros": "2026-12-05T16:55:20.488963-03:00",
   "esotericos": "2026-12-05T11:16:34.759417-03:00",
   "unhas": "2026-12-05T11:16:34.759417-03:00",
   "calcados": "2026-12-05T11:16:34.759417-03:00",
@@ -130,6 +132,9 @@
   "2026-12-05T18:50:14.701543+00:00|https://www.mercadolivre.com.br/relogio-inteligente-smartwatch-ultra-bazik-prime-s35-ultra-max-masculino-e-feminino-cor-preto-para-android-ios-123-modos-esporte-ip67-47mm/p/MLB51601494",
   "2026-12-05T18:50:15.156439+00:00|https://www.mercadolivre.com.br/whey-isolado-isofreak-900g-sabor-morango-formula-avancada-com-24g-de-proteina-por-dose/p/MLB21759398",
   "2026-12-05T18:58:54.005304+00:00|https://www.mercadolivre.com.br/jogo-de-ferramentas-soquetes-multiuso-40-pecas-com-maleta/up/MLBU3774400826",
-  "2026-12-05T18:58:54.616455+00:00|https://www.mercadolivre.com.br/perfume-dolce-gabbana-devotion-edp-100ml-masculino/up/MLBU5795826850"
+  "2026-12-05T18:58:54.616455+00:00|https://www.mercadolivre.com.br/perfume-dolce-gabbana-devotion-edp-100ml-masculino/up/MLBU5795826850",
+  "2026-12-05T19:54:12.440335+00:00|https://www.mercadolivre.com.br/cadeira-gamer-lancer-preta-healer/p/MLB18628781",
+  "2026-12-05T19:55:11.596479+00:00|https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/MLB26796581",
+  "2026-12-05T19:55:12.500301+00:00|https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/MLB26796581"
  ]
 }
