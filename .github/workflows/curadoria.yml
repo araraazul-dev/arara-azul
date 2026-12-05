@@ -35,6 +35,16 @@ jobs:
           LEMBRETES_CHAT_ID: ${{ secrets.LEMBRETES_CHAT_ID }}
         run: python3 src/lembretes.py
 
+      - name: Tabela Zaffari/Pao de Acucar (bot 3)
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_TABLE_ID: ${{ secrets.NOTION_TABLE_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TABELA_BOT_TOKEN: ${{ secrets.TABELA_BOT_TOKEN }}
+          TABELA_CHAT_ID: ${{ secrets.TABELA_CHAT_ID }}
+        run: python3 src/tabela.py
+
       - name: Organizador (digest do proximo turno pro posts agent)
         run: python3 src/organizador.py
 
