@@ -239,21 +239,33 @@
  "lembretes": {
   "ativado": true,
   "timezone": "America/Sao_Paulo",
-  "mensagem": "⏰ Hora de olhar os grupos de WhatsApp! Entra la e lista as promocoes que estao rolando.",
   "janelas": [
    {
     "inicio": "05:00",
-    "fim": "06:00"
+    "fim": "06:00",
+    "turno": "madrugada"
    },
    {
     "inicio": "11:00",
-    "fim": "12:00"
+    "fim": "12:00",
+    "turno": "manha"
    },
    {
     "inicio": "17:00",
-    "fim": "18:00"
+    "fim": "18:00",
+    "turno": "tarde"
    }
-  ]
+  ],
+  "turnos": {
+   "madrugada": "⏰ turno da madrugada: olha os grupos de WhatsApp e lista as promos postadas durante a noite.",
+   "manha": "⏰ turno da manhã: olha os grupos de WhatsApp e lista as promos postadas de manhã.",
+   "tarde": "⏰ turno da tarde: olha os grupos de WhatsApp e lista as promos postadas à tarde."
+  },
+  "imagens": {
+   "ativado": true,
+   "a_cada_min": 15,
+   "mensagem": "🖼 hora de gerar imagens: corta as fotos pendentes e guarda o recorte certo no banco de imagens."
+  }
  },
  "organizador": {
   "ativado": true,
