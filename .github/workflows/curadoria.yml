@@ -37,8 +37,6 @@ jobs:
 
       - name: Tabela Zaffari/Panvel (bot 3)
         env:
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-          NOTION_TABLE_ID: ${{ secrets.NOTION_TABLE_ID }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TABELA_BOT_TOKEN: ${{ secrets.TABELA_BOT_TOKEN }}
