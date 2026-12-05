@@ -49,7 +49,8 @@
     "colonia",
     "colônia",
     "eau de toilette",
-    "eau de parfum"
+    "eau de parfum",
+    "semente"
   ],
   "topic_keywords": {
     "farmacia": [
@@ -287,5 +288,8 @@
     "campo_pais": "Países onde é vendido",
     "filtro_pais": "BR",
     "notion_table_id": "42b2d8f9-7e68-81c5-ad43-000bbfb75c82"
-  }
+  },
+  "blacklist_termos": [
+    "semente"
+  ]
 }
