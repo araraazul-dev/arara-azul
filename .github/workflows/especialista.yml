@@ -1,0 +1,51 @@
+name: Especialista Shopee
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # pra salvar data/candidatos_shopee.json e o estado
+  actions: write    # auto-cadeia: cada run agenda o proximo
+
+jobs:
+  especialista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Busca ofertas na Shopee
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python3 src/especialista_shopee.py
+
+      - name: Salva candidatos e estado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/candidatos_shopee.json data/especialista_shopee_estado.json
+          git commit -m "especialista shopee: candidatos [skip ci]" || echo "nada pra commitar"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 5
+          done
+
+      - name: Agenda o proximo ciclo (auto-cadeia, sem depender de cron nem de agente)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -c "import json,sys; sys.exit(0 if json.load(open('config.json')).get('especialista_shopee',{}).get('ativado') else 1)" || { echo "desativado, sem cadeia"; exit 0; }
+          sleep 240
+          curl -sS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/especialista.yml/dispatches" \
+            -d '{"ref":"main"}'
