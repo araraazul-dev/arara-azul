@@ -1,0 +1,129 @@
+# MANUAL de curadoria de promoções
+
+Regras que o programa aplica a cada achado antes de postar. Este manual descreve só a curadoria. Nenhum dado pessoal, conta ou credencial entra aqui. Tudo que depende de conta (links de afiliado, bot, chaves) vem de variáveis de ambiente.
+
+## 1. Fluxo
+
+1. Ler os grupos de origem (páginas públicas, sem login) a cada 5 minutos.
+2. Para cada achado, rodar a verificação (seção 3).
+3. Passou: posta direto, sem aprovação humana prévia. Passou com ressalva (⚖️): também posta direto.
+4. Reprovou: não posta e registra o motivo.
+5. Todo achado vem com um link de afiliado do operador. Link que o operador já enviou com o código dele serve direto. Se o marketplace permite gerar o link por sessão logada, o programa gera (Mercado Livre). Na Amazon o programa não gera o link: usa só o link enviado pelo operador.
+6. Nunca usar link de afiliado de terceiros. Nunca postar sem link de afiliado do operador.
+7. Só postar o que o operador selecionou ou o que passou na verificação. Não repassar tudo o que aparece nos grupos.
+
+## 2. Âncora do "de" (preço riscado)
+
+O "de" do post tem que vir da base própria, em uma destas fontes:
+
+- loja oficial da marca;
+- Zaffari (referência de preço de mercado), ou Panvel para farmácia;
+- o próprio marketplace.
+
+Lojas aleatórias não servem de âncora. Atacadão e outros atacarejos não são referência de mercado.
+
+Regras da âncora:
+
+- Zaffari e Panvel entram só como preço cheio, nunca com promoção deles. Servem de comparativo, nunca de link.
+- Se o Zaffari não vende o produto (ex.: embalagem grande), a âncora Zaffari não existe. Usar loja oficial ou marketplace.
+- Em maquiagem, o "de" riscado é o preço cheio da Sephora. A promoção da Sephora não elimina o item; conta só o preço cheio.
+- O "de" que o vendedor inventa no próprio anúncio não vale sozinho.
+
+## 3. Verificação
+
+Reprovar quando:
+
+- o preço é crônico: o "de" nunca foi praticado e o preço atual é o normal do produto;
+- não é o anúncio mais barato do mesmo produto no marketplace;
+- o produto é genérico sem marca, vendedor terceiro suspeito, ou há indício de réplica;
+- a autenticidade do vendedor não é clara (conferir selo de loja oficial, número de vendas, avaliações e reclamações);
+- a mesma oferta já está mais barata na loja oficial ou na Amazon com o mesmo modelo.
+
+Aprovar com ressalva (⚖️) quando o anúncio é o mais barato mas o vendedor é terceiro sem histórico ruim. A ressalva é registrada.
+
+Sem percentual mínimo de desconto. Se a queda é real, passa, mesmo com 9% ou 20%. O percentual inflado do anúncio não importa; importa o preço contra a âncora.
+
+Promoção real é promoção mesmo se outra loja vende igual ou mais barato em promoção própria. O que elimina é preço crônico ou não ser o mais barato do marketplace.
+
+Preço e cor/variação devem ser lidos na página do anúncio do link usado, antes de postar. Dados de agregadores podem estar defasados: o preço ao vivo manda.
+
+## 4. O que não postar
+
+- Produtos do Boticário.
+- Perfumes em geral (inclui perfumes da Natura).
+- Itens sem link de afiliado do operador.
+- Itens reprovados na verificação.
+
+Duplicatas: de produtos não luxo, postar só a mais barata. Postar só quando o preço é realmente mais barato.
+
+## 5. Tópicos
+
+O programa precisa de uma tabela configurável nome do tópico para id da thread do grupo. Roteamento por categoria:
+
+| Tópico | Id |
+|---|---|
+| General | 1 |
+| mercado | 10 |
+| calçados | 13 |
+| domésticos | 14 |
+| farmácia | 15 |
+| moda | 16 |
+| pets | 17 |
+| camping | 18 |
+| carros | 19 |
+| eletrônicos | 20 |
+| viagens | 21 |
+| unhas | 22 |
+| makes | 23 |
+| cosméticos | 24 |
+| esotéricos | 25 |
+| hobbies | 26 |
+| serviços | 27 |
+| livros | 28 |
+| acessórios | 29 |
+| esportes | 30 |
+| bazar | 131 |
+| jardinagem | 35 |
+| grow | 36 |
+
+Regras de roteamento:
+
+- Escova secadora e ferramentas elétricas de cabelo vão em domésticos, não em makes.
+- Ração e itens de pet vão em pets.
+- Suplementos e vitaminas vão em farmácia.
+- Itens de bazar (ex.: potes e utensílios de vidro) vão no tópico bazar.
+- O id do tópico é configurável; se mudar no grupo, atualizar a tabela.
+
+## 6. Foto do post
+
+- Foto de altíssima qualidade, centralizada, sobre o fundo padrão do grupo (arquivo de estampa no repositório).
+- Nunca usar a foto do Mercado Livre. Preferir a foto oficial da marca.
+- Sem selo de preço na imagem.
+- Recorte limpo, rente ao contorno do produto, sem halo e sem apagar partes do produto.
+- Checagem ampliada (zoom) antes de postar quando:
+  - o rótulo é branco ou reflexivo;
+  - há sombra na foto;
+  - o produto tem alça, pegador ou cordão (o recorte costuma falhar em partes finas);
+  - o produto é de vidro ou transparente: o vidro deve mostrar o fundo através dele, e tampas e detalhes precisam ficar intactos.
+- Se o recorte falhar, refazer o recorte. Corrigir a foto editando a mensagem do post, nunca apagando o post.
+- Verificar o resultado visualmente antes de trocar a mídia.
+
+## 7. Texto do post
+
+- Título de uma linha, explicativo e objetivo, nome do produto mais a marca, em minúsculas, com o prefixo ☆.
+- Linha de preço: valor "de" riscado e valor atual, com o comparativo da âncora. Queda percentual entre parênteses só quando fizer sentido. Cupom indicado quando o preço depende dele.
+- Nome do marketplace sem parênteses, seguido do emoji fixo do grupo (configurável).
+- Sem copy, sem hashtag.
+- Conferir o padrão do último post antes de cada novo post.
+
+## 8. Correções e apagar
+
+- Correção de foto ou legenda é edição da mensagem existente. Não apagar e repostar, salvo pedido explícito do operador.
+- Mover um post de tópico é: copiar ao novo tópico e apagar o original, só por pedido do operador.
+- Nada é apagado sem confirmação do operador.
+
+## 9. Operação
+
+- O verificador roda a cada 5 minutos sobre páginas públicas. Evitar varredura em conta logada; se for preciso, no máximo a cada hora.
+- Leituras de grupos de WhatsApp, quando existirem, rodam 3 vezes por dia (9h, 15h e 21h, horário de São Paulo). O operador quer os links dos achados, não um resumo.
+- O programa não gasta dinheiro nem cria assinatura ou conta sem aprovação do operador.
