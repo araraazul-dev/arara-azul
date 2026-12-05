@@ -24,13 +24,14 @@
   "15:30": true,
   "16:00": true,
   "16:30": true,
-  "17:00": true
+  "17:00": true,
+  "17:30": true
  },
  "cursor": {
   "bazar": "2026-12-05T12:19:03.975518-03:00",
   "farmacia": "2026-12-05T11:47:43.707440-03:00",
   "pets": "2026-12-05T11:47:43.707440-03:00",
-  "general": "2026-12-05T16:55:20.488963-03:00",
+  "general": "2026-12-05T17:17:04.161650-03:00",
   "mercado": "2026-12-05T11:47:43.707440-03:00",
   "domesticos": "2026-12-05T12:47:44.683069-03:00",
   "eletronicos": "2026-12-05T13:18:10.798762-03:00",
@@ -45,11 +46,11 @@
   "viagens": "2026-12-05T16:55:20.488963-03:00",
   "camping": "2026-12-05T16:55:20.488963-03:00",
   "carros": "2026-12-05T16:55:20.488963-03:00",
-  "esotericos": "2026-12-05T11:16:34.759417-03:00",
-  "unhas": "2026-12-05T11:16:34.759417-03:00",
-  "calcados": "2026-12-05T11:16:34.759417-03:00",
-  "acessorios": "2026-12-05T11:16:34.759417-03:00",
-  "moda": "2026-12-05T11:16:34.759417-03:00"
+  "esotericos": "2026-12-05T17:17:04.161650-03:00",
+  "unhas": "2026-12-05T17:17:04.161650-03:00",
+  "calcados": "2026-12-05T17:17:04.161650-03:00",
+  "acessorios": "2026-12-05T17:17:04.161650-03:00",
+  "moda": "2026-12-05T17:17:04.161650-03:00"
  },
  "ultima_geracao": "2026-12-05T07:16:17.983719-03:00",
  "urgentes_vistos": [
@@ -138,6 +139,7 @@
   "2026-12-05T19:55:12.500301+00:00|https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/MLB26796581",
   "2026-12-05T19:59:35.192362+00:00|https://www.mercadolivre.com.br/kit-3-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/MLBU4483037943",
   "2026-12-05T20:03:51.415290+00:00|https://www.mercadolivre.com.br/tenis-west-coast-143-nevada-white-black-branco-preto/up/MLBU4823110179",
-  "2026-12-05T20:12:38.920268+00:00|https://www.mercadolivre.com.br/tenis-hocks-trip-original-mascfem-varias-cores-nf/up/MLBU4156246631"
+  "2026-12-05T20:12:38.920268+00:00|https://www.mercadolivre.com.br/tenis-hocks-trip-original-mascfem-varias-cores-nf/up/MLBU4156246631",
+  "2026-12-05T20:17:00.011842+00:00|https://www.mercadolivre.com.br/tenis-hocks-pulsus-original-mascfem-varias-cores-nf/up/MLBU4156047611"
  ]
 }
