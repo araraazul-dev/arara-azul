@@ -341,7 +341,7 @@ def verify(post, cfg):
                            % (status or "sem resposta"))
             page = ""
         elif status in (429, 503):
-            return "duvida", ["loja recusou a leitura automatica (HTTP %s): conferir na mao" % status], det
+            return "duvida", ["loja recusou a leitura automatica (HTTP %s)" % status], det
         else:
             return "reprovado", ["link nao abre (HTTP %s)" % (status or "sem resposta")], det
     else:
@@ -352,7 +352,7 @@ def verify(post, cfg):
 
     path_final = re.sub(r'^https?://[^/?#]+', '', final_url).split('?')[0]
     if len(path_final) < 2 and re.search(r'/[dp/]', link.replace('https://', '').replace('http://', '')):
-        motivos.append("ATENCAO: o link resolveu pra HOME da loja (promo pode ter saido do ar)")
+        motivos.append("link resolveu pra home da loja (promo pode ter saido do ar)")
 
     # regra dela (05/12): loja oficial aprova instantaneo; vendedor terceiro
     # precisa de vendas + reputacao + comentarios. Duvida so no ambiguo.
@@ -371,21 +371,21 @@ def verify(post, cfg):
         elif nivel == "forte":
             motivos.append("VENDEDOR forte: %s" % "; ".join(evid))
         elif nivel == "fraco":
-            motivos.append("VENDEDOR FRACO: %s (abaixo do minimo do config)" % "; ".join(evid))
+            motivos.append("vendedor fraco: %s" % "; ".join(evid))
             vendedor = "fraco"
         elif eh_amazon:
             motivos.append("amazon sem como conferir vendedor: posta mesmo assim, regra da operadora")
         else:
             # regra dela (05/12): anuncio sem comentarios pra validar = descarta
-            return "reprovado", motivos + ["anuncio sem comentarios e vendedor nao verificado: sem comentario descarta"], det
+            return "reprovado", motivos + ["sem comentario descarta"], det
     else:
-        motivos.append("LOJA FORA DA BASE CONHECIDA (%s): conferir se e oficial" % host)
+        motivos.append("loja fora da base conhecida (%s)" % host)
         vendedor = "duvida"
 
     topico = topico_sugerido(post["text"], cfg)
     det["topico"] = topico
     if topico == "moda" and "shein" not in host:
-        return "reprovado", motivos + ["roupa so da shein (regra da operadora)"], det
+        return "reprovado", motivos + ["roupa so da shein"], det
 
     de, por, pct = extract_prices(post["text"])
     det["de"], det["por"], det["pct"] = de, por, pct
@@ -452,27 +452,14 @@ def send_telegram(text):
         return False, None
 
 
-ICON = {"ok": "\u2705", "duvida": "\u2696\ufe0f", "reprovado": "\u274c"}
-LABEL = {"ok": "PASSA", "duvida": "DUVIOSO: olho humano", "reprovado": "NAO PASSA"}
-
-
 def format_message(post, status, motivos, det):
-    titulo = post["text"].split("\n")[0][:140] if post["text"] else "(post sem texto)"
-    linhas = ["%s %s" % (ICON[status], LABEL[status])]
-    linhas.append("")
-    linhas.append(titulo)
-    if det.get("de") and det.get("por"):
-        pct = " (-%.0f%%)" % det["pct"] if det.get("pct") else ""
-        linhas.append("de R$%.2f por R$%.2f%s" % (det["de"], det["por"], pct))
-    linhas.append("")
-    linhas.append("link: " + (det.get("produto_url") or det.get("final_url")
-                               or (post["links"][0] if post["links"] else "(sem link)")))
-    linhas.append("")
-    for mo in motivos:
-        linhas.append("- " + mo)
-    linhas.append("")
-    linhas.append("fonte: %s" % post["url"])
-    return "\n".join(linhas)
+    """Uma linha so por item (regra dela, 05/12): sem cabecalho, sem nota
+    longa, sem link. Ex: 'reprovado: kappa run, vendedor falsificado'.
+    O motivo decisivo e o ultimo registrado pela verificacao."""
+    titulo = post["text"].split("\n")[0][:60].strip() if post["text"] else "(sem titulo)"
+    motivo = re.sub(r"\s+", " ", motivos[-1]).strip() if motivos else "sem motivo registrado"
+    motivo = motivo[:90].rstrip(".,;")
+    return "%s: %s, %s" % (status, titulo.lower(), motivo)
 
 
 # --------------------------------------------------------------------- main
