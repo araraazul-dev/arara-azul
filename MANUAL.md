@@ -132,6 +132,7 @@ Regras de roteamento:
 - O verificador roda a cada 5 minutos sobre páginas públicas. Evitar varredura em conta logada; se for preciso, no máximo a cada hora.
 - Leituras de grupos de WhatsApp, quando existirem, rodam 3 vezes por dia (9h, 15h e 21h, horário de São Paulo). O operador quer os links dos achados, não um resumo.
 - O programa não gasta dinheiro nem cria assinatura ou conta sem aprovação do operador.
+- A planilha de marcas (tabela do Notion) não faz parte do projeto; nenhum bot a usa como entrada.
 
 ## 10. Reutilização por grupo
 
@@ -166,4 +167,8 @@ Regras de roteamento:
 
 ## 14. Recaps
 
-- Três posts por dia, cada um somando os descontos do turno: ao meio-dia o recap da manhã, às 18h o recap da tarde e à meia-noite o recap da noite.
+- Quatro posts por dia: ao meio-dia o recap da manhã, às 18h o recap da tarde, à meia-noite o recap da noite e, também à meia-noite, o recap do dia, somando todos os descontos do dia.
+- Todo sábado ao meio-dia, o recap da semana, somando quantas promoções foram economizadas na semana.
+- Recaps baseados nas listas de mercado: a lista semanal (comida, sabonete e itens de uso semanal), a lista quinzenal (pasta de dente, refrigerante e similares) e a lista mensal (shampoos, condicionadores, produtos de limpeza e itens que demoram mais para acabar). O bot posta o recap da semana, o da quinzena e o do mês de cada lista.
+- Em junho e em dezembro, o recap do semestre, somando os descontos das listas mensais do semestre.
+- Em dezembro, o recap anual, somando as doze listas mensais do ano.
