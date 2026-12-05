@@ -958,7 +958,11 @@
   "lobaopromo/220527": "2026-12-05T21:12:44.551988+00:00",
   "lobaopromo/220528": "2026-12-05T21:12:44.552007+00:00",
   "lobaopromo/220529": "2026-12-05T21:17:02.052454+00:00",
-  "pobres/46852": "2026-12-05T21:17:02.859769+00:00"
+  "pobres/46852": "2026-12-05T21:17:02.859769+00:00",
+  "gatunopromos/139656": "2026-12-05T21:21:34.182097+00:00",
+  "lobaopromo/220530": "2026-12-05T21:21:34.765941+00:00",
+  "lobaopromo/220531": "2026-12-05T21:21:34.765950+00:00",
+  "pobres/46853": "2026-12-05T21:21:35.349244+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -1524,7 +1528,10 @@
   "mercadolivre.com.br|/social/gatuna|488.57": "2026-12-05T21:12:48.265034+00:00",
   "mercadolivre.com.br|/social/agenciarice|488.57": "2026-12-05T21:12:49.095344+00:00",
   "amazon.com.br|/Lava-Roupas-Omo-Puro-Cuidado-Caixa/dp/B0HD2DR2YP|24.99": "2026-12-05T21:17:05.606950+00:00",
-  "amzlink.to|/az0IoRkx0QQsx|?": "2026-12-05T21:17:20.680837+00:00"
+  "amzlink.to|/az0IoRkx0QQsx|?": "2026-12-05T21:17:20.680837+00:00",
+  "mercadolivre.com.br|/social/gatuna|104.94": "2026-12-05T21:21:36.977632+00:00",
+  "mercadolivre.com.br|/social/agenciarice|104.94": "2026-12-05T21:21:37.474738+00:00",
+  "mercadolivre.com.br|/social/pobredasofertas|104.94": "2026-12-05T21:21:38.083651+00:00"
  },
  "bootstrap_done": true
 }
