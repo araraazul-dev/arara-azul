@@ -292,6 +292,10 @@ def main():
                 oferta = oferta_ml(p["nome"])
                 if not oferta or not oferta.get("link"):
                     continue  # sem oferta de marketplace, nao posta (regra dela)
+                preco_ref = r.get("preco_de") or ultimo
+                if (not preco_ref or not oferta.get("preco")
+                        or oferta["preco"] >= preco_ref):
+                    continue  # ML mais caro que a referencia: nao e promo (regra dela)
                 postaveis.append({
                     "titulo": r.get("titulo_loja") or p["nome"],
                     "preco": r["preco"],
