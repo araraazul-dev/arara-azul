@@ -1,0 +1,45 @@
+import re,sys
+MK=('mercado livre','shopee','amazon','nike')
+LINK=re.compile(r'^https://(meli\.la/[\w-]+|s\.shopee\.com\.br/[\w-]+|link\.amazon/[\w-]+|www\.amazon\.com\.br/dp/[A-Z0-9]{10}\?tag=maitww065-20|www\.awin1\.com/cread\.php\?awinmid=17652&awinaffid=3175004&ued=\S+)$')
+def lint(html):
+    """Retorna lista de erros; vazia = ok. Padrão: linha1 <a>☆ título</a>; [linha2 <s>..</s> <a>r$..</a>] ; última <a>marketplace 🐆</a>"""
+    e=[]
+    L=[l for l in html.strip().split('\n') if l.strip()]
+    if len(L)<3:e.append('precisa de 3 linhas (título / preço / marketplace 🐆)')
+    hrefs=re.findall(r'href="([^"]+)"',html)
+    for h in hrefs:
+        if not LINK.match(h):e.append(f'link não é de afiliada dela: {h}')
+    if len(set(hrefs))>1:e.append('links diferentes no mesmo post')
+    if not L:return e+['vazio']
+    m=re.fullmatch(r'<a href="[^"]+">☆ ([^<]+)</a>',L[0])
+    if not m:e.append('linha 1 deve ser <a href=LINK>☆ título</a>')
+    elif m.group(1)!=m.group(1).lower():e.append('título deve ser minúsculo')
+    if re.search(r'<s>.*?</s>',html):
+        for s in re.findall(r'<a [^>]*>[^<]*</a>',html):
+            pass
+        if re.search(r'<a [^>]*>(?:(?!</a>).)*<s>',html) or re.search(r'<s>(?:(?!</s>).)*<a ',html):e.append('tachado não pode ter link')
+        if not re.search(r'<s>r\$[\d.]+,\d\d</s>(</b>)?',html):e.append('tachado deve ser <s>r$X,XX</s> (sem texto de loja)')
+    if len(L)>=3 and not re.search(r'<a href="[^"]+">r\$[\d.]+,\d\d( no pix| à vista)?[^<]*</a>',L[1]):e.append('linha de preço deve ter o preço linkado r$X,XX')
+    last=L[-1]
+    if not re.fullmatch(r'<a href="[^"]+">(%s) 🐆</a>'%'|'.join(MK),last):e.append('última linha deve ser <a>marketplace 🐆</a>')
+    plain=re.sub(r'<[^>]+>','',html)
+    for mm in re.finditer(r'\(([^)]*)\)',plain):
+        if any(k in mm.group(1).lower() for k in MK+('magalu','cobasi','zaffari','panvel','sephora','amazon')):e.append(f'loja entre parênteses: ({mm.group(1)})')
+    if m and re.search(r'\bprotetor\b',m.group(1)) and not re.search(r'protetor (solar|labial|térmico|capilar|de ouvido)',m.group(1)):e.append('protetor solar: título deve dizer "protetor solar"')
+    if re.search(r'selo|preço na foto',plain,re.I):e.append('texto de selo')
+    return e
+def check(html):
+    e=lint(html)
+    import re as _r
+    _t=_r.search(r'☆ ([^<]+)<',html)
+    _low=html.lower()
+    for _w in ('o boticário','boticario','beleza na web'):
+        if _w in _low: e.append('produto vetado (boticário/beleza na web (perfume liberado por ela 5/dez)): '+_w)
+    if _t and len('☆ '+_t.group(1).strip())>30 and not __import__('os').environ.get('ALLOW_LONG'): e.append('título maior que 30 caracteres com ☆ (precisa caber em 1 linha; ALLOW_LONG=1 só p/ título ditado por ela)')
+    if _t:
+        for _w in ('gourmet','castrado','castrados'):
+            if _w in _t.group(1).lower(): e.append('título não pode ter "%s" (ordem dela)'%_w)
+    if e:
+        print('BLOQUEADO (padrão):');[print(' -',x) for x in e];sys.exit(3)
+if __name__=='__main__':
+    e=lint(sys.argv[1]);print('OK' if not e else 'FALHA: '+'; '.join(e))
