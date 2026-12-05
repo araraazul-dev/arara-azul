@@ -2,20 +2,21 @@
 """BOT 3 - TABELA ZAFFARI/PANVEL.
 
 Toda rodada fixa (padrao 05:30, 11:30 e 17:30, horario de Sao Paulo):
-  1. le a lista de produtos da tabela do Notion (a tabela manda: quais
-     produtos, de quais topicos);
+  1. le a lista de produtos do arquivo data/produtos/parte-*.json
+     (exportacao da base dela, feita pelo Instinct — o bot NAO chama a
+     API do Notion);
   2. consulta o preco atual de cada um no Zaffari (API publica de
      catalogo VTEX) e na Panvel;
   3. monta a tabela de precos e separa os POSTAVEIS (em promocao: preco
      abaixo do preco de lista no site, ou queda contra o ultimo preco
-     registrado);
-  4. grava data/tabela.json (ponte pro organizador) e manda a lista dos
+     registrado) — e so se a oferta do Mercado Livre estiver mais barata
+     que a referencia, comparando por PRECO UNITARIO (kits contam);
+  4. link do post = oferta mais barata do Mercado Livre (mercado/
+     mercearia: canal Full Super primeiro); Zaffari/Panvel NUNCA viram
+     link, sao so referencia de preco cheio (regras dela);
+  5. grava data/tabela.json (ponte pro organizador) e manda a lista dos
      postaveis no grupo do Telegram (mutada, como tudo no grupo).
 
-Esse bot NAO pesquisa marketplace (regra dela): so tabela e lista.
-
-Secrets necessarios: NOTION_TOKEN (integracao interna dela) e
-NOTION_TABLE_ID (id da base). Sem eles o script avisa e nao faz nada.
 Telegram usa TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID, ou TABELA_BOT_TOKEN/
 TABELA_CHAT_ID se um dia ela quiser um bot separado pra isso.
 """
