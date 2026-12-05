@@ -220,6 +220,31 @@ def send_telegram(token, chat_id, texto):
 ML_API = "https://api.mercadolibre.com/sites/MLB/search?q={termo}&limit=5"
 
 
+RE_UNIDADES = re.compile(
+    r"(?:kit|pack|cx|caixa|leve|fardo)\D{0,4}(\d{1,3})"
+    r"|(\d{1,3})\s*(?:un(?:idades)?|rolos|latas|potes|garrafas)\b"
+    r"|\b(\d{1,3})\s*x\b", re.I)
+
+
+def unidades_kit(titulo):
+    """Quantas unidades a oferta traz (pacotao/kit conta — regra dela).
+    Extrai de padroes tipo 'kit 10', '10 unidades', '12x', 'caixa 24'.
+    Retorna 1 quando o titulo nao indica multiplo."""
+    if not titulo:
+        return 1
+    m = RE_UNIDADES.search(titulo)
+    if not m:
+        return 1
+    n = next((int(g) for g in m.groups() if g), 1)
+    return n if 1 < n <= 500 else 1
+
+
+def preco_unitario(item):
+    n = unidades_kit(item.get("title"))
+    p = item.get("price")
+    return (p / n) if p else None
+
+
 def oferta_ml(termo, topico=None):
     """Oferta mais barata do Mercado Livre pro termo (API publica, sem
     afiliado — a conversao pro link dela e feita pelo posts agent).
@@ -244,10 +269,14 @@ def oferta_ml(termo, topico=None):
         if full:
             pool = full  # Full Super primeiro; geral so se nao houver
     oficiais = [i for i in pool if i.get("official_store_id")]
-    escolhido = min(oficiais or pool, key=lambda i: i.get("price") or 1e18)
+    escolhido = min(oficiais or pool,
+                    key=lambda i: preco_unitario(i) or 1e18)
     if not escolhido.get("permalink"):
         return None
+    unid = unidades_kit(escolhido.get("title"))
     return {"titulo": escolhido.get("title"), "preco": escolhido.get("price"),
+            "preco_unitario": preco_unitario(escolhido),
+            "unidades": unid,
             "link": escolhido.get("permalink"),
             "oficial": bool(escolhido.get("official_store_id"))}
 
@@ -302,9 +331,10 @@ def main():
                 if not oferta or not oferta.get("link"):
                     continue  # sem oferta de marketplace, nao posta (regra dela)
                 preco_ref = r.get("preco_de") or ultimo
-                if (not preco_ref or not oferta.get("preco")
-                        or oferta["preco"] >= preco_ref):
-                    continue  # ML mais caro que a referencia: nao e promo (regra dela)
+                preco_cmp = oferta.get("preco_unitario") or oferta.get("preco")
+                if (not preco_ref or not preco_cmp
+                        or preco_cmp >= preco_ref):
+                    continue  # ML mais caro que a referencia (unitario): nao e promo (regra dela)
                 postaveis.append({
                     "titulo": r.get("titulo_loja") or p["nome"],
                     "preco": r["preco"],
