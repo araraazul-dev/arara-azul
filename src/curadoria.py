@@ -396,7 +396,7 @@ def seller_check(page, host, cfg):
 def verify(post, cfg):
     """Verificacao mecanica do MANUAL.md. Retorna (status, motivos, detalhes).
 
-    status: 'ok' | 'duvida' | 'reprovado'
+    status: 'ok' | 'reprovado' (regra 7: sem veredito de duvida)
     """
     motivos = []
     det = {}
@@ -431,7 +431,9 @@ def verify(post, cfg):
                            % (status or "sem resposta"))
             page = ""
         elif status in (429, 503):
-            return "duvida", ["loja recusou a leitura automatica (HTTP %s)" % status], det
+            # regra 7 (05/12): sem duvida. Sem conseguir verificar a loja,
+            # a regra mais provavel e descartar.
+            return "reprovado", ["loja recusou a leitura automatica (HTTP %s): sem como verificar, descarta" % status], det
         else:
             return "reprovado", ["link nao abre (HTTP %s)" % (status or "sem resposta")], det
     else:
@@ -506,8 +508,13 @@ def verify(post, cfg):
 
     if vendedor == "fraco":
         return "reprovado", motivos, det
-    if vendedor == "duvida" or pct is None or preco_ok is False:
-        return "duvida", motivos, det
+    # regra 7 (05/12): sem "olho humano"/duvida. Decide AUTO-POST ou
+    # REJEITADO pela regra mais provavel. Loja fora da base sem validacao
+    # possivel ou desconto nao calculado = REJEITADO.
+    if vendedor == "duvida":
+        return "reprovado", motivos + ["loja fora da base conhecida, sem validacao possivel: descarta"], det
+    if pct is None or preco_ok is False:
+        return "reprovado", motivos + ["desconto nao calculado no post: descarta"], det
     return "ok", motivos, det
 
 
@@ -673,7 +680,7 @@ def main():
             message_id = None
             if status != "ok":
                 # regra dela (05/12): o que passa nao vai pro grupo dela, so
-                # excecao (duvida/reprovado) sobe; o aprovado so registra
+                # reprovado sobe (uma linha); o aprovado so registra
                 ok, message_id = send_telegram(format_message(post, status, motivos, det))
                 if not ok:
                     continue
