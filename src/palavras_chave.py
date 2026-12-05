@@ -181,7 +181,9 @@ def comando(uid, texto, user, cfg):
         user["pending"] = None
         return (OK_CUSTOM.format(kw=kw), True)
 
-    if cmd in ("start", "onsaronrona"):
+    if cmd == "start":
+        return ("oi! eu te aviso das promoções do jeito que tu escolher 🐆\n\n" + MENU, True)
+    if cmd == "onsaronrona":
         return (MENU, True)
     if cmd in _RESUMO_MODO:
         user["modo"] = cmd
@@ -212,57 +214,68 @@ def main():
     users = state.setdefault("users", {})
     hoje = datetime.now(TZ).date().isoformat()
 
-    updates = api("getUpdates", {"offset": offset, "timeout": 0, "limit": 100}).get("result", [])
+    # long-poll em loop: cada run fica ~POLL_SECONDS ouvindo, resposta em
+    # segundos; o workflow encadeia o proximo run quase sem buraco.
+    deadline = time.time() + int(os.environ.get("POLL_SECONDS", "270"))
+    total_updates = 0
     enviados = 0
-    for up in updates:
-        offset = max(offset, up["update_id"] + 1)
-        msg = up.get("message") or up.get("channel_post") or {}
-        chat = msg.get("chat") or {}
-        bruto = msg.get("text") or msg.get("caption") or ""
-        if not bruto:
-            continue
-
-        if chat.get("type") == "private":
-            user = users.setdefault(str(chat["id"]), {"modo": None, "palavras": []})
-            resp, html = comando(chat["id"], bruto, user, cfg)
-            if resp:
-                manda(chat["id"], resp, html)
-            continue
-
-        # post em grupo/canal: entrega por assinatura
-        texto = bruto.lower()
-        oferta = eh_oferta(msg, cfg)
-        for uid, user in users.items():
-            if uid == str(chat.get("id")):
+    while True:
+        updates = api("getUpdates", {"offset": offset, "timeout": 25, "limit": 100}).get("result", [])
+        total_updates += len(updates)
+        for up in updates:
+            offset = max(offset, up["update_id"] + 1)
+            msg = up.get("message") or up.get("channel_post") or {}
+            chat = msg.get("chat") or {}
+            bruto = msg.get("text") or msg.get("caption") or ""
+            if not bruto:
                 continue
-            if user.get("dia") != hoje:
-                user["dia"], user["enviados"] = hoje, 0
-            hit_palavra = any(re.search(r"\b%s\b" % re.escape(p), texto)
-                              for p in user.get("palavras", []))
-            modo = user.get("modo")
-            entregar = False
-            if hit_palavra:
-                entregar = True  # palavra-chave nao conta no limite
-            elif modo == "all":
-                entregar = True
-            elif modo == "hot" and oferta:
-                entregar = True
-            elif modo == "regular" and oferta and user["enviados"] < int(cfg.get("regular_diario", 5)):
-                entregar = True
-            elif modo == "single" and oferta and user["enviados"] < 1:
-                entregar = True
-            if not entregar:
-                continue
-            if encaminha(int(uid), msg):
-                enviados += 1
-                if not hit_palavra:
-                    user["enviados"] += 1
-                time.sleep(1)
 
-    os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
-    with open(STATE_PATH, "w", encoding="utf-8") as f:
-        json.dump({"offset": offset, "users": users}, f, ensure_ascii=False)
-    print("updates: %d | inscritos: %d | entregues: %d" % (len(updates), len(users), enviados))
+            if chat.get("type") == "private":
+                user = users.setdefault(str(chat["id"]), {"modo": None, "palavras": []})
+                resp, html = comando(chat["id"], bruto, user, cfg)
+                if resp:
+                    manda(chat["id"], resp, html)
+                continue
+
+            # post em grupo/canal: entrega por assinatura
+            texto = bruto.lower()
+            oferta = eh_oferta(msg, cfg)
+            for uid, user in users.items():
+                if uid == str(chat.get("id")):
+                    continue
+                if user.get("dia") != hoje:
+                    user["dia"], user["enviados"] = hoje, 0
+                hit_palavra = any(re.search(r"\b%s\b" % re.escape(p), texto)
+                                  for p in user.get("palavras", []))
+                modo = user.get("modo")
+                entregar = False
+                if hit_palavra:
+                    entregar = True  # palavra-chave nao conta no limite
+                elif modo == "all":
+                    entregar = True
+                elif modo == "hot" and oferta:
+                    entregar = True
+                elif modo == "regular" and oferta and user["enviados"] < int(cfg.get("regular_diario", 5)):
+                    entregar = True
+                elif modo == "single" and oferta and user["enviados"] < 1:
+                    entregar = True
+                if not entregar:
+                    continue
+                if encaminha(int(uid), msg):
+                    enviados += 1
+                    if not hit_palavra:
+                        user["enviados"] += 1
+                    time.sleep(1)
+
+        # estado salvo a cada rodada do loop (sobrevive a runner morto)
+        os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
+        with open(STATE_PATH, "w", encoding="utf-8") as f:
+            json.dump({"offset": offset, "users": users}, f, ensure_ascii=False)
+
+        if time.time() >= deadline:
+            break
+
+    print("updates: %d | inscritos: %d | entregues: %d" % (total_updates, len(users), enviados))
 
 
 if __name__ == "__main__":
