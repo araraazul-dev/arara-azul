@@ -5146,5 +5146,57 @@
   "veredito": "ok",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/220427"
+ },
+ {
+  "ts": "2026-12-05T17:23:17.873709+00:00",
+  "message_id": null,
+  "titulo": "VC PRECISA FAZER UM CRONOGRAMA, AMIGA",
+  "texto_original": "VC PRECISA FAZER UM CRONOGRAMA, AMIGA\n\nKit Cronograma Capilar Be(m) dita Ghee 3 Produtos, Lola Cosmetics\n\nDe R$ 69 Por R$ 32 💵\nSelecione \"programe e poupe\". Cancele quando quiser. 📌\n\nLoja na Amazon:\nhttps://amazn.pro/r/KmpmK4",
+  "preco": 32.0,
+  "preco_de": 69.0,
+  "link_original": "https://www.amazon.com.br/dp/B0DKVJ1HWB",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/154723"
+ },
+ {
+  "ts": "2026-12-05T17:23:18.785813+00:00",
+  "message_id": null,
+  "titulo": "Tênis Fila SpeedRocker",
+  "texto_original": "Tênis Fila SpeedRocker\n\nDe R$ 899 por R$ 601 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/22kMHMv",
+  "preco": 601.0,
+  "preco_de": 899.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-fila-masculino-speedrocker-skyfoam-corrida/up/MLBU5230052486",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154724"
+ },
+ {
+  "ts": "2026-12-05T17:23:22.742935+00:00",
+  "message_id": 380,
+  "titulo": "PRA VOCÊ QUE CULPA O MONITOR PELA DERROTA 🖥️",
+  "texto_original": "PRA VOCÊ QUE CULPA O MONITOR PELA DERROTA 🖥️\n\nMonitor Gamer TCL 25\" Qd-Mini LED Full HD G64 300Hz 1ms (GtG) FreeSync\n\n💵 R$ 854 à vista\n\n👉 https://amzlink.to/az0IecpEcDGB9",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0FPDW9PLB",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/220428"
+ },
+ {
+  "ts": "2026-12-05T17:23:26.539542+00:00",
+  "message_id": null,
+  "titulo": "FAZER UM MOCHILÃO POR AI",
+  "texto_original": "FAZER UM MOCHILÃO POR AI\n\nMochila Cargueira Impermeável Trilha Camping Viagem Reforcada 65+5l Joyfox\n\nDe R$ 299 por R$ 178 no Pix\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2Svunpy\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 178.0,
+  "preco_de": 299.0,
+  "link_original": "https://www.mercadolivre.com.br/mochila-cargueira-impermeavel-trilha-camping-viagem-reforcada-655l-cor-laranja-desenho-do-tecido-nylon-joyfox/p/MLB61821833",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "camping",
+  "fonte": "https://t.me/ClubeKotas/51457"
  }
 ]
