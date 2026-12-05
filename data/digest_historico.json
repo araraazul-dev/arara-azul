@@ -5977,5 +5977,43 @@
     "slot_horario": "20:30"
    }
   ]
+ },
+ {
+  "gerado_em": "2026-12-05T20:45:36.643562-03:00",
+  "turno": "noite",
+  "slot_horario": "21:00",
+  "topicos": [
+   "livros"
+  ],
+  "posts": [
+   {
+    "ts": "2026-12-05T23:21:03.239391+00:00",
+    "message_id": null,
+    "titulo": "NÃO É POSSIVEL Q COM 6 PASTA O BAFO NÃO PASSA",
+    "texto_original": "NÃO É POSSIVEL Q COM 6 PASTA O BAFO NÃO PASSA\n\n6 Un. Colgate Creme Dental Total Original Mint 90G\n\nde 62,91 por 41,49 à vista\nhttps://link.amazon/B0dBeeOrD",
+    "preco": 41.49,
+    "preco_de": 62.91,
+    "link_original": "https://www.amazon.com.br/dp/B0FM5PJCJD",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/pobres/46857",
+    "slot_horario": "21:00"
+   },
+   {
+    "ts": "2026-12-05T23:28:38.007981+00:00",
+    "message_id": null,
+    "titulo": "DELICIA DE MAIS",
+    "texto_original": "DELICIA DE MAIS\n\n🍞 Panettone Kopenhagen Lajotinha 870g\n\n🔥 DE 159,90 | POR 111,90 até 3x\n🔗 https://amzn.divulgador.link/3qQWgONE",
+    "preco": 111.9,
+    "preco_de": 159.9,
+    "link_original": "https://www.amazon.com.br/KOPENHAGEN-Panettone-Kopenhagen-Lajotinha-870g/dp/B0H8Q8GW4F",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139678",
+    "slot_horario": "21:00"
+   }
+  ]
  }
 ]
