@@ -163,3 +163,7 @@ Regras de roteamento:
 - Promoção com mais de 30% de desconto em produto acima de R$ 10: reação ❤️‍🔥.
 - Ao meio-dia, às 18h e à noite, reage no post de maior desconto do turno (ao meio-dia, no mais barato da manhã).
 - Reação feita por bot não dispara o Oncinha Bot, só a da operadora. Por isso o bot de notificações entrega o aviso direto: encaminha o post ao onsinhabot ou envia o aviso aos inscritos pelo próprio bot, conforme o onsinhabot permitir.
+
+## 14. Recaps
+
+- Três posts por dia, cada um somando os descontos do turno: ao meio-dia o recap da manhã, às 18h o recap da tarde e à meia-noite o recap da noite.
