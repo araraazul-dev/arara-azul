@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config.json"
 SAIDA = ROOT / "data" / "tabela.json"
 ESTADO = ROOT / "data" / "tabela_estado.json"
-UA = "radar-promos-tabela/1.0"
+UA = "arara-azul-tabela/1.0"
 NOTION_VERSION = "2022-06-28"
 
 ZAFFARI_API = ("https://www.zaffari.com.br/api/catalog_system/pub/products/"
