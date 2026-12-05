@@ -329,6 +329,10 @@ def verify(post, cfg):
     det["link"] = link
     det["final_url"] = final_url
     det["produto_url"] = canonical_url(page, final_url) if page else final_url
+    afiliado = magalu_afiliado(det["produto_url"])
+    if afiliado:
+        det["produto_url"] = afiliado
+        motivos.append("link do magalu convertido pra loja dela no magazine voce")
 
     host = host_of(final_url)
     eh_amazon = "amazon" in host or "amzn" in host
@@ -463,6 +467,15 @@ def format_message(post, status, motivos, det):
 
 
 # --------------------------------------------------------------------- main
+
+def magalu_afiliado(url):
+    """Regra dela (05/12): promo do Magalu entra nos posts com o link da loja
+    dela no Magazine Voce. O caminho do produto se mantem, so troca o host."""
+    m = re.match(r'^https?://(?:www\.)?(?:magazineluiza|magalu)\.com\.br(/.*)?$', url or "")
+    if not m:
+        return None
+    return "https://www.magazinevoce.com.br/onsapintada" + (m.group(1) or "/")
+
 
 def marketplace_of(host):
     if "mercadolivre" in host:
