@@ -1,5 +1,7 @@
 cronograma grupos de promoções:
 
+4h a 5h tabela: atualização de preços (zaffari/panvel)
+
 5h carta do dia (tarot)
 
 5h a 6h tabela zaffari/panvel (randomizar horário)
