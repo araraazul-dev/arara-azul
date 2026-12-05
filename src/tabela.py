@@ -5,7 +5,7 @@ Toda rodada fixa (padrao 05:30, 11:30 e 17:30, horario de Sao Paulo):
   1. le a lista de produtos da tabela do Notion (a tabela manda: quais
      produtos, de quais topicos);
   2. consulta o preco atual de cada um no Zaffari (API publica de
-     catalogo VTEX) e no Pao de Acucar;
+     catalogo VTEX) e na Panvel;
   3. monta a tabela de precos e separa os POSTAVEIS (em promocao: preco
      abaixo do preco de lista no site, ou queda contra o ultimo preco
      registrado);
@@ -41,7 +41,6 @@ UA = "arara-azul-tabela/1.0"
 PANVEL_API = "https://www.panvel.com/api/v3/search?type=CSR&uf=RS"
 ZAFFARI_API = ("https://www.zaffari.com.br/api/catalog_system/pub/products/"
                "search/?ft={termo}&_from=0&_to=2")
-PAODEACUCAR_BUSCA = "https://www.paodeacucar.com/busca?qt={termo}"
 
 
 def load(path, default):
@@ -288,7 +287,7 @@ def main():
     print("tabela das %s: %d produtos, %d postaveis" % (slot, len(tabela), len(postaveis)))
 
     if postaveis:
-        linhas = ["\U0001f4cb Postaveis da rodada das %s (Zaffari/Pao de Acucar):" % slot, ""]
+        linhas = ["\U0001f4cb Postaveis da rodada das %s (Zaffari/Panvel):" % slot, ""]
         for p in postaveis:
             de = " (de R$%.2f)" % p["preco_de"] if p.get("preco_de") else ""
             linhas.append("- %s: R$%.2f%s [%s]" % (p["titulo"][:80], p["preco"], de, p["marketplace"]))
