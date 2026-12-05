@@ -6147,5 +6147,31 @@
   "veredito": "ok",
   "topico_sugerido": "cosmeticos",
   "fonte": "https://t.me/lobaopromo/220473"
+ },
+ {
+  "ts": "2026-12-05T18:50:34.592853+00:00",
+  "message_id": null,
+  "titulo": "Ar-condicionado Split Electrolux MaxComfort Inverter Frio 12.000 BTUs",
+  "texto_original": "Ar-condicionado Split Electrolux MaxComfort Inverter Frio 12.000 BTUs\n\nDe R$ 3.021 Por R$ 1.785 no Pix 💵\nUse o Cupom: LARCONECTADO 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1usDhdG",
+  "preco": 1785.0,
+  "preco_de": 3021.0,
+  "link_original": "https://www.mercadolivre.com.br/ar-condicionado-split-electrolux-maxcomfort-inverter-frio-12000-btus-ni12fne12f/p/MLB79043249",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/154750"
+ },
+ {
+  "ts": "2026-12-05T18:50:39.117299+00:00",
+  "message_id": 410,
+  "titulo": "🥉 NO VERÃO VAI FICAR MUITO MAIS CARO...",
+  "texto_original": "🥉 NO VERÃO VAI FICAR MUITO MAIS CARO...\n\nAr-condicionado Split Electrolux MaxComfort Inverter Frio 12.000 BTUs\n\n🎟 Cupom: LARCONECTADO\npor 1.785 no pix\nhttps://meli.la/1swHpNy",
+  "preco": 1785.0,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/ar-condicionado-split-electrolux-maxcomfort-inverter-frio-12000-btus-ni12fne12f/p/MLB79043249",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/urubupromo/44855"
  }
 ]
