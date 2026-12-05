@@ -67,6 +67,7 @@ Regras da operadora (05/12):
 - O que passa na verificação não sobe para o grupo da operadora: só dúvida e reprovado sobem.
 - Dúvida e reprovado sobem em uma linha só, sem cabeçalho, sem nota longa, sem link: "reprovado: produto, motivo".
 - Origem Telegram é mais confiável: os vendedores suspeitos são os do WhatsApp.
+- TUDO que puder ficar no GitHub dela fica lá. Todo código, script, config e automação novo ou existente vai pro repo dela, commitado e documentado. Nada de código só no disco ou sandbox de agente.
 
 Preço e cor/variação devem ser lidos na página do anúncio do link usado, antes de postar. Dados de agregadores podem estar defasados: o preço ao vivo manda.
 
