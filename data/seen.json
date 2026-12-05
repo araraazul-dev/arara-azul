@@ -987,7 +987,12 @@
   "pobres/46854": "2026-12-05T21:55:44.161778+00:00",
   "gatunopromos/139663": "2026-12-05T22:00:14.776385+00:00",
   "lobaopromo/220545": "2026-12-05T22:00:15.537553+00:00",
-  "lobaopromo/220546": "2026-12-05T22:00:15.537571+00:00"
+  "lobaopromo/220546": "2026-12-05T22:00:15.537571+00:00",
+  "gatunopromos/139664": "2026-12-05T22:04:35.502454+00:00",
+  "lobaopromo/220547": "2026-12-05T22:04:36.446879+00:00",
+  "lobaopromo/220548": "2026-12-05T22:04:36.446895+00:00",
+  "lobaopromo/220549": "2026-12-05T22:04:36.446898+00:00",
+  "pobres/46855": "2026-12-05T22:04:37.299886+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -1572,7 +1577,10 @@
   "amazon.com.br|/Dove-Sabonete-L%C3%ADquido-Banho-Glicerina/dp/B0DC74428B|26.05": "2026-12-05T21:55:46.723916+00:00",
   "mercadolivre.com.br|/social/agenciarice|27.00": "2026-12-05T21:56:02.921161+00:00",
   "mercadolivre.com.br|/social/agenciarice|197.00": "2026-12-05T22:00:18.617041+00:00",
-  "centauro.com.br|/camisa-polo-nike-ct-dri-fit-solid-masculina-973223.html|?": "2026-12-05T22:00:19.841936+00:00"
+  "centauro.com.br|/camisa-polo-nike-ct-dri-fit-solid-masculina-973223.html|?": "2026-12-05T22:00:19.841936+00:00",
+  "mercadolivre.com.br|/social/pobredasofertas|38.99": "2026-12-05T22:04:40.200525+00:00",
+  "mercadolivre.com.br|/social/agenciarice|38.99": "2026-12-05T22:04:41.106644+00:00",
+  "amazon.com.br|/Escorredor-Lou%C3%A7as-Top-Dry-Electrolux/dp/B0CJCP3S1L|49.90": "2026-12-05T22:04:42.823959+00:00"
  },
  "bootstrap_done": true
 }
