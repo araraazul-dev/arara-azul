@@ -25,6 +25,7 @@ Lojas aleatórias não servem de âncora. Atacadão e outros atacarejos não sã
 Regras da âncora:
 
 - Zaffari e Panvel entram só como preço cheio, nunca com promoção deles. Servem de comparativo, nunca de link.
+- A Panvel também funciona como marketplace: só vale produto vendido e entregue pela própria Panvel. Terceiros dentro da Panvel ficam de fora (o bot 3 já filtra isso na busca).
 - Se o Zaffari não vende o produto (ex.: embalagem grande), a âncora Zaffari não existe. Usar loja oficial ou marketplace.
 - Em maquiagem, o "de" riscado é o preço cheio da Sephora. A promoção da Sephora não elimina o item; conta só o preço cheio.
 - O "de" que o vendedor inventa no próprio anúncio não vale sozinho.
