@@ -28,16 +28,17 @@
   "17:30": true,
   "18:00": true,
   "18:30": true,
-  "19:00": true
+  "19:00": true,
+  "19:30": true
  },
  "cursor": {
   "bazar": "2026-12-05T18:17:25.427507-03:00",
   "farmacia": "2026-12-05T17:47:19.462608-03:00",
   "pets": "2026-12-05T17:47:19.462608-03:00",
-  "general": "2026-12-05T18:47:13.635832-03:00",
+  "general": "2026-12-05T19:17:29.288044-03:00",
   "mercado": "2026-12-05T17:47:19.462608-03:00",
   "domesticos": "2026-12-05T18:47:13.635832-03:00",
-  "eletronicos": "2026-12-05T13:18:10.798762-03:00",
+  "eletronicos": "2026-12-05T19:17:29.288044-03:00",
   "esportes": "2026-12-05T13:48:25.915180-03:00",
   "cosmeticos": "2026-12-05T14:19:03.784048-03:00",
   "livros": "2026-12-05T14:45:09.882467-03:00",
@@ -146,6 +147,7 @@
   "2026-12-05T20:17:00.011842+00:00|https://www.mercadolivre.com.br/tenis-hocks-pulsus-original-mascfem-varias-cores-nf/up/MLBU4156047611",
   "2026-12-05T21:25:56.693578+00:00|https://www.mercadolivre.com.br/jogo-de-ferramentas-kit-com-216-pecas-de-soquetes-e-catracas-de-aco-cromo-vanadio-inova-cases/p/MLB63442876",
   "2026-12-05T21:30:15.898718+00:00|https://www.mercadolivre.com.br/fones-de-ouvido-occiam-p91-bluetooth-ancenc-sem-fio-baixo-cor-preto-bom/p/MLB41173483",
-  "2026-12-05T21:56:02.921164+00:00|https://www.mercadolivre.com.br/extensao-eletrica-tomadas-usb-type-c-bivolt-2m-chave-liga/up/MLBU4319551132"
+  "2026-12-05T21:56:02.921164+00:00|https://www.mercadolivre.com.br/extensao-eletrica-tomadas-usb-type-c-bivolt-2m-chave-liga/up/MLBU4319551132",
+  "2026-12-05T22:17:26.318190+00:00|https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714"
  ]
 }
