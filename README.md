@@ -29,10 +29,13 @@ grupo privado dela com o veredito. Ela escolhe o que vai pro ar.
 
    ```
    src/curadoria.py
+   src/lembretes.py
    config.json
    MANUAL.md
    README.md
    data/seen.json
+   data/posted.json
+   data/lembretes.json
    .github/workflows/curadoria.yml
    ```
 
@@ -107,3 +110,32 @@ Tudo que e numero ou lista fica no `config.json`:
 - `max_posts_per_run`: teto de postagens por rodada
 
 As regras em texto ficam no `MANUAL.md`. Mudou a regra, muda os dois.
+
+## Lembretes 3x ao dia
+
+Alem da curadoria, o programa manda um lembrete no grupo 3 vezes ao dia,
+em minuto ALEATORIO dentro de cada janela (horario de Sao Paulo):
+
+- 5h-6h
+- 11h-12h
+- 17h-18h
+
+O lembrete avisa que e hora de olhar os grupos de WhatsApp e listar as
+promocoes que estao rolando por la. So isso, essa e a unica funcao.
+
+Como funciona por dentro: na primeira rodada do dia o programa sorteia um
+minuto dentro de cada janela e grava em `data/lembretes.json`. Nas rodadas
+seguintes, quando o minuto sorteado chega, o lembrete vai pro grupo. Se o
+GitHub atrasar, o lembrete sai na primeira rodada depois do minuto
+(atraso, nunca perda).
+
+Pra ajustar, tudo fica na chave `lembretes` do `config.json`:
+
+- `mensagem`: o texto do lembrete
+- `janelas`: os horarios
+- `ativado`: false desliga sem apagar nada
+
+Mesmo bot ou segundo bot? Por padrao os lembretes saem pelo MESMO bot das
+promos. Se um dia quiser um segundo bot so pros lembretes, e so criar dois
+secrets novos (`LEMBRETES_BOT_TOKEN` e `LEMBRETES_CHAT_ID`, secao 6) que
+eles passam na frente. Nao precisa mexer no codigo.
