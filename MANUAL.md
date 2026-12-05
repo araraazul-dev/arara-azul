@@ -95,6 +95,7 @@ Regras de roteamento:
 - Escova secadora e ferramentas elétricas de cabelo vão em domésticos, não em makes.
 - Ração e itens de pet vão em pets.
 - Suplementos e vitaminas vão em farmácia.
+- Marca de supermercado vai em mercado; marca específica ou de perfumaria vai em farmácia. Mercado inclui arroz, feijão, papel higiênico, toalha de papel, macarrão e shampoo, condicionador e máscara de marcas de supermercado (ex.: dove, elseve, pantene, seda, clearmen, head & shoulders, tresemmé). Farmácia inclui marcas como shiseido, kérastase, mise en scène, fino, kerasys, tsubaki, wella. O programa precisa distinguir os dois tipos.
 - Itens de bazar (ex.: potes e utensílios de vidro) vão no tópico bazar.
 - O id do tópico é configurável; se mudar no grupo, atualizar a tabela.
 
