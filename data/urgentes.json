@@ -659,6 +659,21 @@
    "fonte": "https://t.me/promonocontext/154674",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T13:01:53.437720-03:00"
+  },
+  {
+   "ts": "2026-12-05T16:04:59.411307+00:00",
+   "message_id": null,
+   "titulo": "Tênis Fila Racer Speedzone Masculino",
+   "texto_original": "Tênis Fila Racer Speedzone Masculino\n\nDe R$ 750 Por R$ 281 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2VQzqtA",
+   "preco": 281.0,
+   "preco_de": 750.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-fila-racer-speedzone-masculino/up/MLBU4495776429",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "calcados",
+   "fonte": "https://t.me/promonocontext/154676",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-05T13:04:59.713478-03:00"
   }
  ]
 }
