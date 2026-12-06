@@ -1,48 +1,72 @@
-name: Bot 1 Zaffari (tabela diaria em fatias)
-# O Zaffari da 429 se a varredura vem toda de uma vez. Entao a varredura e dividida em
-# varios runs curtos em horarios irregulares entre 04h e 05h BRT (07h-08h UTC), mais alguns
-# de reforco depois. O progresso fica no cache do Actions; o run que termina envia a tabela
-# ao adm e os seguintes do dia nao fazem nada. Gratis (repo publico).
+name: Bot 1 Zaffari (tabela diaria, um run por corredor)
+# Ela nao quer carnes, congelados, frios, hortifruti nem padaria (67612854): so os corredores
+# que o grupo posta. Um job por corredor, cada um comeca em horario aleatorio entre 4h00 e ~4h40 BRT
+# (07:00 UTC + espera aleatoria). Maquinas diferentes = IPs diferentes e menos 429. Um job final
+# junta os parciais e envia a tabela ao adm; se algum corredor falhar, o aviso sai no adm e a
+# tabela nao e enviada (bots 3/4 usam a anterior). Gratis (repo publico).
 on:
   schedule:
-    - cron: "0,7,13,20,26,33,39,46,52 7 * * *"
-    - cron: "3,10,16,23,29,36,42,49,55 8 * * *"
-    - cron: "5,17,29,41,53 9 * * *"
+    - cron: "0 7 * * *"
   workflow_dispatch:
     inputs:
+      aleatorio:
+        description: "esperar tempo aleatorio antes de comecar"
+        default: "nao"
       forcar_erro:
         description: "teste: forca um erro para checar o aviso no adm"
         default: "nao"
-concurrency:
-  group: zaffari
-  cancel-in-progress: false
 jobs:
-  zaffari:
+  varrer:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: write
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        corredor: ["Mercearia", "Bebidas", "Higiene e Beleza", "Limpeza", "Pets", "Bazar", "Eletro"]
     steps:
       - uses: actions/checkout@v4
-      - name: Recupera o progresso do dia
-        uses: actions/cache/restore@v4
-        with:
-          path: bots/zaffari/estado.json
-          key: zaffari-estado-inexistente
-          restore-keys: zaffari-estado-
-      - name: Varre uma fatia e, se terminou, envia ao adm
+      - name: Varre o corredor
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
         run: |
           ARGS=""
-          if [ "${{ github.event.inputs.forcar_erro }}" = "sim" ]; then ARGS="--forcar-erro"; fi
-          python3 bots/zaffari/bot_zaffari.py --segundos 330 --espera-aleatoria 45 $ARGS
-      - name: Guarda o progresso
-        if: always()
-        uses: actions/cache/save@v4
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria 2400"; fi
+          if [ "${{ github.event.inputs.forcar_erro }}" = "sim" ]; then python3 bots/zaffari/bot_zaffari.py --forcar-erro; fi
+          python3 bots/zaffari/bot_zaffari.py --corredor "${{ matrix.corredor }}" --segundos 3000 $ARGS
+      - name: Guarda o parcial
+        uses: actions/upload-artifact@v4
         with:
-          path: bots/zaffari/estado.json
-          key: zaffari-estado-${{ github.run_id }}-${{ github.run_attempt }}
+          name: parcial-${{ strategy.job-index }}
+          path: bots/zaffari/parciais/
+          if-no-files-found: error
+      - name: Avisa o erro no adm promos
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
+          CORREDOR: ${{ matrix.corredor }}
+        run: |
+          H=$(TZ=America/Sao_Paulo date +%H:%M)
+          curl -s -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=-5387656596" --data-urlencode "disable_notification=true" \
+            --data-urlencode "text=⚠️ Bot 1 Zaffari: erro no corredor ${CORREDOR} (${H} BRT, provavel 429 ou bloqueio). Tabela nao enviada; bots 3/4 usam a anterior. Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+  enviar:
+    needs: varrer
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: parcial-*
+          path: /tmp/art
+          merge-multiple: true
+      - name: Junta os corredores e envia ao adm
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
+        run: python3 bots/zaffari/bot_zaffari.py --juntar /tmp/art
       - name: Guarda a tabela no repo (bots 3/4 e revisor usam)
         run: |
           git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
@@ -56,4 +80,4 @@ jobs:
           H=$(TZ=America/Sao_Paulo date +%H:%M)
           curl -s -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=-5387656596" --data-urlencode "disable_notification=true" \
-            --data-urlencode "text=⚠️ Bot 1 Zaffari: erro no run de hoje (${H} BRT). Tabela nao enviada; bots 3/4 usam a anterior. Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            --data-urlencode "text=⚠️ Bot 1 Zaffari: erro ao juntar/enviar a tabela (${H} BRT). Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"

@@ -141,6 +141,45 @@ def fatia(segundos):
     print("fatia: categoria %d/%d, %d produtos, fim=%s" % (st["i"], len(cats), len(st["linhas"]), fim))
     return fim
 
+# Corredores que o grupo posta (ela: sem carnes, congelados, frios, hortifruti nem padaria; 67612854)
+CORREDORES = ["Mercearia", "Bebidas", "Higiene e Beleza", "Limpeza", "Pets", "Bazar", "Eletro"]
+
+def slug(c): return re.sub(r"[^a-z0-9]+", "_", c.lower()).strip("_")
+
+def varrer_corredor(corr, seg):
+    """Varre UM corredor inteiro e grava o parcial. Exit 4 se nao terminou (429 persistente)."""
+    tudo = folhas()
+    cats = [c for c in tudo if c[0].startswith(corr + "/")]
+    if not cats:
+        print("corredor %s sem categorias na arvore (arvore vazia ou 429)" % corr, file=sys.stderr); sys.exit(4)
+    hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d")
+    ESTADO.write_text(json.dumps({"data": hoje, "cats": cats}, ensure_ascii=False), encoding="utf-8")
+    PRAZO[0] = time.time() + seg
+    if not fatia(seg):
+        print("corredor %s nao terminou no tempo (429/erro de rede?)" % corr, file=sys.stderr); sys.exit(4)
+    linhas = json.loads(ESTADO.read_text(encoding="utf-8"))["linhas"]
+    ESTADO.unlink(missing_ok=True)
+    out = PASTA / "parciais"; out.mkdir(exist_ok=True)
+    (out / (slug(corr) + ".json")).write_text(json.dumps({"corredor": corr, "linhas": linhas}, ensure_ascii=False), encoding="utf-8")
+    print("corredor %s: %d categorias, %d produtos" % (corr, len(cats), len(linhas)))
+
+def juntar(pasta, sem_envio):
+    """Junta os parciais dos corredores; so envia se TODOS os corredores chegaram."""
+    achados = {}
+    for f in Path(pasta).glob("*.json"):
+        d = json.loads(f.read_text(encoding="utf-8")); achados[d["corredor"]] = d["linhas"]
+    falta = [c for c in CORREDORES if c not in achados]
+    if falta:
+        print("faltam corredores: %s; tabela nao enviada (o aviso de erro sai no job do corredor)" % ", ".join(falta), file=sys.stderr); return
+    linhas = [l for c in CORREDORES for l in achados[c]]
+    vistos = set(); unicas = []
+    for l in linhas:
+        k = l.get("link")
+        if k in vistos: continue
+        vistos.add(k); unicas.append(l)
+    print("corredores: " + ", ".join("%s=%d" % (c, len(achados[c])) for c in CORREDORES))
+    finalizar(unicas, sem_envio, "")
+
 def avisar(msg):
     import os
     tok = (os.environ.get('TELEGRAM_BOT_TOKEN') or '').strip() or open(TOKEN_PATH).read().strip()
@@ -173,7 +212,7 @@ def enviar_adm(caption, arquivo):
 def finalizar(linhas, sem_envio, prefixo=""):
     data = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%d/%m/%Y")
     sm = total_sitemap()
-    prova = "todas as categorias paginadas ate pagina vazia"
+    prova = "todas as categorias dos corredores %s paginadas ate pagina vazia" % ", ".join(CORREDORES)
     if sm: prova += "; sitemap da loja lista %d produtos" % sm
     SAIDA_JSON.write_text(json.dumps({"data": data, "fonte": "zaffari VTEX catalogo completo",
                                       "prova": prova, "total": len(linhas), "linhas": linhas},
@@ -197,6 +236,10 @@ if __name__ == "__main__":
         mx = int(sys.argv[i + 1]) if i + 1 < len(sys.argv) and sys.argv[i + 1].isdigit() else 55 * 60
         e = random.randint(0, mx); print("espera aleatoria: %d s" % e); time.sleep(e)
     sem_envio = "--sem-envio" in sys.argv
+    if "--corredor" in sys.argv:
+        varrer_corredor(sys.argv[sys.argv.index("--corredor") + 1], int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else 2400); sys.exit(0)
+    if "--juntar" in sys.argv:
+        juntar(sys.argv[sys.argv.index("--juntar") + 1], sem_envio); sys.exit(0)
     if "--forcar-erro" in sys.argv: print("erro forcado (teste)", file=sys.stderr); sys.exit(3)
     seg = int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else 110
     PRAZO[0] = time.time() + seg
