@@ -34,8 +34,10 @@ BASE = "https://www.zaffari.com.br/api/catalog_system/pub"
 SITEMAP = "https://www.zaffari.com.br/sitemap.xml"
 ADM = "-5387656596"
 TOKEN_PATH = "/home/sandbox/.vault/bot-telegram-curadoria-de-promos-token-1e075d/password"
-PAUSA = 2.5
+PAUSA = 6.0  # Zaffari throttla (429) acima de ~1 req/3s; devagar e gratis
 PAG = 50
+
+ERROS = []  # paginas puladas (500 persistente), vao no relatorio
 
 def gj(url, texto=False):
     for t in range(8):
@@ -47,9 +49,12 @@ def gj(url, texto=False):
                 return corpo if texto else json.loads(corpo)
         except urllib.error.HTTPError as e:
             if e.code == 429:
-                print("429, esperando 60s (%d/8)" % (t + 1), file=sys.stderr); time.sleep(60); continue
-            print("HTTP %s em %s" % (e.code, url[:120]), file=sys.stderr)
-            time.sleep(PAUSA); return None
+                espera = min(60 * (t + 1), 300)
+                print("429, esperando %ds (%d/8)" % (espera, t + 1), file=sys.stderr); time.sleep(espera); continue
+            print("HTTP %s em %s (tentativa %d/3)" % (e.code, url[:120], t + 1), file=sys.stderr)
+            time.sleep(PAUSA * 2)
+            if t >= 2: ERROS.append(url); return []  # pagina com erro persistente: pula, nao trava a varredura
+            continue
         except Exception as e:
             print("falha %s (%s)" % (url[:100], e), file=sys.stderr); time.sleep(10)
     return None
