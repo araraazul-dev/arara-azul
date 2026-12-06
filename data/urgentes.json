@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T19:55:11.596479+00:00",
-   "message_id": null,
-   "titulo": "PRA TE AJUDAR A MANTER O SHAPE EM DEZEMBRO",
-   "texto_original": "PRA TE AJUDAR A MANTER O SHAPE EM DEZEMBRO\n\n💪 Creatina Dark Lab 500g\n\n🔥 DE 99 | POR 37,42\n🎟 CUPOM: DESCONTOSML\n\n🔗  https://meli.la/1DFUsyr",
-   "preco": 37.42,
-   "preco_de": 99.0,
-   "link_original": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/MLB26796581",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "farmacia",
-   "fonte": "https://t.me/gatunopromos/139639",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T16:55:20.488963-03:00"
-  },
-  {
-   "ts": "2026-12-05T19:55:12.500301+00:00",
-   "message_id": null,
-   "titulo": "O SHAPE DE DEZEMBRO AGRADECE 💪",
-   "texto_original": "O SHAPE DE DEZEMBRO AGRADECE 💪\n\nCreatina Dark Lab 500g\n\n💵 De R$ 99 por R$ 37,42 (-62%)\n🎟️ Resgate o cupom: DESCONTOSML\n\n👉 https://meli.la/2WUvxRf",
-   "preco": 37.42,
-   "preco_de": 99.0,
-   "link_original": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/MLB26796581",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "farmacia",
-   "fonte": "https://t.me/lobaopromo/220498",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T16:55:20.488963-03:00"
-  },
-  {
    "ts": "2026-12-05T19:59:35.192362+00:00",
    "message_id": null,
    "titulo": "SAPATILHA É A MEIA QUE SOME DENTRO DO TÊNIS 🧦",
@@ -1269,6 +1239,26 @@
    "link_original": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-bateria-mondial-12v-fpf-06m/p/MLB33381743",
    "marketplace": "ml",
    "fonte": "https://t.me/gatunopromos/139911"
+  },
+  {
+   "ts": "2026-12-06T20:08:48.909798+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRA VOCÊ QUE COMPRA FURADEIRA E ESQUECE A PAREDE 🔌",
+   "preco": 93.11,
+   "preco_de": 374.0,
+   "link_original": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-bateria-mondial-12v-fpf-06m/p/MLB33381743",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220954"
+  },
+  {
+   "ts": "2026-12-06T20:08:50.901356+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TEM QUE TOMAR CUIDADO PRA NÃO FURAR O QUE NÃO DEVE",
+   "preco": 93.0,
+   "preco_de": 374.0,
+   "link_original": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-bateria-mondial-12v-fpf-06m/p/MLB33381743",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155005"
   }
  ]
 }
