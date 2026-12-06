@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T10:46:45.037949+00:00",
-   "message_id": 41,
-   "titulo": "DIETA BALANCEADA O NOME?",
-   "texto_original": "DIETA BALANCEADA O NOME?\n\n✅ Balança Digital Precisão 10kg Cozinha\n\n🔥 DE 49 | POR 16,99\n🔗 https://meli.la/1o1nf1S",
-   "preco": 16.99,
-   "preco_de": 49.0,
-   "link_original": "https://www.mercadolivre.com.br/balanca-digital-precisao-10kg-cozinha-fitness-dieta-confeitaria-profissional-branca-pacotinho-decor/p/MLB78229842",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/gatunopromos/139481",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T09:46:19.372823-03:00"
-  },
-  {
    "ts": "2026-12-05T12:49:14.363539+00:00",
    "message_id": 136,
    "titulo": "AGORA SEU CELULAR TEM ONDE MORAR NO TREINO 👕",
@@ -1499,6 +1484,21 @@
    "fonte": "https://t.me/lobaopromo/220633",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T00:24:38.983806-03:00"
+  },
+  {
+   "ts": "2026-12-06T03:45:47.022854+00:00",
+   "message_id": null,
+   "titulo": "ERA SÓ UMA PIPOQUINHA E UM FILMINHO AGORA",
+   "texto_original": "ERA SÓ UMA PIPOQUINHA E UM FILMINHO AGORA\n\n🍿 Tramontina Pipoqueira Loreto 20 cm 3,5L\n\n🔥 DE 179,64 | POR 71,34\n🎟 Resgate o CUPOM: IMPERDIVEL30\n\n🔗 https://amzn.divulgador.link/7J4JL2Mf\n\n🔹 Oferta Exclusiva Membros Amazon Prime.",
+   "preco": 71.34,
+   "preco_de": 179.64,
+   "link_original": "https://www.amazon.com.br/Tramontina-PIPOQUEIRA-20CM-LORETO-VERMELHO/dp/B09W4CSX53",
+   "marketplace": "amazon",
+   "veredito": "ok",
+   "topico": "general",
+   "fonte": "https://t.me/gatunopromos/139717",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T00:45:47.237546-03:00"
   }
  ]
 }
