@@ -134,5 +134,20 @@
   "comecou_em": null,
   "postou_em": null,
   "itens": 4
+ },
+ {
+  "slot": "17:30",
+  "topicos": [
+   "esotericos",
+   "unhas",
+   "calcados",
+   "acessorios",
+   "moda"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-06T17:18:05.069931-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 81
  }
 ]
