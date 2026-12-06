@@ -1,51 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T16:13:42.983050+00:00",
-   "message_id": null,
-   "titulo": "Tênis Vans Masculino e Feminino",
-   "texto_original": "Tênis Vans Masculino e Feminino\n\nDe R$ 510 Por R$ 169 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1zqyxJx",
-   "preco": 169.0,
-   "preco_de": 510.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-basico-skate-skatista-masculino-feminino-academia-vans/up/MLBU4462218953",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154684",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:13:43.242059-03:00"
-  },
-  {
-   "ts": "2026-12-05T16:26:54.110008+00:00",
-   "message_id": null,
-   "titulo": "Tênis Oakley Battle Masculino",
-   "texto_original": "Tênis Oakley Battle Masculino\n\nDe R$ 600 Por R$ 240 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/31Zewok",
-   "preco": 240.0,
-   "preco_de": 600.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-battle-masculino-oakley-liso-42-br/up/MLBU3816640830",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154690",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:26:55.691286-03:00"
-  },
-  {
-   "ts": "2026-12-05T16:31:08.505889+00:00",
-   "message_id": null,
-   "titulo": "PRA LEVAR SUA COISINHAS 💻",
-   "texto_original": "PRA LEVAR SUA COISINHAS 💻\n\n13.3 In Capa Case Bolsa Pasta Para Tablet iPad Air Pro Alça\n\n💵 De R$ 152 por R$ 56 (-63%) EM 2X\n🎟️ Cupom: ACHEIOFF\n\n👉 https://meli.la/1isE731",
-   "preco": 56.0,
-   "preco_de": 152.0,
-   "link_original": "https://www.mercadolivre.com.br/133-in-capa-case-bolsa-pasta-para-tablet-ipad-air-pro-alca/up/MLBU3091467142",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220402",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:31:15.992389-03:00"
-  },
-  {
    "ts": "2026-12-05T16:31:09.048309+00:00",
    "message_id": null,
    "titulo": "Tênis DC Shoes Anvil Tx La",
@@ -1429,6 +1384,36 @@
    "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51523"
+  },
+  {
+   "ts": "2026-12-06T15:11:14.119782+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRA QUEM GOSTA DE MEIA SOQUETE, TA BARATEZA",
+   "preco": 22.49,
+   "preco_de": 83.3,
+   "link_original": "https://www.mercadolivre.com.br/meia-masculina-kit-12-pares-cano-alto-longo-sport-preta/up/MLBU1750828205",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139829"
+  },
+  {
+   "ts": "2026-12-06T15:11:15.861520+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "SUMIU UMA? TEM OUTRA NA GAVETA 🧦",
+   "preco": 22.49,
+   "preco_de": 83.3,
+   "link_original": "https://www.mercadolivre.com.br/meia-masculina-kit-12-pares-cano-alto-longo-sport-preta/up/MLBU1750828205",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220806"
+  },
+  {
+   "ts": "2026-12-06T15:11:24.384718+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRA QUEM NÃO CURTE MOSTRAR O CANO",
+   "preco": 22.49,
+   "preco_de": 83.3,
+   "link_original": "https://www.mercadolivre.com.br/meia-masculina-kit-12-pares-cano-alto-longo-sport-preta/up/MLBU1750828205",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51526"
   }
  ]
 }
