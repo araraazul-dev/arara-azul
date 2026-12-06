@@ -20,7 +20,7 @@ fica em estado.json e a proxima execucao continua de onde parou.
   python3 bots/zaffari/bot_zaffari.py --segundos 110     # uma fatia
   python3 bots/zaffari/bot_zaffari.py --segundos 900     # varredura longa
 """
-import json, re, sys, time, urllib.request, urllib.parse, subprocess
+import random, json, re, sys, time, urllib.request, urllib.parse, subprocess
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
