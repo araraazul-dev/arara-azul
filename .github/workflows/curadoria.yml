@@ -27,15 +27,6 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 src/curadoria.py
 
-      - name: Lembretes 3x ao dia
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          # opcionais: se existirem, os lembretes saem por um segundo bot
-          LEMBRETES_BOT_TOKEN: ${{ secrets.LEMBRETES_BOT_TOKEN }}
-          LEMBRETES_CHAT_ID: ${{ secrets.LEMBRETES_CHAT_ID }}
-        run: python3 src/lembretes.py
-
       - name: Tabela Zaffari/Panvel (bot 3)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
