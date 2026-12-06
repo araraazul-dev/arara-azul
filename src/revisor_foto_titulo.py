@@ -11,20 +11,40 @@ def onca(px):
     r, g, b = [px[..., i].astype(int) for i in range(3)]
     return (r > 110) & (r < 225) & (g > 90) & (g < 195) & (b > 60) & (b < 175) & (r > b + 25)
 def titulo(html):
+    """Padrao definitivo dela (67314228): tudo minusculo; titulo 1 linha COM marca quando fizer parte;
+    link em todos os caracteres exceto o preco antigo; antigo sempre tachado "de: r$X", em negrito
+    quando de > 1,3*por e por > 10; sem percentual; marketplace minusculo linkado."""
     e = []
     L = [l for l in html.strip().split("\n")]
-    if len(L) not in (3, 4) or any(not l.strip() for l in L): e.append("legenda deve ter 3 linhas coladas (4 se tiver linha de cupom), sem linha em branco")
-    m = re.search(r'☆ ([^<]+)</a>', L[0] if L else "")
-    if not m: return e + ["linha 1 sem ☆ titulo linkado"]
+    if len(L) != 3 or any(not l.strip() for l in L): e.append("legenda deve ter 3 linhas coladas, sem linha em branco")
+    if not L: return e
+    m = re.search(r'^<a href="[^"]+">☆ ([^<]+)</a>$', L[0])
+    if not m: return e + ["linha 1 deve ser <a href=L>☆ titulo</a> inteiro linkado"]
     t = m.group(1)
     if t != t.lower(): e.append("titulo nao esta em minusculas")
     if len("☆ " + t) > 30: e.append("titulo > 30 caracteres com ☆")
-    tl = " " + t.lower() + " "
-    for b in MARCAS:
-        if " " + b + " " in tl or tl.strip().startswith(b + " "): e.append("marca no titulo (MANUAL 7): " + b); break
-    if re.search(r"<s>[^<]*<a|<a[^>]*>[^<]*<s>", html): e.append("riscado nao pode ter link")
-    if "🐆" not in (L[-1] if L else ""): e.append("ultima linha sem marketplace 🐆")
+    txt = re.sub(r"<[^>]+>", "", html)
+    if txt != txt.lower(): e.append("caracteres fora do link em maiusculo")
+    if re.search(r"\(-?\d+%\)", txt): e.append("sem percentual no padrao novo")
+    m2 = re.search(r'^(?:<b>)?<s>de: r\$([\d.,]+)</s>(?:</b>)? <a href="[^"]+">r\$([\d.,]+)([^<]*)</a>$', L[1])
+    if not m2:
+        e.append("linha 2 deve ser: [<b>]<s>de: r$X</s>[</b>] <a>r$Y (nota)</a> - antigo tachado e SEM link")
+    else:
+        de = float(m2.group(1).replace(".", "").replace(",", "."))
+        por = float(m2.group(2).replace(".", "").replace(",", "."))
+        negrito = L[1].startswith("<b><s>")
+        if de > 1.3 * por and por > 10 and not negrito: e.append("de: r$ devia estar em NEGRITO (antes >30% acima e preco > r$10)")
+        if not (de > 1.3 * por and por > 10) and negrito: e.append("negrito indevido no de: r$ (regra 7)")
+    m3 = re.search(r'^<a href="[^"]+">[^<]+</a>$', L[2])
+    if not m3: e.append("linha 3 deve ser o marketplace inteiro linkado")
+    elif re.sub(r"<[^>]+>", "", L[2]) != re.sub(r"<[^>]+>", "", L[2]).lower(): e.append("marketplace em minusculo")
     return e
+def legenda(t, de, por, link, mkt, nota=""):
+    """Monta a legenda no padrao definitivo. de/por: strings '949,00'."""
+    d = float(de.replace(".", "").replace(",", ".")); p = float(por.replace(".", "").replace(",", "."))
+    old = "de: r$%s" % de
+    old = "<b><s>%s</s></b>" % old if (d > 1.3 * p and p > 10) else "<s>%s</s>" % old
+    return '<a href="%s">☆ %s</a>\n%s <a href="%s">r$%s%s</a>\n<a href="%s">%s</a>' % (link, t, old, link, por, nota, link, mkt)
 def foto(path, zoomdir=None):
     e = []
     im = Image.open(path).convert("RGB"); a = np.asarray(im); H, W, _ = a.shape
