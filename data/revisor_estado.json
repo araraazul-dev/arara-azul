@@ -1,5 +1,5 @@
 {
- "ultimo_id": 527,
+ "ultimo_id": 539,
  "avisados": {
   "385": [
    "caracteres fora do link em maiusculo"
@@ -139,6 +139,40 @@
   ],
   "518": [
    "foto borrada/baixa resolucao (nitidez 9, minimo 25)"
+  ],
+  "528": [
+   "produto grande demais (99%)"
+  ],
+  "529": [
+   "produto encosta/corta na borda",
+   "produto grande demais (94%)"
+  ],
+  "530": [
+   "produto descentralizado (0.50,0.71)"
+  ],
+  "532": [
+   "produto encosta/corta na borda",
+   "produto grande demais (100%)"
+  ],
+  "533": [
+   "produto encosta/corta na borda",
+   "produto grande demais (97%)"
+  ],
+  "534": [
+   "produto encosta/corta na borda",
+   "produto grande demais (100%)"
+  ],
+  "535": [
+   "produto encosta/corta na borda",
+   "produto grande demais (98%)"
+  ],
+  "536": [
+   "produto grande demais (99%)"
+  ],
+  "537": [
+   "produto encosta/corta na borda",
+   "produto descentralizado (0.33,0.50)",
+   "produto grande demais (100%)"
   ]
  },
  "corrigidos": {
@@ -159,5 +193,5 @@
    "jogo 6 copos de vidro"
   ]
  },
- "rodou_em": "2026-12-06T21:41:00+0000"
+ "rodou_em": "2026-12-06T21:44:37+0000"
 }
