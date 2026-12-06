@@ -60,5 +60,16 @@
    444,
    445
   ]
+ },
+ {
+  "slot": "14:30",
+  "topicos": [
+   "cosmeticos"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-06T14:15:59.446608-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 8
  }
 ]
