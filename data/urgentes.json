@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T13:19:26.177658+00:00",
-   "message_id": 268,
-   "titulo": "Tênis New Balance Fresh Foam Arishi V4 Original Cores",
-   "texto_original": "Tênis New Balance Fresh Foam Arishi V4 Original Cores\n\nDe R$714 Por R$284💵\nUse o Cupom MELI2E📌\n\nLink\nhttps://meli.la/1YdXi5e",
-   "preco": 284.0,
-   "preco_de": 714.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-masculino-fresh-foam-arishi-v4-new-balance/up/MLBU4321552349",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154598",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T10:20:01.373033-03:00"
-  },
-  {
    "ts": "2026-12-05T13:19:36.897164+00:00",
    "message_id": 272,
    "titulo": "Tênis Freeday Último 33",
@@ -1499,6 +1484,21 @@
    "fonte": "https://t.me/gatunopromos/139770",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T09:22:57.655048-03:00"
+  },
+  {
+   "ts": "2026-12-06T12:33:35.461692+00:00",
+   "message_id": null,
+   "titulo": "FORTALECER ESSAS MADEIXAS",
+   "texto_original": "FORTALECER ESSAS MADEIXAS\n\n🧴 Máscara Reconstrutora Intensiva 300g Amend Complete Repair\n\n🔥 DE 69 | POR 26,91\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/vnVBvy6J",
+   "preco": 26.91,
+   "preco_de": 69.0,
+   "link_original": "https://www.amazon.com.br/Reconstrutora-Intensiva-Complete-Repair-Amend/dp/B0713TJNJ5",
+   "marketplace": "amazon",
+   "veredito": "ok",
+   "topico": "general",
+   "fonte": "https://t.me/gatunopromos/139774",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T09:33:37.534772-03:00"
   }
  ]
 }
