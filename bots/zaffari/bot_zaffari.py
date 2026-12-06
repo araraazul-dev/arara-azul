@@ -33,7 +33,7 @@ UA = "arara-azul-bot-zaffari/2.0"
 BASE = "https://www.zaffari.com.br/api/catalog_system/pub"
 SITEMAP = "https://www.zaffari.com.br/sitemap.xml"
 ADM = "-5387656596"
-TOKEN_PATH = "/home/sandbox/.vault/nspntdaibot-1d7263/password"
+TOKEN_PATH = "/home/sandbox/.vault/bot-telegram-curadoria-de-promos-token-1e075d/password"
 PAUSA = 2.5
 PAG = 50
 
