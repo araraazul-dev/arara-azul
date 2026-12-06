@@ -32,8 +32,12 @@ jobs:
       - name: Guarda os candidatos no repo
         run: |
           git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
-          git add bots/especialista/candidatos_farmacia.json
-          git diff --cached --quiet || (git commit -qm "especialista farmacia: candidatos [skip ci]" && git pull -q --rebase && git push -q)
+          for p in bots/especialista/candidatos_farmacia.json; do [ -e "$p" ] && git add "$p"; done
+          git diff --cached --quiet || {
+            git commit -qm "especialista farmacia: candidatos [skip ci]"
+            for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep $((RANDOM%8+2)); done
+          }
+
       - name: Avisa o erro no adm promos
         if: failure()
         env:
