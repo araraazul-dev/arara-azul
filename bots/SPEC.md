@@ -12,6 +12,6 @@
 - Varredura dos canais, verificacao, link de afiliado dela, foto recortada sobre fundo de onca, legenda no padrao definitivo (MANUAL §7), reacoes do revisor (MANUAL §7.1).
 
 ## Erros e tabela anterior (regras dela 67404861, 67405795)
-- Todo bot, em qualquer erro (bloqueio, 429, poucos produtos, falha do run), POSTA no grupo adm promos pelo @curadoriapromosonsabot uma mensagem curta: qual bot, qual erro, horario. Nada de falha silenciosa (no workflow: passo `if: failure()`).
+- Todo bot, em qualquer erro (bloqueio, 429, poucos produtos, falha do run), POSTA no grupo adm promos pelo @curadoriapromosonsabot (tabelas e avisos); posts e reacoes pelo @onsinhabot uma mensagem curta: qual bot, qual erro, horario. Nada de falha silenciosa (no workflow: passo `if: failure()`).
 - Bots 3 e 4 pegam a ULTIMA tabela enviada no grupo adm para cada loja (a mais recente). Se a tabela do dia falhou (erro postado), usam a anterior e indicam a data dela no resultado.
 - Execucao 100% gratuita (GitHub Actions / Render free). Sem proxy ou API paga.

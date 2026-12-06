@@ -7,7 +7,7 @@ Nota de numeração: aqui os bots são numerados como no seu pedido (1 Zaffari, 
 
 1. **100% grátis** (regra 67395390): só GitHub Actions ou Render free. Sem proxy, API ou servidor pago. Se um site bloquear, acho solução grátis ou digo que não existe.
 2. **Autonomia** (67356724): cada bot roda sozinho a partir do repo, sem agente nem wake. Os wakes atuais ficam só como contingência.
-3. **Identidade** (67357321): todos postam como **@curadoriapromosonsabot** (a "curadoria promoções"). O @onsinhabot é outro bot e não é usado pelos bots novos.
+3. **Identidade** (67357321, 67547759, 67548782): as automações do GitHub (tabelas e avisos de erro no adm) usam **@curadoriapromosonsabot**. Os POSTS de promoção no grupo, as reações (❤️‍🔥, 🔥) e os comandos saem pelo bot público **@onsinhabot** ("oncinha pintada"), como hoje. Nenhuma automação usa o bot Instinct (o chat dela com a Main).
 4. **Aviso de erro no adm** (67404861): em qualquer erro (bloqueio, 429, menos produtos que o mínimo, falha do run) o bot POSTA no grupo adm (-5387656596) uma mensagem curta: qual bot, qual erro, que horas. Nada de falha silenciosa. No workflow isso é um passo `if: failure()`.
 5. **Tabelas**: bots 1, 2 e 3 enviam a tabela no adm entre 4h e 5h BRT, em horário aleatório. Bots 4 e 5 leem a tabela do grupo adm às 5h (67335844).
 6. **Última tabela** (67405795): os especialistas usam a ÚLTIMA tabela enviada no adm para cada loja e dizem a data dela se a do dia falhou.
@@ -123,5 +123,6 @@ marketplace em minúsculo 🐆     (linkado)
 
 - **Função:** publicar no grupo "promoções da onsinha" (-1005612336690), no tópico certo, com a foto recortada sobre onca_bg, legenda no padrão, mutado, com dedupe e reação.
 - **Entrada:** itens aprovados pelos revisores, com link afiliado seu (ML pelo botão Compartilhar, Amazon com tag maitww065-20, Shopee pelo script próprio).
-- **Pendente:** hoje roda como varredura por agente a cada 5 min. A versão autônoma no repo (sem agente) e a troca para @curadoriapromosonsabot ainda não foram feitas. O bot antigo do Render segue intacto; o novo bot do GitHub segue PAUSADO. Rotinas de WhatsApp nunca foram iniciadas.
+- **Bot:** posta pelo @onsinhabot (confirmado por ela, 67548782). Não há troca de bot.
+- **Pendente:** hoje roda como varredura por agente a cada 5 min. Falta a versão autônoma no repo (sem agente). O bot antigo do Render segue intacto; o novo bot do GitHub segue PAUSADO. Rotinas de WhatsApp nunca foram iniciadas.
 - **Depois que tudo fechar:** reconstruir o revisor "do zero" (67260778).
