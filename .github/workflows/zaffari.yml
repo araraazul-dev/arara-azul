@@ -6,7 +6,7 @@ name: Bot 1 Zaffari (tabela diaria, um run por corredor)
 # tabela nao e enviada (bots 3/4 usam a anterior). Gratis (repo publico).
 on:
   schedule:
-    - cron: "0 4 * * *"
+    - cron: "0 4 * * 0"
   workflow_dispatch:
     inputs:
       aleatorio:

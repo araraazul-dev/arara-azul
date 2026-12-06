@@ -6,7 +6,7 @@ on:
     # da rodada (sleep aleatorio), entao a tabela sai num horario
     # randomico entre 4h00 e 4h55 BRT. O GitHub pode atrasar alguns
     # minutos em horario de pico, e normal.
-    - cron: "0 7 * * *"
+    - cron: "0 7 * * 0"
   workflow_dispatch:
     inputs:
       enviar:
