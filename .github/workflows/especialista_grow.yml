@@ -1,0 +1,44 @@
+name: Especialista grow (tabela+historico x Shopee)
+# horario livre (68347620): roda de manha; le as ultimas tabelas do repo e compara com a Shopee.
+on:
+  schedule:
+    - cron: "30 10 * * *"
+  workflow_dispatch:
+    inputs:
+      marcas:
+        description: "quantas marcas consultar (teste)"
+        default: "300"
+      enviar:
+        description: "enviar resumo no adm (true/false)"
+        default: "true"
+jobs:
+  especialista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compara com a Shopee
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: |
+          ARGS="--marcas ${{ github.event.inputs.marcas || '300' }} --segundos 960"
+          if [ "${{ github.event.inputs.enviar }}" = "false" ]; then ARGS="$ARGS --sem-envio"; fi
+          python3 bots/especialista/especialista_grow.py $ARGS
+      - name: Guarda os candidatos no repo
+        run: |
+          git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
+          git add bots/especialista/candidatos_grow.json
+          git diff --cached --quiet || (git commit -qm "especialista grow: candidatos [skip ci]" && git pull -q --rebase && git push -q)
+      - name: Avisa o erro no adm promos
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
+        run: |
+          H=$(TZ=America/Sao_Paulo date +%H:%M)
+          curl -s -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=-5387656596" --data-urlencode "disable_notification=true" \
+            --data-urlencode "text=⚠️ Especialista grow: erro no run (${H} BRT). Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
