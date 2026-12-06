@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T18:11:22.056980+00:00",
-   "message_id": null,
-   "titulo": "MELHOR AMIGO DO TEU IPHONE",
-   "texto_original": "MELHOR AMIGO DO TEU IPHONE\n\n🔋 Carregador Turbo Para iPhone\n\n🔥 DE 59 | POR 19,99\n🔗 https://meli.la/33ht4vG",
-   "preco": 19.99,
-   "preco_de": 59.0,
-   "link_original": "https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/MLB70295753",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/gatunopromos/139612",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T15:11:24.664439-03:00"
-  },
-  {
    "ts": "2026-12-05T18:11:22.638730+00:00",
    "message_id": null,
    "titulo": "SEU CELULAR NÃO PRECISA MAIS VIVER NO 1% 🔋",
@@ -1319,6 +1304,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-academia-caminhada-corrida-tenis-on-running-on-cloud/up/MLBU5833797079",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/154956"
+  },
+  {
+   "ts": "2026-12-06T19:02:13.180689+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Tommy Hilfiger Couro Dino 9a Griffin Masculino",
+   "preco": 372.0,
+   "preco_de": 970.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-tommy-hilfiger-masculino-couro-dino-9a-griffin-cinza/up/MLBU4957636787",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154959"
   }
  ]
 }
