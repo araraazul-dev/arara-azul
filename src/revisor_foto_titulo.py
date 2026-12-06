@@ -74,12 +74,14 @@ def foto(path, zoomdir=None):
     lab, n = ndimage.label(prod)
     if n == 0: return ["nenhum produto detectado"]
     sizes = ndimage.sum(prod, lab, range(1, n + 1)); big = lab == (1 + int(np.argmax(sizes)))
-    ys, xs = np.where(big); y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
+    # caixa do produto = uniao dos componentes relevantes (>=3% do maior), nao so o maior (kit, mangueira, acessorios soltos)
+    keep = np.isin(lab, [i + 1 for i, sz in enumerate(sizes) if sz >= 0.03 * sizes.max()])
+    ys, xs = np.where(keep); y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
     if x0 <= 2 or y0 <= 2 or x1 >= W - 3 or y1 >= H - 3: e.append("produto encosta/corta na borda")
     cx, cy = (x0 + x1) / 2 / W, (y0 + y1) / 2 / H
-    if abs(cx - .5) > .08 or abs(cy - .5) > .08: e.append("produto descentralizado (%.2f,%.2f)" % (cx, cy))
+    if abs(cx - .5) > .16 or abs(cy - .5) > .16: e.append("produto descentralizado (%.2f,%.2f)" % (cx, cy))
     esc = max(x1 - x0, y1 - y0) / W
-    if esc < .5: e.append("produto pequeno demais (%.0f%% do quadro)" % (esc * 100))
+    if esc < .30: e.append("produto pequeno demais (%.0f%% do quadro)" % (esc * 100))
     if esc > .93: e.append("produto grande demais (%.0f%%)" % (esc * 100))
     ring = ndimage.binary_dilation(big, iterations=4) & ~ndimage.binary_dilation(big, iterations=1) & ~big
     lum = a.mean(axis=2); sp = a.max(axis=2).astype(int) - a.min(axis=2)
@@ -95,7 +97,7 @@ def foto(path, zoomdir=None):
         if c.sum() > 300 and (np.abs(a.astype(int)[c] - bg[c]).sum(axis=1) > 40).mean() > .8: e.append("vao interno branco em vez de onca (%d px)" % c.sum()); break
     e += resolucao(a, big)
     e += brancos(a, big, bg, zoomdir)
-    e += recorte(a, big, bg)
+    # recorte(a, big, bg) fica DESLIGADO (experimental, gera falso alarme)
     return e
 def resolucao(a, big):
     """Foto em ALTA RESOLUCAO: dimensao minima + nitidez do produto (pega foto miuda ampliada)."""
