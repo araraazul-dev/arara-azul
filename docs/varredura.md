@@ -93,3 +93,8 @@ Imagem por IA/edição VALE só se ficar fiel (material, proporção, cor, forma
 
 ## Proximo bot: Organizador (registrado, nao construido)
 Pedido dela (68347620, 68348737): os especialistas (farmacia, makes, Zaffari, Panvel, Sephora) postam pelo bot @nspntdnichebot (secret TELEGRAM_BOT_TOKEN_ESPECIALISTAS) no adm, quando quiserem, sem respeitar slots 9:30/15:30. Um outro bot, o Organizador, vai chamar o agente de posts no horario do cronograma e mandar os links no horario. O curadoria fica so comparando preco e legitimidade.
+
+## Regras novas (6 dez)
+- Roupa: Shein, OU marca famosa (lista de referencia em config.json marcas_famosas_roupa, nao fechada), OU loja de reputacao (vendedor oficial/forte). Marca desconhecida/duvidosa reprova com motivo (68500067).
+- Nike: se o site oficial da Nike estiver mais barato, usar o link Awin dela: https://www.awin1.com/cread.php?awinmid=17652&awinaffid=3175004&ued=URL_ENCODADA (padrao do onsinha/scripts/lint.py). Cupom GANHE120 nao comissionado: nunca com link de afiliada.
+- Espiao varre as 33 lojas de data/lojas_shein.json as 09:30, 15:30 e 21:30 BRT (2h antes dos posts de moda 11:30, 17:30, 23:30). Teste 6/12: br.shein.com devolve captcha (risk/challenge) para o runner/curl.

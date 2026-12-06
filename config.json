@@ -316,5 +316,35 @@
     "preco_min": 10,
     "rating_min": 4.5,
     "vendas_min": 50
-  }
+  },
+  "marcas_famosas_roupa": [
+    "insider",
+    "puma",
+    "nike",
+    "adidas",
+    "olympikus",
+    "fila",
+    "mizuno",
+    "asics",
+    "under armour",
+    "reebok",
+    "hering",
+    "lacoste",
+    "calvin klein",
+    "tommy hilfiger",
+    "levi's",
+    "levis",
+    "colcci",
+    "forum",
+    "farm",
+    "havaianas",
+    "vans",
+    "converse",
+    "new balance",
+    "lupo",
+    "dudalina",
+    "aramis",
+    "reserva",
+    "osklen"
+  ]
 }

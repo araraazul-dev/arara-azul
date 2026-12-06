@@ -489,7 +489,17 @@ def verify(post, cfg):
     topico = topico_sugerido(post["text"], cfg)
     det["topico"] = topico
     if topico == "moda" and "shein" not in host:
-        return "reprovado", motivos + ["roupa so da shein"], det
+        # 68488783/68500067: alem da Shein, roupa de marca famosa ou de reputacao
+        # (lista = referencia, nao fechada); marca desconhecida/duvidosa reprova
+        txt = unicodedata.normalize("NFKD", (post["text"] or "").lower()).encode("ascii", "ignore").decode()
+        marca = next((m for m in cfg.get("marcas_famosas_roupa", [])
+                      if re.search(r"(?<![a-z0-9])%s(?![a-z0-9])" % re.escape(m), txt)), None)
+        if marca:
+            motivos.append("roupa de marca famosa: %s" % marca)
+        elif det.get("vendedor") in ("oficial", "forte"):
+            motivos.append("roupa de loja de reputacao (%s)" % det.get("vendedor"))
+        else:
+            return "reprovado", motivos + ["roupa de marca desconhecida ou duvidosa (so Shein ou marca famosa)"], det
 
     de, por, pct = extract_prices(post["text"])
     det["de"], det["por"], det["pct"] = de, por, pct
