@@ -709,21 +709,17 @@ def main():
     max_send = int(cfg.get("max_posts_per_run", 15))
     queue = []
 
-    for channel in cfg.get("channels", []):
-        url = "https://t.me/s/" + channel
-        _, status, page = fetch(url)
-        if status != 200 or not page:
-            print("canal %s: falha ao ler (HTTP %s)" % (channel, status), file=sys.stderr)
+    # leitura dos canais agora e do ESPIAO (src/espiao.py); aqui so valida
+    FILA_PATH = os.path.join(ROOT, "data", "espiao_fila.json")
+    for post in load_json(FILA_PATH, []):
+        if post["ref"] in posts_seen:
             continue
-        for post in parse_channel_page(page, channel):
-            if post["ref"] in posts_seen:
-                continue
-            posts_seen[post["ref"]] = datetime.now(timezone.utc).isoformat()
-            if not bootstrap_done:
-                continue
-            if not post["links"]:
-                continue
+        posts_seen[post["ref"]] = datetime.now(timezone.utc).isoformat()
+        if post.get("links"):
             queue.append((post["when"], post))
+    if not DRY_RUN:
+        with open(FILA_PATH, "w", encoding="utf-8") as f:
+            f.write("[]")
 
     posted = load_json(POSTED_PATH, [])
     lojas = load_json(LOJAS_PATH, {})
