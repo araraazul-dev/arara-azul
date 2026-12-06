@@ -6,7 +6,8 @@
       "fim": "06:00",
       "turno": "madrugada",
       "minuto_sorteado": "05:14",
-      "enviado": false
+      "enviado": true,
+      "message_id": 521
     },
     {
       "inicio": "11:00",
