@@ -20385,5 +20385,45 @@
   "de_fonte": "post",
   "topico_sugerido": "domesticos",
   "fonte": "https://t.me/promonocontext/155093"
+ },
+ {
+  "ts": "2026-12-06T23:47:59.554950+00:00",
+  "message_id": null,
+  "titulo": "Loção Hidratante Corporal CeraVe 473ml",
+  "texto_original": "Loção Hidratante Corporal CeraVe 473ml\n\nDe R$ 143 por R$ 95 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2Y5BBjD",
+  "preco": 95.0,
+  "preco_de": 143.0,
+  "link_original": "https://www.mercadolivre.com.br/locao-hidratante-acido-hialuronico-473ml-cerave/up/MLBU1097936524",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 33.6% (de R$143.00 por R$95.00, referencia: post)",
+   "preco na pagina abaixo do post (R$79.78): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/promonocontext/155094"
+ },
+ {
+  "ts": "2026-12-06T23:48:05.694261+00:00",
+  "message_id": null,
+  "titulo": "Kit Malbec EDP O Boticário 3 Itens",
+  "texto_original": "Kit Malbec EDP O Boticário 3 Itens\n\nDe R$ 400 por R$ 280 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/277AMwa",
+  "preco": 280.0,
+  "preco_de": 400.0,
+  "link_original": "https://www.mercadolivre.com.br/malbec-edp-kit-presente-o-boticario-3-itens/p/MLB2110065583",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 30.0% (de R$400.00 por R$280.00, referencia: post)",
+   "preco na pagina confere com o post (R$280.41)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155095"
  }
 ]
