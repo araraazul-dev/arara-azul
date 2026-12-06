@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T20:17:00.011842+00:00",
-   "message_id": null,
-   "titulo": "Tênis Hocks Último 34 l 35",
-   "texto_original": "Tênis Hocks Último 34 l 35\n\nDe R$ 399 Por R$ 110 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/1MdGgyV",
-   "preco": 110.0,
-   "preco_de": 399.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-hocks-pulsus-original-mascfem-varias-cores-nf/up/MLBU4156047611",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154770",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T17:17:04.161650-03:00"
-  },
-  {
    "ts": "2026-12-05T21:25:56.693578+00:00",
    "message_id": null,
    "titulo": "PRA VOCE NUNCA MAIS TER QUE SE PREOCUPAR COM ISSO 🛠️",
@@ -1244,6 +1229,16 @@
    "link_original": "https://www.mercadolivre.com.br/moletom-canguru-feminino-peluciado-soft-com-capuz-style-box/up/MLBU4164091853",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220972"
+  },
+  {
+   "ts": "2026-12-06T21:05:34.438246+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "CONFORTO NO SEU SONO TODA NOITE 🛏️",
+   "preco": 1039.0,
+   "preco_de": 2900.0,
+   "link_original": "https://www.mercadolivre.com.br/box-bau-casal-colchao-nuvia-airtech-superpocket-ortobom-cinza/p/MLB73437605",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220982"
   }
  ]
 }
