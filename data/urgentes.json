@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T18:50:14.252269+00:00",
-   "message_id": null,
-   "titulo": "MONITORAR O TEU TREININ ",
-   "texto_original": "MONITORAR O TEU TREININ \n\n⌚️ Relógio Inteligente Smartwatch Ultra Bazik Prime S35 Ultra Max\n\n🔥 DE 269,70 | POR 106,30 no Pix\n🎟 CUPOM: LARCONECTADO\n\n🔗 https://meli.la/28o1zTY",
-   "preco": 106.3,
-   "preco_de": 269.7,
-   "link_original": "https://www.mercadolivre.com.br/relogio-inteligente-smartwatch-ultra-bazik-prime-s35-ultra-max-masculino-e-feminino-cor-preto-para-android-ios-123-modos-esporte-ip67-47mm/p/MLB51601494",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/gatunopromos/139625",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T15:50:19.002660-03:00"
-  },
-  {
    "ts": "2026-12-05T18:50:14.701543+00:00",
    "message_id": null,
    "titulo": "SEU TREININ MERECE UM RELÓGIO ESPERTO ⌚",
@@ -1299,6 +1284,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-feminino-via-marte-casual-confortavel-225-009/up/MLBU3881141555",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/154970"
+  },
+  {
+   "ts": "2026-12-06T19:28:56.559826+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Skechers Go Walk Massage Fit Feminino",
+   "preco": 297.0,
+   "preco_de": 900.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-feminino-skechers-go-walk-massage-fit-caminhada/up/MLBU4369109045",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154985"
   }
  ]
 }
