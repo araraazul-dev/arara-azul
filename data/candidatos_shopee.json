@@ -1647,5 +1647,39 @@
   "link": "https://s.shopee.com.br/5VXRjClppd",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mr1rrmfh0t1h42",
   "ts": "2026-12-05T21:26:04-03:00"
+ },
+ {
+  "id": "shopee:58253894256",
+  "fonte": "shopee",
+  "topico": "cosmeticos",
+  "keyword": "perfume",
+  "nome": "Comfort Boom Perfume Para Roupas Em Cristais 275g",
+  "preco": 29.99,
+  "de": 76.9,
+  "desconto_pct": 61.0,
+  "loja": "Mga Produtos",
+  "rating": 4.9,
+  "vendas": 976,
+  "comissao_pct": 5.0,
+  "link": "https://s.shopee.com.br/9KkB5mgAdD",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-muwsk0rgymtf3e",
+  "ts": "2026-12-06T10:48:31-03:00"
+ },
+ {
+  "id": "shopee:58268697876",
+  "fonte": "shopee",
+  "topico": "mercado",
+  "keyword": "água",
+  "nome": "Cola de Unha em Gel Líquida Sioux 12ml - Secagem UV/LED, Alta Fixação, Resistente à Água",
+  "preco": 14.99,
+  "de": 40.51,
+  "desconto_pct": 63.0,
+  "loja": "Kaah Variedadess",
+  "rating": 4.9,
+  "vendas": 1033,
+  "comissao_pct": 12.0,
+  "link": "https://s.shopee.com.br/40iepYWHx7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mteovqb1meirf4",
+  "ts": "2026-12-06T10:48:31-03:00"
  }
 ]
