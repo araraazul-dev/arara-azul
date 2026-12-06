@@ -148,6 +148,7 @@ def slug(c): return re.sub(r"[^a-z0-9]+", "_", c.lower()).strip("_")
 
 def varrer_corredor(corr, seg):
     """Varre UM corredor inteiro e grava o parcial. Exit 4 se nao terminou (429 persistente)."""
+    PRAZO[0] = time.time() + seg  # prazo vale tambem para a arvore de categorias (antes ficava esperando 429 sem fim)
     tudo = folhas()
     cats = [c for c in tudo if c[0].startswith(corr + "/")]
     if not cats:

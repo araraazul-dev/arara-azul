@@ -18,7 +18,7 @@ on:
 jobs:
   varrer:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 75
     strategy:
       fail-fast: false
       matrix:
@@ -40,7 +40,7 @@ jobs:
           path: bots/zaffari/parciais/
           if-no-files-found: error
       - name: Avisa o erro no adm promos
-        if: failure()
+        if: failure() || cancelled()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
           CORREDOR: ${{ matrix.corredor }}
