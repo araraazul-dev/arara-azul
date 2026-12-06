@@ -101,3 +101,10 @@ Pedido dela (68347620, 68348737): os especialistas (farmacia, makes, Zaffari, Pa
 
 ## Tabelas de loja: 1x por semana (68631778)
 Zaffari, Panvel e Sephora coletam so aos domingos (zaffari 01:00 BRT com envio as 5h, panvel 04:00, sephora 03:25). Os especialistas usam sempre a ULTIMA tabela postada/commitada, sem coletar de novo. Novas tabelas de loja seguem a mesma regra.
+
+## Regras permanentes de recorte (dela, 06/12)
+- So o fundo conectado a borda sai. Rotulo/embalagem/parte branca interna do produto FICA (src/recorte.py: recortar_borda).
+- Interior sempre preenchido (sem onca aparecendo dentro do produto).
+- Sem sombra/base branca, sem comida/acessorio fora do produto.
+- Escala padrao: ~65% da moldura (comp H=W=650).
+- Lola from Rio e farmacia (topico 15), nunca cosmeticos.
