@@ -1316,7 +1316,11 @@
   "lobaopromo/220698": "2026-12-06T12:09:50.757030+00:00",
   "lobaopromo/220699": "2026-12-06T12:09:50.757047+00:00",
   "pobres/46870": "2026-12-06T12:09:51.655116+00:00",
-  "lobaopromo/220700": "2026-12-06T12:10:52.523899+00:00"
+  "lobaopromo/220700": "2026-12-06T12:10:52.523899+00:00",
+  "gatunopromos/139766": "2026-12-06T12:14:09.298812+00:00",
+  "gatunopromos/139767": "2026-12-06T12:14:09.298837+00:00",
+  "lobaopromo/220701": "2026-12-06T12:14:09.983234+00:00",
+  "lobaopromo/220702": "2026-12-06T12:14:09.983251+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -2072,7 +2076,10 @@
   "amazon.com.br|/Torradeira-Simple-Life-Oster-OTOR600/dp/B09LD7ZMZZ|94.90": "2026-12-06T12:01:44.974456+00:00",
   "amazon.com.br|/dp/B074LTNDPQ|16.46": "2026-12-06T12:05:34.213996+00:00",
   "mercadolivre.com.br|/social/agenciarice|98.00": "2026-12-06T12:06:03.926280+00:00",
-  "amazon.com.br|/dp/B074LTNDPQ|?": "2026-12-06T12:06:06.469576+00:00"
+  "amazon.com.br|/dp/B074LTNDPQ|?": "2026-12-06T12:06:06.469576+00:00",
+  "mercadolivre.com.br|/social/agenciarice|110.00": "2026-12-06T12:14:14.069361+00:00",
+  "mercadolivre.com.br|/social/gatuna|52.20": "2026-12-06T12:14:14.925803+00:00",
+  "mercadolivre.com.br|/social/agenciarice|52.20": "2026-12-06T12:14:15.634280+00:00"
  },
  "bootstrap_done": true
 }
