@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T19:59:35.192362+00:00",
-   "message_id": null,
-   "titulo": "SAPATILHA É A MEIA QUE SOME DENTRO DO TÊNIS 🧦",
-   "texto_original": "SAPATILHA É A MEIA QUE SOME DENTRO DO TÊNIS 🧦\n\nKit 9 Pares Meias Puma Sapatilha Cano Curto\n\n💵 De R$ 199 por R$ 60,89 (-69%) no Pix (6,76 cada)\n\n👉 https://meli.la/1wFBtmJ",
-   "preco": 60.89,
-   "preco_de": 199.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-3-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/MLBU4483037943",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/lobaopromo/220502",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T16:59:35.463490-03:00"
-  },
-  {
    "ts": "2026-12-05T20:03:51.415290+00:00",
    "message_id": null,
    "titulo": "Tênis West Coast Branco",
@@ -1259,6 +1244,16 @@
    "link_original": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-bateria-mondial-12v-fpf-06m/p/MLB33381743",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155005"
+  },
+  {
+   "ts": "2026-12-06T20:18:02.521442+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "BORA TREINAR COM ROUPA NOVA 🩳",
+   "preco": 27.61,
+   "preco_de": 78.9,
+   "link_original": "https://www.mercadolivre.com.br/bermuda-compressao-duplo-masculina-2-em-1-short-academia/up/MLBU3928771761",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220959"
   }
  ]
 }
