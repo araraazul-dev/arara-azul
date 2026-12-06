@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T03:11:25.973818+00:00",
-   "message_id": null,
-   "titulo": "JÁ MARCA AQUELA RESENHA 🔊",
-   "texto_original": "JÁ MARCA AQUELA RESENHA 🔊\n\nCaixa De Som Bluetooth Portátil 40w Funker F22 Tws Rgb\n\n💵 De R$ 539 por R$ 186 (-65%)\n\n👉 https://meli.la/1T3L8ZN",
-   "preco": 186.0,
-   "preco_de": 539.0,
-   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-portatil-40w-funker-f22-tws-rgb/up/MLBU3854175994",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220624",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T00:11:26.191977-03:00"
-  },
-  {
    "ts": "2026-12-06T03:20:02.865850+00:00",
    "message_id": null,
    "titulo": "AQUI TEM IMPACTO 🔫",
@@ -1194,6 +1179,16 @@
    "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-philco-extreme-bluetooth-v54-300w-pbx01/p/MLB53878745",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221006"
+  },
+  {
+   "ts": "2026-12-06T22:25:02.149003+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "O SOM QUE FAZ O VIZINHO QUERER SE MUDAR",
+   "preco": 755.14,
+   "preco_de": 2027.0,
+   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-philco-extreme-bluetooth-v54-300w-pbx01/p/MLB53878745",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139937"
   }
  ]
 }
