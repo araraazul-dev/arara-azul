@@ -18645,5 +18645,45 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/lobaopromo/220976"
+ },
+ {
+  "ts": "2026-12-06T20:56:44.359140+00:00",
+  "message_id": 682,
+  "titulo": "🥉 PEREITO PRA FAZER AS COMPRAS DO MES",
+  "texto_original": "🥉 PEREITO PRA FAZER AS COMPRAS DO MES\n\nTorre Maleta de Ferramentas com Rodas Dewalt DWST60404 \n\n🎟 Cupom: ZTMELI\npor 910,03 no pix\nhttps://meli.la/1qThHab",
+  "preco": 910.03,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/torre-maleta-de-ferramentas-com-rodas-dewalt-dwst60404-3-modulos-capacidade-50kg-preta/p/MLB22713582",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$910.03 nao esta abaixo de nenhuma referencia (outros sites R$78-332, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina confere com o post (R$940.03)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/urubupromo/44911"
+ },
+ {
+  "ts": "2026-12-06T20:56:48.290024+00:00",
+  "message_id": null,
+  "titulo": "PASSAR CALOR NADA, TU VAI ESTAR PREPARADO",
+  "texto_original": "PASSAR CALOR NADA, TU VAI ESTAR PREPARADO\n\n✅ Ventilador De Teto Ventisol Fênix 130w Com 3 Pás De Plástico - 127v\n\n🔥 DE 239 | POR 164,77 no Pix\n🎟 CUPOM: PROMOTECH\n\n🔗 https://meli.la/2Nv2xpQ",
+  "preco": 164.77,
+  "preco_de": 239.0,
+  "link_original": "https://www.mercadolivre.com.br/ventilador-de-teto-ventisol-fenix-e-27-branco-130w-com-3-pas-de-plastico-960-mm-de-diametro/p/MLB6080711",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 31.1% (de R$239.00 por R$164.77, referencia: post)",
+   "preco na pagina diverge do post (R$208.90 vs R$164.77): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/gatunopromos/139921"
  }
 ]
