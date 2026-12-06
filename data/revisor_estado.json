@@ -1,0 +1,140 @@
+{
+ "ultimo_id": 492,
+ "avisados": {
+  "385": [
+   "caracteres fora do link em maiusculo"
+  ],
+  "396": [
+   "produto descentralizado (0.51,0.31)",
+   "produto pequeno demais (32% do quadro)"
+  ],
+  "397": [
+   "produto descentralizado (0.25,0.50)"
+  ],
+  "404": [
+   "nao consegui abrir a foto: <urlopen error [Errno 104] Connection reset by peer>"
+  ],
+  "407": [
+   "nao consegui abrir a foto: <urlopen error [Errno 104] Connection reset by peer>"
+  ],
+  "408": [
+   "produto descentralizado (0.50,0.24)",
+   "produto pequeno demais (19% do quadro)"
+  ],
+  "409": [
+   "produto descentralizado (0.50,0.31)",
+   "produto pequeno demais (49% do quadro)"
+  ],
+  "413": [
+   "foto borrada/baixa resolucao (nitidez 24, minimo 25)"
+  ],
+  "414": [
+   "produto descentralizado (0.76,0.27)",
+   "produto pequeno demais (41% do quadro)"
+  ],
+  "418": [
+   "nao consegui abrir a foto: 'result'"
+  ],
+  "420": [
+   "nao consegui abrir a foto: 'result'"
+  ],
+  "425": [
+   "produto descentralizado (0.30,0.46)",
+   "produto pequeno demais (24% do quadro)"
+  ],
+  "427": [
+   "produto descentralizado (0.50,0.61)"
+  ],
+  "428": [
+   "halo branco ao redor do recorte (77% do contorno)"
+  ],
+  "431": [
+   "produto descentralizado (0.39,0.52)"
+  ],
+  "442": [
+   "produto descentralizado (0.63,0.62)",
+   "produto pequeno demais (41% do quadro)"
+  ],
+  "448": [
+   "produto descentralizado (0.53,0.62)",
+   "produto pequeno demais (18% do quadro)"
+  ],
+  "449": [
+   "produto descentralizado (0.35,0.50)"
+  ],
+  "453": [
+   "produto descentralizado (0.50,0.27)",
+   "produto pequeno demais (20% do quadro)"
+  ],
+  "458": [
+   "produto descentralizado (0.29,0.50)",
+   "produto pequeno demais (49% do quadro)"
+  ],
+  "460": [
+   "produto descentralizado (0.35,0.73)",
+   "produto pequeno demais (19% do quadro)"
+  ],
+  "461": [
+   "produto descentralizado (0.35,0.50)"
+  ],
+  "464": [
+   "produto descentralizado (0.39,0.66)",
+   "produto pequeno demais (19% do quadro)"
+  ],
+  "472": [
+   "produto descentralizado (0.49,0.29)",
+   "produto pequeno demais (18% do quadro)",
+   "halo branco ao redor do recorte (88% do contorno)"
+  ],
+  "474": [
+   "produto descentralizado (0.51,0.64)",
+   "produto pequeno demais (24% do quadro)"
+  ],
+  "475": [
+   "produto descentralizado (0.51,0.63)",
+   "produto pequeno demais (29% do quadro)"
+  ],
+  "476": [
+   "produto descentralizado (0.51,0.64)",
+   "produto pequeno demais (24% do quadro)",
+   "halo branco ao redor do recorte (86% do contorno)"
+  ],
+  "477": [
+   "produto descentralizado (0.51,0.64)",
+   "produto pequeno demais (24% do quadro)",
+   "halo branco ao redor do recorte (82% do contorno)"
+  ],
+  "478": [
+   "produto descentralizado (0.51,0.64)",
+   "produto pequeno demais (24% do quadro)",
+   "halo branco ao redor do recorte (80% do contorno)"
+  ],
+  "481": [
+   "produto descentralizado (0.50,0.59)",
+   "produto pequeno demais (48% do quadro)"
+  ],
+  "483": [
+   "produto descentralizado (0.50,0.60)",
+   "produto pequeno demais (45% do quadro)"
+  ]
+ },
+ "corrigidos": {
+  "391": [
+   "creatina 600g",
+   "creatina"
+  ],
+  "392": [
+   "whey growth morango 1kg",
+   "whey growth morango"
+  ],
+  "394": [
+   "kit haskell encorpa 500ml",
+   "kit haskell encorpa"
+  ],
+  "396": [
+   "jogo 6 copos de vidro 300ml",
+   "jogo 6 copos de vidro"
+  ]
+ },
+ "rodou_em": "2026-12-06T20:21:12+0000"
+}
