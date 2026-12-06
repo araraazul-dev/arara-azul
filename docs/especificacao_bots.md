@@ -105,7 +105,7 @@ marketplace em minúsculo 🐆     (linkado)
 ## Revisor de tópico (src/revisor_topico.py)
 
 - **Função:** colocar cada post no tópico certo pela taxonomia.
-- **Regras:** as da seção Taxonomia acima. A taxonomia (simplificada, aprovada por ela) é REFERÊNCIA, não regra (67555723, 67556277): item sem match vai para a categoria mais parecida (pistas em data/taxonomia_pistas.json, depois sobreposição de palavras), sem pedir a ela. Duplicatas entre tópicos: ela decide (lista em duplicatas_taxonomia.md); até lá ficam OK-AMBÍGUO.
+- **Regras:** as da seção Taxonomia acima. A taxonomia (simplificada, aprovada por ela) é REFERÊNCIA, não regra (67555723, 67556277): item sem match vai para a categoria mais parecida (pistas em data/taxonomia_pistas.json, depois sobreposição de palavras), sem pedir a ela. Duplicatas entre tópicos: decididas por ela pelo TIPO/USO (bicho = Pets, gente = tópico da pessoa), tabela em data/duplicatas_decisao.json; o que não está na tabela segue a mesma regra de contexto (pet, unha, maquiagem, camping, carro).
 - **Pendente (aguardam sua decisão):**
   1. Máscara capilar de marca fora da lista (wella, kérastase): regra de marca manda farmácia, taxonomia nova manda mercado. Hoje o revisor aplica farmácia.
   2. Sem tópico: agora resolvido por similaridade (purificador e panela elétrica = Domésticos).

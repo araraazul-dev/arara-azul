@@ -103,12 +103,44 @@ def similar(titulo):
             if len(wi) > 3 and any(_casa(wi, x) for x in wt): pont[t] = pont.get(t, 0) + 1
     if pont: return max(pont, key=pont.get), "sobreposicao"
     return None, ""
+def _decisoes():
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "duplicatas_decisao.json")
+    try: return json.load(open(p))["itens"]
+    except Exception: return {}
+_PET = ("pet", "pets", "cachorro", "cachorros", "cao", "gato", "gatos", "animal", "animais")
+def decide_duplicado(titulo, achados):
+    """Item que consta em mais de um topico: decide pelo TIPO/USO (decisoes dela 67588311/67588910).
+    Retorna (topico, motivo) ou None. Itens sem decisao: regra geral (bicho=Pets, unha=Unhas, maquiagem=Makes,
+    camping=Camping, carro=Carros); sem contexto = None (ambiguo)."""
+    wt = _palavras(titulo); D = _decisoes()
+    _b = lambda w: re.sub(r"(es|s|e)$", "", w) if len(w) > 4 else w.rstrip("s")
+    est = lambda a, b: a == b or _b(a) == _b(b)  # sem prefixo: "capa" nao casa "capacete"
+    cand = sorted(((len(it), t, it) for it, t, _s in carregar() if all(any(est(wi, x) for x in wt) for wi in _palavras(it)) and (t not in CTX or _contexto(t, wt, _palavras(it)) or n(it).strip() in D)), key=lambda x: -x[0])
+    for _, _, it in cand:
+        k = n(it).strip(); d = D.get(k)
+        if not d: continue
+        if not all(any(est(wi, x) for x in wt) for wi in _palavras(it)): continue
+        for kws, top in d.get("regras", []):
+            if any(any(_casa(c, x) for x in wt) for c in kws): return top, "duplicado '%s' por tipo/uso" % it
+        return d["padrao"], "duplicado '%s' (padrao decidido)" % it
+    tops = set(achados)
+    if len(tops) > 1:
+        ctx = (("Pets", _PET), ("Unhas", ("unha", "unhas")), ("Makes", ("maquiagem", "make")), ("Camping", ("camping", "acampamento")), ("Carros", ("carro", "automotivo", "automotiva", "veicular")))
+        for top, kws in ctx:
+            if top in tops and any(any(_casa(c, x) for x in wt) for c in kws): return top, "duplicado por contexto (regra geral)"
+    return None
 def revisar_taxonomia(titulo, topico_id):
     t, a = classificar(titulo)
     sim0, como0 = similar(titulo)
     if como0 == "pista" and sim0 != t:  # pista explicita vence o casamento literal (taxonomia e so referencia)
         if IDS[sim0] == topico_id: return "OK (parecido: %s %d, pista)" % (sim0, topico_id)
         return "ERRADO: categoria mais parecida e %s (%d) por pista, esta em %d" % (sim0, IDS[sim0], topico_id)
+    if t and len({x for x in a}) >= 1:
+        dd = decide_duplicado(titulo, a)
+        if dd:
+            top, mot = dd
+            if IDS[top] == topico_id: return "OK (%s %d, %s)" % (top, topico_id, mot)
+            return "ERRADO: esperado %s (%d) [%s], esta em %d" % (top, IDS[top], mot, topico_id)
     if not t:
         sim, como = sim0, como0
         if not sim: return "SEM-MATCH (sem categoria parecida)"

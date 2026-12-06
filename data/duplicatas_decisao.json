@@ -1,0 +1,414 @@
+{
+ "_nota": "Decisoes dela (67588311/67588910) para itens em mais de um topico: decide pelo TIPO/USO (bicho = Pets, gente = topico da pessoa). Cada item: regras [palavras do titulo -> topico] testadas em ordem; 'padrao' vale quando nenhuma regra casa. Itens sem entrada: regra geral em revisor_topico.py (contexto de pet/unha/maquiagem/camping/carro).",
+ "itens": {
+  "adesivos": {
+   "regras": [
+    [
+     [
+      "unha",
+      "unhas",
+      "nail"
+     ],
+     "Unhas"
+    ]
+   ],
+   "padrao": "Hobbies"
+  },
+  "agua micelar": {
+   "padrao": "Farmácia"
+  },
+  "almofadas": {
+   "regras": [
+    [
+     [
+      "pet",
+      "cachorro",
+      "gato",
+      "cao"
+     ],
+     "Pets"
+    ]
+   ],
+   "padrao": "Bazar"
+  },
+  "amarras para plantas": {
+   "padrao": "Grow"
+  },
+  "apitos": {
+   "padrao": "Camping"
+  },
+  "aquecedores": {
+   "padrao": "Domésticos"
+  },
+  "baldes": {
+   "padrao": "Bazar"
+  },
+  "bandagens": {
+   "regras": [
+    [
+     [
+      "esporte",
+      "esportiva",
+      "elastica",
+      "joelho",
+      "tornozelo",
+      "punho"
+     ],
+     "Esportes"
+    ]
+   ],
+   "padrao": "Farmácia"
+  },
+  "bandanas": {
+   "padrao": "Acessórios"
+  },
+  "bandejas": {
+   "regras": [
+    [
+     [
+      "cultivo",
+      "germinacao",
+      "mudas",
+      "plantio",
+      "grow"
+     ],
+     "Grow"
+    ]
+   ],
+   "padrao": "Bazar"
+  },
+  "banquetas": {
+   "regras": [
+    [
+     [
+      "camping",
+      "dobravel",
+      "portatil",
+      "leve"
+     ],
+     "Camping"
+    ]
+   ],
+   "padrao": "Bazar"
+  },
+  "bases": {
+   "regras": [
+    [
+     [
+      "unha",
+      "gel",
+      "esmalte",
+      "nail"
+     ],
+     "Unhas"
+    ]
+   ],
+   "padrao": "Makes"
+  },
+  "baterias": {
+   "padrao": "Eletrônicos"
+  },
+  "bombas de agua": {
+   "padrao": "Grow"
+  },
+  "bussolas": {
+   "padrao": "Camping"
+  },
+  "caixas de som": {
+   "padrao": "Eletrônicos"
+  },
+  "controles remotos": {
+   "padrao": "Eletrônicos"
+  },
+  "camas": {
+   "regras": [
+    [
+     [
+      "pet",
+      "cachorro",
+      "gato",
+      "cao",
+      "animal"
+     ],
+     "Pets"
+    ]
+   ],
+   "padrao": "Domésticos"
+  },
+  "capacetes": {
+   "regras": [
+    [
+     [
+      "bike",
+      "bicicleta",
+      "skate",
+      "patins",
+      "patinete"
+     ],
+     "Esportes"
+    ]
+   ],
+   "padrao": "Carros"
+  },
+  "capas": {
+   "regras": [
+    [
+     [
+      "celular",
+      "iphone",
+      "samsung",
+      "tablet",
+      "notebook",
+      "galaxy",
+      "kindle"
+     ],
+     "Eletrônicos"
+    ],
+    [
+     [
+      "carro",
+      "automotiva",
+      "volante",
+      "banco"
+     ],
+     "Carros"
+    ]
+   ],
+   "padrao": "Eletrônicos"
+  },
+  "capas de chuva": {
+   "padrao": "Acessórios"
+  },
+  "capas protetoras": {
+   "regras": [
+    [
+     [
+      "carro",
+      "automotiva",
+      "automovel",
+      "moto"
+     ],
+     "Carros"
+    ]
+   ],
+   "padrao": "Bazar"
+  },
+  "carregadores veiculares": {
+   "padrao": "Carros"
+  },
+  "casticais": {
+   "regras": [
+    [
+     [
+      "esoterico",
+      "ritual",
+      "vela de 7",
+      "umbanda"
+     ],
+     "Esotéricos"
+    ]
+   ],
+   "padrao": "Bazar"
+  },
+  "cobertores": {
+   "regras": [
+    [
+     [
+      "pet",
+      "cachorro",
+      "gato",
+      "cao",
+      "animal"
+     ],
+     "Pets"
+    ]
+   ],
+   "padrao": "Bazar"
+  },
+  "colchonetes": {
+   "regras": [
+    [
+     [
+      "pet",
+      "cachorro",
+      "gato",
+      "cao",
+      "animal"
+     ],
+     "Pets"
+    ],
+    [
+     [
+      "camping",
+      "acampamento",
+      "isolante"
+     ],
+     "Camping"
+    ]
+   ],
+   "padrao": "Esportes"
+  },
+  "condicionadores": {
+   "regras": [
+    [
+     [
+      "pet",
+      "cachorro",
+      "gato",
+      "cao",
+      "animal"
+     ],
+     "Pets"
+    ]
+   ],
+   "padrao": "Farmácia"
+  },
+  "coolers": {
+   "padrao": "Bazar"
+  },
+  "cordas": {
+   "regras": [
+    [
+     [
+      "pular",
+      "pulo",
+      "crossfit"
+     ],
+     "Esportes"
+    ]
+   ],
+   "padrao": "Camping"
+  },
+  "cortadores de unha": {
+   "regras": [
+    [
+     [
+      "pet",
+      "cachorro",
+      "gato",
+      "cao",
+      "animal"
+     ],
+     "Pets"
+    ]
+   ],
+   "padrao": "Unhas"
+  },
+  "cotoveleiras": {
+   "regras": [
+    [
+     [
+      "curativo",
+      "gel",
+      "tendinite",
+      "compressao"
+     ],
+     "Farmácia"
+    ]
+   ],
+   "padrao": "Esportes"
+  },
+  "cremes dentais": {
+   "regras": [
+    [
+     [
+      "pet",
+      "cachorro",
+      "gato",
+      "cao",
+      "animal"
+     ],
+     "Pets"
+    ]
+   ],
+   "padrao": "Mercado"
+  },
+  "desumidificadores": {
+   "padrao": "Grow"
+  },
+  "difusores": {
+   "padrao": "Bazar"
+  },
+  "dispensers": {
+   "padrao": "Bazar"
+  },
+  "escovas": {
+   "regras": [
+    [
+     [
+      "pet",
+      "cachorro",
+      "gato",
+      "cao",
+      "animal"
+     ],
+     "Pets"
+    ],
+    [
+     [
+      "sapato",
+      "tenis",
+      "calcado"
+     ],
+     "Calçados"
+    ],
+    [
+     [
+      "unha",
+      "unhas"
+     ],
+     "Unhas"
+    ]
+   ],
+   "padrao": "Farmácia"
+  },
+  "escovas de limpeza": {
+   "padrao": "Bazar"
+  },
+  "esmaltes": {
+   "padrao": "Unhas"
+  },
+  "espatulas": {
+   "regras": [
+    [
+     [
+      "unha",
+      "unhas",
+      "cuticula"
+     ],
+     "Unhas"
+    ]
+   ],
+   "padrao": "Hobbies"
+  },
+  "espelhos": {
+   "padrao": "Bazar"
+  },
+  "esponjas": {
+   "regras": [
+    [
+     [
+      "maquiagem",
+      "make",
+      "beauty blender",
+      "blender"
+     ],
+     "Makes"
+    ]
+   ],
+   "padrao": "Bazar"
+  },
+  "espreguicadeiras": {
+   "regras": [
+    [
+     [
+      "camping",
+      "acampamento"
+     ],
+     "Camping"
+    ]
+   ],
+   "padrao": "Domésticos"
+  }
+ }
+}
