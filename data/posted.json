@@ -14150,5 +14150,25 @@
   "de_fonte": "post",
   "topico_sugerido": "domesticos",
   "fonte": "https://t.me/lobaopromo/220840"
+ },
+ {
+  "ts": "2026-12-06T16:08:30.143169+00:00",
+  "message_id": null,
+  "titulo": "AGORA VOCÊ PERDE O MEDO DE FAZER FEIJÃO 🍳",
+  "texto_original": "AGORA VOCÊ PERDE O MEDO DE FAZER FEIJÃO 🍳\n\nPanela Pressão Inox 7 Litros Para Fogão A Gás Indução\n\n💵 De R$ 499 por R$ 263 (-47%)\n🎟️ Resgate o cupom: MELI2A\n\n👉 https://meli.la/1JQm2cM",
+  "preco": 263.0,
+  "preco_de": 499.0,
+  "link_original": "https://www.mercadolivre.com.br/panela-pressao-inox-7-litros-para-fogao-a-gas-inducao/up/MLBU5313936731",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 47.3% (de R$499.00 por R$263.00, referencia: post)",
+   "preco na pagina diverge do post (R$322.99 vs R$263.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/lobaopromo/220841"
  }
 ]
