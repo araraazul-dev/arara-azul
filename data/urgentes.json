@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T16:01:53.193341+00:00",
-   "message_id": null,
-   "titulo": "Tênis Puma Suede XL",
-   "texto_original": "Tênis Puma Suede XL\n\nDe R$ 400 Por R$ 81 💵\nUse o Cupom: MODODIVA 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1hNoJvt",
-   "preco": 81.0,
-   "preco_de": 400.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-puma-suede-xl-academia-skatista-treino-leve-promocao/up/MLBU5592248271",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154674",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:01:53.437720-03:00"
-  },
-  {
    "ts": "2026-12-05T16:04:59.411307+00:00",
    "message_id": null,
    "titulo": "Tênis Fila Racer Speedzone Masculino",
@@ -1459,6 +1444,16 @@
    "link_original": "https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51510"
+  },
+  {
+   "ts": "2026-12-06T14:49:32.146043+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "OS VIZINHOS LÁ, CHORANDO",
+   "preco": 1126.0,
+   "preco_de": 2999.0,
+   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/MLB38650498",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51517"
   }
  ]
 }
