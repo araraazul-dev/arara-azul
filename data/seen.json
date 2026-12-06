@@ -1340,7 +1340,9 @@
   "lobaopromo/220708": "2026-12-06T12:27:07.681252+00:00",
   "lobaopromo/220709": "2026-12-06T12:27:07.681260+00:00",
   "lobaopromo/220710": "2026-12-06T12:27:07.681262+00:00",
-  "promonocontext/154840": "2026-12-06T12:27:09.034277+00:00"
+  "promonocontext/154840": "2026-12-06T12:27:09.034277+00:00",
+  "gatunopromos/139773": "2026-12-06T12:29:13.915215+00:00",
+  "lobaopromo/220711": "2026-12-06T12:29:14.912475+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -2109,7 +2111,9 @@
   "amazon.com.br|/dp/B01KZNQICA|23.37": "2026-12-06T12:22:54.462572+00:00",
   "mercadolivre.com.br|/social/gatuna|269.00": "2026-12-06T12:27:10.679572+00:00",
   "mercadolivre.com.br|/social/agenciarice|269.00": "2026-12-06T12:27:11.387634+00:00",
-  "amazon.com.br|/WAP-Vaporizador-Dobr%C3%A1vel-Port%C3%A1til-Viagens/dp/B0GKHPJGSB|133.85": "2026-12-06T12:27:14.217417+00:00"
+  "amazon.com.br|/WAP-Vaporizador-Dobr%C3%A1vel-Port%C3%A1til-Viagens/dp/B0GKHPJGSB|133.85": "2026-12-06T12:27:14.217417+00:00",
+  "mercadolivre.com.br|/social/gatuna|145.82": "2026-12-06T12:29:18.818623+00:00",
+  "mercadolivre.com.br|/social/agenciarice|145.82": "2026-12-06T12:29:19.667962+00:00"
  },
  "bootstrap_done": true
 }
