@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T18:11:22.638730+00:00",
-   "message_id": null,
-   "titulo": "SEU CELULAR NÃO PRECISA MAIS VIVER NO 1% 🔋",
-   "texto_original": "SEU CELULAR NÃO PRECISA MAIS VIVER NO 1% 🔋\n\nCarregador Turbo Para iPhone\n\n💵 De R$ 59 por R$ 19,99 (-66%)\n\n👉 https://meli.la/1kK4kHV",
-   "preco": 19.99,
-   "preco_de": 59.0,
-   "link_original": "https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/MLB70295753",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220450",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T15:11:24.664439-03:00"
-  },
-  {
    "ts": "2026-12-05T18:15:42.728575+00:00",
    "message_id": null,
    "titulo": "PRA VIGIAR TUDO MESMO DE LONGE 📹",
@@ -1314,6 +1299,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-tommy-hilfiger-masculino-couro-dino-9a-griffin-cinza/up/MLBU4957636787",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/154959"
+  },
+  {
+   "ts": "2026-12-06T19:06:21.155593+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Calvin Klein Jeans Couro Sash Logo Basico",
+   "preco": 351.0,
+   "preco_de": 900.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-calvin-klein-jeans-couro-sash-logo-basico-preto/up/MLBU4547525819",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154960"
   }
  ]
 }
