@@ -3,8 +3,7 @@
 
 Junta as promocoes aprovadas e decide o destino de cada uma:
 
-  - erro de preco ou ultimas unidades: vai para data/urgentes.json
-    (postar na hora);
+  - (erro de preco/urgentes agora e funcao do curadoria, data/urgentes.json);
   - o resto entra na fila do topico e sai no horario do topico no
     cronograma de 3 turnos (cronograma.md, horario de Sao Paulo).
 
@@ -166,7 +165,7 @@ def main():
     for it in itens:
         ts = T(it.get("ts") or "", tz)
         chave = "%s|%s" % (it.get("ts"), it.get("link_original") or it.get("titulo"))
-        motivo = eh_urgente(it, desconto_min, palavras)
+        motivo = None  # urgentes agora sao do curadoria (68370893)
         if motivo:
             if chave not in urgentes_vistos and ts > T(padrao, tz):
                 it["urgente_motivo"] = motivo

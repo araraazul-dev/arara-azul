@@ -681,6 +681,24 @@ def record_loja(lojas, det, status):
         h["reprovadas"] += 1
 
 
+URGENTES_PATH = os.path.join(ROOT, "data", "urgentes.json")
+PALAVRAS_URGENTES = ["ultimas unidades", "ultimas pecas", "ultimos itens", "erro de preco", "ultima unidade"]
+
+
+def eh_urgente(texto, por, de, desconto_min=60.0):
+    """Erro de preco / ultimas unidades: funcao do curadoria (68370893)."""
+    t = unicodedata.normalize("NFKD", (texto or "").lower()).encode("ascii", "ignore").decode()
+    for p in PALAVRAS_URGENTES:
+        if p in t:
+            return "ultimas unidades / erro de preco"
+    try:
+        if de and por and float(de) > 0 and (float(de) - float(por)) / float(de) * 100 >= desconto_min:
+            return "diferenca absurda de preco"
+    except Exception:
+        pass
+    return None
+
+
 def main():
     cfg = load_json(CONFIG_PATH, {})
     state = load_json(STATE_PATH, {"posts": {}, "sigs": {}, "bootstrap_done": False})
@@ -739,6 +757,18 @@ def main():
                     continue
                 sent += 1
                 time.sleep(1)
+            urg = eh_urgente(post["text"], det.get("por"), det.get("de")) if status == "ok" else None
+            if urg and not DRY_RUN:
+                lst = load_json(URGENTES_PATH, {"itens": []})
+                lst["itens"].append({"ts": datetime.now(timezone.utc).isoformat(), "motivo": urg,
+                                     "titulo": post["text"].split("\n")[0][:200] if post["text"] else "",
+                                     "preco": det.get("por"), "preco_de": det.get("de"),
+                                     "link_original": det.get("produto_url") or det.get("final_url"),
+                                     "marketplace": marketplace_of(det.get("host", "")), "fonte": post["url"]})
+                lst["itens"] = lst["itens"][-100:]
+                with open(URGENTES_PATH, "w", encoding="utf-8") as f:
+                    json.dump(lst, f, ensure_ascii=False, indent=1)
+                print("URGENTE:", urg, post["url"])
             if not DRY_RUN:
                 posted.append({
                     "ts": datetime.now(timezone.utc).isoformat(),
