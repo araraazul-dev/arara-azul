@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T15:57:35.388791+00:00",
-   "message_id": null,
-   "titulo": "Tênis Adidas Duramo RC2",
-   "texto_original": "Tênis Adidas Duramo RC2\n\nDe R$ 710 Por R$ 220 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1KkRKax",
-   "preco": 220.0,
-   "preco_de": 710.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/MLBU5183691935",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154672",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T12:57:36.063720-03:00"
-  },
-  {
-   "ts": "2026-12-05T16:00:34.500018+00:00",
-   "message_id": null,
-   "titulo": "Tênis Olympikus Academia Unissex",
-   "texto_original": "Tênis Olympikus Academia Unissex\n\nDe R$ 350 Por R$ 102 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2WdbCCF",
-   "preco": 102.0,
-   "preco_de": 350.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-olympikus-unissex-dia-a-dia-academia/up/MLBU5886364191",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154673",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:00:39.546071-03:00"
-  },
-  {
    "ts": "2026-12-05T16:01:53.193341+00:00",
    "message_id": null,
    "titulo": "Tênis Puma Suede XL",
@@ -1469,6 +1439,26 @@
    "link_original": "https://www.mercadolivre.com.br/jogo-de-bits-parafusadeira-aco-50-pecas-magnetico-ponteira/up/MLBU3780620234",
    "marketplace": "ml",
    "fonte": "https://t.me/gatunopromos/139815"
+  },
+  {
+   "ts": "2026-12-06T14:44:17.570262+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W",
+   "preco": 1126.0,
+   "preco_de": 2999.0,
+   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/MLB38650498",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154914"
+  },
+  {
+   "ts": "2026-12-06T14:44:18.858865+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TEUS JANTARES COM MAIS ACONCHEGO",
+   "preco": 194.9,
+   "preco_de": 499.9,
+   "link_original": "https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51510"
   }
  ]
 }
