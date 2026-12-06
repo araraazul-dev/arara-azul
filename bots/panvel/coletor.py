@@ -14,6 +14,7 @@ grupo a grupo da facet descricao_da_categoria_2 (a busca geral trava em
 10.000 resultados). Paginas de 100. Grava data/coleta_panvel_raw.json.
 """
 import json
+import os
 import time
 from pathlib import Path
 
@@ -59,6 +60,9 @@ def main():
     faceta = next((f for f in (d.get("filters") or [])
                    if f.get("name") == "descricao_da_categoria_2"), None)
     grupos = sorted({v["filterValue"] for v in (faceta or {}).get("filters", [])})
+    limite = int(os.environ.get("PANVEL_MAX_GRUPOS", "0"))
+    if limite:
+        grupos = grupos[:limite]
     print("grupos: %d" % len(grupos))
 
     itens, erros = [], []
