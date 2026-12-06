@@ -14189,5 +14189,25 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139846"
+ },
+ {
+  "ts": "2026-12-06T16:09:26.291277+00:00",
+  "message_id": null,
+  "titulo": "Smart TV Hisense FHD 43A4NV 43 Polegadas",
+  "texto_original": "Smart TV Hisense FHD 43A4NV 43 Polegadas\n\nDe R$ 1.799 por R$ 1.204 💵\nUse o Cupom: PROMOTECH 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2CQbEJ9",
+  "preco": 1204.0,
+  "preco_de": 1799.0,
+  "link_original": "https://www.mercadolivre.com.br/smart-tv-hisense-fhd-43-polegadas-43a4nv-com-hdr10-dts-virtual-x-compatibilidade-alexa/p/MLB57724059",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 33.1% (de R$1799.00 por R$1204.00, referencia: post)",
+   "preco na pagina diverge do post (R$1328.97 vs R$1204.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/154927"
  }
 ]
