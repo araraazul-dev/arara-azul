@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T13:12:55.973586+00:00",
-   "message_id": 248,
-   "titulo": "UM CLÁSSICO QUE COMBINA COM TUDO 👟",
-   "texto_original": "UM CLÁSSICO QUE COMBINA COM TUDO 👟\n\nTênis Camurça Preto Suede Causal Xl Envio Imediato 24h Full\n\n💵 De R$ 590 por R$ 159 (-73%)\n\n👉 https://meli.la/1x68vMX",
-   "preco": 159.0,
-   "preco_de": 590.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-camurca-preto-suede-causal-xl-envio-imediato-24h-full/up/MLBU5971307887",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/lobaopromo/220293",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T10:13:15.501333-03:00"
-  },
-  {
-   "ts": "2026-12-05T13:13:14.265422+00:00",
-   "message_id": 257,
-   "titulo": "PRO DIA A DIA",
-   "texto_original": "PRO DIA A DIA\n\nTênis Kappa Run 200 Original\n\nDe: 169 | Por: R$63 pix 💵\n\nhttps://meli.la/2vWcez3",
-   "preco": 63.0,
-   "preco_de": 169.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-academia-masculino-corrida-musculacao-caminhada-treino/up/MLBU4745331221",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154594",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T10:13:15.501333-03:00"
-  },
-  {
    "ts": "2026-12-05T13:19:20.940425+00:00",
    "message_id": 266,
    "titulo": "Tênis Fila Spry Feminino",
@@ -1499,6 +1469,36 @@
    "fonte": "https://t.me/lobaopromo/220702",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T09:14:15.843413-03:00"
+  },
+  {
+   "ts": "2026-12-06T12:18:31.497100+00:00",
+   "message_id": null,
+   "titulo": "DEPOIS QUE SE TEM UMA VOCÊ NÃO QUER OUTRA VIDA",
+   "texto_original": "DEPOIS QUE SE TEM UMA VOCÊ NÃO QUER OUTRA VIDA\n\n♨️ Fritadeira Air Fryer Dako 5L com Painel Digital 1700W\n\n🔥 DE 599 | POR 227\n🔗 https://meli.la/1ThcBrm",
+   "preco": 227.0,
+   "preco_de": 599.0,
+   "link_original": "https://www.mercadolivre.com.br/air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente/p/MLB37950056",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "domesticos",
+   "fonte": "https://t.me/gatunopromos/139768",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T09:18:37.958276-03:00"
+  },
+  {
+   "ts": "2026-12-06T12:18:32.678030+00:00",
+   "message_id": null,
+   "titulo": "PRA VOCÊ QUE QUER COMER BEM SEM FRITURA 🍳",
+   "texto_original": "PRA VOCÊ QUE QUER COMER BEM SEM FRITURA 🍳\n\nFritadeira Air Fryer Dako 5L com Painel Digital 1700W\n\n💵 De R$ 599 por R$ 227 (-62%)\n\n👉 https://meli.la/1tjSSAb",
+   "preco": 227.0,
+   "preco_de": 599.0,
+   "link_original": "https://www.mercadolivre.com.br/air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente/p/MLB37950056",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "domesticos",
+   "fonte": "https://t.me/lobaopromo/220703",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T09:18:37.958276-03:00"
   }
  ]
 }
