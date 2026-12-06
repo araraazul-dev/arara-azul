@@ -14248,5 +14248,45 @@
   "de_fonte": "post",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/promonocontext/154929"
+ },
+ {
+  "ts": "2026-12-06T16:17:13.472648+00:00",
+  "message_id": null,
+  "titulo": "VEJA TEU FILME FAVORITO",
+  "texto_original": "VEJA TEU FILME FAVORITO\n\nSmart TV Hisense FHD 43A4NV 43 Polegadas\n\nDe R$ 1.799 por R$ 1.204\nUse o Cupom: PROMOTECH 🎟️\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1XNhGHY\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 1204.0,
+  "preco_de": 1799.0,
+  "link_original": "https://www.mercadolivre.com.br/smart-tv-hisense-fhd-43-polegadas-43a4nv-com-hdr10-dts-virtual-x-compatibilidade-alexa/p/MLB57724059",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 33.1% (de R$1799.00 por R$1204.00, referencia: post)",
+   "preco na pagina diverge do post (R$1328.97 vs R$1204.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/ClubeKotas/51534"
+ },
+ {
+  "ts": "2026-12-06T16:17:17.813464+00:00",
+  "message_id": null,
+  "titulo": "TUDO SEM FURO",
+  "texto_original": "TUDO SEM FURO\n\nKit 10 Pares Meia Invisível Soquete Mash\n\nDe R$ 179 por R$ 59 (R$ 6 Cada)\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2M79VhE\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 59.0,
+  "preco_de": 179.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-10-pares-meia-invisivel-soquete-algodao-confortavel-mash/up/MLBU2371594816",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 67.0% (de R$179.00 por R$59.00, referencia: post)",
+   "preco na pagina diverge do post (R$77.89 vs R$59.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/ClubeKotas/51535"
  }
 ]
