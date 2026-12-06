@@ -14,6 +14,8 @@ jobs:
   zaffari:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - name: Varre o catalogo e envia ao adm
@@ -24,6 +26,11 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria"; fi
           if [ "${{ github.event.inputs.forcar_erro }}" = "sim" ]; then ARGS="$ARGS --forcar-erro"; fi
           python3 bots/zaffari/bot_zaffari.py --segundos 17000 $ARGS
+      - name: Guarda a tabela no repo (bots 3/4 e revisor usam)
+        run: |
+          git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
+          git add bots/zaffari/tabela_zaffari.json bots/zaffari/tabela_zaffari.txt
+          git diff --cached --quiet || (git commit -qm "tabela zaffari do dia" && git pull -q --rebase && git push -q)
       - name: Avisa o erro no adm promos
         if: failure()
         env:
