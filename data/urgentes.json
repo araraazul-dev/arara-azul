@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T16:35:33.747903+00:00",
-   "message_id": null,
-   "titulo": "VAI FICAR CHEIROSO PRA SUA EX 🧴",
-   "texto_original": "VAI FICAR CHEIROSO PRA SUA EX 🧴\n\nPerfume Effervescent 100 ml\n\n💵 R$ 399 por R$ 155\n\n👉 https://meli.la/1w7N4Uz",
-   "preco": 155.0,
-   "preco_de": 399.0,
-   "link_original": "https://www.mercadolivre.com.br/perfume-compartilhavel-effervescent-100-ml-lab-8-niche/p/MLB79265463",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220407",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:35:34.465626-03:00"
-  },
-  {
    "ts": "2026-12-05T16:52:42.576991+00:00",
    "message_id": null,
    "titulo": "Chocochilli Gloss Fran By Franciny Ehlke",
@@ -1409,6 +1394,16 @@
    "link_original": "https://www.amazon.com.br/dp/B0HBSQXJ8B",
    "marketplace": "amazon",
    "fonte": "https://t.me/gatunopromos/139832"
+  },
+  {
+   "ts": "2026-12-06T15:25:24.738515+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PODE ATÉ TOMAR CHUVA",
+   "preco": 65.6,
+   "preco_de": 216.0,
+   "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139834"
   }
  ]
 }
