@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T16:31:09.048309+00:00",
-   "message_id": null,
-   "titulo": "Tênis DC Shoes Anvil Tx La",
-   "texto_original": "Tênis DC Shoes Anvil Tx La\n\nDe R$ 330 Por R$ 123 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1K3HJzu",
-   "preco": 123.0,
-   "preco_de": 330.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-redley-clip-velcro-original-unissex-casual-off-white/up/MLBU6012201053",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154692",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:31:15.992389-03:00"
-  },
-  {
    "ts": "2026-12-05T16:35:33.747903+00:00",
    "message_id": null,
    "titulo": "VAI FICAR CHEIROSO PRA SUA EX 🧴",
@@ -1414,6 +1399,16 @@
    "link_original": "https://www.mercadolivre.com.br/meia-masculina-kit-12-pares-cano-alto-longo-sport-preta/up/MLBU1750828205",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51526"
+  },
+  {
+   "ts": "2026-12-06T15:16:25.141658+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "SÓ NO ESTILINHO",
+   "preco": 199.0,
+   "preco_de": 549.0,
+   "link_original": "https://www.amazon.com.br/dp/B0HBSQXJ8B",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/gatunopromos/139832"
   }
  ]
 }

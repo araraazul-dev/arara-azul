@@ -13353,5 +13353,25 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/ClubeKotas/51527"
+ },
+ {
+  "ts": "2026-12-06T15:16:25.143246+00:00",
+  "message_id": null,
+  "titulo": "SÓ NO ESTILINHO",
+  "texto_original": "SÓ NO ESTILINHO\n\n👟 Tênis New Balance 480 Low\n\n🔥 DE 549 | POR 199 no Pix\n🔗 https://amzn.divulgador.link/X6ghkXsr",
+  "preco": 199.0,
+  "preco_de": 549.0,
+  "link_original": "https://www.amazon.com.br/dp/B0HBSQXJ8B",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 63.8% (de R$549.00 por R$199.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/gatunopromos/139832"
  }
 ]
