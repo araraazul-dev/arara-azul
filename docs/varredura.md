@@ -108,3 +108,4 @@ Zaffari, Panvel e Sephora coletam so aos domingos (zaffari 01:00 BRT com envio a
 - Sem sombra/base branca, sem comida/acessorio fora do produto.
 - Escala padrao: ~65% da moldura (comp H=W=650).
 - Lola from Rio e farmacia (topico 15), nunca cosmeticos.
+- Resolucao: canvas 1600x1600, produto ~1040px; foto da fonte deve ter >=1040px de altura util (galeria 2X do anuncio ou Google Imagens grande); nunca esticar miniatura (cut2.comp avisa se ampliar >1.15x).

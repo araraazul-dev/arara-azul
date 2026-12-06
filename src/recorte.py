@@ -2,7 +2,7 @@
 1. So o fundo CONECTADO A BORDA da foto sai. Rotulo, embalagem e qualquer parte
    branca DENTRO do produto fazem parte dele e ficam (buracos internos sao preenchidos).
 2. Sem sombra/base branca embaixo; sem comida/acessorio que nao seja o produto.
-3. Escala padrao: produto ocupa ~65% da moldura (H=W=650 de 1000), com respiro.
+3. Escala padrao: produto ocupa ~65% da moldura (1040 de 1600), com respiro.
 4. Vidro/transparente: so o contorno externo; o interior fica como na foto, nunca recriar.
 """
 import numpy as np
