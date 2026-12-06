@@ -90,3 +90,6 @@ Secador de cabelo, chapinha, modelador de cachos e escova secadora: topico DOMES
 
 ## Regra de imagem (68174097, 68174300, 68174726)
 Imagem por IA/edição VALE só se ficar fiel (material, proporção, cor, formato) ao produto real, conferido lado a lado contra as fotos do anúncio; foto de cena do anúncio pode ser isolada. Infiel = não posta (06/12: o porta temperos 406 virou porta-toalha de metal estreito, o real é prateleira de madeira larga; apagado). Comparativo anúncio x final antes de repostar.
+
+## Proximo bot: Organizador (registrado, nao construido)
+Pedido dela (68347620, 68348737): os especialistas (farmacia, makes, Zaffari, Panvel, Sephora) postam pelo bot @nspntdnichebot (secret TELEGRAM_BOT_TOKEN_ESPECIALISTAS) no adm, quando quiserem, sem respeitar slots 9:30/15:30. Um outro bot, o Organizador, vai chamar o agente de posts no horario do cronograma e mandar os links no horario. O curadoria fica so comparando preco e legitimidade.
