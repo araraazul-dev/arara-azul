@@ -63,6 +63,10 @@ def main():
 
     print("tabela: %d produtos unicos, %d itens de medicamentos/servicos fora" % (len(linhas), excluidos))
 
+    if os.environ.get("PANVEL_ENVIAR", "1").lower() in ("0", "false", "nao"):
+        print("PANVEL_ENVIAR desligado: so gravou os arquivos")
+        return
+
     token = os.environ.get("PANVEL_BOT_TOKEN")
     chat = os.environ.get("PANVEL_CHAT_ID")
     if not (token and chat):
@@ -74,6 +78,17 @@ def main():
         req = urllib.request.Request(url, data=urllib.parse.urlencode(campos).encode())
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.loads(r.read().decode())
+
+    # travas de seguranca: so posta se o bot for o @curadoriapromosonsabot
+    # e o grupo for o adm promos
+    me = api("getMe")
+    usuario = ((me.get("result") or {}).get("username") or "").lower()
+    if usuario != "curadoriapromosonsabot":
+        raise SystemExit("bot errado: @%s (esperado @curadoriapromosonsabot)" % usuario)
+    info = api("getChat", chat_id=chat)
+    titulo = ((info.get("result") or {}).get("title") or "").lower()
+    if "adm" not in titulo:
+        raise SystemExit("grupo errado: %r (esperado adm promos)" % titulo)
 
     resumo = ("Tabela Panvel %s: %d produtos vendidos e entregues pela "
               "propria Panvel, sempre preco cheio, sem medicamentos. "

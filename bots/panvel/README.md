@@ -6,48 +6,63 @@ a tabela de produtos da Panvel com tres colunas:
 | produto | marca | preco |
 
 - **Sempre preco cheio** (`originalPrice`, o "de"; nunca promocao).
+- **So o que e vendido e entregue pela propria Panvel**: a Panvel virou
+  marketplace e o filtro `sellers=Panvel` da propria busca dela exclui
+  os vendedores terceiros.
 - **Sem remedios** (regra dela, 06/12): o criterio e o campo
   `event.itemCategory1` que o proprio site poe em cada item. Sai tudo
   que e `Medicamentos` (genericos, referencia, controlados, especiais)
   e `Panvel Clinic` (vacinas e aplicacoes, que sao servicos, nao
   produtos). Grupos de categoria mistos (ex.: vitaminas) sao varridos
   inteiros e o corte acontece item a item, nao por grupo.
-- **So o que e vendido e entregue pela propria Panvel**: a Panvel virou
-  marketplace e o filtro `sellers=Panvel` da propria busca dela exclui
-  os vendedores terceiros.
 - Assim que gera, envia o CSV + resumo no grupo **adm promos**
-  (chat_id `-5387656596`).
+  (chat_id `-5387656596`), sempre pelo bot **@curadoriapromosonsabot**.
+  O especialista em farmacia le a tabela do grupo as 5h.
+
+## Como roda (autonomo, gratis, GitHub Actions)
+
+O workflow `.github/workflows/panvel.yml` dispara todo dia 07:00 UTC
+(4h em Sao Paulo). O passo "Sorteia o minuto" dorme um tempo aleatorio
+de 0 a 55 minutos, entao a tabela sai num horario randomico entre 4h00
+e 4h55 BRT, sem ninguem agendar nada. Ao final commita
+`bots/panvel/data/` (JSON pra outros bots, CSV pro grupo).
+
+Rodar na mao: aba Actions > "Tabela Panvel diaria" > Run workflow
+(o input `enviar=false` gera e commita sem postar no grupo).
 
 ## Metodo de acesso (a parte dificil)
 
-panvel.com fica atras de **Akamai**: qualquer requisicao de datacenter
-(curl, python, runner do GitHub Actions) leva 403, mesmo com headers de
-navegador. O que funciona e um **navegador Chrome de verdade** com os
-cookies/sessao do site: dentro dele, a API interna do front responde.
+panvel.com fica atras de **Akamai**. O bloqueio e por impressao digital
+de TLS, nao por IP: curl e python puros levam 403 de qualquer
+datacenter (testado), mas a biblioteca **curl_cffi** imitando o TLS do
+Chrome recebe 200 direto do runner do GitHub. Sem proxy, sem custo.
 
-1. Abrir uma aba em `https://www.panvel.com/` (qualquer pagina serve,
-   e so pra ter a origem e a sessao).
-2. Executar `coletor.js` nessa aba. Ele chama a API interna do front:
+1. `coletor.py` abre sessao curl_cffi (impersonate chrome), pega os
+   cookies da home e chama a API interna do front:
    `POST /api/v3/search?type=CSR&uf=RS` com os headers que o front manda
-   (`user-id`, `client-ip`, `sessionId`, `search-new`), busca vazia
-   filtrada por `sellers=Panvel`, varrendo grupo a grupo
-   (`descricao_da_categoria_2`) porque a busca geral trava em 10.000
-   resultados. Paginas de 100 itens.
-3. Juntar os lotes com `monta_tabela.py`, que deduplica por
-   `panvelCode`, grava `data/tabela_panvel.json` e
-   `data/tabela_panvel.csv` e envia pro grupo.
+   (`user-id`, `client-ip`, `sessionId`, `search-new` — sem eles a API
+   devolve 400). Busca vazia filtrada por `sellers=Panvel`, varrendo
+   grupo a grupo (`descricao_da_categoria_2`) porque a busca geral trava
+   em 10.000 resultados. Paginas de 100, 0,3s entre elas.
+2. `monta_tabela.py` deduplica por `panvelCode`, corta medicamentos,
+   grava `data/tabela_panvel.json` e `data/tabela_panvel.csv` e envia
+   pro grupo. Antes de postar ele confere via getMe que o bot e o
+   @curadoriapromosonsabot e via getChat que o grupo e o adm promos;
+   qualquer divergencia aborta sem postar.
 
-Cobertura medida em 06/12/2026: ~10 mil produtos unicos vendidos pela
-Panvel, 69 grupos de categoria, ~6 minutos de coleta.
+Cobertura medida em 06/12/2026: 22.137 itens brutos, 10.605 produtos
+unicos vendidos pela Panvel depois do corte de medicamentos, 69 grupos
+de categoria, ~6 minutos de coleta.
 
-## Agendamento do horario aleatorio
+## Variaveis (secrets do repo)
 
-Um unico wake diario na Instinct. A cada rodada o programa sorteia um
-novo minuto entre 4h00 e 4h59 (America/Sao_Paulo) e **atualiza o mesmo
-wake** (nunca cria um segundo). Assim o horario muda todo dia sem
-acumular agendamentos.
+- `PANVEL_BOT_TOKEN` (ou cai no `TELEGRAM_BOT_TOKEN`): token do
+  @curadoriapromosonsabot.
+- `PANVEL_CHAT_ID` (ou cai no `TELEGRAM_CHAT_ID`): `-5387656596`.
+- `PANVEL_ENVIAR`: `0` gera sem postar (o workflow ja cuida disso).
 
-## Variaveis
+## Historico
 
-- `PANVEL_BOT_TOKEN`: token do bot do Telegram que posta no grupo.
-- `PANVEL_CHAT_ID`: chat do grupo adm promos (`-5387656596`).
+A primeira versao (`coletor.js`) rodava dentro de um navegador real
+dirigido por agente, porque a hipotese era bloqueio por IP. O teste com
+curl_cffi derrubou essa hipotese e o bot virou 100% Actions.
