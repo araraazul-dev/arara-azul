@@ -1,8 +1,8 @@
 """ESPECIALISTA (comparador) de MERCADO (topico 10: mercearia, bebidas, limpeza, higiene de supermercado): tabela Zaffari x Shopee.
 So lista no adm (prefixo [especialista mercado], bot @nspntdnichebot); usa SEMPRE a ULTIMA tabela semanal do Zaffari (nao coleta de novo).
 Referencia de preco = a MAIOR entre as lojas e o maior "de" do historico (data/posted.json). Faixas de desconto: data/config_regras.json (67666117).
-SEM lista de marcas e SEM filtro de marca: toda marca da tabela entra (a busca roda por marca, em janela rotativa diaria para cobrir todas);
-item sem marca na tabela e buscado pelo nome. Excecao de marca so no organizador, nao aqui.
+SEM marca em qualquer etapa (ordem dela): a busca roda por PRODUTO (3 primeiras palavras do nome), em janela rotativa diaria para cobrir tudo;
+nenhum filtro de marca no casamento. Excecao de marca so no organizador, nao aqui.
 Roda 07:30 BRT (workflow especialista_mercado.yml). Nunca trava: erro vai pro adm e o resto segue.
 Uso: python3 bots/especialista/especialista_mercado.py [--marcas N] [--segundos S] [--sem-envio]
 Saida: bots/especialista/candidatos_mercado.json
@@ -47,7 +47,7 @@ def carregar():
         for x in d.get("linhas") or []:
             p = x.get("preco_cheio") or x.get("preco_atual")
             if p and x.get("produto") and e_mercado(x.get("categoria") or ""):
-                refs.append(("zaffari", x["produto"].strip(), (x.get("marca") or "").strip(), float(p), x.get("link")))
+                refs.append(("zaffari", x["produto"].strip(), "", float(p), x.get("link")))
     else:
         print("tabela zaffari ausente", file=sys.stderr)
     return refs, datas
@@ -55,7 +55,7 @@ def carregar():
 def referencia_mais_alta(refs):
     """Agrupa por marca (sem filtro); o mesmo produto em lojas diferentes fica com o MAIOR preco de referencia."""
     por_marca = {}
-    for r in refs: por_marca.setdefault(E.norm(r[2]).strip(), []).append(r)
+    for r in refs: por_marca.setdefault(E.chave_busca(r[1]), []).append(r)
     saida = {}
     for m, lst in por_marca.items():
         out = []
@@ -93,7 +93,7 @@ def main():
     dia = datetime.now(ZoneInfo("America/Sao_Paulo")).toordinal()
     ini = (dia * maxm) % max(len(ordenadas), 1)
     marcas = (ordenadas + ordenadas)[ini:ini + min(maxm, len(ordenadas))]
-    sem_marca = por_marca.get("", [])
+    sem_marca = []
     if sem_marca:  # itens sem marca: busca pelo proprio nome (rotativa tambem)
         k = (dia * MAX_SEM_MARCA) % len(sem_marca)
         for i, ref in enumerate((sem_marca + sem_marca)[k:k + min(MAX_SEM_MARCA, len(sem_marca))]):
@@ -167,7 +167,7 @@ def _recente(dt):
 
 def enviar_lista(cands, nmarcas, aviso):
     ordem = sorted(cands, key=lambda c: (not c["extrema"], -(c["preco_ref"] - c["shopee_preco"])))
-    cab = "<b>lista mercado</b>: %d candidatos (%d extremas), %d marcas.%s" % (len(ordem), sum(c["extrema"] for c in ordem), nmarcas, aviso)
+    cab = "<b>lista mercado</b>: %d candidatos (%d extremas), %d buscas.%s" % (len(ordem), sum(c["extrema"] for c in ordem), nmarcas, aviso)
     blocos, atual = [], cab
     for i, c in enumerate(ordem[:60], 1):
         refs = " / ".join("%s r$%.2f" % (l, p) for l, p in c["fontes_ref"].items())
