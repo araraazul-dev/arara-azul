@@ -482,8 +482,24 @@ def verify(post, cfg):
     de, por, pct = extract_prices(post["text"])
     det["de"], det["por"], det["pct"] = de, por, pct
     if pct is None:
-        motivos.append("nao consegui ler de/por no post: desconto nao calculado")
-        preco_ok = None
+        # regra dela (67442137): sem de/por legivel, compara o valor ANUNCIADO com o preco
+        # CRONICO (Zaffari/Panvel/Sephora, o mais alto confiavel); "de:" nasce do cronico.
+        import cronico as _cr
+        por_ref = por if por else page_price(page) if page else None
+        achado = _cr.cronico(nome_produto(post, page), por_ref) if por_ref else None
+        if achado:
+            de, por = achado[0], por_ref
+            pct = round((1 - por / de) * 100, 1)
+            det["de"], det["por"], det["pct"] = de, por, pct
+            det["de_fonte"] = "cronico:%s" % achado[1]
+            if pct <= float(cfg.get("min_discount_pct", 0)):
+                return "reprovado", motivos + ["sem queda real sobre o cronico (%.1f%%)" % pct], det
+            motivos.append("de montado pelo preco CRONICO %s (R$%.2f, ref: %s); anunciado R$%.2f (-%.1f%%)"
+                           % (achado[1], de, achado[2], por, pct))
+            preco_ok = True
+        else:
+            motivos.append("sem de/por no post e sem preco cronico confiavel (Zaffari/Panvel/Sephora): descarta")
+            preco_ok = None
     elif pct <= float(cfg.get("min_discount_pct", 0)):
         return "reprovado", motivos + ["sem queda real (%.1f%%)" % pct], det
     else:
