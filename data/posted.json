@@ -13693,5 +13693,45 @@
   "de_fonte": "outros sites R$81-140",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/lobaopromo/220826"
+ },
+ {
+  "ts": "2026-12-06T15:42:54.158390+00:00",
+  "message_id": null,
+  "titulo": "PRA GASTAR MENOS COM DELIVERY",
+  "texto_original": "PRA GASTAR MENOS COM DELIVERY\n\n✅ Mini Grill E Sanduicheira Britânia 550w\n\n🔥 DE 68 | POR 49,90\n\n⭐️Anúncio | ML\n🔗 https://meli.la/18oS3qh\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 49.9,
+  "preco_de": 68.0,
+  "link_original": "https://www.mercadolivre.com.br/mini-grill-e-sanduicheira-britania-550w-bgre03a-220v/up/MLBU3429360909",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 26.6% (de R$68.00 por R$49.90, referencia: post)",
+   "preco na pagina diverge do post (R$187.91 vs R$49.90): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51530"
+ },
+ {
+  "ts": "2026-12-06T15:42:55.862172+00:00",
+  "message_id": null,
+  "titulo": "CUIDADO PROFISSIONAL COM A CABELEIRA",
+  "texto_original": "CUIDADO PROFISSIONAL COM A CABELEIRA\n\n🫧 L’Oréal Professionnel | Absolut Repair Shampoo Refil\n\n🔥 DE 74 | POR 49,99\n🔗 https://amzn.divulgador.link/EJsnPZYZ",
+  "preco": 49.99,
+  "preco_de": 74.0,
+  "link_original": "https://www.amazon.com.br/dp/B0DDDT7VGQ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 32.4% (de R$74.00 por R$49.99, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/139839"
  }
 ]
