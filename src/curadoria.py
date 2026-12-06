@@ -499,6 +499,7 @@ def verify(post, cfg):
     nome_ref = nome_produto(post, page)
     por_ref = por if por else (page_price(page) if page else None)
     cands_ref = []
+    fx = None
     if de and por and de > por:
         cands_ref.append((de, "post"))
     if page:
@@ -532,7 +533,10 @@ def verify(post, cfg):
         preco_ok = True
     else:
         # esgotadas as referencias: nao ha como provar desconto. Nao vai pro grupo, so registro.
-        motivos.append("desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico)")
+        if fx:
+            motivos.append("desconto nao calculado: preco R$%.2f nao esta abaixo de nenhuma referencia (outros sites R$%.0f-%.0f, sem 'de' no post/anuncio/tabelas/historico)" % ((por_ref or 0), fx[0], fx[1]))
+        else:
+            motivos.append("desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)")
         pct = None
         preco_ok = None
 
