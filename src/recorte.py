@@ -20,7 +20,9 @@ def recortar_borda(caminho, limite=246):
     fg = ndi.binary_opening(fg, iterations=2)
     lab, n = ndi.label(fg)
     tam = ndi.sum(fg, lab, range(1, n + 1))
-    fg = ndi.binary_fill_holes(lab == (1 + int(np.argmax(tam))))
+    # mantem todos os componentes relevantes (ex.: caixa + frasco), descarta so ruido
+    manter = [i + 1 for i, t in enumerate(tam) if t >= 0.04 * tam.max()]
+    fg = ndi.binary_fill_holes(np.isin(lab, manter))
     ys, xs = np.where(fg)
     rgba = np.dstack([np.asarray(im), (fg * 255).astype("uint8")])
     return Image.fromarray(rgba).crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1))
