@@ -126,7 +126,8 @@ def texto_tabela(linhas, data, prova):
     return "\n".join(out) + "\n"
 
 def enviar_adm(caption, arquivo):
-    tok = open(TOKEN_PATH).read().strip()
+    import os
+    tok = (os.environ.get('TELEGRAM_BOT_TOKEN') or '').strip() or open(TOKEN_PATH).read().strip()
     r = subprocess.run(["curl", "-s", "-m", "120", "-X", "POST",
         "https://api.telegram.org/bot%s/sendDocument" % tok,
         "--form-string", "chat_id=%s" % ADM,
@@ -157,6 +158,9 @@ def finalizar(linhas, sem_envio, prefixo=""):
     print("envio adm:", ok, desc)
 
 if __name__ == "__main__":
+    if "--espera-aleatoria" in sys.argv:  # janela 4h-5h BRT: dorme 0-55 min antes de comecar
+        import random
+        e = random.randint(0, 55 * 60); print("espera aleatoria: %d s" % e); time.sleep(e)
     sem_envio = "--sem-envio" in sys.argv
     seg = int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else 110
     if fatia(seg):

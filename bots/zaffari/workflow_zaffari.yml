@@ -1,0 +1,22 @@
+name: Bot 1 Zaffari (tabela diaria)
+on:
+  schedule:
+    - cron: "3 7 * * *"   # 04:03 BRT + espera aleatoria de 0-55 min = envio entre 4h e 5h
+  workflow_dispatch:
+    inputs:
+      aleatorio:
+        description: "esperar tempo aleatorio antes de comecar"
+        default: "nao"
+jobs:
+  zaffari:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Varre o catalogo e envia ao adm
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria"; fi
+          python3 bots/zaffari/bot_zaffari.py --segundos 17000 $ARGS
