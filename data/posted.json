@@ -13633,5 +13633,25 @@
   "de_fonte": "outros sites R$60-120",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/lobaopromo/220823"
+ },
+ {
+  "ts": "2026-12-06T15:37:30.667394+00:00",
+  "message_id": null,
+  "titulo": "MANDA-LHE O MISTO GOSTOSIN",
+  "texto_original": "MANDA-LHE O MISTO GOSTOSIN\n\n🥪 Sanduicheira Brunch Time 2 em 1 Elgin\n\n🔥 DE 99 | POR 50 no Pix\n🔗 https://amzn.divulgador.link/9LO7h11X",
+  "preco": 50.0,
+  "preco_de": 99.0,
+  "link_original": "https://www.amazon.com.br/dp/B0DCCFRMX8",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 49.5% (de R$99.00 por R$50.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139837"
  }
 ]
