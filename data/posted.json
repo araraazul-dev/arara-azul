@@ -13433,5 +13433,85 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139834"
+ },
+ {
+  "ts": "2026-12-06T15:28:40.891137+00:00",
+  "message_id": null,
+  "titulo": "CHUVA NENHUMA MOLHA SEU CADERNO NESSA 🎒",
+  "texto_original": "CHUVA NENHUMA MOLHA SEU CADERNO NESSA 🎒\n\nMochila Impermeável Reforçada\n\n💵 De R$ 216 por R$ 65,60 (-70%) em até 3x\n\n👉 https://meli.la/2ntCoUC",
+  "preco": 65.6,
+  "preco_de": 216.0,
+  "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 69.6% (de R$216.00 por R$65.60, referencia: post)",
+   "preco na pagina diverge do post (R$82.44 vs R$65.60): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220815"
+ },
+ {
+  "ts": "2026-12-06T15:28:45.470589+00:00",
+  "message_id": 614,
+  "titulo": "OUTRA CARA PRA SUA PAREDE 🗄️",
+  "texto_original": "OUTRA CARA PRA SUA PAREDE 🗄️\n\nPrateleira Suspensa Industrial Flutuante Parede Nova 180cm\n\n💵 Por: R$ 422\n\n👉 https://meli.la/1xXTqja",
+  "preco": 422.0,
+  "preco_de": 422.0,
+  "link_original": "https://www.mercadolivre.com.br/prateleira-estante-flutuante-suspensa-industrial-moderna-180/up/MLBU786305511",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$422.00 nao esta abaixo de nenhuma referencia (outros sites R$65-242, sem 'de' no post/anuncio/tabelas/historico)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220816"
+ },
+ {
+  "ts": "2026-12-06T15:28:46.741920+00:00",
+  "message_id": null,
+  "titulo": "SÓ UM OMÃO DESSE PRA DAR CONTA DO RECADO ",
+  "texto_original": "SÓ UM OMÃO DESSE PRA DAR CONTA DO RECADO \n\nOmo Sabão Líquido Lavagem Perfeita 5L\n- Selecione Programe e Poupe (cancele quando quiser)\n- oferta regional (verifique se está disponível pra você)\n\nde 67,53 por 50,85 à vista\nhttps://link.amazon/B01Vdt1gr",
+  "preco": 50.85,
+  "preco_de": 67.53,
+  "link_original": "https://www.amazon.com.br/gp/product/B07DYHDXX8",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 24.7% (de R$67.53 por R$50.85, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46880"
+ },
+ {
+  "ts": "2026-12-06T15:28:49.140121+00:00",
+  "message_id": null,
+  "titulo": "CONJUNTINHO PRA TREINAR",
+  "texto_original": "CONJUNTINHO PRA TREINAR\n\n✅ Conjunto Academia Top Short Duplo Cintura Alta\n\n🔥 DE 130 | POR 73,89\n🔗 https://meli.la/2wZs1HP",
+  "preco": 73.89,
+  "preco_de": 130.0,
+  "link_original": "https://www.mercadolivre.com.br/conjunto-academia-canelado-top-short-zero-transparencia/up/MLBU5308292087",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 43.2% (de R$130.00 por R$73.89, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/gatunopromos/139835"
  }
 ]
