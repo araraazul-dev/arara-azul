@@ -66,3 +66,7 @@ Render antigo (onsabots), `palavras.yml` e o radar ficam como estão sem ordem d
 3. FUROS INTERNOS: alcas, lacos, vaos entre pecas nao podem mostrar branco/bege do fundo antigo; devem mostrar a onca (cut2.py remove regioes brancas internas). Conferir em zoom.
 4. Baixar a imagem do proprio post no Telegram e conferir de novo (nao so o arquivo local).
 Defeito encontrado em 06/12 (posts wap 397 e secador 398), corrigido por editMessageMedia.
+
+### Casos criticos do recorte (cut2.py) e teste
+Casos onde o erro se repete: produtos brancos, alcas/pegadores, rotulos brancos, produtos de vidro (transparencia). Teste: `python3 onsinha/scripts/teste_cut2.py` gera /tmp/teste_cut2.jpg (alca, rotulo branco puro, produto branco, vidro) para olhar em zoom.
+Resultado do teste (06/12): alca com furo OK (mostra a onca); produto branco (cinza claro) OK; vidro OK; ROTULO BRANCO PURO (255) e removido por engano como se fosse furo: nesse caso usar `cut(path,th=250,holes=False)` e conferir se alcas/vaos ficaram brancos; se houver os dois, tratar na mao. Sempre conferir em zoom.

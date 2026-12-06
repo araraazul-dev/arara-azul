@@ -1,7 +1,7 @@
 import numpy as np,os
 from PIL import Image,ImageFilter
 from scipy import ndimage as ndi
-def cut(path,th=246):
+def cut(path,th=246,holes=True):
     im=Image.open(path).convert('RGB');a=np.asarray(im).astype(int)
     white=(a.min(2)>=th)
     lab,n=ndi.label(white)
@@ -13,7 +13,7 @@ def cut(path,th=246):
     # remove interior background holes (handles, gaps): interior pure-white comps
     inner=white&~np.isin(lab,list(edge))
     li,ni=ndi.label(inner)
-    if ni:
+    if ni and holes:
         sz=ndi.sum(inner,li,range(1,ni+1))
         big=[i+1 for i,v in enumerate(sz) if v>=0.0004*inner.size]
         hole=np.isin(li,big)
