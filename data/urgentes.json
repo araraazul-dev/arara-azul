@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T18:15:42.728575+00:00",
-   "message_id": null,
-   "titulo": "PRA VIGIAR TUDO MESMO DE LONGE 📹",
-   "texto_original": "PRA VIGIAR TUDO MESMO DE LONGE 📹\n\nKit 2 Câmeras Segurança Ip Interna Externa Wifi iCSee Infravermelho\n\n💵 De R$ 349 por R$ 137 (-61%)\n🎟️ Cupom GMMELI\n\n👉 https://meli.la/17TEK1g",
-   "preco": 137.0,
-   "preco_de": 349.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-2-cameras-seguranca-ip-interna-externa-wifi-icsee-infravermelho-prova-dagua-hw/p/MLB46836439",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220453",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T15:15:45.748912-03:00"
-  },
-  {
    "ts": "2026-12-05T18:32:51.749552+00:00",
    "message_id": null,
    "titulo": "EU SEI QUE VOCÊ NÃO SABE VER AS HORAS NO DE PONTEIRO ⌚",
@@ -1309,6 +1294,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-calvin-klein-jeans-couro-sash-logo-basico-preto/up/MLBU4547525819",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/154960"
+  },
+  {
+   "ts": "2026-12-06T19:15:10.199747+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Moleca Casual Feminino",
+   "preco": 79.0,
+   "preco_de": 209.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-feminino-casual-moleca-original-liso-leve-confortavel/up/MLBU2995339644",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154965"
   }
  ]
 }
