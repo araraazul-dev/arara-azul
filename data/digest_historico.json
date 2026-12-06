@@ -6931,5 +6931,85 @@
     "slot_horario": "07:00"
    }
   ]
+ },
+ {
+  "gerado_em": "2026-12-06T07:15:33.442161-03:00",
+  "turno": "manha",
+  "slot_horario": "07:30",
+  "topicos": [
+   "eletronicos"
+  ],
+  "posts": [
+   {
+    "ts": "2026-12-05T22:41:49.579451+00:00",
+    "message_id": null,
+    "titulo": "TEM QUE ESCUTAR AS PEDRADAS DO GTA COM QUALIDADE",
+    "texto_original": "TEM QUE ESCUTAR AS PEDRADAS DO GTA COM QUALIDADE\n\n🎧 Fone de Ouvido sem fio PlayStation PULSE Explore\n\n🔥 DE 1.049 | POR 749,90 em 10x\n🔗 https://amzn.divulgador.link/JRhKf43s",
+    "preco": 749.9,
+    "preco_de": 1049.0,
+    "link_original": "https://www.amazon.com.br/Fones-ouvido-sem-PULSE-ExploreTM/dp/B0CVQXRTTX",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "eletronicos",
+    "fonte": "https://t.me/gatunopromos/139670",
+    "slot_horario": "07:30"
+   },
+   {
+    "ts": "2026-12-06T00:54:38.739764+00:00",
+    "message_id": null,
+    "titulo": "PRA VOCÊ QUE AINDA OLHA O HORÁRIO NO CELULAR ⌚",
+    "texto_original": "PRA VOCÊ QUE AINDA OLHA O HORÁRIO NO CELULAR ⌚\n\nRelógio Technos Steel Analógico\n\n💵 De R$ 385 por R$ 234,08 (-39%) em 6x\n🎟️ Resgate o cupom de 12% OFF no anúncio\n\n👉 https://meli.la/11JghBC",
+    "preco": 234.08,
+    "preco_de": 385.0,
+    "link_original": "https://www.mercadolivre.com.br/relogio-technos-masculino-steel-aco-prata-azul-analogico-50m/up/MLBU4409376975",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "eletronicos",
+    "fonte": "https://t.me/lobaopromo/220588",
+    "slot_horario": "07:30"
+   },
+   {
+    "ts": "2026-12-06T03:02:49.270568+00:00",
+    "message_id": null,
+    "titulo": "SUA TV VAI TER OUTRO NÍVEL 📺",
+    "texto_original": "SUA TV VAI TER OUTRO NÍVEL 📺\n\nSmart Tv Box Full Hd Intelbras Cor Preto\n\n💵 De R$ 483 por R$ 299 (-38%)\n\n👉 https://meli.la/1uMeLzH",
+    "preco": 299.0,
+    "preco_de": 483.0,
+    "link_original": "https://www.mercadolivre.com.br/smart-tv-box-full-hd-intelbras-cor-preto/p/MLB40981966",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "eletronicos",
+    "fonte": "https://t.me/lobaopromo/220616",
+    "slot_horario": "07:30"
+   },
+   {
+    "ts": "2026-12-06T03:11:22.355451+00:00",
+    "message_id": null,
+    "titulo": "SEU RELÓGIO DO ROLÊ OFICIAL ⌚",
+    "texto_original": "SEU RELÓGIO DO ROLÊ OFICIAL ⌚\n\nSmartwatch Gps Dual Band Com Ia E Tela Amoled Ltpo 5atm\n\n💵 De R$ 1.599 por R$ 779 (-51%)\n\n👉 https://meli.la/1HPoQHE",
+    "preco": 779.0,
+    "preco_de": 1599.0,
+    "link_original": "https://www.mercadolivre.com.br/smartwatch-gps-dual-band-com-ia-e-tela-amoled-ltpo-5atm/up/MLBU4079832169",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "eletronicos",
+    "fonte": "https://t.me/lobaopromo/220622",
+    "slot_horario": "07:30"
+   },
+   {
+    "ts": "2026-12-06T03:15:45.102482+00:00",
+    "message_id": null,
+    "titulo": "TEM QUE CARREGAR NO ROLÊ PRA NÃO SOFRER 🔋",
+    "texto_original": "TEM QUE CARREGAR NO ROLÊ PRA NÃO SOFRER 🔋\n\nCarregador Portátil Power Bank Turbo inova 10000mah 22.5w\n\n💵 De R$ 159 por R$ 83 (-48%)\n\n👉 https://meli.la/2Ndqr71",
+    "preco": 83.0,
+    "preco_de": 159.0,
+    "link_original": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-turbo-inova-10000mah-225w-com-display-digital-usb-c-usb-a-carga-rapida-azul/p/MLB77700931",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "eletronicos",
+    "fonte": "https://t.me/lobaopromo/220626",
+    "slot_horario": "07:30"
+   }
+  ]
  }
 ]

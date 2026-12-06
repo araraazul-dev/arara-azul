@@ -3,16 +3,17 @@
  "feitos": {
   "06:00": true,
   "06:30": true,
-  "07:00": true
+  "07:00": true,
+  "07:30": true
  },
  "cursor": {
   "bazar": "2026-12-06T05:46:54.208855-03:00",
   "farmacia": "2026-12-06T05:46:54.208855-03:00",
   "pets": "2026-12-06T05:46:54.208855-03:00",
-  "general": "2026-12-06T06:45:56.710271-03:00",
+  "general": "2026-12-06T07:15:33.442161-03:00",
   "mercado": "2026-12-06T06:16:21.617479-03:00",
   "domesticos": "2026-12-06T06:45:56.710271-03:00",
-  "eletronicos": "2026-12-05T19:17:29.288044-03:00",
+  "eletronicos": "2026-12-06T07:15:33.442161-03:00",
   "esportes": "2026-12-05T19:46:04.772579-03:00",
   "cosmeticos": "2026-12-05T20:15:54.060885-03:00",
   "livros": "2026-12-05T20:45:36.643562-03:00",
@@ -132,6 +133,8 @@
   "2026-12-06T03:20:02.865850+00:00|https://www.mercadolivre.com.br/chave-de-impacto-parafusadeira-2-em-1-680nm-brushless-ryoku/up/MLBU5328773884",
   "2026-12-06T03:20:14.073048+00:00|https://www.mercadolivre.com.br/smartwatch-alexa-bluetooth-chamada-tela-183-ip68-120-esport/up/MLBU5444643641",
   "2026-12-06T03:24:35.855598+00:00|https://www.mercadolivre.com.br/monitor-portatil-zoktop-14-full-hd-ips-com-usb-c-e-hdmi-para-notebook-gamer/p/MLB67173032",
-  "2026-12-06T03:45:47.022854+00:00|https://www.amazon.com.br/Tramontina-PIPOQUEIRA-20CM-LORETO-VERMELHO/dp/B09W4CSX53"
+  "2026-12-06T03:45:47.022854+00:00|https://www.amazon.com.br/Tramontina-PIPOQUEIRA-20CM-LORETO-VERMELHO/dp/B09W4CSX53",
+  "2026-12-06T10:15:32.655835+00:00|https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714",
+  "2026-12-06T10:15:33.298741+00:00|https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714"
  ]
 }
