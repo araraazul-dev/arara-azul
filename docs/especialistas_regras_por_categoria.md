@@ -8,6 +8,7 @@ Regras gerais (valem para todos): só link de afiliada dela; sem link, não post
 - Foto: Drogasil, site da marca ou varejista. Preço crônico descarta.
 
 ## Farmácia (15)
+- La Roche-Posay e todo dermocosmético de farmácia (Vichy, Avène, Eucerin, Cetaphil, CeraVe, Isdin, Bioderma) vão para FARMÁCIA (15), não para cosméticos (24). Cosméticos/makes ficam só para perfume e maquiagem.
 - Âncora: Panvel. Não divulga remédio. Só higiene, dermocosmético, vitamina de venda livre.
 - Foto: Drogasil.
 
