@@ -12273,5 +12273,185 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139815"
+ },
+ {
+  "ts": "2026-12-06T14:39:28.013820+00:00",
+  "message_id": 597,
+  "titulo": "🥉 TA NA HORA DE TER UM SEGUNDO MONITOR JA",
+  "texto_original": "🥉 TA NA HORA DE TER UM SEGUNDO MONITOR JA\n\nMonitor LG UltraGear IPS 25” 200Hz\n\npor 701,10 no pix\nhttps://link.amazon/B08ypJDRQ",
+  "preco": 701.1,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Monitor-LG-UltraGear-FreeSync-Premium/dp/B0HB7FQ67Y",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado: preco R$701.10 nao esta abaixo de nenhuma referencia (outros sites R$629-1200, sem 'de' no post/anuncio/tabelas/historico)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/urubupromo/44880"
+ },
+ {
+  "ts": "2026-12-06T14:39:30.572759+00:00",
+  "message_id": null,
+  "titulo": "Tênis Aramis Daily Knit",
+  "texto_original": "Tênis Aramis Daily Knit\n\nDe R$ 379 Por R$ 193 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2zgwd1W",
+  "preco": 193.0,
+  "preco_de": 379.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-aramis-daily-knit-confortavel-macio-azul-marinho/up/MLBU4021983133",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 49.1% (de R$379.00 por R$193.00, referencia: post)",
+   "preco na pagina confere com o post (R$199.49)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154913"
+ },
+ {
+  "ts": "2026-12-06T14:39:31.998393+00:00",
+  "message_id": null,
+  "titulo": "TOMA SUA STANLEY PROPRIA",
+  "texto_original": "TOMA SUA STANLEY PROPRIA\n\n✅ Stanley Garrafa Térmica Aerolight Transit Cream 591ml\n\n🔥 DE 259 | POR 149 em 4x\n🔗 https://amzn.divulgador.link/wqsaCAfd",
+  "preco": 149.0,
+  "preco_de": 259.0,
+  "link_original": "https://www.amazon.com.br/dp/B0CZPSD2SC",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 42.5% (de R$259.00 por R$149.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "bazar",
+  "fonte": "https://t.me/gatunopromos/139816"
+ },
+ {
+  "ts": "2026-12-06T14:39:38.757723+00:00",
+  "message_id": 598,
+  "titulo": "🥉 CAIXA DE BOMBOM DE HOMEM",
+  "texto_original": "🥉 CAIXA DE BOMBOM DE HOMEM\n\nJogo De Bits Parafusadeira Aço 50 Pçs Magnético\n\npor 48,00 à vista\nhttps://meli.la/1J64vq6",
+  "preco": 48.0,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/jogo-de-bits-parafusadeira-aco-50-pecas-magnetico-ponteira/up/MLBU3780620234",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$48.00 nao esta abaixo de nenhuma referencia (outros sites R$23-41, sem 'de' no post/anuncio/tabelas/historico)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/urubupromo/44881"
+ },
+ {
+  "ts": "2026-12-06T14:39:43.387254+00:00",
+  "message_id": null,
+  "titulo": "PRA TU OUVIR TUA PLAYLIST EM PAZ",
+  "texto_original": "PRA TU OUVIR TUA PLAYLIST EM PAZ\n\n🎧 Samsung Galaxy Buds Core\n\n🔥 DE 349 | POR 197,32 no Pix\n🎟 Aplique o cupom de R$20 OFF no anúncio\n\n🔗 https://meli.la/1sgX6En",
+  "preco": 197.32,
+  "preco_de": 349.0,
+  "link_original": "https://www.mercadolivre.com.br/samsung-galaxy-buds-core-branco/p/MLB52039200",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 43.5% (de R$349.00 por R$197.32, referencia: post)",
+   "preco na pagina diverge do post (R$215.32 vs R$197.32): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139817"
+ },
+ {
+  "ts": "2026-12-06T14:39:46.147494+00:00",
+  "message_id": null,
+  "titulo": "PRA TROCAR SEU FONE VELHO E PARAR DE ENROLAR FIO 🎧",
+  "texto_original": "PRA TROCAR SEU FONE VELHO E PARAR DE ENROLAR FIO 🎧\n\nSamsung Galaxy Buds Core\n\n💵 De R$ 349 por R$ 197,32 (-43%) no Pix\n🎟️ Resgate o cupom de R$20 OFF no anúncio\n\n👉 https://meli.la/2qEfQL1",
+  "preco": 197.32,
+  "preco_de": 349.0,
+  "link_original": "https://www.mercadolivre.com.br/samsung-galaxy-buds-core-branco/p/MLB52039200",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 43.5% (de R$349.00 por R$197.32, referencia: post)",
+   "preco na pagina diverge do post (R$215.32 vs R$197.32): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/220790"
+ },
+ {
+  "ts": "2026-12-06T14:39:48.302801+00:00",
+  "message_id": null,
+  "titulo": "PRO PROJETIN DE VERÃO ",
+  "texto_original": "PRO PROJETIN DE VERÃO \n\n💪 Proteína Adaptogen Science Tasty Whey Gourmet 900g\n\n🔥 DE 209 | POR 176,78 no Pix\n🎟 CUPOM: CUIDADOESSENCIAL\n\n🔗 https://meli.la/15WcAbK",
+  "preco": 176.78,
+  "preco_de": 209.0,
+  "link_original": "https://www.mercadolivre.com.br/proteina-adaptogen-science-tasty-whey-gourmet-em-po-sem-sabor-x-900g/p/MLB19592785",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 15.4% (de R$209.00 por R$176.78, referencia: post)",
+   "preco na pagina diverge do post (R$196.42 vs R$176.78): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/139818"
+ },
+ {
+  "ts": "2026-12-06T14:39:50.741241+00:00",
+  "message_id": null,
+  "titulo": "PREÇO BOM DEMAIS PRA DEIXAR PASSAR 💪",
+  "texto_original": "PREÇO BOM DEMAIS PRA DEIXAR PASSAR 💪\n\nProteína Adaptogen Science Tasty Whey Gourmet 900g\n\n💵 De R$ 209 por R$ 176,78 (-15%) no Pix\n🎟️ Resgate o cupom: CUIDADOESSENCIAL\n\n↪️ Selecione Pix no pagamento\n\n👉 https://meli.la/12m2sL9",
+  "preco": 176.78,
+  "preco_de": 209.0,
+  "link_original": "https://www.mercadolivre.com.br/proteina-adaptogen-science-tasty-whey-gourmet-em-po-sem-sabor-x-900g/p/MLB19592785",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 15.4% (de R$209.00 por R$176.78, referencia: post)",
+   "preco na pagina diverge do post (R$196.42 vs R$176.78): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/220791"
+ },
+ {
+  "ts": "2026-12-06T14:39:55.255184+00:00",
+  "message_id": 602,
+  "titulo": "🥉  UM CAFEZINHO É SEMPRE BEM-VINDO",
+  "texto_original": "🥉  UM CAFEZINHO É SEMPRE BEM-VINDO\n\nCafeteira Nescafé Dolce Gusto Arno Genio S Plus 110v\n\n🎟 Cupom: PROMOTECH\npor 455,39 em 9x sem juros\nhttps://meli.la/1UkV7Ar",
+  "preco": 455.39,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-arno-genio-s-plus-preta-110v/p/MLB17003267",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$455.39 nao esta abaixo de nenhuma referencia (outros sites R$420-587, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina abaixo do post (R$395.51): melhor ainda",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/urubupromo/44882"
  }
 ]
