@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T03:20:02.865850+00:00",
-   "message_id": null,
-   "titulo": "AQUI TEM IMPACTO 🔫",
-   "texto_original": "AQUI TEM IMPACTO 🔫\n\nChave De Impacto Parafusadeira 2 Em 1 680nm Brushless Ryoku\n\n💵 De R$ 975 por R$ 328 (-66%)\n\n👉 https://meli.la/1JWKxm3",
-   "preco": 328.0,
-   "preco_de": 975.0,
-   "link_original": "https://www.mercadolivre.com.br/chave-de-impacto-parafusadeira-2-em-1-680nm-brushless-ryoku/up/MLBU5328773884",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220628",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T00:20:14.688241-03:00"
-  },
-  {
    "ts": "2026-12-06T03:20:14.073048+00:00",
    "message_id": null,
    "titulo": "PRA NÃO PERDER AS HORAS ⌚",
@@ -1189,6 +1174,16 @@
    "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-philco-extreme-bluetooth-v54-300w-pbx01/p/MLB53878745",
    "marketplace": "ml",
    "fonte": "https://t.me/gatunopromos/139937"
+  },
+  {
+   "ts": "2026-12-06T22:29:34.163763+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "CHEGA DE USAR SÓ SMARTWATCH",
+   "preco": 86.54,
+   "preco_de": 246.79,
+   "link_original": "https://www.mercadolivre.com.br/relogio-masculino-saint-germain-murray-full-black-de-couro-sintetico-preto/p/MLB22898174",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139938"
   }
  ]
 }

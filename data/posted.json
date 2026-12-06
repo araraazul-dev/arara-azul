@@ -19625,5 +19625,65 @@
   "de_fonte": "historico",
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/gatunopromos/139937"
+ },
+ {
+  "ts": "2026-12-06T22:29:29.072751+00:00",
+  "message_id": 687,
+  "titulo": "O CRAQUE DO FUTURO MERECE ESSA ⚽",
+  "texto_original": "O CRAQUE DO FUTURO MERECE ESSA ⚽\n\nChuteira Society Umbro Class Footballer Jr\n\n💵 R$ 59\n\n👉 https://amzlink.to/az0STWHzIDzNN",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Chuteira-Society-Umbro-Class-Footballer/dp/B0GKBDC78Q",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221011"
+ },
+ {
+  "ts": "2026-12-06T22:29:31.712813+00:00",
+  "message_id": null,
+  "titulo": "TIRA AQUELA CROSTA DE SUJEIRA 🧽",
+  "texto_original": "TIRA AQUELA CROSTA DE SUJEIRA 🧽\n\nExtratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega\n\n💵 De R$ 948 por R$ 424 (-55%)\n🎟️ Cupom: 4UMELI\n\n👉 https://meli.la/2fQfZvr",
+  "preco": 424.0,
+  "preco_de": 948.0,
+  "link_original": "https://www.mercadolivre.com.br/extratora-de-sujeira-portatil-wap-spot-cleaner-w3-borrifa-esfrega-e-extrai-1450w-de-potencia-e-bico-de-autolimpeza/p/MLB26797988",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 55.3% (de R$948.00 por R$424.00, referencia: post)",
+   "preco na pagina diverge do post (R$458.91 vs R$424.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221012"
+ },
+ {
+  "ts": "2026-12-06T22:29:34.164727+00:00",
+  "message_id": null,
+  "titulo": "CHEGA DE USAR SÓ SMARTWATCH",
+  "texto_original": "CHEGA DE USAR SÓ SMARTWATCH\n\n⏱️ Relógio Saint Germain Murray Full Black\n\n🔥 DE 246,79 | POR 86,54 no Pix\n🎟 CUPOM: MELIB5\n\n🔗 https://meli.la/2F5okqS",
+  "preco": 86.54,
+  "preco_de": 246.79,
+  "link_original": "https://www.mercadolivre.com.br/relogio-masculino-saint-germain-murray-full-black-de-couro-sintetico-preto/p/MLB22898174",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 64.9% (de R$246.79 por R$86.54, referencia: post)",
+   "preco na pagina diverge do post (R$103.94 vs R$86.54): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/gatunopromos/139938"
  }
 ]
