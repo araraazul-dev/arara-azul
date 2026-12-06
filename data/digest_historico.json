@@ -6173,5 +6173,31 @@
     "slot_horario": "22:30"
    }
   ]
+ },
+ {
+  "gerado_em": "2026-12-05T22:45:43.719026-03:00",
+  "turno": "noite",
+  "slot_horario": "23:00",
+  "topicos": [
+   "viagens",
+   "camping",
+   "carros"
+  ],
+  "posts": [
+   {
+    "ts": "2026-12-06T01:41:28.133887+00:00",
+    "message_id": null,
+    "titulo": "VAI LAVAR LOUÇA NO FRIO SIM",
+    "texto_original": "VAI LAVAR LOUÇA NO FRIO SIM\n\n💧 Torneira Elétrica Fame Elegance 4 Temperatura de Bancada 220V\n\n🔥 DE 261 | POR 125,94 no Pix\n🎟️  Resgate o cupom: IMPERDIVEL30\n\n🔗 https://amzn.divulgador.link/9gycUj5h\n🔹 Oferta exclusiva membros Amazon Prime",
+    "preco": 125.94,
+    "preco_de": 261.0,
+    "link_original": "https://www.amazon.com.br/dp/B095FPDFMQ",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139695",
+    "slot_horario": "23:00"
+   }
+  ]
  }
 ]
