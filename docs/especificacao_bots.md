@@ -14,7 +14,7 @@ Nota de numeração: aqui os bots são numerados como no seu pedido (1 Zaffari, 
 7. **Sem percentual**: o % não aparece no post, em nenhum lugar da legenda (67451043). Também é removido do texto de resumo que o revisor posta.
 8. **Link**: todo link é afiliado seu. Se não der para gerar, o item não é postado.
 9. **Veredito** do revisor: só AUTO-POST ou REJEITADO.
-10. **Sem repetição**: mesmo produto/modelo não repete dentro da janela de data/config_regras.json (dedupe_dias_produto) (histórico todo do grupo, incluindo seus posts).
+10. **Sem repetição**: mesmo produto/modelo a mesma OFERTA (produto + preço + cupom) não repete, sem prazo fixo; reposta só com preço menor (queda de 1% ou mais) ou cupom novo (src/dedupe_oferta.py) (histórico todo do grupo, incluindo seus posts).
 11. Mercado Livre: acessar só as páginas necessárias, sem raspagem em massa.
 
 ## Padrão da legenda (os 8 pontos, 67314228)
