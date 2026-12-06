@@ -25,7 +25,7 @@ ESTADO = ROOT / "data" / "organizador_novo_estado.json"
 ADM = "-5387656596"
 GRUPO = os.environ.get("ORGANIZADOR_GRUPO_ID", "-1005612336690")
 TOKEN = (os.environ.get("TELEGRAM_BOT_TOKEN_ORGANIZADOR") or "").strip()
-ESPERA_CONFIRMA_MIN = 20
+ESPERA_CONFIRMA_MIN = 45
 
 
 def tg(chat, texto):
@@ -100,13 +100,12 @@ def main():
                "acionou_em": agora.isoformat(), "comecou_em": None, "postou_em": None, "itens": len(posts)}
         O.save(DIGEST, {"gerado_em": agora.isoformat(), "slot": chave, "topicos": s["topicos"], "posts": posts})
         entregas.append(ent)
-        if not tg(GRUPO, "instinct acionada"):
-            alerta("nao consegui postar 'instinct acionada' no grupo (o bot precisa ser membro/admin)", est, "grupo-" + hoje + chave)
+        # o aviso "instinct acionada" no grupo foi removido: o bot nao e membro/admin la e o Instinct e acionado pelo gatilho dele
         print("slot %s: %d itens no digest" % (chave, len(posts)))
 
     # alerta: entrega sem confirmacao
     for e in entregas[-20:]:
-        if e.get("postou_em") or not e.get("acionou_em"):
+        if e.get("postou_em") or e.get("comecou_em") or e.get("postados_msg_ids") or not e.get("acionou_em"):
             continue
         if O.T(e["acionou_em"], tz) + timedelta(minutes=ESPERA_CONFIRMA_MIN) < agora and O.T(e["acionou_em"], tz).date().isoformat() == hoje:
             alerta("slot %s sem confirmacao do Instinct em %d min" % (e["slot"], ESPERA_CONFIRMA_MIN), est, "conf-%s-%s" % (hoje, e["slot"]))
