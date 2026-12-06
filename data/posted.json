@@ -15968,5 +15968,85 @@
   "de_fonte": "post",
   "topico_sugerido": "cosmeticos",
   "fonte": "https://t.me/lobaopromo/220894"
+ },
+ {
+  "ts": "2026-12-06T18:03:29.688197+00:00",
+  "message_id": null,
+  "titulo": "Smartphone Motorola Moto G06 64GB",
+  "texto_original": "Smartphone Motorola Moto G06 64GB\n\nDe R$ 1.299 Por R$ 599 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2vfSxaE",
+  "preco": 599.0,
+  "preco_de": 1299.0,
+  "link_original": "https://www.mercadolivre.com.br/smartphone-motorola-moto-g06-64gb-4gb-ram-8gb-ram-boost-camera-50mp-com-ai-bateria-de-5200-mah-e-tela-69-azul-marinho/p/MLB79484492",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 53.9% (de R$1299.00 por R$599.00, referencia: post)",
+   "preco na pagina confere com o post (R$599.00)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/154948"
+ },
+ {
+  "ts": "2026-12-06T18:03:31.699172+00:00",
+  "message_id": null,
+  "titulo": "TUA COZINHA NO MODO TURBO ",
+  "texto_original": "TUA COZINHA NO MODO TURBO \n\n✅ Multiprocessador Britânia 730w 9 Em 1\n\n🔥 DE 286 | POR 184,50 no Pix\n🎟 CUPOM: PROMOTECH\n\n🔗 https://meli.la/1HL4sAX",
+  "preco": 184.5,
+  "preco_de": 286.0,
+  "link_original": "https://www.mercadolivre.com.br/multiprocessador-britania-730w-9-em-1-preto-bmpe01a/up/MLBU5744011092",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 35.5% (de R$286.00 por R$184.50, referencia: post)",
+   "preco na pagina diverge do post (R$200.54 vs R$184.50): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139876"
+ },
+ {
+  "ts": "2026-12-06T18:03:33.802398+00:00",
+  "message_id": null,
+  "titulo": "PRA QUEM GOSTA DE JOGAR O MESMO JOGO TODO ANO ",
+  "texto_original": "PRA QUEM GOSTA DE JOGAR O MESMO JOGO TODO ANO \n\nJogo EA Sports FC 27 - PlayStation 5\n- oferta exclusiva prime \n- cupom de 15% OFF na finalização do pedido \n\nde 379,90 por 216,74 no pix \nou 245,65 em até 6x sem juros\nhttps://link.amazon/B053RI5Pp",
+  "preco": 216.74,
+  "preco_de": 379.9,
+  "link_original": "https://www.amazon.com.br/dp/B0HGGNZY3Y",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 42.9% (de R$379.90 por R$216.74, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46887"
+ },
+ {
+  "ts": "2026-12-06T18:03:35.740181+00:00",
+  "message_id": null,
+  "titulo": "PICAR CEBOLA CHORANDO JÁ DEU 🍲",
+  "texto_original": "PICAR CEBOLA CHORANDO JÁ DEU 🍲\n\nMultiprocessador Britânia 730W 9 em 1\n\n💵 De R$ 286 por R$ 184,50 (-35%) no Pix\n🎟️ Resgate o cupom: PROMOTECH\n\n↪️ Selecione Pix no pagamento\n\n👉 https://meli.la/1qKm3SU",
+  "preco": 184.5,
+  "preco_de": 286.0,
+  "link_original": "https://www.mercadolivre.com.br/multiprocessador-britania-730w-9-em-1-preto-bmpe01a/up/MLBU5744011092",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 35.5% (de R$286.00 por R$184.50, referencia: post)",
+   "preco na pagina diverge do post (R$200.54 vs R$184.50): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220896"
  }
 ]
