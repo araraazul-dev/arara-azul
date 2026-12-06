@@ -17426,5 +17426,65 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139904"
+ },
+ {
+  "ts": "2026-12-06T19:33:18.129309+00:00",
+  "message_id": null,
+  "titulo": "Tênis Ecko Venice Branco Preto",
+  "texto_original": "Tênis Ecko Venice Branco Preto\n\nDe R$ 329 Por R$ 202 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/1mNB5K3",
+  "preco": 202.0,
+  "preco_de": 329.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-ecko-memphis-unissex-branco-preto-bege/up/MLBU3683061606",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 38.6% (de R$329.00 por R$202.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154987"
+ },
+ {
+  "ts": "2026-12-06T19:33:21.818762+00:00",
+  "message_id": null,
+  "titulo": "🥉 AGORA COM CUPOM",
+  "texto_original": "🥉 AGORA COM CUPOM\n\nGarrafa Térmica Stanley Flip Straw Youth Iris 500ml\n\n🎟 Cupom: ZTMELI\npor 100,00 em 6x sem juros\nhttps://meli.la/298qEzJ",
+  "preco": 100.0,
+  "preco_de": 245.0,
+  "link_original": "https://www.mercadolivre.com.br/garrafa-termica-stanley-flip-straw-youth-iris-500ml/p/MLB38014671",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 59.2% (de R$245.00 por R$100.00, referencia: historico)",
+   "preco na pagina confere com o post (R$100.27)"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "bazar",
+  "fonte": "https://t.me/urubupromo/44905"
+ },
+ {
+  "ts": "2026-12-06T19:33:28.421767+00:00",
+  "message_id": null,
+  "titulo": "BASICO PARA O DIA A DIA ",
+  "texto_original": "BASICO PARA O DIA A DIA \n\nTênis Moleca Casual (33 ao 39) \n- loja oficial osure no ml \n- 4 cores disponíveis \n\nde 209,00 por 78,99 à vista \nhttps://meli.la/1Ne4Gig",
+  "preco": 78.99,
+  "preco_de": 209.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-feminino-casual-moleca-original-liso-leve-confortavel/up/MLBU2995339644",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 62.2% (de R$209.00 por R$78.99, referencia: post)",
+   "preco na pagina diverge do post (R$91.20 vs R$78.99): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/pobres/46891"
  }
 ]

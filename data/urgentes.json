@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T18:50:14.701543+00:00",
-   "message_id": null,
-   "titulo": "SEU TREININ MERECE UM RELÓGIO ESPERTO ⌚",
-   "texto_original": "SEU TREININ MERECE UM RELÓGIO ESPERTO ⌚\n\nSmartwatch Bazik Prime S35 Ultra Max\n\n💵 De R$ 269,70 por R$ 106,30 (-61%) no Pix\n🎟️ Resgate o cupom: LARCONECTADO\n\n👉 https://meli.la/2qzzhDm",
-   "preco": 106.3,
-   "preco_de": 269.7,
-   "link_original": "https://www.mercadolivre.com.br/relogio-inteligente-smartwatch-ultra-bazik-prime-s35-ultra-max-masculino-e-feminino-cor-preto-para-android-ios-123-modos-esporte-ip67-47mm/p/MLB51601494",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220471",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T15:50:19.002660-03:00"
-  },
-  {
    "ts": "2026-12-05T18:50:15.156439+00:00",
    "message_id": null,
    "titulo": "PRA FAZER AQUELE DOCINHO FIT 💪",
@@ -1294,6 +1279,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-feminino-skechers-go-walk-massage-fit-caminhada/up/MLBU4369109045",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/154985"
+  },
+  {
+   "ts": "2026-12-06T19:33:28.420395+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "BASICO PARA O DIA A DIA ",
+   "preco": 78.99,
+   "preco_de": 209.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-feminino-casual-moleca-original-liso-leve-confortavel/up/MLBU2995339644",
+   "marketplace": "ml",
+   "fonte": "https://t.me/pobres/46891"
   }
  ]
 }
