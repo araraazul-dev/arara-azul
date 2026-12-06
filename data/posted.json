@@ -16248,5 +16248,45 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/gatunopromos/139881"
+ },
+ {
+  "ts": "2026-12-06T18:17:05.167522+00:00",
+  "message_id": null,
+  "titulo": "TREINO PAGO MERECE CREATINA NO PREÇO CERTO 💪",
+  "texto_original": "TREINO PAGO MERECE CREATINA NO PREÇO CERTO 💪\n\nCreatina Soldiers Nutrition 1kg\n\n💵 De R$ 99 por R$ 68,90 (-30%) em 3x\n\n👉 https://meli.la/1eiBkAu",
+  "preco": 68.9,
+  "preco_de": 99.0,
+  "link_original": "https://www.mercadolivre.com.br/creatina-soldiers-nutrition-em-po-sem-sabor-x-1kg/p/MLB18725310",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 30.4% (de R$99.00 por R$68.90, referencia: post)",
+   "preco na pagina confere com o post (R$66.40)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/220903"
+ },
+ {
+  "ts": "2026-12-06T18:17:07.732769+00:00",
+  "message_id": null,
+  "titulo": "CAMISA PRA FICA ENGOMADINHO 👕",
+  "texto_original": "CAMISA PRA FICA ENGOMADINHO 👕\n\nKit Com 2 Camisetas Masculina Crew-neck Calvin Klein\n\n💵 De R$ 289 por R$ 130 (-55%)\n🎟️ Aplique o cupom da loja Calvin Klein\n\n👉 https://meli.la/1CCAcjJ",
+  "preco": 130.0,
+  "preco_de": 289.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-com-2-camisetas-masculina-crew-neck-calvin-klein/up/MLBU3134393148",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de marca famosa: calvin klein",
+   "queda de 55.0% (de R$289.00 por R$130.00, referencia: post)",
+   "preco na pagina diverge do post (R$163.90 vs R$130.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/lobaopromo/220904"
  }
 ]
