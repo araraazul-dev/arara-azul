@@ -20205,5 +20205,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/promonocontext/155083"
+ },
+ {
+  "ts": "2026-12-06T23:12:01.366993+00:00",
+  "message_id": null,
+  "titulo": "PRA REPOR O TEU ESTOQUE",
+  "texto_original": "PRA REPOR O TEU ESTOQUE\n\n🪒 Gillette Mach3 Carga para Aparelho de Barbear - 16 Unidades\n\n🔥 DE 152 | POR 84,42\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/a2OQ2Qhi",
+  "preco": 84.42,
+  "preco_de": 152.0,
+  "link_original": "https://www.amazon.com.br/Refil-Barbear-Gillette-Mach3-Unidades/dp/B08VCP7GMD",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 44.5% (de R$152.00 por R$84.42, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139949"
  }
 ]
