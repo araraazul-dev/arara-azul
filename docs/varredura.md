@@ -87,3 +87,6 @@ Secador de cabelo, chapinha, modelador de cachos e escova secadora: topico DOMES
 - Tampa e topo do frasco/tubo INTEIROS na foto final (tampa transparente/branca/cinza some no recorte por limiar). Se a fonte for PNG com transparencia real, usar o alpha (comp direto, sem achatar em branco). Conferir o topo e a base em zoom.
 - Titulo = produto + marca, so isso (ex: "shampoo john frieda"), sem linha/modelo ("go blonder"), sem abreviar marca ("jf"). Conferir contra o anuncio antes de postar.
 - Causa do post 403: recorte por limiar branco comeu a tampa clara; titulo abreviado "jf" e com a linha. Corrigido por edicao (jf2.jpg).
+
+## Regra de imagem (68172218, 68172547)
+NÃO usar imagem gerada ou refeita por IA que mude o produto. Só recorte do produto real (foto do anúncio/Google). A IA só pode isolar o produto exato sem inventar nada e só se o resultado for idêntico ao real; na dúvida, o item fica de fora até haver foto real isolável. Feito 06/12: post 406 (porta temperos) apagado por não ser fiel.
