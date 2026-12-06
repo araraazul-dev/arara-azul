@@ -1,0 +1,57 @@
+name: Tabela Panvel diaria
+
+on:
+  schedule:
+    # 07:00 UTC = 4h00 em Sao Paulo. O minuto exato e sorteado dentro
+    # da rodada (sleep aleatorio), entao a tabela sai num horario
+    # randomico entre 4h00 e 4h55 BRT. O GitHub pode atrasar alguns
+    # minutos em horario de pico, e normal.
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+    inputs:
+      enviar:
+        description: "Enviar a tabela no grupo adm promos? (false = so gera e commita)"
+        required: true
+        default: "true"
+
+permissions:
+  contents: write   # pra commitar bots/panvel/data (a tabela do dia)
+
+jobs:
+  tabela:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instala curl_cffi (imita o TLS do Chrome; sem isso a Akamai da Panvel da 403)
+        run: pip install curl_cffi
+
+      - name: Sorteia o minuto entre 4h00 e 4h55 (horario de Brasilia)
+        if: github.event_name == 'schedule'
+        run: sleep $((RANDOM % 3300))
+
+      - name: Coleta o catalogo Panvel (so vendido e entregue pela propria Panvel)
+        run: python3 bots/panvel/coletor.py
+
+      - name: Monta a tabela e envia pro grupo adm promos
+        env:
+          PANVEL_BOT_TOKEN: ${{ secrets.PANVEL_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
+          PANVEL_CHAT_ID: ${{ secrets.PANVEL_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
+          PANVEL_ENVIAR: ${{ github.event_name == 'schedule' && '1' || inputs.enviar }}
+        run: python3 bots/panvel/monta_tabela.py bots/panvel/data/coleta_panvel_raw.json
+
+      - name: Commita a tabela do dia
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bots/panvel/data/*.json bots/panvel/data/*.csv
+          git commit -m "tabela panvel do dia [skip ci]" || echo "nada pra commitar"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 5
+          done
