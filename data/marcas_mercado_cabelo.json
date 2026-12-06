@@ -1,0 +1,7 @@
+{
+  "regra": "Cabelo/higiene (shampoo, condicionador, mascara capilar, leave-in, creme de pentear): marca na lista FECHADA = MERCADO 10. Fora da lista = FARMACIA 15.",
+  "fonte": "MANUAL secao 5 + reencaminhado pela Maite (67246288/67246289)",
+  "mercado": ["dove", "elseve", "pantene", "seda", "clearmen", "head & shoulders", "head shoulders", "tresemmé", "tresemme"],
+  "farmacia_exemplos": ["shiseido", "kérastase", "kerastase", "mise en scène", "mise en scene", "fino", "kerasys", "tsubaki", "wella"],
+  "proposta_para_ela_revisar_nao_aplicada": ["garnier", "palmolive", "johnson's", "lux", "monange", "nivea", "rexona"]
+}

@@ -54,3 +54,8 @@ Regras gerais (valem para todos): só link de afiliada dela; sem link, não post
 - Cabelos (shampoo, condicionador, leave-in) = farmácia 15, exceto ELSEVE: daqui pra frente vai para MERCADO 10 (67238986).
 - La Roche-Posay e dermocosméticos = farmácia 15.
 - Fonte oficial das categorias por tópico: docs/taxonomia.md (lista dela).
+
+## Lista fechada: cabelo/higiene de supermercado (MERCADO 10)
+- Shampoo, condicionador, máscara capilar, leave-in e creme de pentear: marca na lista = MERCADO 10: dove, elseve, pantene, seda, clearmen, head & shoulders, tresemmé.
+- Marca fora da lista = FARMÁCIA 15 (ex.: shiseido, kérastase, mise en scène, fino, kerasys, tsubaki, wella, haskell).
+- Lista em data/marcas_mercado_cabelo.json. Não existe limite de 1 post por marca por dia.

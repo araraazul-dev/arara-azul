@@ -20,11 +20,18 @@ def classificar(titulo, idx=None):
     if not achados: return None, {}
     melhor = max(achados, key=lambda t: max(x[0] for x in achados[t]))
     return melhor, achados
-# Excecoes dela (regras explicitas, vencem a taxonomia)
-EXCECOES = {"elseve": 10}  # 67238986: elseve nas proximas vai em MERCADO
+# Regra dela: lista FECHADA de marcas de cabelo/higiene que vao para MERCADO (10); fora da lista = FARMACIA (15)
+CABELO = ("shampoo", "condicionador", "mascara capilar", "leave-in", "leave in", "creme de pentear", "creme para pentear", "mascara de cabelo")
+def _marcas():
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "marcas_mercado_cabelo.json")
+    return [n(x) for x in json.load(open(p))["mercado"]]
 def revisar(titulo, topico_id):
-    for k, v in EXCECOES.items():
-        if k in n(titulo): return "OK (excecao dela: %s -> %d)" % (k, v) if v == topico_id else "ERRADO: esperado excecao dela %s -> %d, esta em %d" % (k, v, topico_id)
+    t = n(titulo)
+    if any(c in t for c in CABELO) or "elseve" in t:
+        esperado = 10 if any(m in t for m in _marcas()) else 15
+        return ("OK (cabelo: %s %d)" if esperado == topico_id else "ERRADO: cabelo esperado %d, esta em %d") % ((("lista fechada" if esperado == 10 else "fora da lista"), topico_id) if esperado == topico_id else (esperado, topico_id))
+    return revisar_taxonomia(titulo, topico_id)
+def revisar_taxonomia(titulo, topico_id):
     t, a = classificar(titulo)
     if not t: return "SEM-MATCH (olho humano na lista)"
     if IDS.get(t) == topico_id: return "OK (%s %d)" % (t, topico_id)
