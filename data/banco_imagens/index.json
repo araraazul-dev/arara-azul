@@ -418,5 +418,89 @@
   "msg_id": null,
   "aprovada_por": null,
   "status": "pendente"
+ },
+ "MLB57724059": {
+  "arquivo": "img/smart_tv_hisense.jpg",
+  "titulo": "smart tv hisense",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "t:smart tv hisense": {
+  "arquivo": "img/smart_tv_hisense.jpg",
+  "titulo": "smart tv hisense",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "MLB60728265": {
+  "arquivo": "img/smart_tv_aoc.jpg",
+  "titulo": "smart tv aoc",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "t:smart tv aoc": {
+  "arquivo": "img/smart_tv_aoc.jpg",
+  "titulo": "smart tv aoc",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "MLB52039200": {
+  "arquivo": "img/fone_bluetooth_samsung.jpg",
+  "titulo": "fone bluetooth samsung",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "t:fone bluetooth samsung": {
+  "arquivo": "img/fone_bluetooth_samsung.jpg",
+  "titulo": "fone bluetooth samsung",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "MLB38650498": {
+  "arquivo": "img/caixa_de_som_aiwa.jpg",
+  "titulo": "caixa de som aiwa",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "t:caixa de som aiwa": {
+  "arquivo": "img/caixa_de_som_aiwa.jpg",
+  "titulo": "caixa de som aiwa",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "MLB50200257": {
+  "arquivo": "img/monitor_gamer_aoc.jpg",
+  "titulo": "monitor gamer aoc",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "t:monitor gamer aoc": {
+  "arquivo": "img/monitor_gamer_aoc.jpg",
+  "titulo": "monitor gamer aoc",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "B0HB7FQ67Y": {
+  "arquivo": "img/monitor_gamer_lg.jpg",
+  "titulo": "monitor gamer lg",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "t:monitor gamer lg": {
+  "arquivo": "img/monitor_gamer_lg.jpg",
+  "titulo": "monitor gamer lg",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
  }
 }
