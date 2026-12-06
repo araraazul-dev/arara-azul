@@ -57,8 +57,8 @@ def carregar():
         datas["tabela"] = (d.get("atualizado_em") or "?")[:10]
         for x in d.get("tabela", []):
             nome = (x.get("produto") or "").strip()
-            m = (x.get("marca") or "").strip() or marca_de(nome)
-            if x.get("preco") and nome and m and e_grow(nome):
+            m = ""
+            if x.get("preco") and nome and e_grow(nome):
                 refs.append(("tabela", nome, m, float(x["preco"]), None))
     else:
         print("tabela.json ausente", file=sys.stderr)
@@ -66,9 +66,9 @@ def carregar():
         for x in json.loads(POSTED.read_text(encoding="utf-8")):
             nome = (x.get("titulo") or x.get("texto_original") or "").strip().split("\n")[0]
             if x.get("topico_sugerido") == "grow" or e_grow(nome):
-                m = marca_de(x.get("texto_original") or nome)
+                m = ""
                 de = x.get("preco_de")
-                if m and de and e_grow(x.get("texto_original") or nome):
+                if de and e_grow(x.get("texto_original") or nome):
                     refs.append(("historico", nome, m, float(de), x.get("link_original")))
         datas["historico"] = "posted.json"
     return refs, datas
@@ -76,7 +76,7 @@ def carregar():
 def referencia_mais_alta(refs):
     """Mesmo produto (casamento conservador) em varias fontes fica com o MAIOR preco de referencia."""
     por_marca = {}
-    for r in refs: por_marca.setdefault(E.norm(r[2]).strip(), []).append(r)
+    for r in refs: por_marca.setdefault(E.chave_busca(r[1]), []).append(r)
     saida = {}
     for m, lst in por_marca.items():
         if not m: continue
@@ -108,7 +108,7 @@ def main():
     app, sec = os.environ.get("SHOPEE_APP_ID", "").strip(), os.environ.get("SHOPEE_SECRET", "").strip()
     if not app or not sec: avisar("faltam os secrets da Shopee"); sys.exit(2)
     refs, datas = carregar()
-    if not refs: avisar("nenhuma referencia de grow com marca identificavel (tabela.json/posted.json); adicione marcas em data/marcas_grow.json"); sys.exit(0)
+    if not refs: avisar("nenhuma referencia de grow (tabela.json/posted.json)"); sys.exit(0)
     por_marca = referencia_mais_alta(refs)
     marcas = sorted((m for m in por_marca if m and m != "panvel"), key=lambda m: -len(por_marca[m]))[:maxm]
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d")
@@ -179,7 +179,7 @@ def _recente(dt):
 
 def enviar_lista(cands, nmarcas, aviso):
     ordem = sorted(cands, key=lambda c: (not c["extrema"], -(c["preco_ref"] - c["shopee_preco"])))
-    cab = "<b>lista grow</b>: %d candidatos (%d extremas), %d marcas.%s" % (len(ordem), sum(c["extrema"] for c in ordem), nmarcas, aviso)
+    cab = "<b>lista grow</b>: %d candidatos (%d extremas), %d buscas.%s" % (len(ordem), sum(c["extrema"] for c in ordem), nmarcas, aviso)
     blocos, atual = [], cab
     for i, c in enumerate(ordem[:60], 1):
         refs = " / ".join("%s r$%.2f" % (l, p) for l, p in c["fontes_ref"].items())

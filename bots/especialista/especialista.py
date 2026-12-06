@@ -27,6 +27,10 @@ def norm(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9., ]", " ", s))
 
+def chave_busca(nome):
+    """Sem marca (ordem dela): agrupa/busca pelas 3 primeiras palavras do produto."""
+    return " ".join(norm(nome).split()[:3])
+
 def gram(s):
     """Todas as medidas do nome, normalizadas (g, ml, un). Conjunto."""
     out = set()
@@ -122,11 +126,11 @@ def main():
         datas[loja] = (d.get("atualizado_em") or d.get("data") or "?")[:10]
         for x in d.get("tabela") or d.get("linhas") or []:
             _p = x.get("preco") or x.get("preco_cheio")
-            if _p and x.get("produto"): itens.append((loja, x["produto"].strip(), x.get("marca") or "", float(_p), x.get("link")))
+            if _p and x.get("produto"): itens.append((loja, x["produto"].strip(), "", float(_p), x.get("link")))
     if not itens: avisar("nenhuma tabela Panvel/Sephora encontrada no repo"); sys.exit(2)
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d")
     por_marca = {}
-    for it in itens: por_marca.setdefault(norm(it[2]).strip(), []).append(it)
+    for it in itens: por_marca.setdefault(chave_busca(it[1]), []).append(it)
     marcas = sorted((m for m in por_marca if m and m != "panvel"), key=lambda m: -len(por_marca[m]))[:maxm]
     cands, erros, consultas, seguidos = [], 0, 0, 0
     limite = time.time() + int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else None
@@ -169,7 +173,7 @@ def enviar_lista(cands, nmarcas, aviso):
     """Lista do topico farmacia no adm (nao posta no grupo): maiores descontos em R$ primeiro."""
     import html
     ordem = sorted(cands, key=desconto, reverse=True)
-    cab = "<b>lista farmácia</b> (slot 06:00): %d candidatos, %d marcas.%s" % (len(ordem), nmarcas, aviso)
+    cab = "<b>lista farmácia</b> (slot 06:00): %d candidatos, %d buscas.%s" % (len(ordem), nmarcas, aviso)
     blocos, atual = [], cab
     for i, c in enumerate(ordem[:60], 1):
         linha = "\n%d. %s\nshopee r$%.2f (%s) | %s r$%.2f\n%s" % (i, html.escape(c["produto"]), c["shopee_preco"],

@@ -43,16 +43,16 @@ def carregar():
         datas["zaffari"] = str(d.get("data") or "?")
         for x in d.get("linhas") or []:
             p = x.get("preco_cheio") or x.get("preco_atual")
-            if p and x.get("produto") and x.get("marca") and e_bazar(x["produto"], x.get("categoria") or ""):
-                refs.append(("zaffari", x["produto"].strip(), x["marca"], float(p), x.get("link")))
+            if p and x.get("produto") and e_bazar(x["produto"], x.get("categoria") or ""):
+                refs.append(("zaffari", x["produto"].strip(), "", float(p), x.get("link")))
     else:
         print("tabela zaffari ausente", file=sys.stderr)
     if PANVEL.exists():
         d = json.loads(PANVEL.read_text(encoding="utf-8"))
         datas["panvel"] = (d.get("atualizado_em") or "?")[:10]
         for x in d.get("tabela", []):
-            if x.get("preco") and x.get("produto") and x.get("marca") and E.norm(x["marca"]).strip() != "panvel" and e_bazar(x["produto"]):
-                refs.append(("panvel", x["produto"].strip(), x["marca"], float(x["preco"]), x.get("link")))
+            if x.get("preco") and x.get("produto") and e_bazar(x["produto"]):
+                refs.append(("panvel", x["produto"].strip(), "", float(x["preco"]), x.get("link")))
     else:
         print("tabela panvel ausente", file=sys.stderr)
     return refs, datas
@@ -60,7 +60,7 @@ def carregar():
 def referencia_mais_alta(refs):
     """Une Sephora e Panvel: o mesmo produto (casamento conservador) fica com o MAIOR preco de referencia."""
     por_marca = {}
-    for r in refs: por_marca.setdefault(E.norm(r[2]).strip(), []).append(r)
+    for r in refs: por_marca.setdefault(E.chave_busca(r[1]), []).append(r)
     saida = {}
     for m, lst in por_marca.items():
         if not m: continue
@@ -163,7 +163,7 @@ def _recente(dt):
 
 def enviar_lista(cands, nmarcas, aviso):
     ordem = sorted(cands, key=lambda c: (not c["extrema"], -(c["preco_ref"] - c["shopee_preco"])))
-    cab = "<b>lista bazar</b>: %d candidatos (%d extremas), %d marcas.%s" % (len(ordem), sum(c["extrema"] for c in ordem), nmarcas, aviso)
+    cab = "<b>lista bazar</b>: %d candidatos (%d extremas), %d buscas.%s" % (len(ordem), sum(c["extrema"] for c in ordem), nmarcas, aviso)
     blocos, atual = [], cab
     for i, c in enumerate(ordem[:60], 1):
         refs = " / ".join("%s r$%.2f" % (l, p) for l, p in c["fontes_ref"].items())
