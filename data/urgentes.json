@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T17:57:57.515018+00:00",
-   "message_id": null,
-   "titulo": "VC SABE QUE NA FARMÁCIA ISSO CUSTA MAIS",
-   "texto_original": "VC SABE QUE NA FARMÁCIA ISSO CUSTA MAIS\n\nArgan Óleo Reparador 50ml Lola Cosmetics\n\nDe R$ 44 Por R$ 17 💵\nSelecione \"programe e poupe\". Cancele quando quiser. 📌\n\nLoja na Amazon:\nhttps://amazn.pro/r/hj8vUj",
-   "preco": 17.0,
-   "preco_de": 44.0,
-   "link_original": "https://www.amazon.com.br/dp/B07SBXMSGB",
-   "marketplace": "amazon",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/promonocontext/154737",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T14:58:15.152875-03:00"
-  },
-  {
    "ts": "2026-12-05T17:57:58.553914+00:00",
    "message_id": null,
    "titulo": "Bicicleta Ergométrica Spinning Redfin com Roda de Inércia de 6kg",
@@ -1329,6 +1314,16 @@
    "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/MLB38650498",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220893"
+  },
+  {
+   "ts": "2026-12-06T18:04:28.909118+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "SUA NOVA AIR FRYER ",
+   "preco": 209.0,
+   "preco_de": 599.0,
+   "link_original": "https://www.mercadolivre.com.br/air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente/p/MLB37950056",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139877"
   }
  ]
 }
