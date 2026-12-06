@@ -19725,5 +19725,45 @@
   "de_fonte": "post",
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/lobaopromo/221015"
+ },
+ {
+  "ts": "2026-12-06T22:36:58.277159+00:00",
+  "message_id": null,
+  "titulo": "PERFUMAÇO CORINGA",
+  "texto_original": "PERFUMAÇO CORINGA\n\n🌬️ Perfume Calvin Klein CK Be EDT 100ml\n\n🔥 DE 549,90 | POR 179 em 6x\n🎟 CUPOM: MELIB5\n\n🔗 https://meli.la/133aSRF",
+  "preco": 179.0,
+  "preco_de": 549.9,
+  "link_original": "https://www.mercadolivre.com.br/calvin-klein-ck-be-unissex-edt-100ml-beleza-na-web/up/MLBU729624538",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 67.4% (de R$549.90 por R$179.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/gatunopromos/139940"
+ },
+ {
+  "ts": "2026-12-06T22:36:59.663433+00:00",
+  "message_id": null,
+  "titulo": "Forno De Embutir Elétrico Dako Supreme 52L Com Grill e Potência de 1750W Analógico - 127v",
+  "texto_original": "Forno De Embutir Elétrico Dako Supreme 52L Com Grill e Potência de 1750W Analógico - 127v\n\nDe R$ 1.599 por R$ 753 💵\nUse o Cupom: PROMOTECH 📌 + Selecione Pix 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1UGvHZu",
+  "preco": 753.0,
+  "preco_de": 1599.0,
+  "link_original": "https://www.mercadolivre.com.br/forno-de-embutir-eletrico-dako-supreme-52-l-com-grill-e-potencia-de-1750w-analogico-preto/p/MLB54591586",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 52.9% (de R$1599.00 por R$753.00, referencia: post)",
+   "preco na pagina diverge do post (R$939.55 vs R$753.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155073"
  }
 ]
