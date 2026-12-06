@@ -1,4 +1,4 @@
-name: Zaffari sonda (2 pedidos pequenos, 1 por vez)
+name: Zaffari sonda (3 pedidos pequenos, um por vez)
 on:
   workflow_dispatch: {}
 jobs:
@@ -6,13 +6,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: UA do bot, 1 pedido
-        run: curl -s -o /dev/null -w "ua_bot tree %{http_code}\n" -A "arara-azul-bot-zaffari/2.0" "https://www.zaffari.com.br/api/catalog_system/pub/category/tree/3"
-      - name: espera 15s
-        run: sleep 15
-      - name: UA de navegador, 1 pedido
-        run: curl -s -o /dev/null -w "ua_browser tree %{http_code}\n" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" -H "Accept: application/json" -H "Accept-Language: pt-BR,pt;q=0.9" "https://www.zaffari.com.br/api/catalog_system/pub/category/tree/3"
-      - name: espera 15s
-        run: sleep 15
-      - name: busca ft com UA de navegador
-        run: curl -s -o /dev/null -w "ua_browser busca %{http_code}\n" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" -H "Accept: application/json" "https://www.zaffari.com.br/api/catalog_system/pub/products/search?ft=colgate&_from=0&_to=9"
+      - name: sonda
+        run: |
+          UAB='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
+          curl -s -o /dev/null -w "ua_bot tree %{http_code}\n" -A "arara-azul-bot-zaffari/2.0" "https://www.zaffari.com.br/api/catalog_system/pub/category/tree/3"
+          sleep 17
+          curl -s -o /dev/null -w "ua_browser tree %{http_code}\n" -A "$UAB" -H "Accept-Language: pt-BR,pt;q=0.9" "https://www.zaffari.com.br/api/catalog_system/pub/category/tree/3"
+          sleep 23
+          curl -s -o /dev/null -w "ua_browser busca %{http_code}\n" -A "$UAB" "https://www.zaffari.com.br/api/catalog_system/pub/products/search?ft=colgate&_from=0&_to=9"
