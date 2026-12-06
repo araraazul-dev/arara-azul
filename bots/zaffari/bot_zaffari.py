@@ -55,6 +55,7 @@ def gj(url, texto=False):
         except urllib.error.HTTPError as e:
             if e.code == 429:
                 espera = min(60 * (t + 1), 600)  # 429: espera crescente ate 10 min, tenta ate o prazo global
+                if PRAZO[0]: espera = max(1, min(espera, int(PRAZO[0] - time.time())))
                 print("429, esperando %ds (tentativa %d)" % (espera, t + 1), file=sys.stderr); time.sleep(espera); continue
             print("HTTP %s em %s (tentativa %d/3)" % (e.code, url[:120], t + 1), file=sys.stderr)
             time.sleep(PAUSA * 2)
@@ -101,6 +102,10 @@ def total_sitemap():
 
 def fatia(segundos):
     st = json.loads(ESTADO.read_text(encoding="utf-8")) if ESTADO.exists() else {}
+    hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d")
+    if st.get("data") != hoje: st = {}  # estado de outro dia: recomeca
+    st["data"] = hoje
+    if st.get("concluido"): return "pronto"
     cats = st.get("cats") or folhas()
     if not cats:
         print("sem arvore (429 persistente?) - tente na proxima fatia", file=sys.stderr)
@@ -109,6 +114,7 @@ def fatia(segundos):
     st.setdefault("cats", cats); st.setdefault("i", 0); st.setdefault("de", 0)
     st.setdefault("vistos", []); st.setdefault("linhas", [])
     vistos = set(st["vistos"]); t0 = time.time()
+    marca0 = (st["i"], st["de"], len(st["linhas"]))
     while st["i"] < len(cats) and time.time() - t0 < segundos:
         cid, nome = cats[st["i"]]
         u = BASE + "/products/search/" + urllib.parse.quote(cid, safe="/") + "?_from=%d&_to=%d" % (st["de"], st["de"] + PAG - 1)
@@ -125,9 +131,23 @@ def fatia(segundos):
         st["de"] += PAG
         st["vistos"] = list(vistos)[-300000:]
     fim = st["i"] >= len(cats)
+    if (st["i"], st["de"], len(st["linhas"])) == marca0 and not fim:
+        st["parados"] = st.get("parados", 0) + 1
+        if st["parados"] >= 3 and not st.get("alertou"):  # 3 fatias seguidas sem avancar (429 persistente): avisa 1x por dia
+            st["alertou"] = True
+            avisar("Bot 1 Zaffari: 3 fatias seguidas sem avancar (429 persistente do Zaffari). Continua tentando nas proximas fatias.")
+    else: st["parados"] = 0
     ESTADO.write_text(json.dumps(st, ensure_ascii=False), encoding="utf-8")
     print("fatia: categoria %d/%d, %d produtos, fim=%s" % (st["i"], len(cats), len(st["linhas"]), fim))
     return fim
+
+def avisar(msg):
+    import os
+    tok = (os.environ.get('TELEGRAM_BOT_TOKEN') or '').strip() or open(TOKEN_PATH).read().strip()
+    h = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%H:%M")
+    subprocess.run(["curl", "-s", "-o", "/dev/null", "-X", "POST", "https://api.telegram.org/bot%s/sendMessage" % tok,
+        "--data-urlencode", "chat_id=%s" % ADM, "--data-urlencode", "disable_notification=true",
+        "--data-urlencode", "text=\u26a0\ufe0f %s (%s BRT)" % (msg, h)], capture_output=True, text=True)
 
 def texto_tabela(linhas, data, prova):
     out = ["TABELA ZAFFARI %s - catalogo completo (preco cheio)" % data,
@@ -171,16 +191,28 @@ def finalizar(linhas, sem_envio, prefixo=""):
     print("envio adm:", ok, desc)
 
 if __name__ == "__main__":
-    if "--espera-aleatoria" in sys.argv:  # janela 4h-5h BRT: dorme 0-55 min antes de comecar
+    if "--espera-aleatoria" in sys.argv:  # dorme 0..N segundos antes de comecar (N opcional, padrao 55 min)
         import random
-        e = random.randint(0, 55 * 60); print("espera aleatoria: %d s" % e); time.sleep(e)
+        i = sys.argv.index("--espera-aleatoria")
+        mx = int(sys.argv[i + 1]) if i + 1 < len(sys.argv) and sys.argv[i + 1].isdigit() else 55 * 60
+        e = random.randint(0, mx); print("espera aleatoria: %d s" % e); time.sleep(e)
     sem_envio = "--sem-envio" in sys.argv
     if "--forcar-erro" in sys.argv: print("erro forcado (teste)", file=sys.stderr); sys.exit(3)
     seg = int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else 110
     PRAZO[0] = time.time() + seg
-    if fatia(seg):
-        linhas = json.loads(ESTADO.read_text(encoding="utf-8")).get("linhas", [])
-        ESTADO.unlink(missing_ok=True)
-        finalizar(linhas, sem_envio, "TESTE " if "--teste" in sys.argv else "")
+    r = fatia(seg)
+    if r == "pronto":
+        print("tabela de hoje ja foi enviada; nada a fazer")
+    elif r:
+        st = json.loads(ESTADO.read_text(encoding="utf-8"))
+        linhas = st.get("linhas", [])
+        try:
+            finalizar(linhas, sem_envio, "TESTE " if "--teste" in sys.argv else "")
+            ESTADO.write_text(json.dumps({"data": st["data"], "concluido": True}), encoding="utf-8")
+        except SystemExit as e:  # menos de 500 produtos: avisa 1x por dia, nao envia, refaz a varredura na proxima fatia
+            if not st.get("alertou2"):
+                avisar("Bot 1 Zaffari: varredura terminou com poucos produtos (%d, minimo 500). Tabela nao enviada; bots 3/4 usam a anterior." % len(linhas))
+            st.update({"alertou2": True, "i": 0, "de": 0, "linhas": [], "vistos": []})
+            ESTADO.write_text(json.dumps(st, ensure_ascii=False), encoding="utf-8")
     elif "--segundos" in sys.argv and int(sys.argv[sys.argv.index("--segundos") + 1]) >= 10000:
         print("varredura nao terminou no tempo (429/erro de rede?)", file=sys.stderr); sys.exit(4)
