@@ -19905,5 +19905,45 @@
   "de_fonte": "outros sites R$500-500",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/lobaopromo/221024"
+ },
+ {
+  "ts": "2026-12-06T22:50:04.010100+00:00",
+  "message_id": null,
+  "titulo": "Perfume Jean Paul Gaultier Ultra EDT Intense 125ml",
+  "texto_original": "Perfume Jean Paul Gaultier Ultra EDT Intense 125ml\n\nDe R$ 829 por R$ 502 💵\nUse o Cupom: 4UMELI 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2v2rpuD",
+  "preco": 502.0,
+  "preco_de": 829.0,
+  "link_original": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-ultra-male-eau-de-toilette-intense-125-ml-masculino/p/MLB6155979",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 39.4% (de R$829.00 por R$502.00, referencia: post)",
+   "preco na pagina diverge do post (R$636.36 vs R$502.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/promonocontext/155076"
+ },
+ {
+  "ts": "2026-12-06T22:50:07.501251+00:00",
+  "message_id": null,
+  "titulo": "PRA VOCÊ QUE VIVE OLHANDO O CELULAR SÓ PRA VER AS HORAS ⌚",
+  "texto_original": "PRA VOCÊ QUE VIVE OLHANDO O CELULAR SÓ PRA VER AS HORAS ⌚\n\nSamsung Galaxy Watch8 Smartwatch 40mm BT - Grafite\n\n💵 De R$ 1.499 por R$ 799,11 (-47%) no Pix ou 899 em 12x\n🎟️ Resgate o cupom: WATCHES100\n\n👉 https://amzlink.to/az0vtUYd0FTsO",
+  "preco": 799.11,
+  "preco_de": 1499.0,
+  "link_original": "https://www.amazon.com.br/Samsung-Galaxy-Watch8-Smartwatch-40mm/dp/B0FDX5NC1G",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "VENDEDOR: vendido pela Amazon (aprova instantaneo)",
+   "queda de 46.7% (de R$1499.00 por R$799.11, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221026"
  }
 ]
