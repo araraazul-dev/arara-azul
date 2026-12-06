@@ -1,0 +1,181 @@
+{
+ "data": "2026-12-06",
+ "tabelas": {
+  "sephora": "06/12/2026",
+  "panvel": "2026-12-06",
+  "zaffari": "06/12/2026"
+ },
+ "consultas": 233,
+ "candidatos": [
+  {
+   "produto": "Creme Depilatório Corporal Veet Peles Delicadas 200ml",
+   "marca": "VEET",
+   "preco_ref": 80.99,
+   "fontes_ref": {
+    "panvel": 80.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/creme-depilatorio-corporal-veet-peles-delicadas-200ml/p-99354",
+   "shopee_nome": "Veet Creme Depilatório Corporal Pure & Fresh Peles Delicadas 200ml",
+   "shopee_preco": 61.9,
+   "desconto_pct": 23.6,
+   "extrema": false,
+   "shopee_loja": "Daki | Vila Medeiros",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/3B9XvwFHnM",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259o-mrspyecw9khub1"
+  },
+  {
+   "produto": "Creme Depilatório Para Banho Veet Peles Delicadas 150ml",
+   "marca": "VEET",
+   "preco_ref": 75.99,
+   "fontes_ref": {
+    "panvel": 75.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/creme-depilatorio-para-banho-veet-peles-delicadas-150ml/p-99356",
+   "shopee_nome": "Creme Depilatório Veet para Banho Pure e Fresh 150ml Peles Delicadas",
+   "shopee_preco": 62.47,
+   "desconto_pct": 17.8,
+   "extrema": false,
+   "shopee_loja": "Farmácia Preço Popular",
+   "shopee_nota": "4.9",
+   "link_afiliado": "https://s.shopee.com.br/gSCxLOnsF",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwr-mbqwq8n625auab"
+  },
+  {
+   "produto": "Creme Depilatório Veet Men Pele Normal 200ml",
+   "marca": "VEET",
+   "preco_ref": 79.99,
+   "fontes_ref": {
+    "panvel": 79.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/creme-depilatorio-veet-men-pele-normal-200ml/p-94553",
+   "shopee_nome": "Creme Depilatório Veet Men Pele Normal 200ml",
+   "shopee_preco": 67.4,
+   "desconto_pct": 15.7,
+   "extrema": false,
+   "shopee_loja": "Reckitt Oficial",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/8pnugLtiJ4",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mw8yrqkqai2o5b"
+  },
+  {
+   "produto": "Creme Depilatório Veet Pure E Fresh Para Peles Delicadas 100ml",
+   "marca": "VEET",
+   "preco_ref": 55.99,
+   "fontes_ref": {
+    "panvel": 55.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/creme-depilatorio-veet-pure-e-fresh-para-peles-delicadas-100ml/p-99697",
+   "shopee_nome": "Creme Depilatorio Veet Pure & Fresh Peles Delicadas 100ml",
+   "shopee_preco": 52.02,
+   "desconto_pct": 7.1,
+   "extrema": false,
+   "shopee_loja": "Qualidoc Farmácia Digital",
+   "shopee_nota": "4.9",
+   "link_afiliado": "https://s.shopee.com.br/4fyLih9Zkt",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwc-lyba79xs2qno1d"
+  },
+  {
+   "produto": "Colônia Granado Terrapeutics Cardamomo  Gengibre 230ml",
+   "marca": "GRANADO",
+   "preco_ref": 109.99,
+   "fontes_ref": {
+    "panvel": 109.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/colonia-granado-terrapeutics-cardamomo-gengibre-230ml/p-113133",
+   "shopee_nome": "Colônia Granado Terrapeutics Cardamomo e Gengibre 230ml",
+   "shopee_preco": 68.39,
+   "desconto_pct": 37.8,
+   "extrema": false,
+   "shopee_loja": "Farmacia Indiana",
+   "shopee_nota": "4.9",
+   "link_afiliado": "https://s.shopee.com.br/5fqsedcP0Y",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258c-mt9kxiuie7lyf7"
+  },
+  {
+   "produto": "Autobronzeador Skelt Bifásico 120ml",
+   "marca": "SKELT",
+   "preco_ref": 119.99,
+   "fontes_ref": {
+    "panvel": 119.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/autobronzeador-skelt-bifasico-120ml/p-87636",
+   "shopee_nome": "Autobronzeador Bifásico 120ml - Skelt",
+   "shopee_preco": 110.42,
+   "desconto_pct": 8.0,
+   "extrema": false,
+   "shopee_loja": "Skelt Cosmetics",
+   "shopee_nota": "4.9",
+   "link_afiliado": "https://s.shopee.com.br/5LE2PLmaQw",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfefm91q45q868"
+  },
+  {
+   "produto": "Autobronzeador Skelt Mousse 140ml",
+   "marca": "SKELT",
+   "preco_ref": 119.99,
+   "fontes_ref": {
+    "panvel": 119.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/autobronzeador-skelt-mousse-140ml/p-118419",
+   "shopee_nome": "Mousse Autobronzeador 140ML- Skelt",
+   "shopee_preco": 110.42,
+   "desconto_pct": 8.0,
+   "extrema": false,
+   "shopee_loja": "Skelt Cosmetics",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/5fqsnxlJky",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825av-mgf90vacphcae8"
+  },
+  {
+   "produto": "Água  Autobronzeadora Skelt 150ml",
+   "marca": "SKELT",
+   "preco_ref": 119.99,
+   "fontes_ref": {
+    "panvel": 119.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/agua-autobronzeadora-skelt-150ml/p-117301",
+   "shopee_nome": "Água Autobronzeadora 150ML - Skelt",
+   "shopee_preco": 110.42,
+   "desconto_pct": 8.0,
+   "extrema": false,
+   "shopee_loja": "Skelt Cosmetics",
+   "shopee_nota": "4.9",
+   "link_afiliado": "https://s.shopee.com.br/70MGOPgF3M",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f6-mgi9xtqedb7w9e"
+  },
+  {
+   "produto": "Carefree Protetor Diário Todo Dia Sem Perfume 80 Unidades",
+   "marca": "CAREFREE",
+   "preco_ref": 35.99,
+   "fontes_ref": {
+    "panvel": 35.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/carefree-protetor-diario-todo-dia-sem-perfume-80-unidades/p-101480",
+   "shopee_nome": "Protetor Diário Carefree Todo Dia Sem Perfume 80un.",
+   "shopee_preco": 31.74,
+   "desconto_pct": 11.8,
+   "extrema": false,
+   "shopee_loja": "Farmácia Preço Popular",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/6L6ZhuqOIc",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824h9-mfcv7t6l0jkbed"
+  },
+  {
+   "produto": "Perfume Feminino Gabriela Sabatini Eau De Toilette 60ml",
+   "marca": "GABRIELA SABATINI",
+   "preco_ref": 173.99,
+   "fontes_ref": {
+    "panvel": 173.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/perfume-feminino-gabriela-sabatini-eau-de-toilette-60ml/p-110611",
+   "shopee_nome": "Perfume Gabriela Sabatini Feminino Eau de Toilette - 60ml",
+   "shopee_preco": 131.9,
+   "desconto_pct": 24.2,
+   "extrema": false,
+   "shopee_loja": "Cabana Magazine®",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/1153MFpSbr",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262a-mj5j3ifnl5345d"
+  }
+ ]
+}
