@@ -571,7 +571,8 @@ def format_message(post, status, motivos, det):
     Ex: 'reprovado: kappa run, vendedor fraco | de R$96 por R$48 | outros sites: R$75-90'."""
     nome = (det.get("nome") or nome_produto(post, "")).lower() or "(sem nome)"
     motivo = re.sub(r"\s+", " ", motivos[-1]).strip() if motivos else "sem motivo registrado"
-    motivo = motivo[:70].rstrip(".,;")
+    motivo = re.sub(r"\(?-?\d+(?:[.,]\d+)?\s*%\)?", "", motivo)  # % nunca vai em texto postado
+    motivo = re.sub(r"\s+", " ", motivo)[:70].rstrip(" .,;")
     partes = ["%s: %s, %s" % (status, nome, motivo)]
     de, por = det.get("de"), det.get("por")
     if de and por:
