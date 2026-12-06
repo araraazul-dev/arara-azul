@@ -1129,7 +1129,11 @@
   "promonocontext/154819": "2026-12-06T02:07:01.060882+00:00",
   "gatunopromos/139699": "2026-12-06T02:11:17.671424+00:00",
   "lobaopromo/220600": "2026-12-06T02:11:18.536514+00:00",
-  "promonocontext/154820": "2026-12-06T02:11:20.145350+00:00"
+  "promonocontext/154820": "2026-12-06T02:11:20.145350+00:00",
+  "gatunopromos/139700": "2026-12-06T02:15:33.734760+00:00",
+  "lobaopromo/220601": "2026-12-06T02:15:34.324633+00:00",
+  "promonocontext/154821": "2026-12-06T02:15:35.412576+00:00",
+  "promonocontext/154822": "2026-12-06T02:15:35.412591+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -1774,7 +1778,8 @@
   "amazon.com.br|/Leave-Pantene-Diamond-Diamante-Hidrata%C3%A7%C3%A3o/dp/B0HFNYWB9H|28.49": "2026-12-06T02:07:02.745923+00:00",
   "mercadolivre.com.br|/social/ofcprominho|94.00": "2026-12-06T02:11:22.067770+00:00",
   "mercadolivre.com.br|/social/gatuna|178.90": "2026-12-06T02:11:22.841183+00:00",
-  "mercadolivre.com.br|/social/agenciarice|178.90": "2026-12-06T02:11:23.657767+00:00"
+  "mercadolivre.com.br|/social/agenciarice|178.90": "2026-12-06T02:11:23.657767+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|108.00": "2026-12-06T02:15:37.858027+00:00"
  },
  "bootstrap_done": true
 }
