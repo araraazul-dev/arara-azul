@@ -73,3 +73,26 @@ def cronico(nome_produto, por=None):
     a = max(achados, key=lambda x: x["preco"])
     if por is not None and a["preco"] <= por: return None
     return a["preco"], a["loja"], a["nome"]
+
+
+def historico(nome_produto, por=None):
+    """Preco cheio mais alto ja visto em posts anteriores do MESMO produto (data/posted.json).
+    Casamento conservador: todas as palavras do titulo anterior estao no produto, mesma gramatura."""
+    try:
+        posts = json.loads((ROOT / "data" / "posted.json").read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    tk = tokens(nome_produto); g = gramatura(nome_produto)
+    vals = []
+    for x in posts:
+        t = (x.get("texto_original") or x.get("titulo") or "")
+        tt = tokens(t)
+        if len(tk) < 3 or not tk <= tt: continue
+        if g and gramatura(t) != g: continue
+        for k in ("preco_de",):
+            v = x.get(k)
+            if isinstance(v, (int, float)) and v > 0: vals.append(float(v))
+    if not vals: return None
+    mx = max(vals)
+    if por is not None and mx <= por: return None
+    return mx

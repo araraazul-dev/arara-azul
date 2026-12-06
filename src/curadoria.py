@@ -202,6 +202,16 @@ def canonical_url(page, fallback):
     return base
 
 
+def page_original_price(page):
+    """Preco 'antes' do anuncio (riscado) na pagina: original_price do JSON do ML ou priceBefore."""
+    vals = []
+    for m in re.finditer(r'"(?:original_price|originalPrice|priceBefore|price_before)"\s*:\s*"?([\d.]+)"?', page):
+        v = to_float(m.group(1))
+        if v and v > 1:
+            vals.append(v)
+    return max(vals) if vals else None
+
+
 def page_price(page):
     """Tenta achar o preco atual na pagina do produto (JSON-LD ou meta tags)."""
     for m in re.finditer(r'"price"\s*:\s*"?([\d.]+)"?', page):
@@ -482,30 +492,41 @@ def verify(post, cfg):
 
     de, por, pct = extract_prices(post["text"])
     det["de"], det["por"], det["pct"] = de, por, pct
-    if pct is None:
-        # regra dela (67442137): sem de/por legivel, compara o valor ANUNCIADO com o preco
-        # CRONICO (Zaffari/Panvel/Sephora, o mais alto confiavel); "de:" nasce do cronico.
-        import cronico as _cr
-        por_ref = por if por else page_price(page) if page else None
-        achado = _cr.cronico(nome_produto(post, page), por_ref) if por_ref else None
-        if achado:
-            de, por = achado[0], por_ref
-            pct = round((1 - por / de) * 100, 1)
-            det["de"], det["por"], det["pct"] = de, por, pct
-            det["de_fonte"] = "cronico:%s" % achado[1]
-            if pct <= float(cfg.get("min_discount_pct", 0)):
-                return "reprovado", motivos + ["sem queda real sobre o cronico (%.1f%%)" % pct], det
-            motivos.append("de montado pelo preco CRONICO %s (R$%.2f, ref: %s); anunciado R$%.2f (-%.1f%%)"
-                           % (achado[1], de, achado[2], por, pct))
-            preco_ok = True
-        else:
-            motivos.append("sem de/por no post e sem preco cronico confiavel (Zaffari/Panvel/Sephora): descarta")
-            preco_ok = None
-    elif pct <= float(cfg.get("min_discount_pct", 0)):
-        return "reprovado", motivos + ["sem queda real (%.1f%%)" % pct], det
-    else:
-        motivos.append("queda de %.1f%% (de R$%.2f por R$%.2f)" % (pct, de, por))
+    # regra dela (67442137, 67853442): o desconto SEMPRE e calculado contra a referencia:
+    # a mais alta CONFIAVEL entre o "de" do post, o "antes" do anuncio na pagina, o preco
+    # cheio das tabelas (Zaffari/Panvel/Sephora) e o historico ja postado (cronico).
+    import cronico as _cr
+    nome_ref = nome_produto(post, page)
+    por_ref = por if por else (page_price(page) if page else None)
+    cands_ref = []
+    if de and por and de > por:
+        cands_ref.append((de, "post"))
+    if page:
+        po = page_original_price(page)
+        if po and por_ref and po > por_ref:
+            cands_ref.append((po, "anuncio"))
+    if por_ref:
+        ach = _cr.cronico(nome_ref, por_ref)
+        if ach:
+            cands_ref.append((ach[0], "cronico:%s" % ach[1]))
+        h = _cr.historico(nome_ref, por_ref)
+        if h:
+            cands_ref.append((h, "historico"))
+    if cands_ref:
+        de, fonte = max(cands_ref)
+        por = por_ref
+        pct = round((1 - por / de) * 100, 1)
+        det["de"], det["por"], det["pct"] = de, por, pct
+        det["de_fonte"] = fonte
+        if pct <= float(cfg.get("min_discount_pct", 0)):
+            return "reprovado", motivos + ["sem queda real sobre a referencia (%.1f%%)" % pct], det
+        motivos.append("queda de %.1f%% (de R$%.2f por R$%.2f, referencia: %s)" % (pct, de, por, fonte))
         preco_ok = True
+    else:
+        # esgotadas as referencias: nao ha como provar desconto. Nao vai pro grupo, so registro.
+        motivos.append("desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico)")
+        pct = None
+        preco_ok = None
 
     if page:
         atual = page_price(page)
