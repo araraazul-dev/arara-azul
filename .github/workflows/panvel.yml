@@ -46,7 +46,7 @@ jobs:
 
       - name: Monta a tabela e envia pro grupo adm promos
         env:
-          PANVEL_BOT_TOKEN: ${{ secrets.PANVEL_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
+          PANVEL_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
           PANVEL_CHAT_ID: ${{ secrets.PANVEL_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
           PANVEL_ENVIAR: ${{ github.event_name == 'schedule' && '1' || inputs.enviar }}
         run: python3 bots/panvel/monta_tabela.py bots/panvel/data/coleta_panvel_raw.json
@@ -54,7 +54,7 @@ jobs:
       - name: Avisa o erro no adm promos
         if: failure()
         env:
-          PANVEL_BOT_TOKEN: ${{ secrets.PANVEL_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
+          PANVEL_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
         run: |
           BOT=$(curl -s "https://api.telegram.org/bot${PANVEL_BOT_TOKEN}/getMe" | python3 -c "import json,sys;print(json.load(sys.stdin).get('result',{}).get('username','?'))")
           echo "bot do aviso: @$BOT"

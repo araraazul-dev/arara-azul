@@ -25,7 +25,7 @@ jobs:
         run: sleep $(( RANDOM % 3000 ))
       - name: varrer e enviar
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.CURADORIA_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
         run: python3 bots/sephora/bot_sephora.py --segundos 5000
       - name: guarda a tabela no repo
         run: |
@@ -35,5 +35,5 @@ jobs:
       - name: avisar erro no adm promos
         if: failure()
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.CURADORIA_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
         run: python3 -c "import sys; sys.path.insert(0,'bots/sephora'); import bot_sephora as b; b.avisar_erro('o run do GitHub Actions falhou (veja a aba Actions do repo)')"

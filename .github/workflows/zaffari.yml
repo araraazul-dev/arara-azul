@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Varre o corredor
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
         run: |
           ARGS=""
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria 2400"; fi
@@ -42,7 +42,7 @@ jobs:
       - name: Avisa o erro no adm promos
         if: failure() || cancelled()
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
           CORREDOR: ${{ matrix.corredor }}
         run: |
           H=$(TZ=America/Sao_Paulo date +%H:%M)
@@ -65,7 +65,7 @@ jobs:
           merge-multiple: true
       - name: Junta os corredores e envia ao adm
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
         run: python3 bots/zaffari/bot_zaffari.py --juntar /tmp/art
       - name: Guarda a tabela no repo (bots 3/4 e revisor usam)
         run: |
@@ -75,7 +75,7 @@ jobs:
       - name: Avisa o erro no adm promos
         if: failure()
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
         run: |
           H=$(TZ=America/Sao_Paulo date +%H:%M)
           curl -s -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \

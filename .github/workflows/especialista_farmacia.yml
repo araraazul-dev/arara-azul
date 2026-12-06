@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Compara com a Shopee
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.CURADORIA_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: |
@@ -37,7 +37,7 @@ jobs:
       - name: Avisa o erro no adm promos
         if: failure()
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.CURADORIA_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
         run: |
           H=$(TZ=America/Sao_Paulo date +%H:%M)
           curl -s -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
