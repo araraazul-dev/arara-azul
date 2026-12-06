@@ -70,3 +70,9 @@ Defeito encontrado em 06/12 (posts wap 397 e secador 398), corrigido por editMes
 ### Casos criticos do recorte (cut2.py) e teste
 Casos onde o erro se repete: produtos brancos, alcas/pegadores, rotulos brancos, produtos de vidro (transparencia). Teste: `python3 onsinha/scripts/teste_cut2.py` gera /tmp/teste_cut2.jpg (alca, rotulo branco puro, produto branco, vidro) para olhar em zoom.
 Resultado do teste (06/12): alca com furo OK (mostra a onca); produto branco (cinza claro) OK; vidro OK; ROTULO BRANCO PURO (255) e removido por engano como se fosse furo: nesse caso usar `cut(path,th=250,holes=False)` e conferir se alcas/vaos ficaram brancos; se houver os dois, tratar na mao. Sempre conferir em zoom.
+
+### Sombra e vidro (cut2.py, 06/12)
+- Sombra de contato: cut2 remove (shadow=True) pixels cinza-claro neutros nos 30% inferiores do objeto ligados ao fundo. NAO deixar mancha clara/cinza sob o produto. Produto branco/cinza-claro: usar shadow=False e conferir.
+- Vidro (portas, tampas, copos): nunca deixar fundo branco no vidro. Passar `vidro=[(x,y),...]` (poligono do vidro em px da foto original) e o recorte deixa o vidro semitransparente (30%), com a onca visivel atras. Se nao resolver, recriar o vidro por edicao de imagem.
+- Checklist do revisor de imagem, itens adicionais: (5) sombra no chao/base removida; (6) vidro semitransparente, sem branco.
+- Exemplo: post 400 (air fryer bella cuccina) corrigido por editMessageMedia.

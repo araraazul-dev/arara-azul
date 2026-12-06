@@ -1,7 +1,7 @@
 import numpy as np,os
 from PIL import Image,ImageFilter
 from scipy import ndimage as ndi
-def cut(path,th=246,holes=True):
+def cut(path,th=246,holes=True,shadow=True,vidro=None):
     im=Image.open(path).convert('RGB');a=np.asarray(im).astype(int)
     white=(a.min(2)>=th)
     lab,n=ndi.label(white)
@@ -19,8 +19,37 @@ def cut(path,th=246,holes=True):
         hole=np.isin(li,big)
         hole=ndi.binary_dilation(hole,iterations=1)&white|hole
         fg=fg&~hole
+    if shadow:
+        # remove contact shadow: light neutral-gray pixels in the bottom 22% of the object, connected to the outside
+        ys,xs=np.where(fg)
+        if len(ys):
+            y0,y1=ys.min(),ys.max();lim=y1-0.30*(y1-y0)
+            mx=a.max(2);mn=a.min(2)
+            sh=fg&((mn>=110)&(mn<=244)&((mx-mn)<=14))
+            sh[:int(lim),:]=False
+            if vidro:
+                from PIL import ImageDraw
+                _pm=Image.new('L',im.size,0);ImageDraw.Draw(_pm).polygon(vidro,fill=255)
+                sh&=~(np.asarray(_pm)>0)
+            l3,n3=ndi.label(sh)
+            out=~fg
+            touch=ndi.binary_dilation(out,iterations=2)
+            ids=set(np.unique(l3[touch&sh]));ids.discard(0)
+            rm=np.isin(l3,list(ids))
+            fg=fg&~rm
+            fg=ndi.binary_opening(fg,iterations=1)|(fg&~ndi.binary_dilation(rm,iterations=0))
     m=Image.fromarray((fg*255).astype('uint8')).filter(ImageFilter.GaussianBlur(0.8))
-    r=im.copy();r.putalpha(m);return r.crop(r.getbbox())
+    r=im.copy()
+    if vidro:  # vidro=[(x,y),...] poligono em px da imagem original: pixels claros/neutros ficam semitransparentes (onca visivel)
+        from PIL import ImageDraw
+        pm=Image.new('L',im.size,0);ImageDraw.Draw(pm).polygon(vidro,fill=255)
+        pa=np.asarray(pm)>0
+        light=(a.min(2)>=200)&((a.max(2)-a.min(2))<=18)
+        al=np.asarray(m).astype(float)
+        al[pa&light&(al>0)]=al[pa&light&(al>0)]*0.30
+        # vidro: tom levemente azulado/escuro para nao ficar apagado
+        m=Image.fromarray(al.astype('uint8'))
+    r.putalpha(m);return r.crop(r.getbbox())
 def comp(prod,out,H=880,W=800):
     b=Image.open('/downloads/state/onca_bg.png').convert('RGB').copy()
     s=min(H/prod.height,W/prod.width);p=prod.resize((round(prod.width*s),round(prod.height*s)),Image.LANCZOS)
