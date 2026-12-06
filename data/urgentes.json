@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T17:18:51.293682+00:00",
-   "message_id": null,
-   "titulo": "BOCA BONITA NÃO PRECISA DE FILTRO 🧴",
-   "texto_original": "BOCA BONITA NÃO PRECISA DE FILTRO 🧴\n\nChocochilli Gloss Fran By Franciny Ehlke\n\n💵 De R$ 69 por R$ 21,99 (-68%)\n\n👉 https://meli.la/1gNT62i",
-   "preco": 21.99,
-   "preco_de": 69.0,
-   "link_original": "https://www.mercadolivre.com.br/chocochilli-gloss-fran-by-franciny-ehlke-acabamento-brilhant/up/MLBU3058178552",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "makes",
-   "fonte": "https://t.me/lobaopromo/220423",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T14:19:03.784048-03:00"
-  },
-  {
    "ts": "2026-12-05T17:18:57.912691+00:00",
    "message_id": null,
    "titulo": "PRA DAR UM UP NA DECORAÇÃO 💡",
@@ -1364,6 +1349,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-aramis-daily-knit-confortavel-macio-azul-marinho/up/MLBU5097797296",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220849"
+  },
+  {
+   "ts": "2026-12-06T16:43:50.315564+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "BORA TROCAR AS PANELAS VELHAS 🥘",
+   "preco": 195.93,
+   "preco_de": 569.9,
+   "link_original": "https://www.mercadolivre.com.br/jogo-de-panelas-de-ceramica-8-pecas-inducao-antiaderente/up/MLBU4755301843",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220857"
   }
  ]
 }
