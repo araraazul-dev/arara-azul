@@ -18285,5 +18285,45 @@
   "de_fonte": "post",
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/lobaopromo/220962"
+ },
+ {
+  "ts": "2026-12-06T20:26:56.093408+00:00",
+  "message_id": null,
+  "titulo": "MONITORZÃO PARCELADINHO",
+  "texto_original": "MONITORZÃO PARCELADINHO\n\nMonitor Gamer Samsung Essential S3 27\" FHD 120Hz 5ms VA\n\nDe R$ 983 Por R$ 662 até 10x 💵\nUse o Cupom: PROMOTECH 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2jiW6ym",
+  "preco": 662.0,
+  "preco_de": 983.0,
+  "link_original": "https://www.mercadolivre.com.br/monitor-gamer-samsung-27-fhd-120hz-5ms-hdmi-ls27f320galm/up/MLBU5304426929",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 32.7% (de R$983.00 por R$662.00, referencia: post)",
+   "preco na pagina abaixo do post (R$547.28): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/155016"
+ },
+ {
+  "ts": "2026-12-06T20:27:01.869951+00:00",
+  "message_id": 673,
+  "titulo": "HEADSET OFICIAL DO SONISTA",
+  "texto_original": "HEADSET OFICIAL DO SONISTA\nmenor valor postado \n\nHeadset sem fio PULSE Elite\n- oferta exclusiva prime  \n- duas cores disponíveis \n- cupom de 15% OFF na finalização do pedido\n\na partir de 651,86\nem até 10x sem juros \nbranco: https://link.amazon/B0j7gucHa \npreto: https://link.amazon/B08s7vUyD",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Headset-sem-fio-PULSE-Elite/dp/B0CXK8LVM7",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46893"
  }
 ]
