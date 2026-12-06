@@ -2089,7 +2089,9 @@
   "urubupromo/44911": "2026-12-06T20:56:38.652714+00:00",
   "lobaopromo/220978": "2026-12-06T20:58:03.212290+00:00",
   "lobaopromo/220979": "2026-12-06T20:58:03.212306+00:00",
-  "promonocontext/155033": "2026-12-06T20:58:03.212310+00:00"
+  "promonocontext/155033": "2026-12-06T20:58:03.212310+00:00",
+  "promonocontext/155034": "2026-12-06T20:58:38.407073+00:00",
+  "promonocontext/155035": "2026-12-06T20:58:38.407090+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -3338,7 +3340,8 @@
   "mercadolivre.com.br|/social/agenciarice|168.00": "2026-12-06T20:53:47.972508+00:00",
   "mercadolivre.com.br|/social/urubupromo|910.03": "2026-12-06T20:56:41.936240+00:00",
   "mercadolivre.com.br|/social/gatuna|164.77": "2026-12-06T20:56:48.289990+00:00",
-  "mercadolivre.com.br|/social/agenciarice|164.77": "2026-12-06T20:58:09.983172+00:00"
+  "mercadolivre.com.br|/social/agenciarice|164.77": "2026-12-06T20:58:09.983172+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|422.00": "2026-12-06T20:58:43.019268+00:00"
  },
  "bootstrap_done": true
 }
