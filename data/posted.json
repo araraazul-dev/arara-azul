@@ -12673,5 +12673,45 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/154916"
+ },
+ {
+  "ts": "2026-12-06T14:45:47.164972+00:00",
+  "message_id": null,
+  "titulo": "CREATINA DE SABOR",
+  "texto_original": "CREATINA DE SABOR\n\n💪 Creatina 7 Belo Max Titanium 300g\n\n🔥 DE 78 | POR 45,90\n🔗 https://meli.la/2BpvLjM",
+  "preco": 45.9,
+  "preco_de": 78.0,
+  "link_original": "https://www.mercadolivre.com.br/creatina-max-titanium-7-belo-em-po-x-300g/p/MLB68826578",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 41.2% (de R$78.00 por R$45.90, referencia: post)",
+   "preco na pagina diverge do post (R$51.34 vs R$45.90): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/139821"
+ },
+ {
+  "ts": "2026-12-06T14:45:48.878650+00:00",
+  "message_id": null,
+  "titulo": "PRA VOCÊ QUE TREINA E NÃO ABRE MÃO DE CRESCER 💪",
+  "texto_original": "PRA VOCÊ QUE TREINA E NÃO ABRE MÃO DE CRESCER 💪\n\nCreatina 7 Belo Max Titanium 300g\n\n💵 De R$ 78 por R$ 45,90 (-41%)\n\n👉 https://meli.la/1HJoqfY",
+  "preco": 45.9,
+  "preco_de": 78.0,
+  "link_original": "https://www.mercadolivre.com.br/creatina-max-titanium-7-belo-em-po-x-300g/p/MLB68826578",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 41.2% (de R$78.00 por R$45.90, referencia: post)",
+   "preco na pagina abaixo do post (R$41.60): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/220796"
  }
 ]
