@@ -133,13 +133,23 @@ Regras de roteamento:
 - Se o recorte falhar, refazer o recorte. Corrigir a foto editando a mensagem do post, nunca apagando o post.
 - Verificar o resultado visualmente antes de trocar a mídia.
 
-## 7. Texto do post
+## 7. Texto do post (padrao definitivo dela, 67314228)
 
-- Título de uma linha, explicativo e objetivo, com o NOME GENÉRICO/categoria que a pessoa pesquisa (ex.: "fertilizante", "exaustor", "substrato"), em minúsculas, com o prefixo ☆. A marca não vai no título; ela é detalhe interno. Produtos do mesmo tipo entram na mesma categoria (ex.: farinha de ossos é fertilizante).
-- Linha de preço: valor "de" riscado e valor atual, com o comparativo da âncora. Queda percentual entre parênteses só quando fizer sentido. Cupom indicado quando o preço depende dele.
-- Nome do marketplace sem parênteses, seguido do emoji fixo do grupo (configurável).
-- Sem copy, sem hashtag.
-- Conferir o padrão do último post antes de cada novo post.
+1. Todos os caracteres em minusculo.
+2. Titulo ocupa somente UMA linha.
+3. Link (hiperlink) em todos os caracteres, exceto o preco antigo.
+4. Preco antigo TACHADO. Usar sempre o valor mais alto: o "antes" do marketplace OU o preco cheio das lojas de referencia (zaffari, panvel, sephora), o que for maior.
+5. Nao postar duplicados.
+6. Titulo explica objetivamente o que e o produto, COM marca quando faz parte: "protetor solar isdin", "creme de olhos isdin", "desodorante nivea", "racao golden 3kg", "creatina growth".
+7. Quando o "antes" for >30% acima do preco e o produto custar mais de 10 reais, escrever o "de: r$" em NEGRITO.
+8. Valor do "antes" sempre tachado.
+
+Formato: <a href=L>☆ titulo com marca</a> / <b><s>de: r$X</s></b> <a href=L>r$Y (nota de cupom/pix)</a> / <a href=L>marketplace emoji</a>. Sem percentual, sem copy, sem hashtag.
+
+### 7.1 Reacoes do revisor (67316831, 67320100, 67321630)
+- ❤️‍🔥 em todo post de produto com desconto acima de 30% e preco acima de r$10 (ao postar e retroativo).
+- 🔥 NA HORA em todo post com desconto acima de 70% (ao postar ou ao detectar).
+- 🔥 no MAIOR desconto absoluto em R$ de cada periodo: as 12h (maior da manha), as 18h (maior da tarde), as 23:59 (maior da noite - horario escolhido, ela nao definiu). Um 🔥 por periodo, so no grupo de promocoes.
 
 ## 8. Correções e apagar
 
