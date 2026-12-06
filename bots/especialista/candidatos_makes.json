@@ -4,25 +4,8 @@
   "sephora": "06/12/2026",
   "panvel": "2026-12-06"
  },
- "consultas": 187,
+ "consultas": 356,
  "candidatos": [
-  {
-   "produto": "Máscara De Cílios Niina Secrets Super Bold 10g",
-   "marca": "",
-   "preco_ref": 82.99,
-   "fontes_ref": {
-    "panvel": 82.99
-   },
-   "link_ref": "https://www.panvel.com/panvel/mascara-de-cilios-niina-secrets-super-bold-10g/p-92051",
-   "shopee_nome": "Máscara para Cílios Super Bold Niina Secrets 10g",
-   "shopee_preco": 72.99,
-   "desconto_pct": 12.0,
-   "extrema": false,
-   "shopee_loja": "Eudora_Oficial",
-   "shopee_nota": "4.9",
-   "link_afiliado": "https://s.shopee.com.br/3g5p3OGy4a",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260k-mm9d8wnjmyo0a3"
-  },
   {
    "produto": "Base Líquida Niina Secrets Daily Tint Cream Cor 48 25ml",
    "marca": "",
@@ -71,8 +54,42 @@
    "extrema": true,
    "shopee_loja": "Evas ",
    "shopee_nota": "5",
-   "link_afiliado": "https://s.shopee.com.br/9AQlbXqHPp",
+   "link_afiliado": "https://s.shopee.com.br/7VIXdD4VBM",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-mfsi911szqbu24"
+  },
+  {
+   "produto": "Base Em Bastão Oceane Edition Sand 8g",
+   "marca": "",
+   "preco_ref": 111.99,
+   "fontes_ref": {
+    "panvel": 111.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/base-em-bastao-oceane-edition-sand-8g/p-91736",
+   "shopee_nome": "Océane Edition Foundation Stick Semi-Matte Sand - Base em Bastão 8g",
+   "shopee_preco": 69.99,
+   "desconto_pct": 37.5,
+   "extrema": false,
+   "shopee_loja": "Evas ",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/8KreeNmwBN",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gp-mpwl8fdmxkhuce"
+  },
+  {
+   "produto": "Água Micelar Demaquilante Neutrogena Purified Skin 200ml",
+   "marca": "",
+   "preco_ref": 54.99,
+   "fontes_ref": {
+    "panvel": 54.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/agua-micelar-demaquilante-neutrogena-purified-skin-200ml/p-120554",
+   "shopee_nome": "NEUTROGENA PURIFIED SKIN ÁGUA MICELAR DEMAQUILANTE 200ML",
+   "shopee_preco": 44.9,
+   "desconto_pct": 18.3,
+   "extrema": false,
+   "shopee_loja": "Farmácia Preço Popular",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/9pgSRJLBXn",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvg-mbqvys62htkle7"
   },
   {
    "produto": "Batom Hidra Lips Rosa Pétala Vult 3,6g",
@@ -90,23 +107,6 @@
    "shopee_nota": "5",
    "link_afiliado": "https://s.shopee.com.br/6fjQdQNPzU",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mrklqg1egxl00d"
-  },
-  {
-   "produto": "Base Retinol Payot Cor 40 35ml",
-   "marca": "",
-   "preco_ref": 102.99,
-   "fontes_ref": {
-    "panvel": 102.99
-   },
-   "link_ref": "https://www.panvel.com/panvel/base-retinol-payot-cor-40-35ml/p-99077",
-   "shopee_nome": "Base Payot Retinol 35ml Cor 40",
-   "shopee_preco": 93.09,
-   "desconto_pct": 9.6,
-   "extrema": false,
-   "shopee_loja": "Farmácia Preço Popular",
-   "shopee_nota": "5",
-   "link_afiliado": "https://s.shopee.com.br/3g5p4BWIpu",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mg52y4aue22z46"
   },
   {
    "produto": "Pó Compacto Océane Edition Compact Powder Biscuit 8,5g",
@@ -175,6 +175,74 @@
    "shopee_nota": "5",
    "link_afiliado": "https://s.shopee.com.br/1153tLeq47",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b6-mt9j6sizqz9c66"
+  },
+  {
+   "produto": "Batom Océane The Lipstick Edition Red Kiss 3,2g",
+   "marca": "",
+   "preco_ref": 79.99,
+   "fontes_ref": {
+    "panvel": 79.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/batom-oceane-the-lipstick-edition-red-kiss-32g/p-95787",
+   "shopee_nome": "Batom Vermelho Semi-Matte – The Lipstick Red Kiss Océane Edition 3,2g",
+   "shopee_preco": 69.9,
+   "desconto_pct": 12.6,
+   "extrema": false,
+   "shopee_loja": "Océane Oficial",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/8pnvFaDMf7",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a0-mswpatiqw16tf1"
+  },
+  {
+   "produto": "Batom Océane The Lipstick Edition Sienna 3,2g",
+   "marca": "",
+   "preco_ref": 79.99,
+   "fontes_ref": {
+    "panvel": 79.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/batom-oceane-the-lipstick-edition-sienna-32g/p-95789",
+   "shopee_nome": "Océane Edition The Lipstick Sienna Nude - Batom 3,2g",
+   "shopee_preco": 48.99,
+   "desconto_pct": 38.8,
+   "extrema": false,
+   "shopee_loja": "Evas ",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/9pgSPHExF2",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7raun-ma46woxblqlqb8"
+  },
+  {
+   "produto": "Blush Stick Adcos Glowfirm Coral Rose Fps90 6g",
+   "marca": "",
+   "preco_ref": 179.0,
+   "fontes_ref": {
+    "panvel": 179.0
+   },
+   "link_ref": "https://www.panvel.com/panvel/blush-stick-adcos-glowfirm-coral-rose-fps90-6g/p-86946",
+   "shopee_nome": "GlowFirm Blush Stick Adcos FPS90 Cor Coral Rose 6g",
+   "shopee_preco": 168.99,
+   "desconto_pct": 5.6,
+   "extrema": false,
+   "shopee_loja": "Drogaria  Araujo",
+   "shopee_nota": "5",
+   "link_afiliado": "https://s.shopee.com.br/70MGFpJ92Q",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823p2-moiqsw5xxrsxd4"
+  },
+  {
+   "produto": "Gloss Labial Carmed Ana Castela Framboesa 5g",
+   "marca": "",
+   "preco_ref": 29.99,
+   "fontes_ref": {
+    "panvel": 29.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/gloss-labial-carmed-ana-castela-framboesa-5g/p-996818",
+   "shopee_nome": "Lançamento Gloss Labial Carmed Ana Castela Framboesa, Pêssego e Lichia 5g",
+   "shopee_preco": 24.99,
+   "desconto_pct": 16.7,
+   "extrema": false,
+   "shopee_loja": "Droga Clara",
+   "shopee_nota": "4.8",
+   "link_afiliado": "https://s.shopee.com.br/6L6ZXbXC4I",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-ms5roefay13acc"
   }
  ]
 }
