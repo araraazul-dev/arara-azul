@@ -56,6 +56,9 @@ jobs:
         env:
           PANVEL_BOT_TOKEN: ${{ secrets.PANVEL_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
         run: |
+          BOT=$(curl -s "https://api.telegram.org/bot${PANVEL_BOT_TOKEN}/getMe" | python3 -c "import json,sys;print(json.load(sys.stdin).get('result',{}).get('username','?'))")
+          echo "bot do aviso: @$BOT"
+          if [ "$BOT" != "curadoriapromosonsabot" ]; then echo "bot errado, aviso NAO enviado"; exit 1; fi
           H=$(TZ=America/Sao_Paulo date +%H:%M)
           curl -s -o /dev/null -X POST "https://api.telegram.org/bot${PANVEL_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=-5387656596" --data-urlencode "disable_notification=true" \
