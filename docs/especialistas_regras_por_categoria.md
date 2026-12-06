@@ -48,3 +48,9 @@ Regras gerais (valem para todos): só link de afiliada dela; sem link, não post
 
 ## Regra permanente (dela)
 - NUNCA repostar um anúncio por causa da foto. Foto errada se corrige editando a imagem no mesmo post.
+
+## Regras explícitas dela (vencem a taxonomia)
+- Whey, creatina e suplemento esportivo = ESPORTES 30 (67237541). Vitaminas, minerais e nutrição funcional = farmácia 15.
+- Cabelos (shampoo, condicionador, leave-in) = farmácia 15, exceto ELSEVE: daqui pra frente vai para MERCADO 10 (67238986).
+- La Roche-Posay e dermocosméticos = farmácia 15.
+- Fonte oficial das categorias por tópico: docs/taxonomia.md (lista dela).
