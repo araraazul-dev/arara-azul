@@ -1884,7 +1884,12 @@
   "promonocontext/154949": "2026-12-06T18:21:26.170908+00:00",
   "promonocontext/154950": "2026-12-06T18:21:26.170910+00:00",
   "gatunopromos/139884": "2026-12-06T18:22:12.724158+00:00",
-  "lobaopromo/220908": "2026-12-06T18:22:12.724169+00:00"
+  "lobaopromo/220908": "2026-12-06T18:22:12.724169+00:00",
+  "gatunopromos/139885": "2026-12-06T18:26:00.151357+00:00",
+  "lobaopromo/220909": "2026-12-06T18:26:00.151370+00:00",
+  "lobaopromo/220910": "2026-12-06T18:26:00.151372+00:00",
+  "promonocontext/154951": "2026-12-06T18:26:00.151373+00:00",
+  "urubupromo/44904": "2026-12-06T18:26:00.151375+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -3017,7 +3022,12 @@
   "mercadolivre.com.br|/social/agenciarice|330.37": "2026-12-06T18:17:41.570815+00:00",
   "mercadolivre.com.br|/social/gatuna|599.00": "2026-12-06T18:21:30.721434+00:00",
   "mercadolivre.com.br|/social/gatuna|418.00": "2026-12-06T18:22:15.032680+00:00",
-  "mercadolivre.com.br|/social/agenciarice|418.00": "2026-12-06T18:22:15.845468+00:00"
+  "mercadolivre.com.br|/social/agenciarice|418.00": "2026-12-06T18:22:15.845468+00:00",
+  "amazon.com.br|/Whisky-Johnnie-Walker-Green-Label/dp/B07ZJWSKS9|319.99": "2026-12-06T18:26:04.435776+00:00",
+  "mercadolivre.com.br|/social/gatuna|60.73": "2026-12-06T18:26:09.279416+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|152.00": "2026-12-06T18:26:11.899413+00:00",
+  "mercadolivre.com.br|/social/agenciarice|46.00": "2026-12-06T18:26:14.001765+00:00",
+  "mercadolivre.com.br|/social/agenciarice|60.73": "2026-12-06T18:26:15.949347+00:00"
  },
  "bootstrap_done": true
 }
