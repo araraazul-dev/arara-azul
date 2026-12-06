@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T20:03:51.415290+00:00",
-   "message_id": null,
-   "titulo": "Tênis West Coast Branco",
-   "texto_original": "Tênis West Coast Branco\n\nDe R$ 299 Por R$ 91 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/1J78czt",
-   "preco": 91.0,
-   "preco_de": 299.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-west-coast-143-nevada-white-black-branco-preto/up/MLBU4823110179",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154767",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T17:03:54.570472-03:00"
-  },
-  {
    "ts": "2026-12-05T20:12:38.920268+00:00",
    "message_id": null,
    "titulo": "Tênis Hocks 34 l 35 l 36 l 37 l 38",
@@ -1254,6 +1239,16 @@
    "link_original": "https://www.mercadolivre.com.br/bermuda-compressao-duplo-masculina-2-em-1-short-academia/up/MLBU3928771761",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220959"
+  },
+  {
+   "ts": "2026-12-06T20:35:45.793622+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Ous Brilha 2 Masculino",
+   "preco": 210.0,
+   "preco_de": 700.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-ous-imigrante-pro-skate-original/up/MLBU6022587008",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155017"
   }
  ]
 }
