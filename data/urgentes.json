@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T20:12:38.920268+00:00",
-   "message_id": null,
-   "titulo": "Tênis Hocks 34 l 35 l 36 l 37 l 38",
-   "texto_original": "Tênis Hocks 34 l 35 l 36 l 37 l 38\n\nDe R$ 269 Por R$ 80 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/18SKnnA",
-   "preco": 80.0,
-   "preco_de": 269.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-hocks-trip-original-mascfem-varias-cores-nf/up/MLBU4156246631",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154769",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T17:12:41.759503-03:00"
-  },
-  {
    "ts": "2026-12-05T20:17:00.011842+00:00",
    "message_id": null,
    "titulo": "Tênis Hocks Último 34 l 35",
@@ -1249,6 +1234,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-ous-imigrante-pro-skate-original/up/MLBU6022587008",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155017"
+  },
+  {
+   "ts": "2026-12-06T20:49:22.764476+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "NO PRECINHO QUE ELA GOSTA 🧥",
+   "preco": 31.1,
+   "preco_de": 139.9,
+   "link_original": "https://www.mercadolivre.com.br/moletom-canguru-feminino-peluciado-soft-com-capuz-style-box/up/MLBU4164091853",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220972"
   }
  ]
 }
