@@ -15408,5 +15408,45 @@
   "de_fonte": "historico",
   "topico_sugerido": "bazar",
   "fonte": "https://t.me/lobaopromo/220874"
+ },
+ {
+  "ts": "2026-12-06T17:28:15.403499+00:00",
+  "message_id": null,
+  "titulo": "ESSE É MUITO BONITO PRA ELAS 👟",
+  "texto_original": "ESSE É MUITO BONITO PRA ELAS 👟\n\nTênis Anacapri Antiderrapante Confortável Macio Feminino\n\n💵 De R$ 250 por R$ 132 (-47%)\n\n👉 https://meli.la/2Whmy3k",
+  "preco": 132.0,
+  "preco_de": 250.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-anacapri-confortavel-flatform-leve-respiravel-branco/up/MLBU4258723924",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 47.2% (de R$250.00 por R$132.00, referencia: post)",
+   "preco na pagina diverge do post (R$165.74 vs R$132.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/220877"
+ },
+ {
+  "ts": "2026-12-06T17:28:16.453434+00:00",
+  "message_id": null,
+  "titulo": "DIFERENTE DEMAIS ELAS VÃO GOSTAR 👟",
+  "texto_original": "DIFERENTE DEMAIS ELAS VÃO GOSTAR 👟\n\nTênis Feminino Barreda Mary Jane adidas\n\n💵 De R$ 500 por R$ 320 (-36%)\n🎟️ Adicione o cupom da ADIDAS\n\n👉 https://meli.la/1XX9X9Y",
+  "preco": 320.0,
+  "preco_de": 500.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-feminino-barreda-mary-jane-adidas/up/MLBU5277410773",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 36.0% (de R$500.00 por R$320.00, referencia: post)",
+   "preco na pagina diverge do post (R$355.29 vs R$320.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/220878"
  }
 ]
