@@ -18,6 +18,11 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import especialista as E
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "src"))
+try:
+    import cronico as CR
+except Exception:
+    CR = None
 
 ROOT = E.ROOT
 SAIDA = Path(__file__).resolve().parent / "candidatos_cosmeticos.json"
@@ -130,6 +135,13 @@ def main():
         achados = resultados[m]
         for ref in por_marca[m]:
             melhor = None
+            if CR:  # historico: maior "de" ja visto em posts do mesmo produto (data/posted.json)
+                try:
+                    h = CR.historico(ref["nome"])
+                    if h and h > ref["preco"]:
+                        ref["fontes"]["historico"] = h; ref["preco"] = h
+                except Exception:
+                    pass
             for c in achados:
                 try: cp = float(c.get("priceMin") or c["price"])
                 except (ValueError, KeyError): continue
