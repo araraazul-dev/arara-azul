@@ -101,7 +101,8 @@ def avisar(msg):
         "--data-urlencode", "chat_id=%s" % ADM, "--data-urlencode", "disable_notification=true",
         "--data-urlencode", "text=\u26a0\ufe0f Especialista farmacia: %s (%s BRT)" % (msg, h)])
 
-def enviar(txt):
+def enviar(txt, nome="farmacia"):
+    txt = "<b>[especialista %s]</b>\n%s" % (nome, txt)
     tok = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
     if not tok: return
     subprocess.run(["curl", "-s", "-o", "/dev/null", "-X", "POST", "https://api.telegram.org/bot%s/sendMessage" % tok,

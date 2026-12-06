@@ -155,7 +155,7 @@ def enviar_lista(cands, nmarcas, aviso):
         if len(atual) + len(linha) > 3800: blocos.append(atual); atual = ""
         atual += linha
     blocos.append(atual)
-    for b in blocos: E.enviar(b); time.sleep(1)
+    for b in blocos: E.enviar(b, "makes"); time.sleep(1)
 
 if __name__ == "__main__":
     main()
