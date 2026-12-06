@@ -6,6 +6,12 @@ a tabela de produtos da Panvel com tres colunas:
 | produto | marca | preco |
 
 - **Sempre preco cheio** (`originalPrice`, o "de"; nunca promocao).
+- **Sem remedios** (regra dela, 06/12): o criterio e o campo
+  `event.itemCategory1` que o proprio site poe em cada item. Sai tudo
+  que e `Medicamentos` (genericos, referencia, controlados, especiais)
+  e `Panvel Clinic` (vacinas e aplicacoes, que sao servicos, nao
+  produtos). Grupos de categoria mistos (ex.: vitaminas) sao varridos
+  inteiros e o corte acontece item a item, nao por grupo.
 - **So o que e vendido e entregue pela propria Panvel**: a Panvel virou
   marketplace e o filtro `sellers=Panvel` da propria busca dela exclui
   os vendedores terceiros.

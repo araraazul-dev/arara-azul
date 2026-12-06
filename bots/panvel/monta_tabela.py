@@ -20,16 +20,27 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+# regra dela (06/12): remedios nao entram na tabela. Criterio: o campo
+# event.itemCategory1 do proprio site. "Medicamentos" cobre genericos,
+# referencia, controlados e especiais; "Panvel Clinic" (vacinas e
+# aplicacoes domiciliares) e servico, nao produto, e tambem fica fora.
+EXCLUIR_CATEGORIAS = {"Medicamentos", "Panvel Clinic"}
+
 PASTA = Path(__file__).resolve().parent
 DADOS = PASTA / "data"
 
 
 def main():
     itens = {}
+    excluidos = 0
     for arg in sys.argv[1:]:
         for i in json.loads(Path(arg).read_text(encoding="utf-8")):
-            if i.get("c") and i.get("p"):
-                itens[i["c"]] = i  # deduplica por panvelCode
+            if not (i.get("c") and i.get("p")):
+                continue
+            if i.get("e") in EXCLUIR_CATEGORIAS:
+                excluidos += 1
+                continue
+            itens[i["c"]] = i  # deduplica por panvelCode
     linhas = sorted(itens.values(), key=lambda x: (x["n"] or "").lower())
 
     DADOS.mkdir(exist_ok=True)
@@ -38,6 +49,7 @@ def main():
         "atualizado_em": agora.isoformat(),
         "fonte": "panvel.com /api/v3/search (seller=Panvel)",
         "total": len(linhas),
+        "excluidos_medicamentos": excluidos,
         "tabela": [{"produto": i["n"], "marca": i["b"], "preco": i["p"],
                     "link": i["l"]} for i in linhas],
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -49,7 +61,7 @@ def main():
         for i in linhas:
             w.writerow([i["n"], i["b"], ("%.2f" % i["p"]).replace(".", ",")])
 
-    print("tabela: %d produtos unicos" % len(linhas))
+    print("tabela: %d produtos unicos, %d itens de medicamentos/servicos fora" % (len(linhas), excluidos))
 
     token = os.environ.get("PANVEL_BOT_TOKEN")
     chat = os.environ.get("PANVEL_CHAT_ID")
@@ -64,7 +76,8 @@ def main():
             return json.loads(r.read().decode())
 
     resumo = ("Tabela Panvel %s: %d produtos vendidos e entregues pela "
-              "propria Panvel, sempre preco cheio. CSV completo anexo." % (
+              "propria Panvel, sempre preco cheio, sem medicamentos. "
+              "CSV completo anexo." % (
                   agora.strftime("%d/%m"), len(linhas)))
     # documento
     boundary = "----panveltabela"

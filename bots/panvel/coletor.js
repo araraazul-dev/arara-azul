@@ -23,6 +23,11 @@
 // grupo a grupo (facet descricao_da_categoria_2) e deduplicamos por
 // panvelCode.
 //
+// Regra dela (06/12): REMEDIOS ficam fora da tabela. O criterio e o
+// campo event.itemCategory1 de cada item: exclui "Medicamentos" (e
+// "Panvel Clinic", vacinas e aplicacoes, que sao servicos). O filtro
+// e aplicado no monta_tabela.py; aqui so guardamos a categoria.
+//
 // Preco cheio = price.originalPrice (o "de"); quando nao existe, cai
 // para price.dealPrice. Nunca usamos preco promocional.
 //
@@ -67,7 +72,8 @@ for (const g of grupos){
       for (const i of (d.items||[])){
         const pr = i.price||{};
         out.push({c:i.panvelCode, n:i.name, b:i.brandName||"",
-                  p:pr.originalPrice||pr.dealPrice||0, l:i.link||""});
+                  p:pr.originalPrice||pr.dealPrice||0, l:i.link||"",
+                  e:(i.event&&i.event.itemCategory1)||""});
       }
       p++;
       await new Promise(r=>setTimeout(r,250)); // educado com a loja
