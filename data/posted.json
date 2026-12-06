@@ -11373,5 +11373,65 @@
   "veredito": "ok",
   "topico_sugerido": "general",
   "fonte": "https://t.me/ClubeKotas/51494"
+ },
+ {
+  "ts": "2026-12-06T13:59:08.464572+00:00",
+  "message_id": null,
+  "titulo": "PRA DAR AQUELA CORRIDA MATINAL",
+  "texto_original": "PRA DAR AQUELA CORRIDA MATINAL\n\nTênis Fila Vector 39 e 41\n\nDe R$ 399 por R$ 161\nUse o Cupom: 9LMELI 🎟️\n\n⭐️Anúncio | ML\n🔗 https://meli.la/24jdbUj\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 161.0,
+  "preco_de": 399.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-fila-rise-up-academia-fitness-performance-responsivo/up/MLBU4551552387",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 59.6% (de R$399.00 por R$161.00, referencia: post)",
+   "preco na pagina diverge do post (R$189.11 vs R$161.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/ClubeKotas/51495"
+ },
+ {
+  "ts": "2026-12-06T13:59:13.448644+00:00",
+  "message_id": 590,
+  "titulo": "ISSO AQUI É UMA MÃO NA RODA",
+  "texto_original": "ISSO AQUI É UMA MÃO NA RODA\n\n🫖 Chaleira Elétrica Britânia 2,1l De Vidro\n\n🔥 POR 136,70 no Pix\n🔗 https://meli.la/1PnnUr4",
+  "preco": 136.7,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/chaleira-eletrica-britania-21l-de-vidro-com-luz-led-bch21a/up/MLBU3888300177",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$136.70 nao esta abaixo de nenhuma referencia (outros sites R$75-133, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina confere com o post (R$136.70)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139804"
+ },
+ {
+  "ts": "2026-12-06T13:59:18.156823+00:00",
+  "message_id": 591,
+  "titulo": "PURA PRÁTICIDADE",
+  "texto_original": "PURA PRÁTICIDADE\n\n🫖 Chaleira Elétrica Britânia 2,1l De Vidro\n\n🔥 POR 136,70 no Pix\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1N5D8Hn\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 136.7,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/chaleira-eletrica-britania-21l-de-vidro-com-luz-led-bch21a/up/MLBU3888300177",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$136.70 nao esta abaixo de nenhuma referencia (outros sites R$75-133, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina confere com o post (R$136.70)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51496"
  }
 ]

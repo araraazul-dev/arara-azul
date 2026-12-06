@@ -1509,7 +1509,12 @@
   "ClubeKotas/51493": "2026-12-06T13:54:45.506108+00:00",
   "ClubeKotas/51494": "2026-12-06T13:54:45.506112+00:00",
   "gatunopromos/139803": "2026-12-06T13:55:23.756265+00:00",
-  "lobaopromo/220763": "2026-12-06T13:55:24.677485+00:00"
+  "lobaopromo/220763": "2026-12-06T13:55:24.677485+00:00",
+  "ClubeKotas/51495": "2026-12-06T13:59:03.359299+00:00",
+  "ClubeKotas/51496": "2026-12-06T13:59:03.359314+00:00",
+  "gatunopromos/139804": "2026-12-06T13:59:03.953261+00:00",
+  "lobaopromo/220764": "2026-12-06T13:59:04.535389+00:00",
+  "promonocontext/154883": "2026-12-06T13:59:05.689323+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -2391,7 +2396,10 @@
   "mercadolivre.com.br|/social/clubekotas|311.28": "2026-12-06T13:50:33.637366+00:00",
   "mercadolivre.com.br|/social/clubekotas|45.50": "2026-12-06T13:50:36.509389+00:00",
   "mercadolivre.com.br|/social/clubekotas|178.90": "2026-12-06T13:54:50.437892+00:00",
-  "mercadolivre.com.br|/social/clubekotas|65.00": "2026-12-06T13:54:53.128094+00:00"
+  "mercadolivre.com.br|/social/clubekotas|65.00": "2026-12-06T13:54:53.128094+00:00",
+  "mercadolivre.com.br|/social/clubekotas|161.00": "2026-12-06T13:59:08.464554+00:00",
+  "mercadolivre.com.br|/social/gatuna|136.70": "2026-12-06T13:59:11.324777+00:00",
+  "mercadolivre.com.br|/social/clubekotas|136.70": "2026-12-06T13:59:15.952220+00:00"
  },
  "bootstrap_done": true
 }
