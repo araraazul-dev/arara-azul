@@ -1,5 +1,5 @@
 {
- "ultimo_id": 505,
+ "ultimo_id": 506,
  "avisados": {
   "385": [
    "caracteres fora do link em maiusculo"
@@ -133,6 +133,9 @@
   ],
   "505": [
    "produto descentralizado (0.64,0.49)"
+  ],
+  "506": [
+   "recorte ruim: 10 area(s) de branco/cinza chapado em vao, alca, entre pecas ou colado no contorno (ultima em x531-577 y1011-1051); devia mostrar a onca"
   ]
  },
  "corrigidos": {
@@ -153,5 +156,5 @@
    "jogo 6 copos de vidro"
   ]
  },
- "rodou_em": "2026-12-06T20:55:40+0000"
+ "rodou_em": "2026-12-06T20:58:10+0000"
 }
