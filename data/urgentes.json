@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T13:19:55.103719+00:00",
-   "message_id": 278,
-   "titulo": "Tênis Freeday Último 37",
-   "texto_original": "Tênis Freeday Último 37\n\nDe R$ 349 Por R$ 87 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/1WHCkwt",
-   "preco": 87.0,
-   "preco_de": 349.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-freeday-gravity-lite-unissex-preto-branco-floral/up/MLBU6187251096",
-   "marketplace": "ml",
-   "veredito": "duvida",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154603",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T10:20:01.373033-03:00"
-  },
-  {
    "ts": "2026-12-05T13:20:00.130950+00:00",
    "message_id": 280,
    "titulo": "Tênis Freeday Último 43",
@@ -1499,6 +1484,21 @@
    "fonte": "https://t.me/promonocontext/154855",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T09:53:15.650943-03:00"
+  },
+  {
+   "ts": "2026-12-06T13:07:02.471404+00:00",
+   "message_id": null,
+   "titulo": "Kit 2 Varas de Pesca Telescópica 1,70m Fibra Vidro Acessórios",
+   "texto_original": "Kit 2 Varas de Pesca Telescópica 1,70m Fibra Vidro Acessórios\n\nDe R$ 249 por R$ 97 💵\nResgate o Cupom de 5% OFF 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1q84EY4",
+   "preco": 97.0,
+   "preco_de": 249.0,
+   "link_original": "https://www.mercadolivre.com.br/vara-de-pesca-completa-2-vara-2-molinete-e-itens/up/MLBU1965923230",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "general",
+   "fonte": "https://t.me/promonocontext/154864",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T10:07:03.744726-03:00"
   }
  ]
 }
