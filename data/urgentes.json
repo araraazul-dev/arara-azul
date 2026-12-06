@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T17:36:59.251163+00:00",
-   "message_id": null,
-   "titulo": "O CARDIO HOMEOFFICE",
-   "texto_original": "O CARDIO HOMEOFFICE\n\n🚲 Bicicleta Spinning Wct Fitness 4kg\n\n🔥 DE 1.120 | POR 384,99 no Pix\n🔗 https://meli.la/12uyrkj",
-   "preco": 384.99,
-   "preco_de": 1120.0,
-   "link_original": "https://www.mercadolivre.com.br/bicicleta-spinning-wct-fitness-4kg-preto-suporta-100kg/up/MLBU5606708526",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "esportes",
-   "fonte": "https://t.me/gatunopromos/139603",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T14:36:59.467738-03:00"
-  },
-  {
    "ts": "2026-12-05T17:40:49.853985+00:00",
    "message_id": null,
    "titulo": "PEDALA SEM SAIR DO LUGAR E SEM PAGAR MENSALIDADE 🚲",
@@ -1344,6 +1329,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-feminino-casual-branco-retro-classico-original-force/up/MLBU1699498965",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220880"
+  },
+  {
+   "ts": "2026-12-06T17:46:24.960302+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "OMNITRIX DA VIDA FIT",
+   "preco": 179.1,
+   "preco_de": 549.0,
+   "link_original": "https://www.amazon.com.br/Smartwatch-Samsung-Galaxy-Display-Prata/dp/B0CVCG6S9C",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/gatunopromos/139869"
   }
  ]
 }
