@@ -20,7 +20,7 @@ fica em estado.json e a proxima execucao continua de onde parou.
   python3 bots/zaffari/bot_zaffari.py --segundos 110     # uma fatia
   python3 bots/zaffari/bot_zaffari.py --segundos 900     # varredura longa
 """
-import json, re, sys, time, urllib.request, subprocess
+import json, re, sys, time, urllib.request, urllib.parse, subprocess
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -57,11 +57,12 @@ def gj(url, texto=False):
 def folhas():
     t = gj(BASE + "/category/tree/3") or []
     fs = []
-    def andar(ns):
+    def andar(ns, cam=()):
         for n in ns:
+            c = cam + (n["name"],)
             f = n.get("children", [])
-            if f: andar(f)
-            else: fs.append((n["id"], n["name"]))
+            if f: andar(f, c)
+            else: fs.append(("/".join(c), n["name"]))  # caminho por NOMES (o filtro fq=C:id volta vazio)
     andar(t)
     return fs
 
@@ -100,7 +101,7 @@ def fatia(segundos):
     vistos = set(st["vistos"]); t0 = time.time()
     while st["i"] < len(cats) and time.time() - t0 < segundos:
         cid, nome = cats[st["i"]]
-        u = BASE + "/products/search/?fq=C:%s/&_from=%d&_to=%d" % (cid, st["de"], st["de"] + PAG - 1)
+        u = BASE + "/products/search/" + urllib.parse.quote(cid, safe="/") + "?_from=%d&_to=%d" % (st["de"], st["de"] + PAG - 1)
         r = gj(u)
         if r is None: break
         if not r:
@@ -150,6 +151,8 @@ def finalizar(linhas, sem_envio, prefixo=""):
     SAIDA_TXT.write_text(texto_tabela(linhas, data, prova), encoding="utf-8")
     promos = sum(1 for l in linhas if l.get("preco_atual") and l["preco_atual"] < l["preco_cheio"] - 0.001)
     print("TOTAL: %d produtos; %d abaixo do cheio; prova: %s" % (len(linhas), promos, prova))
+    if len(linhas) < 500:
+        print("ABORTADO: so %d produtos (esperado milhares); nao envio tabela incompleta" % len(linhas), file=sys.stderr); sys.exit(2)
     if sem_envio: return
     caption = ("%s<b>Tabela Zaffari %s</b> - catalogo completo (preco cheio)\n"
                "%d produtos (%d abaixo do cheio hoje).\nCobertura: %s."

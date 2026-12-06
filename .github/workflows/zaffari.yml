@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Varre o catalogo e envia ao adm
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
         run: |
           ARGS=""
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria"; fi
