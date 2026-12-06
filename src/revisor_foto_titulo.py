@@ -95,6 +95,7 @@ def foto(path, zoomdir=None):
         if c.sum() > 300 and (np.abs(a.astype(int)[c] - bg[c]).sum(axis=1) > 40).mean() > .8: e.append("vao interno branco em vez de onca (%d px)" % c.sum()); break
     e += resolucao(a, big)
     e += brancos(a, big, bg, zoomdir)
+    e += recorte(a, big, bg)
     return e
 def resolucao(a, big):
     """Foto em ALTA RESOLUCAO: dimensao minima + nitidez do produto (pega foto miuda ampliada)."""
@@ -146,3 +147,35 @@ if __name__ == "__main__":
             zd = x.split("=", 1)[1]; os.makedirs(zd, exist_ok=True)
     e = foto(args[0], zd) + (titulo(args[1]) if len(args) > 1 else [])
     print("OK" if not e else "REPROVADO: " + "; ".join(e)); sys.exit(0 if not e else 3)
+
+def recorte(a, big, bg):
+    """DEFEITOS DE RECORTE (pixels): (1) branco chapado dentro de vaos/alcas/entre pecas (devia mostrar a onca);
+    (2) branco/cinza claro colado no contorno externo (halo, sombra, base branca, painel); (3) sombra clara sob a base.
+    Branco 'de verdade' do produto tem gradiente; preenchimento de recorte e liso e quase 255."""
+    e = []; ai = a.astype(int)
+    mn = ai.min(axis=2); sp = ai.max(axis=2) - mn
+    liso = ndimage.uniform_filter(mn.astype(float), 5)
+    lisos2 = ndimage.uniform_filter(mn.astype(float) ** 2, 5) - liso ** 2
+    plano = lisos2 < 6
+    # (1) vaos: area lisa e clara dentro do fecho convexo grosseiro do produto
+    claro = big & (mn >= 222) & (sp <= 22) & plano
+    cl, cn = ndimage.label(claro)
+    fora = ~ndimage.binary_dilation(big, iterations=1)
+    nvao = 0
+    for i in range(1, cn + 1):
+        c = cl == i; n = int(c.sum())
+        if n < 250: continue
+        borda = ndimage.binary_dilation(c, iterations=3) & ~c
+        pbg = (borda & fora).sum() / max(borda.sum(), 1)
+        # tocando o fundo (halo/painel) ou cercado por produto escuro (vao preenchido)
+        ring = ndimage.binary_dilation(c, iterations=6) & ~ndimage.binary_dilation(c, iterations=2) & big
+        escuro = (ai[ring].mean(axis=1) < 170).mean() if ring.sum() else 0
+        if pbg > .12 and n > 600: nvao += 1; ys, xs = np.where(c); ult = (xs.min(), ys.min(), xs.max(), ys.max())
+        elif escuro > .6 and n > 250: nvao += 1; ys, xs = np.where(c); ult = (xs.min(), ys.min(), xs.max(), ys.max())
+    if nvao: e.append("recorte ruim: %d area(s) de branco/cinza chapado em vao, alca, entre pecas ou colado no contorno (ultima em x%d-%d y%d-%d); devia mostrar a onca" % (nvao, ult[0], ult[2], ult[1], ult[3]))
+    # (2) halo claro no contorno externo
+    ring = ndimage.binary_dilation(big, iterations=7) & ~ndimage.binary_dilation(big, iterations=1) & ~big
+    pal = ring & (mn >= 200) & (sp <= 30) & ((np.abs(ai - bg).sum(axis=2)) > 60)
+    fr = pal.sum() / max(ring.sum(), 1)
+    if fr > .25: e.append("halo/sombra clara ao redor do produto (%d%% do contorno)" % (fr * 100))
+    return e
