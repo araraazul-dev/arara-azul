@@ -25,7 +25,7 @@ def titulo(html):
     if re.search(r"<s>[^<]*<a|<a[^>]*>[^<]*<s>", html): e.append("riscado nao pode ter link")
     if "🐆" not in (L[-1] if L else ""): e.append("ultima linha sem marketplace 🐆")
     return e
-def foto(path):
+def foto(path, zoomdir=None):
     e = []
     im = Image.open(path).convert("RGB"); a = np.asarray(im); H, W, _ = a.shape
     if abs(H - W) > 0.15 * W: e.append("imagem nao e quadrada")
@@ -54,7 +54,56 @@ def foto(path):
     for i in range(1, hn + 1):
         c = hl == i
         if c.sum() > 300 and (np.abs(a.astype(int)[c] - bg[c]).sum(axis=1) > 40).mean() > .8: e.append("vao interno branco em vez de onca (%d px)" % c.sum()); break
+    e += resolucao(a, big)
+    e += brancos(a, big, bg, zoomdir)
+    return e
+def resolucao(a, big):
+    """Foto em ALTA RESOLUCAO: dimensao minima + nitidez do produto (pega foto miuda ampliada)."""
+    e = []; H, W = a.shape[:2]
+    if max(H, W) < 700: e.append("foto em baixa resolucao (%dx%d; minimo 700px no lado maior)" % (W, H))
+    g = np.asarray(Image.fromarray(a).convert("L"), dtype=float)
+    gy, gx = np.gradient(g)
+    sharp = float((gx ** 2 + gy ** 2)[big].mean())
+    if sharp < 25: e.append("foto borrada/baixa resolucao (nitidez %.0f, minimo 25)" % sharp)
+    return e
+def brancos(a, big, bg, zoomdir=None):
+    """Recorte apagou/segurou algo: regioes brancas do produto coladas no fundo.
+    Tampa/rotulo branco = produto de um lado so (OK). Alcanca/contorno branco = produto
+    dos DOIS lados opostos e fundo alem (erro de recorte: devia mostrar a onca).
+    Salva zoom 2.5x de toda regiao branca grande para conferencia humana."""
+    e = []
+    br = big & (a.min(axis=2) > 232) & ((a.max(axis=2).astype(int) - a.min(axis=2)) < 28)
+    lab, n = ndimage.label(br)
+    z = 0
+    for i in range(1, n + 1):
+        c = lab == i
+        if c.sum() < 500: continue
+        z += 1
+        ys, xs = np.where(c)
+        y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
+        ring = ndimage.binary_dilation(c, iterations=3) & ~c
+        ry, rx = np.where(ring)
+        if not len(ry): continue
+        cy, cx = (y0 + y1) / 2, (x0 + x1) / 2
+        dy, dx = ry - cy, rx - cx
+        lado = np.where(np.abs(dx) > np.abs(dy), np.where(dx > 0, "L", "O"), np.where(dy > 0, "S", "N"))
+        eh_prod = big[ry, rx]
+        eh_bg = (np.abs(a.astype(int)[ry, rx] - bg[ry, rx]).sum(axis=1) <= 60)
+        pl, bl = set(lado[eh_prod]), set(lado[eh_bg])
+        opostos = ({"L", "O"} <= pl) or ({"N", "S"} <= pl)
+        if zoomdir:
+            import os
+            py0, py1 = max(y0 - 40, 0), min(y1 + 40, a.shape[0]); px0, px1 = max(x0 - 40, 0), min(x1 + 40, a.shape[1])
+            Image.fromarray(a[py0:py1, px0:px1]).resize(((px1 - px0) * 5 // 2, (py1 - py0) * 5 // 2), Image.LANCZOS).save(os.path.join(zoomdir, "branco_%d.jpg" % z), quality=92)
+        if opostos and bl:
+            e.append("regiao branca entre produto e fundo (alca/contorno apagado ou fundo nao recortado; %d px em y%d-%d x%d-%d) - dar zoom: devia ser produto ou onca, nao branco" % (c.sum(), y0, y1, x0, x1))
     return e
 if __name__ == "__main__":
-    e = foto(sys.argv[1]) + (titulo(sys.argv[2]) if len(sys.argv) > 2 else [])
+    import os
+    zd = None
+    args = [x for x in sys.argv[1:] if not x.startswith("--zoomdir=")]
+    for x in sys.argv[1:]:
+        if x.startswith("--zoomdir="):
+            zd = x.split("=", 1)[1]; os.makedirs(zd, exist_ok=True)
+    e = foto(args[0], zd) + (titulo(args[1]) if len(args) > 1 else [])
     print("OK" if not e else "REPROVADO: " + "; ".join(e)); sys.exit(0 if not e else 3)

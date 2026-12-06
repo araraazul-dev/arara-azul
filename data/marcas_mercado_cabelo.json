@@ -1,7 +1,33 @@
 {
-  "regra": "Cabelo/higiene (shampoo, condicionador, mascara capilar, leave-in, creme de pentear): marca na lista FECHADA = MERCADO 10. Fora da lista = FARMACIA 15.",
-  "fonte": "MANUAL secao 5 + reencaminhado pela Maite (67246288/67246289)",
-  "mercado": ["dove", "elseve", "pantene", "seda", "clearmen", "head & shoulders", "head shoulders", "tresemmé", "tresemme"],
-  "farmacia_exemplos": ["shiseido", "kérastase", "kerastase", "mise en scène", "mise en scene", "fino", "kerasys", "tsubaki", "wella"],
-  "proposta_para_ela_revisar_nao_aplicada": ["garnier", "palmolive", "johnson's", "lux", "monange", "nivea", "rexona"]
+  "regra": "Cabelo/higiene: a lista FECHADA so se aplica a shampoo, condicionador e mascara capilar. Marca na lista = MERCADO 10; marca fora da lista = FARMACIA 15; sem marca = taxonomia (hoje: mercado). Leave-in e creme de pentear DESSAS marcas = FARMACIA 15 (67258255). Desodorantes, antitranspirantes, sabonetes, higiene bucal, papel higienico, lencos, algodao, cotonetes, absorventes, barbear, protetores solares, mascaras capilares e cremes para pentear (itens) = MERCADO 10 (67263821).",
+  "fonte": "MANUAL secao 5 + Maite 67246288/67246289, 67258255, 67260778, 67263821",
+  "mercado": [
+    "dove",
+    "elseve",
+    "pantene",
+    "seda",
+    "clearmen",
+    "head & shoulders",
+    "head shoulders",
+    "tresemmé",
+    "tresemme"
+  ],
+  "farmacia_exemplos": [
+    "shiseido",
+    "kérastase",
+    "kerastase",
+    "mise en scène",
+    "mise en scene",
+    "fino",
+    "kerasys",
+    "tsubaki",
+    "wella",
+    "haskell"
+  ],
+  "produtos_da_lista": [
+    "shampoo",
+    "condicionador",
+    "mascara capilar"
+  ],
+  "outros_produtos": "leave-in, creme de pentear e qualquer outro produto = farmacia 15, mesmo sendo das marcas da lista"
 }

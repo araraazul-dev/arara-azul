@@ -59,3 +59,22 @@ Regras gerais (valem para todos): só link de afiliada dela; sem link, não post
 - Shampoo, condicionador, máscara capilar, leave-in e creme de pentear: marca na lista = MERCADO 10: dove, elseve, pantene, seda, clearmen, head & shoulders, tresemmé.
 - Marca fora da lista = FARMÁCIA 15 (ex.: shiseido, kérastase, mise en scène, fino, kerasys, tsubaki, wella, haskell).
 - Lista em data/marcas_mercado_cabelo.json. Não existe limite de 1 post por marca por dia.
+
+## Lista fechada: cabelo/higiene de supermercado (MERCADO 10) - ESCOPO
+- A lista fechada (dove, elseve, pantene, seda, clearmen, head & shoulders, tresemmé) SÓ vale para shampoo, condicionador e máscara capilar.
+- Leave-in, creme de pentear e qualquer outro produto dessas marcas = FARMÁCIA 15 sempre.
+- Rexona e Nivea são farmácia (desodorante/creme); não entram na lista de mercado. Sem lista "e cia": só as 7 marcas acima.
+
+## Duplicados Mercado x Farmácia RESOLVIDO (67263821)
+- Os 20 itens duplicados vão TODOS pro MERCADO 10: sabonetes (barra/líquidos), máscaras capilares, cremes p/ pentear, desodorantes, antitranspirantes, higiene bucal completa, papel higiênico, lenços (papel/umedecidos), algodão, cotonetes, absorventes, protetores diários, barbear (aparelhos/espumas), protetores solares.
+- Consequência: rexona/desodorante e protetor solar = MERCADO 10.
+- Prioridade: regra de marca de cabelo continua valendo para shampoo/condicionador/máscara COM marca (lista fechada). Sem marca, vale a taxonomia.
+- PENDENTE nela: máscara capilar de marca FORA da lista (ex.: wella) - revisor manda farmácia 15 (regra de marca é mais específica), mas a taxonomia nova manda mercado. Creme de pentear/leave-in de marca da lista fica farmácia (67258255). Sem mover posts.
+
+## Pets/Camping/Viagens: itens são ESPECÍFICOS do tópico (67266683)
+- Nome repetido em pets/camping/viagens NÃO é conflito: shampoo ≠ shampoo p/ cachorro, almofada ≠ almofada p/ cachorro.
+- O revisor só manda pra esses tópicos quando o título tem contexto (pet, cachorro, gato, camping, viagem...) ou o item é específico por natureza (ração, coleira, saco de dormir, barraca).
+
+## Taxonomia simplificada (67261701)
+- Variações específicas colapsadas no genérico dentro de cada subcategoria (óleo de soja/canola/coco -> óleo). Categorias mantidas.
+- Original preservado em data/taxonomia_original.json e docs/taxonomia_original.md.

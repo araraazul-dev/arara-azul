@@ -1,7 +1,6 @@
-# Taxonomia
+# Taxonomia de tópicos (simplificada; original em taxonomia_original.json/.md)
 
-## Mercado
-
+## Mercado (tópico 10)
 ### Mercearia e alimentos básicos
 - Arroz
 - Feijão
@@ -9,10 +8,7 @@
 - Grão-de-bico
 - Ervilha seca
 - Milho para pipoca
-- Farinha de trigo
-- Farinha de mandioca
-- Farinha de milho
-- Farinha de rosca
+- Farinha
 - Polvilho doce e azedo
 - Tapioca
 - Amido de milho
@@ -21,10 +17,8 @@
 - Cereais matinais
 - Macarrão
 - Massa para lasanha
-- Macarrão instantâneo
 - Purê de batata em flocos
 - Farofa pronta
-
 ### Enlatados, conservas e alimentos em vidro
 - Milho em conserva
 - Ervilha em conserva
@@ -34,8 +28,7 @@
 - Champignon
 - Pepino em conserva
 - Picles
-- Tomate pelado
-- Tomate seco
+- Tomate
 - Atum em lata
 - Sardinha em lata
 - Patês industrializados
@@ -43,13 +36,8 @@
 - Feijoada enlatada
 - Sopas prontas
 - Legumes desidratados
-
 ### Molhos, temperos e condimentos
 - Molho de tomate
-- Extrato de tomate
-- Ketchup
-- Mostarda
-- Maionese
 - Molho barbecue
 - Molho de pimenta
 - Molho shoyu
@@ -57,11 +45,13 @@
 - Molho para salada
 - Molhos prontos para massas
 - Molho pesto industrializado
+- Extrato de tomate
+- Ketchup
+- Mostarda
+- Maionese
 - Vinagre
 - Azeite
-- Óleo de soja
-- Óleo de girassol
-- Óleo de coco
+- Óleo
 - Sal
 - Açúcar
 - Adoçantes
@@ -76,13 +66,9 @@
 - Alho e cebola desidratados
 - Caldos em cubos e em pó
 - Misturas para temperos
-
 ### Café, chás e bebidas quentes
-- Café em pó
-- Café em grãos
-- Café solúvel
+- Café
 - Cápsulas de café
-- Café descafeinado
 - Cappuccino em pó
 - Chocolate quente em pó
 - Chás em sachê
@@ -93,14 +79,12 @@
 - Infusões de ervas
 - Bebidas de cevada
 - Filtros de café
-
 ### Chocolates e doces
 - Barras de chocolate
 - Bombons
 - Caixas de bombons
 - Trufas industrializadas
-- Chocolate em gotas
-- Chocolate em pó
+- Chocolate
 - Achocolatados
 - Creme de avelã
 - Doce de leite industrializado
@@ -119,16 +103,12 @@
 - Caramelos
 - Torrone
 - Sobremesas em pó
-
 ### Biscoitos, snacks e salgadinhos
-- Biscoitos recheados
-- Biscoitos doces
-- Biscoitos salgados
+- Biscoitos
 - Cookies
 - Wafers
 - Torradas
 - Bolachas de arroz
-- Biscoitos integrais
 - Salgadinhos de pacote
 - Batata chips
 - Nachos
@@ -139,13 +119,10 @@
 - Frutas secas
 - Barras de cereal
 - Barras de proteína
-- Pipoca de micro-ondas
-- Pipoca pronta
+- Pipoca
 - Snacks proteicos
-
 ### Ingredientes para confeitaria e panificação
-- Fermento químico
-- Fermento biológico seco
+- Fermento
 - Essência de baunilha
 - Corantes alimentícios
 - Confeitos
@@ -163,31 +140,21 @@
 - Caldas para sobremesa
 - Pastas saborizantes
 - Açúcar de confeiteiro
-
 ### Bebidas não alcoólicas
-- Água mineral
-- Água com gás
+- Água
 - Refrigerantes
-- Sucos de caixinha
-- Sucos concentrados
+- Sucos
 - Néctares
 - Refrescos em pó
-- Bebidas isotônicas
+- Bebidas
 - Energéticos
 - Chás prontos
-- Água de coco industrializada
-- Bebidas funcionais
 - Xaropes para bebidas
-- Bebidas vegetais UHT
-
 ### Bebidas alcoólicas
-- Vinhos tintos
-- Vinhos brancos
-- Vinhos rosés
+- Vinhos
 - Espumantes
 - Champanhes
 - Cervejas
-- Cervejas sem álcool
 - Destilados
 - Gin
 - Vodka
@@ -197,35 +164,30 @@
 - Licor
 - Aperitivos
 - Bebidas prontas em lata
-
 ### Produtos de limpeza doméstica
 - Detergente
-- Sabão em pó
-- Sabão líquido
+- Sabão
 - Amaciante
 - Água sanitária
 - Desinfetante
-- Limpador multiuso
+- Limpador
 - Limpa-vidros
 - Limpa-pisos
-- Limpador de banheiro
+- Limpa-forno
+- Limpa-inox
+- Limpa-carpetes
 - Desengordurante
 - Saponáceo
 - Álcool de limpeza
 - Removedor
 - Lustra-móveis
-- Limpa-forno
-- Limpa-inox
-- Limpa-carpetes
 - Tira-manchas
 - Alvejante sem cloro
 - Desentupidor químico
-
 ### Acessórios e descartáveis de limpeza
 - Esponjas
 - Palhas de aço
-- Panos multiuso
-- Panos de chão
+- Panos
 - Flanelas
 - Luvas de limpeza
 - Sacos de lixo
@@ -238,37 +200,30 @@
 - Pulverizadores
 - Dispensers
 - Filtros para ralos
-
 ### Higiene pessoal
-- Sabonetes em barra
-- Sabonetes líquidos
+- Sabonetes
 - Shampoo
 - Condicionador
 - Máscaras capilares
 - Cremes para pentear
+- Cremes dentais
+- Cremes hidratantes
 - Desodorantes
 - Antitranspirantes
-- Cremes dentais
 - Escovas de dentes
 - Fios dentais
-- Enxaguantes bucais
-- Enxaguantes antissépticos
+- Enxaguantes
 - Papel higiênico
-- Lenços de papel
-- Lenços umedecidos
+- Lenços
 - Algodão
 - Cotonetes
 - Absorventes
 - Protetores diários
+- Protetores solares
 - Aparelhos de barbear
 - Espumas de barbear
-- Cremes hidratantes
-- Protetores solares
-
 ### Cuidados com roupas e tecidos
-- Sabão para roupas delicadas
-- Sabão para roupas escuras
-- Sabão para roupas brancas
+- Sabão
 - Tira-manchas
 - Amaciante concentrado
 - Perfumes para tecidos
@@ -278,15 +233,11 @@
 - Sachês perfumados para armários
 - Antimofo
 - Bolinhas para lavagem
-
 ### Descartáveis e utilidades de cozinha
-- Papel-toalha
+- Papel
 - Guardanapos
-- Papel-alumínio
 - Filme plástico
-- Papel-manteiga
-- Sacos para alimentos
-- Sacos para freezer
+- Sacos
 - Filtros de papel
 - Copos descartáveis
 - Pratos descartáveis
@@ -294,9 +245,7 @@
 - Marmitas descartáveis
 - Formas de alumínio
 - Canudos
-- Palitos de dente
-- Palitos de churrasco
-
+- Palitos
 ### Produtos para casa e aromatização
 - Aromatizadores de ambiente
 - Difusores de varetas
@@ -312,7 +261,6 @@
 - Naftalina
 - Antimofo
 - Desumidificadores químicos
-
 ### Produtos para pets vendidos em supermercado
 - Ração seca
 - Petiscos industrializados
@@ -322,7 +270,6 @@
 - Saquinhos para fezes
 - Produtos de limpeza para ambientes com pets
 - Neutralizadores de odores para pets
-
 ### Produtos naturais e alimentação especial
 - Produtos sem glúten
 - Produtos sem lactose
@@ -340,8 +287,7 @@
 - Suplementos alimentares
 - Vitaminas e minerais
 
-## Calçados
-
+## Calçados (tópico 13)
 ### Calçados femininos
 - Sandálias
 - Rasteirinhas
@@ -354,9 +300,8 @@
 - Botas
 - Coturnos
 - Tênis
-
 ### Calçados masculinos
-- Sapatos sociais
+- Sapatos
 - Mocassins
 - Sapatênis
 - Tênis
@@ -364,8 +309,6 @@
 - Coturnos
 - Sandálias
 - Chinelos
-- Sapatos casuais
-
 ### Acessórios para calçados
 - Palmilhas
 - Cadarços
@@ -374,7 +317,6 @@
 - Formas para sapatos
 - Enfeites para calçados
 - Fivelas e presilhas
-
 ### Cuidados e conservação
 - Limpadores de calçados
 - Impermeabilizantes
@@ -383,8 +325,7 @@
 - Desodorizadores
 - Organizadores de calçados
 
-## Domésticos
-
+## Domésticos (tópico 14)
 ### Eletrodomésticos de cozinha
 - Geladeiras
 - Freezers
@@ -397,7 +338,6 @@
 - Depuradores
 - Adegas
 - Frigobares
-
 ### Eletroportáteis de cozinha
 - Air fryers
 - Liquidificadores
@@ -413,7 +353,6 @@
 - Máquinas de pão
 - Espremedores
 - Moedores
-
 ### Eletrodomésticos de lavanderia
 - Máquinas de lavar
 - Lava e seca
@@ -422,7 +361,6 @@
 - Centrífugas
 - Ferros de passar
 - Vaporizadores de roupas
-
 ### Climatização
 - Ar-condicionado
 - Ventiladores
@@ -431,7 +369,6 @@
 - Desumidificadores
 - Aquecedores
 - Circuladores de ar
-
 ### Limpeza doméstica
 - Aspiradores de pó
 - Robôs aspiradores
@@ -439,7 +376,6 @@
 - Lavadoras de alta pressão
 - Limpadores a vapor
 - Enceradeiras
-
 ### Eletroportáteis de cuidados pessoais
 - Secadores de cabelo
 - Chapinhas
@@ -450,7 +386,6 @@
 - Depiladores elétricos
 - Massageadores
 - Balanças digitais
-
 ### Televisores e entretenimento doméstico
 - Smart TVs
 - Projetores
@@ -459,17 +394,14 @@
 - Aparelhos de som
 - Caixas de som
 - Controles remotos
-
 ### Móveis para sala
 - Sofás
 - Poltronas
 - Racks
 - Painéis para TV
-- Mesas de centro
-- Mesas laterais
+- Mesas
 - Estantes
 - Aparadores
-
 ### Móveis para quarto
 - Camas
 - Cabeceiras
@@ -479,7 +411,6 @@
 - Criados-mudos
 - Sapateiras
 - Penteadeiras
-
 ### Móveis para cozinha e sala de jantar
 - Mesas de jantar
 - Cadeiras
@@ -489,24 +420,19 @@
 - Balcões
 - Ilhas de cozinha
 - Cristaleiras
-
 ### Móveis para escritório
 - Escrivaninhas
 - Mesas de escritório
-- Cadeiras de escritório
-- Cadeiras gamer
+- Cadeiras
 - Gaveteiros
 - Estantes
 - Suportes para monitor
-
 ### Móveis para banheiro e lavanderia
 - Gabinetes
-- Armários de banheiro
+- Armários
 - Balcões
 - Nichos
-- Armários multiuso
 - Móveis para lavanderia
-
 ### Móveis infantis
 - Berços
 - Camas infantis
@@ -514,7 +440,6 @@
 - Guarda-roupas infantis
 - Mesas e cadeiras infantis
 - Beliches
-
 ### Móveis para área externa
 - Mesas e cadeiras de jardim
 - Espreguiçadeiras
@@ -522,7 +447,6 @@
 - Ombrelones
 - Conjuntos para varanda
 - Móveis de piscina
-
 ### Colchões e complementos
 - Colchões
 - Bases para cama
@@ -530,7 +454,6 @@
 - Cama auxiliar
 - Protetores de colchão
 - Travesseiros
-
 ### Acessórios e peças para eletrodomésticos
 - Filtros
 - Peças de reposição
@@ -538,45 +461,31 @@
 - Suportes
 - Organizadores de cabos
 - Adaptadores e extensões
-
 - Mesas
 - Cadeiras
 - Bancos
 - Banquetas
 - Estantes
 - Aparadores
-- Mesas laterais
 - Puffs
 - Móveis de jardim (bloco 13 do bazar)
 
-## Farmácia
-
+## Farmácia (tópico 15)
 ### HIGIENE
 ### Higiene bucal
-- Escovas de dentes
 - Escovas elétricas
-- Fios dentais
-- Enxaguantes bucais
-- Cremes dentais
 - Limpadores de língua
 - Clareadores dentais
 - Fixadores de próteses
 - Irrigadores orais
 ### Higiene corporal
-- Sabonetes em barra
-- Sabonetes líquidos
 - Sabonetes íntimos
-- Desodorantes
-- Antitranspirantes
-- Lenços umedecidos
 - Higienizadores corporais
 - Talcos
 - Óleos de banho
 - Sais de banho
 - Espumas de banho
 ### Higiene íntima
-- Absorventes
-- Protetores diários
 - Coletores menstruais
 - Calcinhas menstruais
 - Lenços íntimos
@@ -584,19 +493,11 @@
 - Desodorantes íntimos
 - Lubrificantes íntimos
 ### Higiene pessoal
-- Papel higiênico
-- Cotonetes
-- Algodão
-- Lenços de papel
-- Lenços umedecidos
-- Aparelhos de barbear
 - Lâminas de barbear
 - Cremes de barbear
-- Espumas de barbear
 - Pós-barba
 ### Higiene infantil
-- Fraldas descartáveis
-- Fraldas de piscina
+- Fraldas
 - Lenços umedecidos infantis
 - Sabonetes infantis
 - Shampoos infantis
@@ -605,12 +506,10 @@
 - Talcos infantis
 - Óleos infantis
 - Hastes flexíveis infantis
-
 ### BELEZA E CUIDADOS PESSOAIS
 ### Dermocosméticos
 - Limpeza facial
 - Hidratantes faciais
-- Protetores solares
 - Protetores labiais
 - Óleos faciais
 - Séruns
@@ -628,8 +527,7 @@
 - Produtos para área dos olhos
 - Cuidados pós-sol
 ### Cosméticos corporais
-- Hidratantes corporais
-- Hidratantes perfumados
+- Hidratantes
 - Loções corporais
 - Manteigas corporais
 - Óleos corporais
@@ -643,14 +541,13 @@
 - Pós-sol
 ### Cabelos
 - Shampoos
+- Shampoo seco
 - Condicionadores
-- Máscaras capilares
 - Cremes de tratamento
 - Ampolas capilares
 - Tônicos capilares
 - Óleos capilares
 - Leave-in
-- Cremes para pentear
 - Ativadores de cachos
 - Finalizadores
 - Mousse
@@ -658,7 +555,6 @@
 - Sprays capilares
 - Gel capilar
 - Pomadas modeladoras
-- Shampoo seco
 - Esfoliantes capilares
 - Protetores térmicos
 - Produtos antiqueda cosméticos
@@ -672,16 +568,9 @@
 - Hidratantes para áreas ressecadas
 - Produtos para calos e calosidades
 - Produtos para cuidados dos lábios
-
 ### SUPLEMENTOS E NUTRIÇÃO
 ### Vitaminas
-- Vitamina A
-- Vitamina B
-- Vitamina B12
-- Vitamina C
-- Vitamina D
-- Vitamina E
-- Vitamina K
+- Vitamina
 - Multivitamínicos
 - Polivitamínicos
 ### Minerais
@@ -712,7 +601,6 @@
 - Compostos proteicos
 - Alimentos enriquecidos
 - Substitutos de refeição
-
 ### MATERNIDADE E INFANTIL
 ### Alimentação infantil
 - Fórmulas infantis
@@ -743,7 +631,6 @@
 - Babadores
 - Termômetros infantis
 - Aspiradores nasais
-
 ### SAÚDE E BEM-ESTAR (SEM MEDICAMENTOS)
 ### Cuidados respiratórios
 - Umidificadores de ar
@@ -766,8 +653,7 @@
 - Antissépticos
 - Kits de primeiros socorros
 ### Saúde feminina
-- Testes de gravidez
-- Testes de ovulação
+- Testes
 - Coletores menstruais
 - Termômetros
 - Produtos para cuidados íntimos
@@ -790,8 +676,7 @@
 - Cotoveleiras
 - Tornozeleiras
 - Munhequeiras
-- Cintas lombares
-- Cintas abdominais
+- Cintas
 - Meias de compressão
 - Palmilhas
 - Bengalas
@@ -799,13 +684,11 @@
 - Andadores
 - Imobilizadores
 
-## Moda
-
+## Moda (tópico 16)
 ### Termos
 - roupas
 
-## Pets
-
+## Pets (tópico 17)
 ### Alimentação
 - Rações
 - Petiscos
@@ -815,7 +698,6 @@
 - Fontes de água
 - Potes e recipientes para ração
 - Alimentadores automáticos
-
 ### Higiene e limpeza
 - Tapetes higiênicos
 - Areia para gatos
@@ -826,7 +708,6 @@
 - Shampoos
 - Condicionadores
 - Produtos de limpeza para pets
-
 ### Banho e tosa
 - Escovas
 - Pentes
@@ -835,17 +716,14 @@
 - Tesouras
 - Secadores
 - Acessórios para banho e tosa
-
 ### Brinquedos e entretenimento
 - Mordedores
 - Bolinhas
-- Brinquedos interativos
+- Brinquedos
 - Arranhadores
 - Túneis para gatos
 - Varinhas
-- Brinquedos recheáveis
 - Circuitos e brinquedos de inteligência
-
 ### Camas e conforto
 - Camas
 - Colchonetes
@@ -854,7 +732,6 @@
 - Mantas
 - Redes para gatos
 - Tocas e casinhas
-
 ### Passeio e transporte
 - Coleiras
 - Guias
@@ -865,7 +742,6 @@
 - Carrinhos para pets
 - Bebedouros portáteis
 - Cintos de segurança
-
 ### Roupas e acessórios
 - Roupinhas
 - Fantasias
@@ -874,17 +750,15 @@
 - Laços
 - Gravatas
 - Pingentes de identificação
-
 ### Saúde e cuidados
 - Suplementos para pets
 - Escovas dentais
 - Cremes dentais
 - Produtos para higiene bucal
+- Produtos antiparasitários
 - Limpadores de ouvido
 - Cortadores de unha
 - Protetores de patas
-- Produtos antiparasitários
-
 ### Móveis e acessórios para pets
 - Casinhas
 - Cercados
@@ -894,7 +768,6 @@
 - Prateleiras para gatos
 - Comedouros elevados
 - Organizadores de acessórios
-
 ### Aquarismo
 - Aquários
 - Filtros
@@ -906,7 +779,6 @@
 - Plantas aquáticas
 - Decorações
 - Alimentação para peixes
-
 ### Aves e pequenos animais
 - Gaiolas
 - Viveiros
@@ -916,7 +788,6 @@
 - Rodinhas para roedores
 - Túneis e brinquedos
 - Casinhas para pequenos animais
-
 ### Adestramento e comportamento
 - Clickers
 - Tapetes de treinamento
@@ -924,7 +795,6 @@
 - Brinquedos educativos
 - Apitos
 - Acessórios de enriquecimento ambiental
-
 ### Viagem e segurança
 - Caixas de transporte
 - Cintos de segurança
@@ -932,21 +802,18 @@
 - Cercados portáteis
 - Identificadores
 - Rastreadores GPS
-
 ### Extras vindos da lista de farmacia dela (so os que nao sao variacao de item da lista de pets)
 - Higienizadores de ambiente
 - Vitaminas para pets
 - Alimentos para pets
 
-## Camping
-
+## Camping (tópico 18)
 ### Barracas e abrigos
 - Barracas de camping
 - Tendas
 - Gazebos
 - Lonas
 - Redes de descanso
-
 ### Dormir e descansar
 - Sacos de dormir
 - Colchonetes
@@ -954,14 +821,12 @@
 - Isolantes térmicos
 - Travesseiros infláveis
 - Redes de dormir
-
 ### Móveis e conforto
 - Cadeiras dobráveis
 - Mesas dobráveis
 - Banquetas
 - Espreguiçadeiras
 - Organizadores
-
 ### Cozinha e alimentação
 - Fogareiros
 - Cilindros de gás
@@ -971,7 +836,6 @@
 - Coolers
 - Garrafas térmicas
 - Filtros de água
-
 ### Iluminação e energia
 - Lanternas
 - Lampiões
@@ -979,14 +843,11 @@
 - Power banks
 - Carregadores solares
 - Pilhas e baterias
-
 ### Mochilas e bolsas
-- Mochilas cargueiras
-- Mochilas de trilha
+- Mochilas
 - Bolsas impermeáveis
 - Sacos estanques
 - Organizadores de viagem
-
 ### Ferramentas e acessórios
 - Canivetes
 - Facas de camping
@@ -996,7 +857,6 @@
 - Apitos
 - Kits de sobrevivência
 - Ferramentas multiuso
-
 ### Vestuário e proteção
 - Roupas térmicas
 - Jaquetas impermeáveis
@@ -1006,7 +866,6 @@
 - Chapéus e bonés
 - Repelentes
 - Protetores solares
-
 ### Higiene e cuidados
 - Chuveiros portáteis
 - Sanitários portáteis
@@ -1014,7 +873,6 @@
 - Kits de higiene
 - Bolsas para banho
 - Acessórios de limpeza
-
 ### Segurança e orientação
 - GPS portátil
 - Mapas
@@ -1023,18 +881,15 @@
 - Detectores e sinalizadores
 - Apitos de emergência
 
-## Carros
-
+## Carros (tópico 19)
 ### Acessórios automotivos
 - Suportes para celular
 - Carregadores veiculares
 - Organizadores
-- Capas para bancos
+- Capas
 - Tapetes automotivos
-- Capas para volante
 - Câmeras veiculares
 - Sensores de estacionamento
-
 ### Decoração e personalização
 - Adesivos automotivos
 - Enfeites para painel
@@ -1042,13 +897,11 @@
 - Capas personalizadas
 - Acessórios decorativos
 - Películas automotivas
-
 ### Perfumes e aromatização
 - Aromatizadores automotivos
 - Difusores
 - Perfumes para carros
 - Refis aromáticos
-
 ### Limpeza e estética automotiva
 - Shampoos automotivos
 - Ceras
@@ -1059,7 +912,6 @@
 - Esponjas e escovas
 - Aspiradores automotivos
 - Kits de limpeza
-
 ### Manutenção e ferramentas
 - Óleos e lubrificantes
 - Aditivos
@@ -1071,7 +923,6 @@
 - Macacos hidráulicos
 - Calibradores de pneus
 - Compressores de ar
-
 ### Peças e reposição
 - Pneus
 - Rodas
@@ -1081,9 +932,7 @@
 - Palhetas de limpador
 - Pastilhas de freio
 - Amortecedores
-- Peças para motor
-- Peças para motocicletas
-
+- Peças
 ### Som e eletrônicos automotivos
 - Multimídias
 - Rádios automotivos
@@ -1094,18 +943,16 @@
 - Alarmes
 - Rastreadores
 - Sensores
-
 ### Tuning e performance
 - Kits de suspensão
+- Kits de carroceria
 - Escapamentos esportivos
 - Filtros esportivos
 - Volantes esportivos
 - Ponteiras
 - Aerofólios
 - Spoilers
-- Kits de carroceria
 - Acessórios para preparação de motor
-
 ### Acessórios para motocicletas
 - Capacetes
 - Luvas
@@ -1116,16 +963,13 @@
 - Suportes para celular
 - Intercomunicadores
 - Capas para motocicletas
-
 ### Segurança e emergência
 - Câmeras veiculares
-- Travas e cadeados
-- Travas antifurto
+- Travas
 - Extintores
 - Triângulos
 - Cabos de transferência
 - Kits de emergência
-
 ### Transporte e organização
 - Bagageiros
 - Suportes para bicicletas
@@ -1134,8 +978,7 @@
 - Redes de carga
 - Capas protetoras
 
-## Eletrônicos
-
+## Eletrônicos (tópico 20)
 ### Computadores e notebooks
 - Computadores desktop
 - Notebooks
@@ -1144,18 +987,14 @@
 - Tablets
 - Monitores
 - Peças para computador
-
 ### Componentes e hardware
 - Processadores
-- Placas de vídeo
-- Placas-mãe
+- Placas
 - Memórias RAM
 - SSDs e HDs
 - Fontes
 - Gabinetes
 - Coolers
-- Placas de expansão
-
 ### Periféricos e acessórios para PC
 - Teclados
 - Mouses
@@ -1166,7 +1005,6 @@
 - Caixas de som
 - Hubs USB
 - Suportes para monitores
-
 ### Celulares e smartphones
 - Smartphones
 - Celulares
@@ -1176,8 +1014,6 @@
 - Cabos
 - Suportes
 - Power banks
-- Suportes veiculares
-
 ### Tablets e acessórios
 - Tablets
 - Canetas digitais
@@ -1185,11 +1021,8 @@
 - Capas
 - Películas
 - Suportes
-
 ### Fotografia
-- Câmeras fotográficas
-- Câmeras profissionais
-- Câmeras instantâneas
+- Câmeras
 - Lentes
 - Flash
 - Tripés
@@ -1200,18 +1033,15 @@
 - Carregadores
 - Bolsas para câmeras
 - Alças e acessórios fotográficos
-
 ### Vídeo e produção audiovisual
 - Filmadoras
-- Câmeras de ação
-- Câmeras 360°
+- Câmeras
 - Drones
 - Estabilizadores
 - Gimbals
 - Iluminação para vídeo
 - Teleprompters
 - Capturadoras de vídeo
-
 ### Iluminação e estúdio
 - Ring lights
 - Softboxes
@@ -1221,7 +1051,6 @@
 - Fundos fotográficos
 - Suportes de iluminação
 - Kits de estúdio
-
 ### Áudio
 - Fones de ouvido
 - Headphones
@@ -1232,7 +1061,6 @@
 - Amplificadores
 - Gravadores de áudio
 - Acessórios de áudio
-
 ### Games e videogames
 - Consoles
 - Videogames portáteis
@@ -1243,7 +1071,6 @@
 - Headsets gamer
 - Acessórios para consoles
 - Cadeiras gamer
-
 ### Streaming e criação de conteúdo
 - Microfones para streaming
 - Webcams
@@ -1253,7 +1080,6 @@
 - Suportes para celular
 - Kits para gravação
 - Equipamentos para podcast
-
 ### Smartwatches e dispositivos vestíveis
 - Smartwatches
 - Smartbands
@@ -1261,7 +1087,6 @@
 - Anéis inteligentes
 - Pulseiras inteligentes
 - Acessórios para wearables
-
 ### Armazenamento e conectividade
 - Pen drives
 - HDs externos
@@ -1272,17 +1097,13 @@
 - Repetidores de sinal
 - Modems
 - Adaptadores
-
 ### Impressoras e digitalização
 - Impressoras
-- Impressoras fotográficas
-- Impressoras 3D
 - Scanners
 - Toners
 - Cartuchos
 - Papéis para impressão
 - Suprimentos de impressão
-
 ### Casa inteligente e automação
 - Assistentes virtuais
 - Smart speakers
@@ -1292,7 +1113,6 @@
 - Fechaduras digitais
 - Sensores inteligentes
 - Centrais de automação
-
 ### Eletrônicos diversos
 - Projetores
 - Calculadoras
@@ -1303,8 +1123,7 @@
 - Pilhas e baterias
 - Carregadores e adaptadores
 
-## Viagens
-
+## Viagens (tópico 21)
 ### Hospedagem e acomodação
 - Hotéis
 - Pousadas
@@ -1313,19 +1132,13 @@
 - Aluguéis por temporada
 - Chalés
 - Apart-hotéis
-
 ### Transporte e locomoção
-- Aluguel de carros
-- Aluguel de motos
-- Passagens aéreas
-- Passagens de ônibus
+- Aluguel
+- Passagens
 - Transfers
 - Serviços de traslado
-- Aluguel de bicicletas
-
 ### Malas e bagagens
-- Malas de viagem
-- Malas de bordo
+- Malas
 - Mochilas de viagem
 - Bolsas de viagem
 - Frasqueiras
@@ -1333,7 +1146,6 @@
 - Sacos organizadores
 - Organizadores de mala
 - Tags de identificação
-
 ### Acessórios de viagem
 - Almofadas de pescoço
 - Máscaras de dormir
@@ -1344,7 +1156,6 @@
 - Carregadores portáteis
 - Organizadores de documentos
 - Porta-passaportes
-
 ### Roupas e conforto para viagem
 - Organizadores de roupas
 - Sacos para roupas sujas
@@ -1353,26 +1164,21 @@
 - Roupas térmicas
 - Capas de chuva
 - Acessórios para dormir
-
 ### Produtos de higiene e cuidados
 - Kits de viagem
+- Kits de higiene
 - Frascos reutilizáveis
 - Necessaires
-- Kits de higiene
 - Organizadores de cosméticos
 - Protetores solares
 - Repelentes
-
 ### Turismo e experiências
-- Passeios turísticos
+- Passeios
 - Excursões
 - Ingressos para atrações
 - Parques temáticos
-- Passeios de barco
 - Experiências gastronômicas
 - Guias turísticos
-- Passeios de aventura
-
 ### Camping e viagem ao ar livre
 - Barracas
 - Sacos de dormir
@@ -1381,7 +1187,6 @@
 - Fogareiros portáteis
 - Lanternas
 - Redes de descanso
-
 ### Acessórios para veículos e estrada
 - Suportes para celular
 - Carregadores veiculares
@@ -1390,7 +1195,6 @@
 - Coolers
 - Travesseiros automotivos
 - Kits de emergência
-
 ### Documentos e planejamento
 - Porta-passaportes
 - Porta-documentos
@@ -1401,50 +1205,22 @@
 - Planners de viagem
 - Etiquetas de bagagem
 
-## Unhas
-
+## Unhas (tópico 22)
 ### ESMALTAÇÃO
-- Esmaltes tradicionais
-- Esmaltes em gel
-- Esmaltes em pó
-- Esmaltes em spray
-- Esmaltes de longa duração
-- Esmaltes transparentes
-- Esmaltes com glitter
-- Esmaltes metálicos
-- Esmaltes cintilantes
-- Esmaltes foscos
-- Esmaltes holográficos
-- Bases para esmaltação
-- Bases niveladoras
-- Bases fortalecedoras
-- Bases nutritivas
-- Bases endurecedoras
+- Esmaltes
+- Bases
 - Top coats
 - Extra brilho
 - Coberturas intensificadoras
 - Óleos secantes
 - Sprays secantes
 - Gotas secantes
-
 ### UNHAS POSTIÇAS E EXTENSÕES
-- Unhas postiças
-- Unhas autocolantes
-- Unhas adesivas
-- Unhas press-on
-- Unhas de gel
-- Unhas de acrigel
-- Unhas de fibra de vidro
-- Unhas de porcelana
-- Unhas de polygel
+- Unhas
 - Tips para alongamento
 - Moldes para alongamento
 - Fibras de vidro
-- Gel construtor
-- Gel de construção
-- Gel base
-- Gel finalizador
-- Gel de camuflagem
+- Gel
 - Polygel
 - Acrílico para unhas
 - Pó acrílico
@@ -1453,25 +1229,23 @@
 - Adesivos para unhas postiças
 - Fitas para fixação de unhas
 - Removedores de unhas postiças
-
 ### DECORAÇÃO DE UNHAS E NAIL ART
-- Adesivos para unhas
+- Adesivos
 - Películas para unhas
-- Adesivos 3D
 - Pedrarias para unhas
 - Strass para unhas
 - Cristais para unhas
 - Pérolas para unhas
-- Glitter para unhas
+- Glitter
 - Pó cromado
 - Pó espelhado
 - Pó holográfico
+- Pó para efeito aurora
+- Pó para efeito sugar
 - Flocos decorativos
 - Lantejoulas para unhas
 - Folhas de ouro e prata
-- Fitas metálicas
-- Fitas decorativas
-- Fitas para francesinha
+- Fitas
 - Carimbos para unhas
 - Placas de carimbo
 - Tintas para nail art
@@ -1480,12 +1254,7 @@
 - Moldes decorativos
 - Decorações encapsuladas
 - Flores secas para unhas
-- Glitter encapsulado
-- Efeitos magnéticos
-- Pó para efeito aurora
-- Pó para efeito sugar
-- Efeitos marmorizados
-
+- Efeitos
 ### CUIDADOS COM CUTÍCULAS
 - Amolecedores de cutículas
 - Removedores de cutículas
@@ -1501,7 +1270,6 @@
 - Alicates para cutículas
 - Espátulas para cutículas
 - Empurradores de cutículas
-
 ### TRATAMENTOS E FORTALECIMENTO
 - Fortalecedores de unhas
 - Endurecedores de unhas
@@ -1511,23 +1279,15 @@
 - Hidratantes para unhas
 - Reparadores de unhas
 - Bases de tratamento
-- Tratamentos para unhas quebradiças
-- Tratamentos para unhas fracas
-- Tratamentos para unhas descamando
-- Tratamentos para unhas danificadas
+- Tratamentos
 - Máscaras para unhas
 - Removedores de manchas nas unhas
 - Produtos para recuperação das unhas
 - Produtos para crescimento das unhas
 - Produtos para recuperação pós-alongamento
-
 ### REMOVEDORES E LIMPEZA
-- Removedores de esmalte
-- Removedores sem acetona
+- Removedores
 - Acetona
-- Removedores de esmalte em gel
-- Removedores de unhas artificiais
-- Removedores de cola para unhas
 - Soluções preparadoras de unhas
 - Desidratadores de unhas
 - Higienizadores de unhas
@@ -1536,20 +1296,16 @@
 - Prep para unhas
 - Álcool isopropílico para unhas
 - Lenços removedores de esmalte
-
 ### ACESSÓRIOS DE MANICURE E PEDICURE
-- Alicates de unha
-- Alicates de cutícula
+- Alicates
 - Espátulas
 - Empurradores de cutícula
 - Cortadores de unha
 - Tesouras de unha
-- Lixas de unha
-- Lixas polidoras
+- Lixas
 - Blocos polidores
-- Lixas elétricas
 - Brocas para unhas
-- Escovas para unhas
+- Escovas
 - Separadores de dedos
 - Palitos de manicure
 - Moldes para alongamento
@@ -1560,23 +1316,17 @@
 - Organizadores de esmaltes
 - Porta-pincéis
 - Descansos de mão para manicure
-- Escovas de limpeza para unhas
-
 ### EQUIPAMENTOS PARA UNHAS
-- Cabines UV
-- Cabines LED
-- Cabines UV/LED
+- Cabines
 - Lâmpadas para unhas
 - Lixas elétricas profissionais
 - Micromotores para unhas
 - Aspiradores de pó para unhas
-- Coletores de pó
+- Coletores
 - Esterilizadores de instrumentos
 - Autoclaves
-- Coletores de resíduos
 - Equipamentos para secagem de esmalte
 - Equipamentos para manicure
-
 ### PRODUTOS PARA PEDICURE E UNHAS DOS PÉS
 - Esmaltes para pés
 - Bases para unhas dos pés
@@ -1591,7 +1341,6 @@
 - Esfoliantes para pés
 - Cremes para pés
 - Acessórios para pedicure
-
 ### KITS E CONJUNTOS PARA UNHAS
 - Kits de manicure
 - Kits de pedicure
@@ -1605,34 +1354,28 @@
 - Kits de fortalecimento
 - Kits de cutículas
 - Kits profissionais para manicure
-
 ### Adicoes dela (62583458)
 - óleos de unhas
 - ceras de unhas
 - hidratantes de unhas
 
-## Makes
-
+## Makes (tópico 23)
 ### Preparação da pele
 - Primer
 - Bruma fixadora
 - Fixador de maquiagem
 - Hidratante facial para maquiagem
 - Protetor solar com cor
-
 ### Pele e cobertura
 - Bases
 - Corretivos
 - BB creams
 - CC creams
-- Pó facial
-- Pó compacto
-- Pó translúcido
+- Pó
 - Contorno
 - Bronzer
 - Blush
 - Iluminador
-
 ### Olhos
 - Sombras
 - Paletas de sombras
@@ -1642,14 +1385,12 @@
 - Cílios postiços
 - Cola para cílios
 - Primer para olhos
-
 ### Sobrancelhas
 - Lápis para sobrancelhas
 - Gel para sobrancelhas
 - Máscara para sobrancelhas
 - Sombra para sobrancelhas
 - Henna para sobrancelhas
-
 ### Lábios
 - Batons
 - Gloss
@@ -1657,7 +1398,6 @@
 - Lápis labial
 - Balm labial
 - Óleo labial
-
 ### Unhas
 - Esmaltes
 - Bases para unhas
@@ -1665,7 +1405,6 @@
 - Adesivos para unhas
 - Decorações para unhas
 - Unhas postiças
-
 ### Pincéis e aplicadores
 - Pincéis de maquiagem
 - Esponjas
@@ -1673,23 +1412,18 @@
 - Curvex
 - Pinças
 - Apontadores de maquiagem
-
 ### Acessórios e organização
 - Necessaires
 - Maletas de maquiagem
 - Organizadores
 - Espelhos
-- Espelhos com iluminação
 - Faixas para maquiagem
-
 ### Maquiagem artística e efeitos especiais
-- Maquiagem artística
+- Maquiagem
 - Tintas faciais
 - Glitter
 - Pedrarias faciais
 - Adesivos faciais
-- Maquiagem para caracterização
-
 ### Demaquilantes e limpeza
 - Demaquilantes
 - Água micelar
@@ -1697,34 +1431,30 @@
 - Lenços demaquilantes
 - Limpadores de pincéis
 
-## Cosméticos
-
+## Cosméticos (tópico 24)
 ### Perfumes
+- Perfumes
 - Eau de parfum
 - Eau de toilette
 - Colônia
 - Body splash
 - Águas perfumadas
 - Perfumes capilares
-
 ### Coloração capilar
 - Tintura
 - Tonalizante
 - Descolorante
-
 ### Bronzeamento
 - Autobronzeador
 - Bronzeador
 - Acelerador de bronzeado
-
 ### Depilação
 - Cera depilatória
 - Creme depilatório
 - Folhas depilatórias
 - Pinça de sobrancelha
 
-## Esotéricos
-
+## Esotéricos (tópico 25)
 ### Tarot e oráculos
 - Baralhos de tarot
 - Oráculos
@@ -1733,7 +1463,6 @@
 - Pêndulos
 - Tabuleiros radiônicos
 - Tapetes para leitura
-
 ### Cristais e pedras
 - Cristais
 - Pedras naturais
@@ -1743,7 +1472,6 @@
 - Esferas de cristal
 - Pulseiras de pedras
 - Kits de cristais
-
 ### Incensos e aromaterapia
 - Incensos
 - Incensários
@@ -1753,18 +1481,14 @@
 - Óleos essenciais
 - Difusores
 - Porta-incensos
-
 ### Velas e artigos ritualísticos
 - Velas
-- Velas aromáticas
-- Velas ritualísticas
 - Castiçais
 - Caldeirões
 - Cálices
 - Athames
 - Varinhas
 - Altares
-
 ### Ervas e elementos naturais
 - Ervas secas
 - Banhos de ervas
@@ -1772,7 +1496,6 @@
 - Flores secas
 - Madeiras aromáticas
 - Kits de ervas
-
 ### Radiestesia e práticas energéticas
 - Pêndulos
 - Gráficos radiônicos
@@ -1780,7 +1503,6 @@
 - Aurameters
 - Bastões de radiestesia
 - Acessórios para radiestesia
-
 ### Astrologia e astronomia mística
 - Mapas astrais decorativos
 - Cartas celestes
@@ -1788,7 +1510,6 @@
 - Calendários lunares
 - Lunários
 - Instrumentos astrológicos
-
 ### Símbolos e objetos espirituais
 - Mandalas
 - Olho grego
@@ -1798,16 +1519,11 @@
 - Talismãs
 - Símbolos sagrados
 - Estátuas e imagens
-
 ### Livros e estudos esotéricos
-- Livros de esoterismo
-- Livros de ocultismo
-- Livros de astrologia
-- Livros de tarot
+- Livros
 - Grimórios
 - Diários espirituais
 - Cadernos de rituais
-
 ### Decoração mística
 - Tapeçarias
 - Quadros esotéricos
@@ -1818,8 +1534,7 @@
 - Enfeites místicos
 - Altar decorativo
 
-## Hobbies
-
+## Hobbies (tópico 26)
 ### Papelaria e escrita
 - Lápis
 - Canetas
@@ -1839,16 +1554,14 @@
 - Colas
 - Tesouras
 - Estiletes
-
 ### Desenho e ilustração
 - Materiais de desenho
 - Materiais de ilustração
+- Materiais para pintura digital
 - Lápis artísticos
 - Papéis para desenho
 - Pranchetas
 - Sketchbooks
-- Materiais para pintura digital
-
 ### Pintura
 - Pincéis
 - Tintas
@@ -1858,7 +1571,6 @@
 - Espátulas
 - Materiais para aquarela
 - Materiais para pintura artística
-
 ### Cerâmica e modelagem
 - Argila
 - Massas de modelar
@@ -1866,7 +1578,6 @@
 - Materiais para cerâmica
 - Materiais para escultura
 - Moldes
-
 ### Tricô e crochê
 - Linhas
 - Fios
@@ -1874,7 +1585,6 @@
 - Acessórios para tricô e crochê
 - Marcadores de pontos
 - Kits de crochê e tricô
-
 ### Bordado e costura criativa
 - Linhas
 - Agulhas
@@ -1884,7 +1594,6 @@
 - Máquinas de costura
 - Acessórios de costura
 - Materiais para bordado
-
 ### Miçangas e bijuterias
 - Miçangas
 - Contas
@@ -1894,7 +1603,6 @@
 - Fechos
 - Correntes
 - Acessórios para montagem de bijuterias
-
 ### Macramê e tecelagem
 - Fios
 - Cordões
@@ -1903,7 +1611,6 @@
 - Bastidores
 - Tear
 - Acessórios para tecelagem
-
 ### Scrapbook e papelaria artesanal
 - Papéis decorativos
 - Adesivos
@@ -1913,14 +1620,12 @@
 - Colas
 - Materiais para encadernação
 - Materiais para origami
-
 ### Resina e artesanato decorativo
 - Resinas
 - Moldes
 - Pigmentos
 - Ferramentas
 - Materiais decorativos
-
 ### Madeira e MDF
 - Peças de MDF
 - Madeira para artesanato
@@ -1928,7 +1633,6 @@
 - Pincéis
 - Ferramentas
 - Materiais para decoração
-
 ### Feltro, EVA e tecidos
 - Feltro
 - EVA
@@ -1937,7 +1641,6 @@
 - Colas
 - Moldes
 - Acessórios para artesanato
-
 ### Mosaico e artes em vidro
 - Pastilhas
 - Azulejos
@@ -1945,7 +1648,6 @@
 - Ferramentas
 - Rejuntes
 - Materiais para mosaico
-
 ### Modelismo e miniaturas
 - Miniaturas
 - Maquetes
@@ -1953,7 +1655,6 @@
 - Peças para modelismo
 - Ferramentas
 - Tintas e colas
-
 ### Colecionismo
 - Álbuns
 - Figurinhas
@@ -1962,7 +1663,6 @@
 - Miniaturas
 - Expositores
 - Organizadores
-
 ### Caligrafia e lettering
 - Canetas
 - Pincéis
@@ -1970,7 +1670,6 @@
 - Papéis
 - Cadernos
 - Materiais para caligrafia
-
 ### Couro e encadernação
 - Couro
 - Ferramentas
@@ -1978,7 +1677,6 @@
 - Linhas
 - Materiais para encadernação
 - Capas e acessórios
-
 ### Kits de hobbies e artesanato
 - Kits de pintura
 - Kits de desenho
@@ -1987,7 +1685,6 @@
 - Kits de bijuteria
 - Kits de cerâmica
 - Kits de artesanato
-
 ### Música e instrumentos musicais
 - Instrumentos musicais
 - Teclados e pianos
@@ -2009,23 +1706,18 @@
 - Estantes para partituras
 - Afinadores e metrônomos
 - Equipamentos de gravação musical
-
 ### Jogos de tabuleiro
 - Jogos de tabuleiro
 
-## Serviços
-
+## Serviços (tópico 27)
 ### Gráficas e impressão
-- Impressão digital
-- Impressão de fotos
-- Impressão de banners
+- Impressão
 - Cartões de visita
 - Convites personalizados
 - Etiquetas e adesivos
 - Placas e letreiros
 - Encadernação
 - Plastificação
-
 ### Impressão 3D e fabricação
 - Impressão 3D sob encomenda
 - Modelagem 3D
@@ -2033,7 +1725,6 @@
 - Corte a laser
 - Gravação a laser
 - Usinagem personalizada
-
 ### Personalização de produtos
 - Canecas personalizadas
 - Camisetas personalizadas
@@ -2042,16 +1733,13 @@
 - Bordados personalizados
 - Estamparia
 - Sublimação
-
 ### Design e criação
 - Criação de logotipos
 - Identidade visual
 - Artes para redes sociais
 - Convites digitais
 - Ilustrações personalizadas
-- Edição de fotos
-- Edição de vídeos
-
+- Edição
 ### Marketing e publicidade
 - Gestão de redes sociais
 - Tráfego pago
@@ -2059,7 +1747,6 @@
 - SEO
 - Copywriting
 - Consultoria de marketing
-
 ### Tecnologia e serviços digitais
 - Criação de sites
 - Desenvolvimento de aplicativos
@@ -2068,7 +1755,6 @@
 - Templates e temas
 - Automação digital
 - Softwares e licenças
-
 ### Cursos e produtos educacionais
 - Cursos online
 - Aulas particulares
@@ -2077,7 +1763,6 @@
 - Apostilas digitais
 - Materiais de estudo
 - Certificações
-
 ### Fotografia e audiovisual
 - Ensaios fotográficos
 - Fotografia de produtos
@@ -2085,16 +1770,13 @@
 - Edição audiovisual
 - Locação de equipamentos
 - Restauração de fotografias
-
 ### Serviços para empresas
 - Contabilidade online
-- Consultoria empresarial
-- Consultoria financeira
+- Consultoria
 - Serviços administrativos
 - Criação de apresentações
 - Tradução
 - Revisão de textos
-
 ### Serviços domésticos e personalizados
 - Costura sob medida
 - Ajustes de roupas
@@ -2102,7 +1784,6 @@
 - Personalização de presentes
 - Montagem de móveis
 - Organização residencial
-
 ### Eventos e festas
 - Convites digitais
 - Decoração personalizada
@@ -2111,8 +1792,7 @@
 - Fotografia e filmagem
 - Aluguel de equipamentos para eventos
 
-## Acessórios
-
+## Acessórios (tópico 29)
 ### Joias
 - Anéis
 - Colares
@@ -2122,7 +1802,6 @@
 - Tornozeleiras
 - Broches
 - Pingentes
-
 ### Bijuterias
 - Anéis
 - Colares
@@ -2131,33 +1810,19 @@
 - Conjuntos de bijuterias
 - Piercings falsos
 - Acessórios de cabelo com bijuteria
-
 ### Bolsas
-- Bolsas de mão
-- Bolsas de ombro
-- Bolsas transversais
-- Bolsas tote
-- Bolsas de festa
+- Bolsas
 - Mochilas
 - Pochetes
 - Clutches
 - Carteiras
-
 ### Cintos
-- Cintos femininos
-- Cintos masculinos
-- Cintos de couro
-- Cintos de tecido
-- Cintos decorativos
+- Cintos
 - Fivelas
-
 ### Óculos
-- Óculos de sol
-- Óculos de grau
-- Óculos de leitura
+- Óculos
 - Correntes para óculos
 - Estojos para óculos
-
 ### Acessórios para cabelo
 - Presilhas
 - Piranhas
@@ -2168,7 +1833,6 @@
 - Elásticos
 - Grampos
 - Pentes decorativos
-
 ### Lenços e acessórios de pescoço
 - Lenços
 - Echarpes
@@ -2177,7 +1841,6 @@
 - Xales
 - Gravatas
 - Laços
-
 ### Chapéus e acessórios de cabeça
 - Chapéus
 - Bonés
@@ -2186,7 +1849,6 @@
 - Viseiras
 - Toucas
 - Fascinators
-
 ### Acessórios de moda
 - Broches
 - Chaveiros
@@ -2196,16 +1858,14 @@
 - Abotoaduras
 - Suspensórios
 - Alfinetes decorativos
-
 ### Carteiras e pequenos acessórios
 - Carteiras
 - Porta-cartões
 - Porta-moedas
 - Porta-documentos
 - Porta-passaportes
-- Necessaires
 - Porta-chaves
-
+- Necessaires
 ### Acessórios para bolsas
 - Alças para bolsas
 - Organizadores de bolsa
@@ -2213,7 +1873,6 @@
 - Fechos
 - Fivelas
 - Capas para bolsas
-
 ### Acessórios para pés e pernas
 - Tornozeleiras
 - Correntes para pés
@@ -2221,8 +1880,7 @@
 - Polainas
 - Acessórios para calçados
 
-## Esportes
-
+## Esportes (tópico 30)
 ### Academia e musculação
 - Halteres
 - Anilhas
@@ -2235,7 +1893,6 @@
 - Luvas de treino
 - Cintos de musculação
 - Acessórios de academia
-
 ### Fitness e exercícios em casa
 - Esteiras
 - Bicicletas ergométricas
@@ -2245,7 +1902,6 @@
 - Steps
 - Bolas de exercício
 - Acessórios para treino funcional
-
 ### Corrida e caminhada
 - Relógios esportivos
 - Cintos de corrida
@@ -2254,7 +1910,6 @@
 - Bonés esportivos
 - Mochilas de hidratação
 - Acessórios para corrida
-
 ### Futebol
 - Bolas
 - Chuteiras
@@ -2263,7 +1918,6 @@
 - Redes
 - Uniformes
 - Acessórios para treinamento
-
 ### Ciclismo
 - Bicicletas
 - Capacetes
@@ -2273,7 +1927,6 @@
 - Garrafas
 - Bombas de ar
 - Ferramentas e acessórios para bicicletas
-
 ### Natação e esportes aquáticos
 - Maiôs e sungas
 - Óculos de natação
@@ -2283,7 +1936,6 @@
 - Boias
 - Acessórios para mergulho
 - Equipamentos de hidroginástica
-
 ### Lutas e artes marciais
 - Luvas de boxe
 - Bandagens
@@ -2293,7 +1945,6 @@
 - Faixas
 - Sacos de pancada
 - Aparadores de chute
-
 ### Esportes de quadra
 - Raquetes
 - Bolas
@@ -2302,7 +1953,6 @@
 - Petecas
 - Acessórios para tênis, badminton e vôlei
 - Equipamentos para basquete
-
 ### Yoga, pilates e alongamento
 - Tapetes de yoga
 - Blocos
@@ -2311,14 +1961,12 @@
 - Anéis de pilates
 - Rodas de yoga
 - Almofadas de meditação
-
 ### Esportes ao ar livre
 - Bastões de caminhada
 - Mochilas esportivas
 - Lanternas
 - Bússolas
 - Acessórios para trilha e caminhada
-
 ### Skate, patins e esportes urbanos
 - Skates
 - Patins
@@ -2328,14 +1976,12 @@
 - Cotoveleiras
 - Proteções
 - Peças e acessórios
-
 ### Esportes de aventura
 - Equipamentos de escalada
+- Equipamentos de rapel
 - Cordas
 - Mosquetões
-- Equipamentos de rapel
 - Acessórios para montanhismo
-
 ### Pesca
 - Varas de pesca
 - Molinetes
@@ -2345,7 +1991,6 @@
 - Iscas
 - Caixas de pesca
 - Acessórios de pesca
-
 ### Vestuário e acessórios esportivos
 - Roupas esportivas
 - Leggings
@@ -2358,7 +2003,6 @@
 - Munhequeiras
 - Garrafas e squeezes
 - Bolsas esportivas
-
 ### Suplementos e nutrição esportiva
 - Whey protein
 - Proteínas vegetais
@@ -2372,7 +2016,6 @@
 - Barras proteicas
 - Géis energéticos
 - Shakes e bebidas proteicas
-
 ### Recuperação e monitoramento
 - Pistolas massageadoras
 - Rolos de liberação miofascial
@@ -2382,8 +2025,7 @@
 - Monitores cardíacos
 - Balanças de bioimpedância
 
-## Jardinagem
-
+## Jardinagem (tópico 35)
 ### Vasos e jardineiras
 - Vasos
 - Cachepôs
@@ -2391,15 +2033,11 @@
 - Floreiras
 - Suportes para vasos
 - Pratos para vasos
-
 ### Plantas e sementes
-- Plantas ornamentais
-- Plantas frutíferas
-- Plantas aromáticas
+- Plantas
 - Hortaliças
 - Mudas
 - Bulbos
-
 ### Terra e substratos
 - Terra vegetal
 - Substratos
@@ -2409,7 +2047,6 @@
 - Condicionadores de solo
 - Casca de pinus
 - Pedras decorativas
-
 ### Ferramentas de jardinagem
 - Pás
 - Enxadas
@@ -2419,7 +2056,6 @@
 - Ancinho
 - Pulverizadores
 - Kits de ferramentas
-
 ### Irrigação e rega
 - Regadores
 - Mangueiras
@@ -2427,7 +2063,6 @@
 - Sistemas de irrigação
 - Gotejadores
 - Temporizadores de irrigação
-
 ### Cultivo e hortas
 - Kits para horta
 - Jardins verticais
@@ -2437,7 +2072,6 @@
 - Estufas
 - Telas de proteção
 - Tutores e suportes para plantas
-
 ### Decoração de jardins
 - Fontes
 - Estátuas e esculturas
@@ -2446,7 +2080,6 @@
 - Iluminação externa
 - Caminhos e bordaduras
 - Casinhas e comedouros para pássaros
-
 ### Cuidados e manutenção
 - Luvas de jardinagem
 - Aventais
@@ -2456,7 +2089,6 @@
 - Telas de sombreamento
 - Amarras para plantas
 - Identificadores de plantas
-
 ### Gramados e paisagismo
 - Grama
 - Mantas para jardim
@@ -2464,7 +2096,6 @@
 - Pedras para paisagismo
 - Pisos para jardim
 - Cercas decorativas
-
 ### Acessórios e organização
 - Bancadas de jardinagem
 - Carrinhos de transporte
@@ -2473,14 +2104,12 @@
 - Minhocários
 - Kits de jardinagem
 
-## Grow
-
+## Grow (tópico 36)
 ### Estufas e tendas
 - Grow tents
 - Estufas indoor
 - Armários de cultivo
 - Acessórios para estufas
-
 ### Iluminação
 - Painéis LED grow
 - Lâmpadas de cultivo
@@ -2488,7 +2117,6 @@
 - Reatores
 - Temporizadores
 - Acessórios de iluminação
-
 ### Ventilação e climatização
 - Exaustores
 - Ventiladores
@@ -2497,14 +2125,10 @@
 - Umidificadores
 - Desumidificadores
 - Termohigrômetros
-
 ### Vasos e recipientes
-- Vasos de cultivo
-- Vasos de tecido
-- Vasos autoirrigáveis
+- Vasos
 - Bandejas
 - Reservatórios
-
 ### Substratos e cultivo
 - Substratos
 - Fibra de coco
@@ -2513,7 +2137,6 @@
 - Argila expandida
 - Lã de rocha
 - Sistemas hidropônicos
-
 ### Nutrição e fertilização
 - Fertilizantes
 - Nutrientes para cultivo
@@ -2521,7 +2144,6 @@
 - Corretivos de pH
 - Enzimas
 - Suplementos para plantas
-
 ### Irrigação
 - Bombas de água
 - Sistemas de irrigação
@@ -2529,7 +2151,6 @@
 - Mangueiras
 - Reservatórios
 - Medidores de pH e EC
-
 ### Ferramentas e acessórios
 - Tesouras de poda
 - Pulverizadores
@@ -2538,15 +2159,12 @@
 - Amarras para plantas
 - Tutores
 - Redes de suporte
-
 ### Controle e monitoramento
 - Termômetros
 - Higrômetros
-- Medidores de pH
-- Medidores de EC
+- Medidores
 - Controladores ambientais
 - Temporizadores
-
 ### Colheita e pós-colheita
 - Tesouras de colheita
 - Redes de secagem
@@ -2554,13 +2172,11 @@
 - Potes herméticos
 - Medidores de umidade
 - Seladoras
-
 ### Extração e processamento
 - Prensas
 - Filtros
 - Materiais para extração
 - Acessórios de processamento
-
 ### Kits e sistemas completos
 - Kits grow indoor
 - Kits hidropônicos
@@ -2568,8 +2184,7 @@
 - Kits de ventilação
 - Kits de irrigação
 
-## Bazar
-
+## Bazar (tópico 131)
 ### Cozinha e utensílios
 - Panelas
 - Frigideiras
@@ -2587,33 +2202,27 @@
 - Peneiras
 - Abridores
 - Raladores
-
 ### Potes e armazenamento
-- Potes plásticos
-- Potes de vidro
-- Potes herméticos
-- Potes para mantimentos
+- Potes
 - Garrafas
 - Jarras
 - Marmitas
 - Lancheiras
 - Organizadores de alimentos
 - Porta-temperos
-
 ### Mesa posta
 - Jogos de jantar
 - Jogos de sobremesa
+- Jogos americanos
 - Aparelhos de jantar
 - Travessas
 - Tigelas
 - Bowls
 - Bandejas
 - Sousplats
-- Jogos americanos
 - Toalhas de mesa
 - Guardanapos
 - Porta-guardanapos
-
 ### Cama, mesa e banho
 - Jogos de cama
 - Lençóis
@@ -2624,11 +2233,9 @@
 - Mantas
 - Travesseiros
 - Protetores de colchão
-- Toalhas de banho
-- Toalhas de rosto
+- Toalhas
 - Tapetes de banheiro
 - Roupões
-
 ### Cortinas e decoração de janelas
 - Cortinas
 - Persianas
@@ -2637,19 +2244,15 @@
 - Trilhos
 - Suportes para cortinas
 - Prendedores e abraçadeiras
-
 ### Organização doméstica
 - Caixas organizadoras
 - Cestos
 - Gaveteiros
-- Organizadores de gaveta
-- Organizadores de armário
+- Organizadores
 - Cabides
 - Sapateiras
 - Prateleiras
 - Nichos
-- Organizadores multiuso
-
 ### Limpeza doméstica
 - Vassouras
 - Rodos
@@ -2663,7 +2266,6 @@
 - Mop
 - Varais
 - Pregadores
-
 ### Banheiro e lavanderia
 - Porta-sabonetes
 - Porta-escovas
@@ -2674,7 +2276,6 @@
 - Tábuas de passar
 - Capas para máquina de lavar
 - Organizadores de banheiro
-
 ### Decoração
 - Vasos decorativos
 - Quadros
@@ -2687,7 +2288,6 @@
 - Castiçais
 - Aromatizadores
 - Difusores
-
 ### Iluminação
 - Abajures
 - Luminárias
@@ -2696,11 +2296,9 @@
 - Lâmpadas
 - Cordões de luz
 - Lanternas
-
 ### Móveis e acessórios
 - Almofadas
 - Capas para almofadas
-
 ### Utilidades domésticas
 - Escadas
 - Ferramentas domésticas
@@ -2712,35 +2310,29 @@
 - Capachos
 - Tapetes
 - Capas protetoras
-
 ### Jardim e área externa
 - Capas para móveis
 - Almofadas para área externa
 - Vasos decorativos
 - Toalhas de piscina
 - Acessórios para churrasco
-
 ### Artigos para festas
 - Descartáveis
 - Pratos e copos para festa
 - Talheres descartáveis
 - Balões
 - Enfeites
-- Descartáveis decorados
 - Forminhas
 - Artigos para confeitaria
 - Embalagens para presentes
-
 ### Artigos sazonais
-- Decoração de Natal
-- Decoração de Páscoa
-- Decoração de Halloween
+- Decoração
 - Artigos juninos
 - Enfeites temáticos
 - Produtos para datas comemorativas
 
-## Livros
-
+## Livros (tópico 28)
+### _
 - Literatura clássica universal
 - Filosofia
 - Psicologia
