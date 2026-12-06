@@ -59,6 +59,6 @@
  "titulo": {
   "regra": "so 'o que e o produto + nome da marca' (ex: shampoo john frieda), sem modelo/linha/detalhes extras; conferido contra o anuncio antes de postar; nunca abreviar a marca (jf)",
   "fonte": "67967035 (06/12)",
-  "excecao": "eletrodomestico e eletroportatil pode incluir a potencia (ex: secador taiff 2000w) (67981278)"
+  "excecao": "pode incluir: potencia em eletrodomestico/eletroportatil (secador taiff 2000w, 67981278); peso em racao de pet (racao x 10kg, 67981784); peso em creatina e whey (67982362)"
  }
 }
