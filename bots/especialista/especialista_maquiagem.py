@@ -94,18 +94,34 @@ def main():
     marcas = sorted((m for m in por_marca if m and m != "panvel"), key=lambda m: -len(por_marca[m]))[:maxm]
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d")
     cands, erros, consultas, seguidos = [], 0, 0, 0
-    for m in marcas:
-        if limite and time.time() > limite: print("tempo esgotado, parando nas marcas ja feitas"); break
-        achados = []
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    def consultar(m):
+        if limite and time.time() > limite: return m, None, "tempo"
+        ach, n = [], 0
         try:
             for pg in (1, 2):
-                nodes = E.shopee(m, pg, app, sec); consultas += 1; achados += nodes; seguidos = 0
+                nodes = E.shopee(m, pg, app, sec); n += 1; ach += nodes
                 if len(nodes) < 50: break
                 time.sleep(0.4)
+            time.sleep(0.4)
+            return m, ach, n
         except Exception as e:
-            erros += 1; seguidos += 1; print("erro marca %s: %s" % (m, str(e)[:120]), file=sys.stderr)
-            if seguidos >= 8: avisar("API da Shopee falhando (%d erros seguidos): %s" % (erros, str(e)[:100])); sys.exit(3)
-            continue
+            return m, None, str(e)[:120]
+    resultados = {}
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        futs = [ex.submit(consultar, m) for m in marcas]
+        for f in as_completed(futs):
+            m, ach, info = f.result()
+            if ach is None:
+                if info == "tempo": continue
+                erros += 1; seguidos += 1; print("erro marca %s: %s" % (m, info), file=sys.stderr)
+                if seguidos >= 12: avisar("API da Shopee falhando (%d erros seguidos): %s" % (erros, info[:100])); os._exit(3)
+            else:
+                seguidos = 0; consultas += info; resultados[m] = ach
+    print("marcas consultadas: %d de %d" % (len(resultados), len(marcas)))
+    for m in marcas:
+        if m not in resultados: continue
+        achados = resultados[m]
         for ref in por_marca[m]:
             melhor = None
             for c in achados:
@@ -120,7 +136,6 @@ def main():
                               "link_ref": ref["link"], "shopee_nome": c["productName"], "shopee_preco": cp, "desconto_pct": pct,
                               "extrema": pct >= EXTREMA_PCT, "shopee_loja": c.get("shopName"), "shopee_nota": c.get("ratingStar"),
                               "link_afiliado": c.get("offerLink"), "imagem": c.get("imageUrl")})
-        time.sleep(0.4)
     SAIDA.write_text(json.dumps({"data": hoje, "tabelas": datas, "consultas": consultas, "candidatos": cands}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("marcas: %d, consultas: %d, candidatos: %d (extremas: %d), tabelas: %s" % (len(marcas), consultas, len(cands), sum(c["extrema"] for c in cands), datas))
     if "--sem-envio" not in sys.argv:
