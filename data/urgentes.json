@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T19:54:12.440335+00:00",
-   "message_id": null,
-   "titulo": "PRA MARATONAR O GTA NOVO 🪑",
-   "texto_original": "PRA MARATONAR O GTA NOVO 🪑\n\nCadeira Gamer Lancer Preta e Branca Healer\n\n💵 De R$ 1.100 por R$ 425 (-61%)\n🎟️ Resgate os cupons: GMMELI + cupom no anúncio\n\n👉 https://meli.la/16MrJnu",
-   "preco": 425.0,
-   "preco_de": 1100.0,
-   "link_original": "https://www.mercadolivre.com.br/cadeira-gamer-lancer-preta-healer/p/MLB18628781",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220484",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T16:55:20.488963-03:00"
-  },
-  {
    "ts": "2026-12-05T19:55:11.596479+00:00",
    "message_id": null,
    "titulo": "PRA TE AJUDAR A MANTER O SHAPE EM DEZEMBRO",
@@ -1274,6 +1259,16 @@
    "link_original": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-a-bateria-21v-38-bivolt-1400-rpm-com-acessorios-e-maleta-tb-21pzw-the-black-tools/p/MLB60012839",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220952"
+  },
+  {
+   "ts": "2026-12-06T20:04:51.820881+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "SÓ CUIDADO PRA NÃO FURAR O CANO DO VIZINHO",
+   "preco": 93.11,
+   "preco_de": 374.0,
+   "link_original": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-bateria-mondial-12v-fpf-06m/p/MLB33381743",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139911"
   }
  ]
 }
