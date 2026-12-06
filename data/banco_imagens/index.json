@@ -544,5 +544,26 @@
   "msg_id": null,
   "aprovada_por": null,
   "status": "pendente"
+ },
+ "MLB29723733": {
+  "arquivo": "img/relogio_garmin.jpg",
+  "titulo": "relógio garmin",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "meli.la/2apvdqt": {
+  "arquivo": "img/relogio_garmin.jpg",
+  "titulo": "relógio garmin",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
+ },
+ "t:relogio garmin": {
+  "arquivo": "img/relogio_garmin.jpg",
+  "titulo": "relógio garmin",
+  "msg_id": null,
+  "aprovada_por": null,
+  "status": "pendente"
  }
 }

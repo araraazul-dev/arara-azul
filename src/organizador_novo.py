@@ -85,10 +85,16 @@ def main():
             if k not in melhor or (p is not None and (melhor[k].get("preco") is None or p < melhor[k]["preco"])):
                 melhor[k] = it
         posts = sorted(melhor.values(), key=lambda x: (s["topicos"].index(x["topico"]), x.get("ts") or ""))
+        if not posts and agora < t_slot:
+            # sem itens ainda: nao fecha o slot antes da hora, tenta de novo no proximo ciclo
+            print("slot %s sem itens por enquanto (tenta de novo ate %s)" % (chave, s["horario"])); continue
         est["feitos"][chave] = True
         for tp in s["topicos"]:
             est["cursor"][tp] = agora.isoformat()
         if not posts:
+            entregas.append({"slot": chave, "topicos": s["topicos"], "rodada": s.get("rodada"), "acionou_em": agora.isoformat(),
+                             "comecou_em": None, "postou_em": agora.isoformat(), "itens": 0, "obs": "sem itens novos"})
+            alerta("slot %s (%s) sem itens novos no digest: nada a postar" % (chave, ",".join(s["topicos"])), est, "vazio-%s-%s" % (hoje, chave))
             print("slot %s sem itens" % chave); continue
         ent = {"slot": chave, "topicos": s["topicos"], "rodada": s.get("rodada"),
                "acionou_em": agora.isoformat(), "comecou_em": None, "postou_em": None, "itens": len(posts)}
