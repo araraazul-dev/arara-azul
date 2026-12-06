@@ -9345,5 +9345,31 @@
   "veredito": "ok",
   "topico_sugerido": "general",
   "fonte": "https://t.me/pobres/46863"
+ },
+ {
+  "ts": "2026-12-06T11:27:59.599077+00:00",
+  "message_id": null,
+  "titulo": "PRECIN BOM NO ÓLEO DE 100ML",
+  "texto_original": "PRECIN BOM NO ÓLEO DE 100ML\n\n💧 Óleo Capilar Koleston Poderoso 9 em 1-100ml\n\n🔥 POR 24,99\n🔗 https://amzn.divulgador.link/UAU60fNN",
+  "preco": 24.99,
+  "preco_de": 49.99,
+  "link_original": "https://www.amazon.com.br/Koleston-%C3%93leo-Poderoso/dp/B0FWKQ6RGY",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139749"
+ },
+ {
+  "ts": "2026-12-06T11:28:06.253779+00:00",
+  "message_id": 546,
+  "titulo": "SEU CABELO TÁ PEDINDO ESSE ÓLEO 🧴",
+  "texto_original": "SEU CABELO TÁ PEDINDO ESSE ÓLEO 🧴\ne a carteira nem reclama\n\nÓleo Capilar Koleston Poderoso 9 em 1 100ml\n\n💵 R$ 24,99\n\n👉 https://amzlink.to/az0Nk0031xVwo",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Koleston-%C3%93leo-Poderoso/dp/B0FWKQ6RGY",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220678"
  }
 ]
