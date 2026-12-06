@@ -15,6 +15,7 @@ o token do bot e o id do grupo chegam por variaveis de ambiente
 Rodando local para teste:  CURADORIA_DRY_RUN=1 python3 src/curadoria.py
 """
 
+import unicodedata
 import html
 import json
 import os
