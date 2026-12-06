@@ -73,7 +73,7 @@ def casa(ref_nome, ref_marca, cand_nome):
 
 def shopee(keyword, pagina=1, app=None, sec=None):
     import urllib.request
-    q = ('{productOfferV2(keyword:%s,limit:50,page:%d,sortType:2){nodes{productName price priceMin priceMax shopName shopType ratingStar sales offerLink productLink imageUrl}}}'
+    q = ('{productOfferV2(keyword:%s,limit:50,page:%d,sortType:2){nodes{productName price priceMin priceMax priceDiscountRate shopName shopType ratingStar sales offerLink productLink imageUrl}}}'
          % (json.dumps(keyword), pagina))
     p = json.dumps({"query": q}, separators=(",", ":")); ts = str(int(time.time()))
     sig = hashlib.sha256((app + ts + p + sec).encode()).hexdigest()
