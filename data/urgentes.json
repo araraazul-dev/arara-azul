@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T13:19:41.875144+00:00",
-   "message_id": 274,
-   "titulo": "Tênis Freeday Fractal Último 34",
-   "texto_original": "Tênis Freeday Fractal Último 34\n\nDe R$ 299 Por R$ 87 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/2Y4RQdS",
-   "preco": 87.0,
-   "preco_de": 299.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-hocks-pulsus-original-mascfem-varias-cores-nf/up/MLBU4173631772",
-   "marketplace": "ml",
-   "veredito": "duvida",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154601",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T10:20:01.373033-03:00"
-  },
-  {
    "ts": "2026-12-05T13:19:55.103719+00:00",
    "message_id": 278,
    "titulo": "Tênis Freeday Último 37",
@@ -1499,6 +1484,21 @@
    "fonte": "https://t.me/lobaopromo/220718",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T09:40:55.843578-03:00"
+  },
+  {
+   "ts": "2026-12-06T12:53:14.179174+00:00",
+   "message_id": null,
+   "titulo": "Deo Colônia Natura Hoje Masculino 100ml",
+   "texto_original": "Deo Colônia Natura Hoje Masculino 100ml\n\nDe R$ 169 por R$ 62 em 3x 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1bCE1Pi",
+   "preco": 62.0,
+   "preco_de": 169.0,
+   "link_original": "https://www.mercadolivre.com.br/deo-colonia-natura-hoje-masculino-100ml/p/MLB19380821",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "general",
+   "fonte": "https://t.me/promonocontext/154855",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T09:53:15.650943-03:00"
   }
  ]
 }
