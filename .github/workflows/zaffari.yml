@@ -1,12 +1,12 @@
 name: Bot 1 Zaffari (tabela diaria, um run por corredor)
 # Ela nao quer carnes, congelados, frios, hortifruti nem padaria (67612854): so os corredores
-# que o grupo posta. Um job por corredor, cada um comeca em horario aleatorio entre 4h00 e ~4h40 BRT
-# (07:00 UTC + espera aleatoria). Maquinas diferentes = IPs diferentes e menos 429. Um job final
+# que o grupo posta. Um job por corredor, cada um comeca em horario aleatorio entre 1h00 e 3h30 BRT
+# (04:00 UTC + espera aleatoria ate 2h30), varredura de ate 50 min; o ENVIO da tabela fica as 5h00 BRT (68514813). Maquinas diferentes = IPs diferentes e menos 429. Um job final
 # junta os parciais e envia a tabela ao adm; se algum corredor falhar, o aviso sai no adm e a
 # tabela nao e enviada (bots 3/4 usam a anterior). Gratis (repo publico).
 on:
   schedule:
-    - cron: "0 7 * * *"
+    - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       aleatorio:
@@ -18,7 +18,7 @@ on:
 jobs:
   varrer:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 240
     strategy:
       fail-fast: false
       matrix:
@@ -30,7 +30,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
         run: |
           ARGS=""
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria 2400"; fi
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria 9000"; fi
           if [ "${{ github.event.inputs.forcar_erro }}" = "sim" ]; then python3 bots/zaffari/bot_zaffari.py --forcar-erro; fi
           python3 bots/zaffari/bot_zaffari.py --corredor "${{ matrix.corredor }}" --segundos 3000 $ARGS
       - name: Guarda o parcial
@@ -63,6 +63,10 @@ jobs:
           pattern: parcial-*
           path: /tmp/art
           merge-multiple: true
+      - name: Espera ate 5h00 BRT (08:00 UTC) para enviar a tabela
+        run: |
+          ALVO=$(date -u -d "08:00" +%s); AGORA=$(date -u +%s)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ $AGORA -lt $ALVO ]; then sleep $((ALVO-AGORA)); fi
       - name: Junta os corredores e envia ao adm
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
