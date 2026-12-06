@@ -41,5 +41,16 @@
   "comecou_em": null,
   "postou_em": "2026-12-06T12:56:00-03:00",
   "itens": 10
+ },
+ {
+  "slot": "13:30",
+  "topicos": [
+   "eletronicos"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-06T13:16:40.836968-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 17
  }
 ]
