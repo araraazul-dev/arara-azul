@@ -1,61 +1,63 @@
 {
- "gerado_em": "2026-12-06T15:15:36.562256-03:00",
- "slot": "15:30",
+ "gerado_em": "2026-12-06T16:48:47.562146-03:00",
+ "slot": "17:00",
  "topicos": [
-  "makes"
+  "viagens",
+  "camping",
+  "carros"
  ],
  "posts": [
   {
-   "ts": "2026-12-06T12:06:03.926283+00:00",
+   "ts": "2026-12-06T12:57:29.928355+00:00",
    "message_id": null,
-   "titulo": "CHEGA DAS ROUPAS FICAREM PARECENDO 🔌",
-   "texto_original": "CHEGA DAS ROUPAS FICAREM PARECENDO 🔌\n\nFerro de Passar Seco/Vapor Electrolux Efficient Base antiaderente\n\n💵 De R$ 151 por R$ 98 (-35%)\n\n👉 https://meli.la/1YVPbw5",
-   "preco": 98.0,
-   "preco_de": 151.0,
-   "link_original": "https://www.mercadolivre.com.br/ferro-de-passar-secovapor-electrolux-efficient-base-antiaderente-vapor-vertical-extra-1200w-esi11/p/MLB19867726",
+   "titulo": "PRA FAZER SEU MOCHILÃO NA EUROPA",
+   "texto_original": "PRA FAZER SEU MOCHILÃO NA EUROPA\n\nMochila Cargueira Impermeável Trilha Camping Viagem Reforcada 65+5l Joyfox\n\nde 299,00 por 176,26 no pix\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1osVJMs\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+   "preco": 176.26,
+   "preco_de": 299.0,
+   "link_original": "https://www.mercadolivre.com.br/mochila-cargueira-impermeavel-trilha-camping-viagem-reforcada-655l-cor-laranja-desenho-do-tecido-nylon-joyfox/p/MLB61821833",
    "marketplace": "ml",
    "veredito": "ok",
-   "topico": "makes",
-   "fonte": "https://t.me/lobaopromo/220696"
+   "topico": "camping",
+   "fonte": "https://t.me/ClubeKotas/51469"
   },
   {
-   "ts": "2026-12-06T12:53:39.257136+00:00",
+   "ts": "2026-12-06T03:07:07.536664+00:00",
    "message_id": null,
-   "titulo": "ESSE É PARA AS PODEROSAS",
-   "texto_original": "ESSE É PARA AS PODEROSAS\n\n🌬 Perfume Carolina Herrera Good Girl Blush Elixir 30ml\n\n🔥 DE 548 | POR 314,10 em até 6x\n🎟 CUPOM: 9LMELI\n\n🔗 https://meli.la/2fp9gWt",
-   "preco": 314.1,
-   "preco_de": 548.0,
-   "link_original": "https://www.mercadolivre.com.br/elixir-de-blush-feminino-carolina-herrera-good-girl-edp-30-ml/p/MLB37640138",
+   "titulo": "BBB NO CARRO TAMBÉM ",
+   "texto_original": "BBB NO CARRO TAMBÉM \n\n📷 Câmera Veicular Dashcam 3 Lentes DVR HD 1080p\n\n🔥 DE 90,58 | POR 76,99\n🔗 https://meli.la/1LW2nKK",
+   "preco": 76.99,
+   "preco_de": 90.58,
+   "link_original": "https://www.mercadolivre.com.br/3-camera-wifi-automotiva-veicular-carro-com-hd-noturna-1080p-icarbonx/p/MLB56330062",
    "marketplace": "ml",
    "veredito": "ok",
-   "topico": "makes",
-   "fonte": "https://t.me/gatunopromos/139781"
+   "topico": "carros",
+   "fonte": "https://t.me/gatunopromos/139710"
   },
   {
-   "ts": "2026-12-06T15:02:06.051821+00:00",
+   "ts": "2026-12-06T18:22:15.845498+00:00",
    "message_id": null,
-   "titulo": "O PRECIN DOS GLOSS",
-   "texto_original": "O PRECIN DOS GLOSS\n\n✅ Kit Fran Chillicake Kit By Franciny Ehlke\n\n🔥 DE 79 | POR 25,61 (6,40 cada)\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1baAmmG\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
-   "preco": 25.61,
-   "preco_de": 79.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
+   "titulo": "CHEGA DE LAVAR CARRO NO BALDINHO 🧽",
+   "texto_original": "CHEGA DE LAVAR CARRO NO BALDINHO 🧽\n\nLavadora de Alta Pressão Mondial 2000 Psi 1800W\n\n💵 De R$ 679 por R$ 418 (-38%) no Pix\n🎟️ Resgate o cupom: ZTMELI\n\n↪️ Selecione Pix no pagamento\n\n👉 https://meli.la/1kLRXts",
+   "preco": 418.0,
+   "preco_de": 920.9,
+   "link_original": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-mondial-2000-psi-1800w/up/MLBU4968177782",
    "marketplace": "ml",
    "veredito": "ok",
-   "topico": "makes",
-   "fonte": "https://t.me/ClubeKotas/51523"
+   "topico": "carros",
+   "fonte": "https://t.me/lobaopromo/220908"
   },
   {
-   "ts": "2026-12-06T16:48:11.067183+00:00",
+   "ts": "2026-12-06T19:19:43.916550+00:00",
    "message_id": null,
-   "titulo": "TU NÃO SE RENDE PRO ALONGAMENTO ",
-   "texto_original": "TU NÃO SE RENDE PRO ALONGAMENTO \n\n✅ Máscara de Cílios à Prova D'água Cílios Sensacionais Maybelline 9,5ml\n\n🔥 DE 87,19 | POR 19\n🔗 https://amzn.divulgador.link/SL1o63vO",
-   "preco": 19.0,
-   "preco_de": 87.19,
-   "link_original": "https://www.amazon.com.br/M%C3%A1scara-C%C3%ADlios-Sensacionais-Prova-Maybelline/dp/B077BY5XQH",
-   "marketplace": "amazon",
+   "titulo": "CHEGA DE PEDIR FAVOR PRO FRENTISTA 🔌",
+   "texto_original": "CHEGA DE PEDIR FAVOR PRO FRENTISTA 🔌\n\nCalibrador Portátil Mini Compressor Encher Pneu Bomba De Ar\n\n💵 De R$ 158 por R$ 73 (-54%)\n🎟️ CUPOM CORREQUETEM\n\n👉 https://meli.la/2xoHt9V",
+   "preco": 73.0,
+   "preco_de": 158.0,
+   "link_original": "https://www.mercadolivre.com.br/calibrador-portatil-mini-compressor-encher-pneu-bomba-de-ar/up/MLBU3016354230",
+   "marketplace": "ml",
    "veredito": "ok",
-   "topico": "makes",
-   "fonte": "https://t.me/gatunopromos/139856"
+   "topico": "carros",
+   "fonte": "https://t.me/lobaopromo/220937"
   }
  ]
 }
