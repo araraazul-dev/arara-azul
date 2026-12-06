@@ -1,13 +1,9 @@
-name: Especialista por topico
-# sem cron (o cron do GitHub nao dispara): acionado por workflow_dispatch pelo wake do agente, um topico por vez
+name: Especialista carros
+# topico 19, slot 11:00 BRT. Sem cron (o cron do GitHub nao dispara): o wake do agente aciona por workflow_dispatch ~15 min antes do slot
 on:
-  workflow_dispatch:
-    inputs:
-      topico:
-        description: "topico (chave de data/especialistas_topicos.json)"
-        required: true
+  workflow_dispatch: {}
 concurrency:
-  group: especialista-topico-${{ github.event.inputs.topico }}
+  group: especialista-carros
 jobs:
   especialista:
     runs-on: ubuntu-latest
@@ -16,17 +12,17 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - name: Busca por categoria
+      - name: Busca por categoria (carros)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
-        run: python3 bots/especialista/especialista_topico.py --topico "${{ github.event.inputs.topico }}" --segundos 600
+        run: python3 bots/especialista/especialista_carros.py --segundos 600
       - name: Guarda candidatos
         run: |
           git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
-          git add bots/especialista/candidatos_topico_*.json
+          git add bots/especialista/candidatos_topico_carros.json
           git diff --cached --quiet || {
-            git commit -qm "especialista ${{ github.event.inputs.topico }}: candidatos [skip ci]"
+            git commit -qm "especialista carros: candidatos [skip ci]"
             for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep $((RANDOM%8+2)); done
           }

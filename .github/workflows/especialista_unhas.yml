@@ -1,0 +1,28 @@
+name: Especialista unhas
+# topico 22, slot 11:30 BRT. Sem cron (o cron do GitHub nao dispara): o wake do agente aciona por workflow_dispatch ~15 min antes do slot
+on:
+  workflow_dispatch: {}
+concurrency:
+  group: especialista-unhas
+jobs:
+  especialista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Busca por categoria (unhas)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python3 bots/especialista/especialista_unhas.py --segundos 600
+      - name: Guarda candidatos
+        run: |
+          git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
+          git add bots/especialista/candidatos_topico_unhas.json
+          git diff --cached --quiet || {
+            git commit -qm "especialista unhas: candidatos [skip ci]"
+            for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep $((RANDOM%8+2)); done
+          }

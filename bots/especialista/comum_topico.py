@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""ESPECIALISTA POR TOPICO (um por topico do grupo). Busca por CATEGORIA/produto (lista de palavras genericas em
+"""MODULO COMUM dos especialistas por topico (cada topico tem seu proprio especialista_<topico>.py e workflow proprio; aqui so o codigo de busca/filtro compartilhado).
+ESPECIALISTA POR TOPICO (um por topico do grupo). Busca por CATEGORIA/produto (lista de palavras genericas em
 data/especialistas_topicos.json), SEM marca em nenhuma etapa. Fonte gratis: API de afiliados da Shopee (ja devolve o link de afiliado dela).
 Referencia "de" = preco listado com o desconto real da propria Shopee (priceDiscountRate); so entra item com desconto real, loja boa (Mall, nota >= 4.5)
 e limiar de data/config_regras.json. Saida: bots/especialista/candidatos_topico_<topico>.json (quem posta le este arquivo).
@@ -11,10 +12,8 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import especialista as E
 
-def main():
-    topico = sys.argv[sys.argv.index("--topico") + 1]
+def rodar(topico, cfg):
     limite = time.time() + int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else time.time() + 600
-    cfg = json.loads((E.ROOT / "data" / "especialistas_topicos.json").read_text(encoding="utf-8"))[topico]
     app, sec = os.environ.get("SHOPEE_APP_ID", "").strip(), os.environ.get("SHOPEE_SECRET", "").strip()
     if not app or not sec: E.avisar("faltam secrets Shopee (%s)" % topico); sys.exit(2)
     cands, erros, seg, vistos = [], 0, 0, set()
@@ -50,5 +49,3 @@ def main():
     print("topico %s: %d buscas, %d candidatos, %d erros" % (topico, len(cfg["kw"]), len(cands), erros))
     if cands: print("amostra:", json.dumps(cands[0], ensure_ascii=False)[:400])
 
-if __name__ == "__main__":
-    main()
