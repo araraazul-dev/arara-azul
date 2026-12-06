@@ -1,69 +1,56 @@
 {
- "gerado_em": "2026-12-05T21:15:42.662370-03:00",
+ "gerado_em": "2026-12-05T21:46:02.253550-03:00",
  "entregas": [
   {
-   "gerado_em": "2026-12-05T21:15:42.662370-03:00",
+   "gerado_em": "2026-12-05T21:46:02.253550-03:00",
    "turno": "noite",
-   "slot_horario": "21:30",
+   "slot_horario": "22:00",
    "topicos": [
-    "makes"
+    "grow",
+    "jardinagem"
    ],
    "posts": [
     {
-     "ts": "2026-12-05T22:29:07.277624+00:00",
+     "ts": "2026-12-06T00:24:18.600931+00:00",
      "message_id": null,
-     "titulo": "IMAGINA ACABA A BATERIA NO MEIO DO GTA....",
-     "texto_original": "IMAGINA ACABA A BATERIA NO MEIO DO GTA....\n\n🎮 Base de Carregamento Dualsense PlayStation 5\n\n🔥 DE 249 | POR 177,65 no Pix\n🔗 https://amzn.divulgador.link/R7bCbZbA",
-     "preco": 177.65,
-     "preco_de": 249.0,
-     "link_original": "https://www.amazon.com.br/Base-Carregamento-Do-Dualsense-PlayStation/dp/B09JH4PD8Q",
-     "marketplace": "amazon",
-     "veredito": "ok",
-     "topico": "makes",
-     "fonte": "https://t.me/gatunopromos/139668",
-     "slot_horario": "21:30"
-    },
-    {
-     "ts": "2026-12-05T23:58:22.793349+00:00",
-     "message_id": null,
-     "titulo": "Boné Tommy Hilfiger Classic",
-     "texto_original": "Boné Tommy Hilfiger Classic\n\nDe R$ 319 Por R$ 132 no Pix 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1ASoqAL",
-     "preco": 132.0,
-     "preco_de": 319.0,
-     "link_original": "https://www.mercadolivre.com.br/bone-tommy-hilfiger-masculino-classic-cap-flag-tape-vermelho/up/MLBU3379478063",
+     "titulo": "ESSAS SÃO PRA USAR NO DATE",
+     "texto_original": "ESSAS SÃO PRA USAR NO DATE\nloja oficial do meli \n\nKit 6 Cuecas Boxer Lupo Microfibra s/ costura\n- aplique o cupom de 15% OFF do anuncio \n\nde 199,98 por 106,80 no pix\nhttps://meli.la/2HNTWPE",
+     "preco": 106.8,
+     "preco_de": 199.98,
+     "link_original": "https://www.mercadolivre.com.br/kit-4-cuecas-boxer-polo-wear-microfibra-poliamida-masculina/up/MLBU5949128167",
      "marketplace": "ml",
      "veredito": "ok",
      "topico": "general",
-     "fonte": "https://t.me/promonocontext/154793",
-     "slot_horario": "21:30"
+     "fonte": "https://t.me/pobres/46859",
+     "slot_horario": "22:00"
     },
     {
-     "ts": "2026-12-06T00:12:16.603549+00:00",
+     "ts": "2026-12-06T00:24:19.364710+00:00",
      "message_id": null,
-     "titulo": "Kit Celebre O Boticário 2 Itens",
-     "texto_original": "Kit Celebre O Boticário 2 Itens\n\nDe R$ 177 por R$ 119 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/32z98W9",
-     "preco": 119.0,
-     "preco_de": 177.0,
-     "link_original": "https://www.mercadolivre.com.br/celebre-masculino-kit-presente-o-boticario-2-itens/up/MLBU5365312151",
+     "titulo": "VAI QUE O DATE DÁ CERTO 🩲",
+     "texto_original": "VAI QUE O DATE DÁ CERTO 🩲\ne a cueca furada fica em casa\n\nKit 6 Cuecas Boxer Lupo Microfibra s/ costura\n\n💵 De R$ 199,98 por R$ 106,80 (-47%) no Pix\n🎟️ Resgate o cupom de 15% OFF no anúncio\n\nLoja Oficial Lupo no ML\n👉 https://meli.la/1AYkftP",
+     "preco": 106.8,
+     "preco_de": 199.98,
+     "link_original": "https://www.mercadolivre.com.br/kit-6-cuecas-boxer-trifil-am-lisa-cos-largo/up/MLBU3534133851",
      "marketplace": "ml",
      "veredito": "ok",
      "topico": "general",
-     "fonte": "https://t.me/promonocontext/154802",
-     "slot_horario": "21:30"
+     "fonte": "https://t.me/lobaopromo/220583",
+     "slot_horario": "22:00"
     },
     {
-     "ts": "2026-12-06T00:15:42.401809+00:00",
+     "ts": "2026-12-06T00:24:57.330249+00:00",
      "message_id": null,
-     "titulo": "Magnésio Inositol 210g Body Action",
-     "texto_original": "Magnésio Inositol 210g Body Action\n\nDe R$ 72 Por R$ 42 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2hGutg8",
-     "preco": 42.0,
-     "preco_de": 72.0,
-     "link_original": "https://www.mercadolivre.com.br/mineralvitamina-bodyaction-nutri-science-magnesio-e-inositol-taurina-melatonina-210g-em-po-sabor-maracuja-x-210g/p/MLB35959035",
+     "titulo": "Relógio Technos Steel",
+     "texto_original": "Relógio Technos Steel\n\nDe R$ 385 por R$ 234 💵\nAtive o cupom de 12% na página 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1LYHnZb",
+     "preco": 234.0,
+     "preco_de": 385.0,
+     "link_original": "https://www.mercadolivre.com.br/relogio-technos-masculino-steel-aco-prata-azul-analogico-50m/up/MLBU4409376975",
      "marketplace": "ml",
      "veredito": "ok",
      "topico": "general",
-     "fonte": "https://t.me/promonocontext/154803",
-     "slot_horario": "21:30"
+     "fonte": "https://t.me/promonocontext/154805",
+     "slot_horario": "22:00"
     }
    ]
   }
