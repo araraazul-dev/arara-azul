@@ -18725,5 +18725,45 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/155035"
+ },
+ {
+  "ts": "2026-12-06T21:01:12.288005+00:00",
+  "message_id": 683,
+  "titulo": "MEU COMPANHEIRO DE VIAGEM",
+  "texto_original": "MEU COMPANHEIRO DE VIAGEM\n\nInternet Via Satélite Starlink Mini X\n\nPor R$ 371 💵\nUse o Cupom: PROMOTECH 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2E9ur8h",
+  "preco": 371.0,
+  "preco_de": 371.0,
+  "link_original": "https://www.mercadolivre.com.br/starlink-mini-x-internet-via-satelite-com-antena-mini-e-roteador-wi-fi-6/p/MLB65276331",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$371.00 nao esta abaixo de nenhuma referencia (outros sites R$159-399, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina diverge do post (R$403.88 vs R$371.00): posta com o preco do canal, causa registrada",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155036"
+ },
+ {
+  "ts": "2026-12-06T21:01:17.491853+00:00",
+  "message_id": null,
+  "titulo": "AI TEU CAFE DA MANHÃ",
+  "texto_original": "AI TEU CAFE DA MANHÃ\n\n🥣 Nescau Cereal Matinal Tradicional 770g\n\n🔥 DE 32 | POR 17,76\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/D5ixd1dC",
+  "preco": 17.76,
+  "preco_de": 32.0,
+  "link_original": "https://www.amazon.com.br/Cereal-Matinal-Tradicional-Nescau-770g/dp/B081QVY2TD",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 44.5% (de R$32.00 por R$17.76, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139922"
  }
 ]
