@@ -19425,5 +19425,45 @@
   "de_fonte": "post",
   "topico_sugerido": "domesticos",
   "fonte": "https://t.me/gatunopromos/139933"
+ },
+ {
+  "ts": "2026-12-06T22:15:05.978611+00:00",
+  "message_id": 685,
+  "titulo": "PRA CURTIR COM A GALERA",
+  "texto_original": "PRA CURTIR COM A GALERA\n\nCaixa de som Boombox Philco Extreme Bluetooth V.5.4 300W PBX01\n\nPor R$ 755 💵\nUse o Cupom: PROMOTECH 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2cypayf",
+  "preco": 755.0,
+  "preco_de": 755.0,
+  "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-philco-extreme-bluetooth-v54-300w-pbx01/p/MLB53878745",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$755.00 nao esta abaixo de nenhuma referencia (outros sites R$136-289, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina diverge do post (R$857.28 vs R$755.00): posta com o preco do canal, causa registrada",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/155063"
+ },
+ {
+  "ts": "2026-12-06T22:15:08.767910+00:00",
+  "message_id": null,
+  "titulo": "JÁ DEIXA NO JEITO, QUE UMA HORA TU USA",
+  "texto_original": "JÁ DEIXA NO JEITO, QUE UMA HORA TU USA\n\n🧰 Furadeira Parafusadeira De Impacto 48v Brushless 10mm\n\n🔥 DE 319 | POR 127\n🎟 CUPOM: MELIB5\n\n🔗 https://meli.la/2jFePV8",
+  "preco": 127.0,
+  "preco_de": 319.0,
+  "link_original": "https://www.mercadolivre.com.br/furadeira-parafusadeira-de-impacto-48v-brushless-10mm/up/MLBU5069561553",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 60.2% (de R$319.00 por R$127.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139935"
  }
 ]

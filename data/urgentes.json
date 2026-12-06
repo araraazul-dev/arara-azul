@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T03:07:04.579645+00:00",
-   "message_id": null,
-   "titulo": "JÁ ESCOLHE ONDE TU VAI DAR UMA PINTADA",
-   "texto_original": "JÁ ESCOLHE ONDE TU VAI DAR UMA PINTADA\n\n🎨 Pistola De Pintura 400w Profissional Elétrica Pulverizadora 800ml - 127/220v\n\n🔥 DE 300 | POR 114,38 no Pix\n🎟 CUPOM: PAGUEMENOS ou MEGADESCONTO\n\n🔗 https://meli.la/2HVvd7P",
-   "preco": 114.38,
-   "preco_de": 300.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-4-blusas-feminina-ribana-canelado-estilosa-basica-casual/up/MLBU3806896227",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/gatunopromos/139709",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T00:07:08.182545-03:00"
-  },
-  {
    "ts": "2026-12-06T03:07:05.894762+00:00",
    "message_id": null,
    "titulo": "PAREDE VELHA NÃO VAI SE PINTAR SOZINHA 🔌",
@@ -1204,6 +1189,16 @@
    "link_original": "https://www.mercadolivre.com.br/kit-12-pares-meias-lupo-soquete-invisivel-algodao-masculina/up/MLBU4225562119",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221002"
+  },
+  {
+   "ts": "2026-12-06T22:15:08.766781+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "JÁ DEIXA NO JEITO, QUE UMA HORA TU USA",
+   "preco": 127.0,
+   "preco_de": 319.0,
+   "link_original": "https://www.mercadolivre.com.br/furadeira-parafusadeira-de-impacto-48v-brushless-10mm/up/MLBU5069561553",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139935"
   }
  ]
 }
