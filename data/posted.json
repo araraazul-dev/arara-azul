@@ -17386,5 +17386,45 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/154985"
+ },
+ {
+  "ts": "2026-12-06T19:29:23.216331+00:00",
+  "message_id": null,
+  "titulo": "NO PRECINHO PRA ELAS 👖",
+  "texto_original": "NO PRECINHO PRA ELAS 👖\n\nKit 2 Legging Grossa Feminina Cintura Alta Fitness Academia\n\n💵 De R$ 65,90 por R$ 46,97 (-29%) em 2x\n🎟️ Cupom: CORREQUETEM\n\n👉 https://meli.la/1GNCnsb",
+  "preco": 46.97,
+  "preco_de": 65.9,
+  "link_original": "https://www.mercadolivre.com.br/kit-3-calcas-legging-feminina-algodao-elastano-cintura-alta/up/MLBU5304979481",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 28.7% (de R$65.90 por R$46.97, referencia: post)",
+   "preco na pagina abaixo do post (R$37.51): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220941"
+ },
+ {
+  "ts": "2026-12-06T19:29:25.720039+00:00",
+  "message_id": 663,
+  "titulo": "🚨 CUPOM EXCLUSIVO PARA MEMBROS PRIME",
+  "texto_original": "🚨 CUPOM EXCLUSIVO PARA MEMBROS PRIME\n\n➡️  15% OFF em Games\n🎟 CUPOM: GAMES15OFF\n\n🔗 https://amzn.divulgador.link/6RmGaj64",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/promotion/psp/A32ALFU8MEFCGL?tag=gatuna.tel-20",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139904"
  }
 ]
