@@ -15008,5 +15008,105 @@
   "de_fonte": null,
   "topico_sugerido": "esportes",
   "fonte": "https://t.me/urubupromo/44897"
+ },
+ {
+  "ts": "2026-12-06T17:01:28.371184+00:00",
+  "message_id": null,
+  "titulo": "Supercoffee 3.0 de Avelã Caffeine Army",
+  "texto_original": "Supercoffee 3.0 de Avelã Caffeine Army\n\nDe R$ 216 por R$ 150 💵\nUse o Cupom: CUIDADOESSENCIAL 📌 + Ative o 15% OFF 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1uNDkpF",
+  "preco": 150.0,
+  "preco_de": 216.9,
+  "link_original": "https://www.mercadolivre.com.br/supercoffee-30-em-po-creme-de-avela-caffeine-army/p/MLB80562184",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 30.8% (de R$216.90 por R$150.00, referencia: historico)",
+   "preco na pagina diverge do post (R$167.31 vs R$150.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/154935"
+ },
+ {
+  "ts": "2026-12-06T17:01:30.521576+00:00",
+  "message_id": null,
+  "titulo": "ÁGUA LIMPA E GELADINHA",
+  "texto_original": "ÁGUA LIMPA E GELADINHA\n\n💧 Purificador Água E-due Equilibrium Ibbl Bivolt\n\n🔥 DE 499,90 | POR 379 no Pix\n🎟 CUPOM: MELI2A\n\n🔗 https://meli.la/2NVDoRw",
+  "preco": 379.0,
+  "preco_de": 499.9,
+  "link_original": "https://www.mercadolivre.com.br/purificador-agua-e-due-equilibrium-grafite-ibbl-bivolt/p/MLB68765218",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 24.2% (de R$499.90 por R$379.00, referencia: post)",
+   "preco na pagina diverge do post (R$446.49 vs R$379.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139859"
+ },
+ {
+  "ts": "2026-12-06T17:01:32.643994+00:00",
+  "message_id": null,
+  "titulo": "Smart TV AOC 32\" HD Roku 32S5045/78G",
+  "texto_original": "Smart TV AOC 32\" HD Roku 32S5045/78G\n\nDe R$ 1.484 por R$ 812 💵\nUse o Cupom: 0PMELI 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2kPHNYA",
+  "preco": 812.0,
+  "preco_de": 1484.0,
+  "link_original": "https://www.mercadolivre.com.br/smart-tv-32-hd-aoc-tv-32s504578g-hdmi-1-usb-wifi-roku/p/MLB40359906",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 45.3% (de R$1484.00 por R$812.00, referencia: post)",
+   "preco na pagina diverge do post (R$917.76 vs R$812.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/154936"
+ },
+ {
+  "ts": "2026-12-06T17:01:34.555983+00:00",
+  "message_id": null,
+  "titulo": "🥉 TOMA VERGONHA E PARA DE BEBER AGUA DA TORNEIRA ",
+  "texto_original": "🥉 TOMA VERGONHA E PARA DE BEBER AGUA DA TORNEIRA \n\nPurificador Água E-due Equilibrium Bivolt\n\n🎟Cupom: MELI2A\npor 397,80 no pix\nhttps://meli.la/26LrhFA",
+  "preco": 397.8,
+  "preco_de": 469.99,
+  "link_original": "https://www.mercadolivre.com.br/purificador-agua-e-due-equilibrium-grafite-ibbl-bivolt/p/MLB68765218",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 15.4% (de R$469.99 por R$397.80, referencia: outros sites R$470-735)",
+   "preco na pagina diverge do post (R$446.49 vs R$397.80): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "outros sites R$470-735",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/urubupromo/44898"
+ },
+ {
+  "ts": "2026-12-06T17:01:36.177583+00:00",
+  "message_id": null,
+  "titulo": "Caixa De Som Portátil - Jbl Partybox Encore Essential 2",
+  "texto_original": "Caixa De Som Portátil - Jbl Partybox Encore Essential 2\n\nDe R$ 1.069 por R$ 885 💵\nUse o Cupom: 0PMELI 📌 + Selecione Pix 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2Nry2Qn",
+  "preco": 885.0,
+  "preco_de": 1069.0,
+  "link_original": "https://www.mercadolivre.com.br/caixa-de-som-portatil-jbl-partybox-encore-essential-2-jbl-pro-sound-ai-sound-boost-ate-15h-de-bateria-preta/p/MLB54470406",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 17.2% (de R$1069.00 por R$885.00, referencia: post)",
+   "preco na pagina abaixo do post (R$246.05): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/154937"
  }
 ]
