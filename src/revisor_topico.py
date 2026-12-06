@@ -84,9 +84,36 @@ def revisar(titulo, topico_id):
         esperado = 10 if any(m in t for m in lista) else 15
         return _r(esperado, topico_id, "cabelo: lista fechada" if esperado == 10 else "cabelo: fora da lista")
     return revisar_taxonomia(titulo, topico_id)
+GEN = {"kit", "para", "com", "novo", "original", "premium", "profissional", "pro", "max", "plus", "mini", "ml", "g", "kg", "un", "litros", "l"}
+def similar(titulo):
+    """Taxonomia e referencia: sem match exato, escolhe o topico mais parecido.
+    1) pistas (data/taxonomia_pistas.json); 2) maior sobreposicao de palavras com os itens."""
+    base = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+    wt = [w for w in _palavras(titulo) if w not in GEN and not w.isdigit()]
+    tn = " " + n(titulo) + " "
+    try: pistas = json.load(open(os.path.join(base, "taxonomia_pistas.json")))
+    except Exception: pistas = {}
+    for top, chaves in pistas.items():
+        if top.startswith("_") or top not in IDS: continue
+        if any(c in tn for c in chaves): return top, "pista"
+    pont = {}
+    for it, t, sub in carregar():
+        if t in CTX and not _contexto(t, wt, _palavras(it)): continue
+        for wi in _palavras(it):
+            if len(wi) > 3 and any(_casa(wi, x) for x in wt): pont[t] = pont.get(t, 0) + 1
+    if pont: return max(pont, key=pont.get), "sobreposicao"
+    return None, ""
 def revisar_taxonomia(titulo, topico_id):
     t, a = classificar(titulo)
-    if not t: return "SEM-MATCH (olho humano na lista)"
+    sim0, como0 = similar(titulo)
+    if como0 == "pista" and sim0 != t:  # pista explicita vence o casamento literal (taxonomia e so referencia)
+        if IDS[sim0] == topico_id: return "OK (parecido: %s %d, pista)" % (sim0, topico_id)
+        return "ERRADO: categoria mais parecida e %s (%d) por pista, esta em %d" % (sim0, IDS[sim0], topico_id)
+    if not t:
+        sim, como = sim0, como0
+        if not sim: return "SEM-MATCH (sem categoria parecida)"
+        if IDS[sim] == topico_id: return "OK (parecido: %s %d, %s)" % (sim, topico_id, como)
+        return "ERRADO: categoria mais parecida e %s (%d) por %s, esta em %d" % (sim, IDS[sim], como, topico_id)
     dups = duplicados()
     melhores = [x for v in a.values() for x in v]
     if any(it in dups for _, _, it in melhores if it in " " + n(titulo) + " " or True):

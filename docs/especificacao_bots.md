@@ -105,10 +105,10 @@ marketplace em minúsculo 🐆     (linkado)
 ## Revisor de tópico (src/revisor_topico.py)
 
 - **Função:** colocar cada post no tópico certo pela taxonomia.
-- **Regras:** as da seção Taxonomia acima. Casos ambíguos viram "OK-AMBÍGUO, olho humano".
+- **Regras:** as da seção Taxonomia acima. A taxonomia (simplificada, aprovada por ela) é REFERÊNCIA, não regra (67555723, 67556277): item sem match vai para a categoria mais parecida (pistas em data/taxonomia_pistas.json, depois sobreposição de palavras), sem pedir a ela. Duplicatas entre tópicos: ela decide (lista em duplicatas_taxonomia.md); até lá ficam OK-AMBÍGUO.
 - **Pendente (aguardam sua decisão):**
   1. Máscara capilar de marca fora da lista (wella, kérastase): regra de marca manda farmácia, taxonomia nova manda mercado. Hoje o revisor aplica farmácia.
-  2. Sem tópico: purificador (385), panela elétrica (355), caixa de som (342).
+  2. Sem tópico: agora resolvido por similaridade (purificador e panela elétrica = Domésticos).
   3. Duplicatas entre outros tópicos (caixas de som em domésticos e eletrônicos; lanternas em 6 tópicos).
   4. Taxonomia simplificada aguardando sua revisão.
   5. Post de lençol não localizado; Roku (389) sumiu, repostar?
