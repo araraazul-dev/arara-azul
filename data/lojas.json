@@ -27,13 +27,13 @@
   "ultima": "2026-12-06T11:06:34.793705+00:00"
  },
  "mercadolivre.com.br": {
-  "checagens": 1291,
-  "com_queda": 960,
-  "oficial": 1290,
+  "checagens": 1296,
+  "com_queda": 965,
+  "oficial": 1295,
   "primeira": "2026-12-05T10:46:00.435330+00:00",
   "reprovadas": 285,
-  "soma_queda_pct": 44416.5,
-  "ultima": "2026-12-06T17:50:42.648942+00:00"
+  "soma_queda_pct": 44538.0,
+  "ultima": "2026-12-06T17:54:45.949848+00:00"
  },
  "shopee.com.br": {
   "checagens": 17,
