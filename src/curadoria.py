@@ -494,7 +494,7 @@ def verify(post, cfg):
     det["de"], det["por"], det["pct"] = de, por, pct
     # regra dela (67442137, 67853442): o desconto SEMPRE e calculado contra a referencia:
     # a mais alta CONFIAVEL entre o "de" do post, o "antes" do anuncio na pagina, o preco
-    # cheio das tabelas (Zaffari/Panvel/Sephora) e o historico ja postado (cronico).
+    # cheio das tabelas (Zaffari/Panvel/Sephora), o historico ja postado (cronico) e a faixa em outros sites (5a fonte).
     import cronico as _cr
     nome_ref = nome_produto(post, page)
     por_ref = por if por else (page_price(page) if page else None)
@@ -512,6 +512,14 @@ def verify(post, cfg):
         h = _cr.historico(nome_ref, por_ref)
         if h:
             cands_ref.append((h, "historico"))
+        # 5a fonte (regra dela, 68101381): "outros sites" (ML/Buscape/Magalu): o piso da faixa
+        # tipica (1o quartil) e referencia valida de desconto; so conta se for maior que o preco
+        try:
+            fx = outros_sites_faixa(nome_ref)
+        except Exception:
+            fx = None
+        if fx and fx[0] > por_ref:
+            cands_ref.append((fx[0], "outros sites R$%.0f-%.0f" % fx))
     if cands_ref:
         de, fonte = max(cands_ref)
         por = por_ref
