@@ -1153,7 +1153,10 @@
   "lobaopromo/220611": "2026-12-06T02:50:28.527715+00:00",
   "gatunopromos/139707": "2026-12-06T02:54:07.012510+00:00",
   "lobaopromo/220612": "2026-12-06T02:54:07.928387+00:00",
-  "lobaopromo/220613": "2026-12-06T02:54:43.499284+00:00"
+  "lobaopromo/220613": "2026-12-06T02:54:43.499284+00:00",
+  "gatunopromos/139708": "2026-12-06T02:58:28.267482+00:00",
+  "lobaopromo/220614": "2026-12-06T02:58:28.836126+00:00",
+  "lobaopromo/220615": "2026-12-06T02:58:28.836144+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -1810,7 +1813,9 @@
   "mercadolivre.com.br|/social/agenciarice|152.27": "2026-12-06T02:45:42.503427+00:00",
   "mercadolivre.com.br|/social/gatuna|142.79": "2026-12-06T02:46:09.196667+00:00",
   "mercadolivre.com.br|/social/agenciarice|142.79": "2026-12-06T02:46:10.067179+00:00",
-  "mercadolivre.com.br|/social/agenciarice|339.00": "2026-12-06T02:54:46.445525+00:00"
+  "mercadolivre.com.br|/social/agenciarice|339.00": "2026-12-06T02:54:46.445525+00:00",
+  "mercadolivre.com.br|/social/agenciarice|129.00": "2026-12-06T02:58:30.929120+00:00",
+  "amazon.com.br|/WOLFF-Garrafa-T%C3%A9rmica-Pl%C3%A1stico-Madeira/dp/B09CC39PR1|45.50": "2026-12-06T02:58:31.261180+00:00"
  },
  "bootstrap_done": true
 }
