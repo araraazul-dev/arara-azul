@@ -202,6 +202,8 @@ Formato: <a href=L>☆ titulo com marca</a> / <b><s>de: r$X</s></b> <a href=L>r$
 - Quatro posts por dia: ao meio-dia o recap da manhã, às 18h o recap da tarde, à meia-noite o recap da noite e, também à meia-noite, o recap do dia, somando todos os descontos do dia.
 - Todo sábado ao meio-dia, o recap da semana, somando quantas promoções foram economizadas na semana.
 - Recaps baseados nas listas de mercado: a lista semanal (comida, sabonete e itens de uso semanal), a lista quinzenal (pasta de dente, refrigerante e similares) e a lista mensal (shampoos, condicionadores, produtos de limpeza e itens que demoram mais para acabar). O bot posta o recap da semana, o da quinzena e o do mês de cada lista.
+- Recap trimestral (68480490): em mar, jun, set e dez, somando as listas mensais do trimestre (meses sugeridos; ela confirma).
+- Proposta pendente de confirmacao: recap do dia as 00h15 (e nao 00h junto com o da noite). Recaps ficam com o @onsinhabot (68474625).
 - Em junho e em dezembro, o recap do semestre, somando os descontos das listas mensais do semestre.
 - Em dezembro, o recap anual, somando as doze listas mensais do ano.
 
