@@ -24,24 +24,29 @@ def rodar(topico, cfg):
             for pg in (1, 2):
                 n = E.shopee(kw, pg, app, sec); nodes += n; seg = 0
                 if len(n) < 50: break
-                time.sleep(1.0)
+                time.sleep(2.5)
         except Exception as e:
             erros += 1; seg += 1; print("erro busca %s: %s" % (kw, str(e)[:120]), file=sys.stderr)
             if seg >= 6: E.avisar("especialista %s: API da Shopee falhando (%s)" % (topico, str(e)[:80])); break
             time.sleep(3); continue
+        st = {"n": len(nodes), "taxa": 0, "loja": 0, "lim": 0}
         for c in nodes:
             try:
                 por = float(c.get("priceMin") or c["price"]); taxa = float(c.get("priceDiscountRate") or 0)
             except (ValueError, KeyError): continue
-            if taxa <= 0 or taxa >= 95 or not E.boa_loja(c): continue
+            if taxa > 0: st["taxa"] += 1
+            if taxa <= 0 or taxa >= 95: continue
+            if not E.boa_loja(c): continue
+            st["loja"] += 1
             de = round(por / (1 - taxa / 100.0), 2)
             if not E.limiar_ok(de, por) or por < 5: continue
+            st["lim"] += 1
             k = c.get("offerLink") or c["productName"]
             if k in vistos: continue
             vistos.add(k)
             cands.append({"categoria": kw, "produto": c["productName"], "de": de, "por": por, "taxa": taxa, "loja": c.get("shopName"),
                           "nota": c.get("ratingStar"), "vendas": c.get("sales"), "link_afiliado": c.get("offerLink"), "imagem": c.get("imageUrl")})
-        time.sleep(1.0)
+        print("busca %s: %s" % (kw, st)); time.sleep(4.0)
     cands.sort(key=lambda x: -(x["de"] - x["por"]) * min(1, float(x.get("vendas") or 0) / 50.0 + 0.2))
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d %H:%M")
     out = E.ROOT / "bots/especialista" / ("candidatos_topico_%s.json" % topico)
