@@ -18,21 +18,21 @@
   "ultima": "2026-12-05T15:01:40.323165+00:00"
  },
  "mercadolivre.com.br": {
-  "checagens": 756,
-  "com_queda": 530,
-  "oficial": 755,
+  "checagens": 762,
+  "com_queda": 536,
+  "oficial": 761,
   "primeira": "2026-12-05T10:46:00.435330+00:00",
   "reprovadas": 180,
-  "soma_queda_pct": 24637.6,
-  "ultima": "2026-12-06T03:15:45.945682+00:00"
+  "soma_queda_pct": 24942.3,
+  "ultima": "2026-12-06T03:20:14.073020+00:00"
  },
  "shopee.com.br": {
-  "checagens": 11,
+  "checagens": 13,
   "com_queda": 1,
   "oficial": 0,
   "primeira": "2026-12-05T12:25:51.912438+00:00",
-  "reprovadas": 10,
+  "reprovadas": 12,
   "soma_queda_pct": 33.4,
-  "ultima": "2026-12-06T03:15:46.405159+00:00"
+  "ultima": "2026-12-06T03:20:08.978440+00:00"
  }
 }
