@@ -155,5 +155,18 @@
   "comecou_em": null,
   "postou_em": null,
   "itens": 81
+ },
+ {
+  "slot": "18:00",
+  "topicos": [
+   "mercado",
+   "farmacia",
+   "pets"
+  ],
+  "rodada": 3,
+  "acionou_em": "2026-12-06T17:47:20.660316-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 22
  }
 ]
