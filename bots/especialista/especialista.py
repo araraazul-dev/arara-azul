@@ -119,8 +119,9 @@ def main():
         if not p.exists(): print("tabela %s ausente" % loja, file=sys.stderr); continue
         d = json.loads(p.read_text(encoding="utf-8"))
         datas[loja] = (d.get("atualizado_em") or d.get("data") or "?")[:10]
-        for x in d.get("tabela", []):
-            if x.get("preco") and x.get("produto"): itens.append((loja, x["produto"].strip(), x.get("marca") or "", float(x["preco"]), x.get("link")))
+        for x in d.get("tabela") or d.get("linhas") or []:
+            _p = x.get("preco") or x.get("preco_cheio")
+            if _p and x.get("produto"): itens.append((loja, x["produto"].strip(), x.get("marca") or "", float(_p), x.get("link")))
     if not itens: avisar("nenhuma tabela Panvel/Sephora encontrada no repo"); sys.exit(2)
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d")
     por_marca = {}
