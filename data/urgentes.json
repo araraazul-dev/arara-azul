@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T18:32:51.749552+00:00",
-   "message_id": null,
-   "titulo": "EU SEI QUE VOCÊ NÃO SABE VER AS HORAS NO DE PONTEIRO ⌚",
-   "texto_original": "EU SEI QUE VOCÊ NÃO SABE VER AS HORAS NO DE PONTEIRO ⌚\n\nSmartwatch Foxbox Sport com Tela de 1.39\"\n\n💵 De R$ 288 por R$ 115 (-60%)\n🎟️ Cupom: POUPAAGORA30\n\n👉 https://meli.la/29WPXUR",
-   "preco": 115.0,
-   "preco_de": 288.0,
-   "link_original": "https://www.mercadolivre.com.br/smartwatch-foxbox-sport-com-tela-de-139-para-homens-resistente-agua-pulseira-em-aco-e-monitor-cardiaco/p/MLB62752323",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220462",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T15:32:53.469013-03:00"
-  },
-  {
    "ts": "2026-12-05T18:50:14.252269+00:00",
    "message_id": null,
    "titulo": "MONITORAR O TEU TREININ ",
@@ -1304,6 +1289,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-feminino-casual-moleca-original-liso-leve-confortavel/up/MLBU2995339644",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/154965"
+  },
+  {
+   "ts": "2026-12-06T19:19:42.090073+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Via Marte 225- Feminino",
+   "preco": 145.0,
+   "preco_de": 380.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-feminino-via-marte-casual-confortavel-225-009/up/MLBU3881141555",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154970"
   }
  ]
 }
