@@ -1,5 +1,5 @@
 name: Especialista makes (Sephora+Panvel x Shopee)
-# 12:00 UTC = 09:00 BRT, ate 14 min de consulta, lista no adm antes das 09:15 (slot makes 09:30); 18:00 UTC = 15:00 BRT (slot 15:30)
+# 12:00 UTC = 09:00 BRT, ate 16 min de consulta, lista no adm antes das 09:15 (slot makes 09:30); 18:00 UTC = 15:00 BRT (slot 15:30)
 # : le as ultimas tabelas Panvel e Sephora do repo e compara com a Shopee.
 on:
   schedule:
@@ -27,7 +27,7 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: |
-          ARGS="--marcas ${{ github.event.inputs.marcas || '300' }} --segundos 780"
+          ARGS="--marcas ${{ github.event.inputs.marcas || '300' }} --segundos 960"
           if [ "${{ github.event.inputs.enviar }}" = "false" ]; then ARGS="$ARGS --sem-envio"; fi
           python3 bots/especialista/especialista_maquiagem.py $ARGS
       - name: Guarda os candidatos no repo
