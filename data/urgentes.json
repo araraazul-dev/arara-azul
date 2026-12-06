@@ -1,51 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T16:13:34.642950+00:00",
-   "message_id": null,
-   "titulo": "FAZER AQUELA FEIJUCA BRABA",
-   "texto_original": "FAZER AQUELA FEIJUCA BRABA\n\n✅ Panela De Pressão Mecânica Preta E Inox 4l Midea\n\n🔥 DE 699 | POR 239,11\n🎟 CUPOM: LARCONECTADO\n\n🔗 https://meli.la/1qn4xL4",
-   "preco": 239.11,
-   "preco_de": 699.0,
-   "link_original": "https://www.mercadolivre.com.br/panela-de-pressao-mecanica-preta-e-inox-4l-midea-cor-cinza/p/MLB45406063",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "domesticos",
-   "fonte": "https://t.me/gatunopromos/139585",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:13:43.242059-03:00"
-  },
-  {
-   "ts": "2026-12-05T16:13:35.489273+00:00",
-   "message_id": null,
-   "titulo": "FEIJÃO BRABO NÃO SE FAZ NA PANELA FRACA 🍲",
-   "texto_original": "FEIJÃO BRABO NÃO SE FAZ NA PANELA FRACA 🍲\n\nPanela de Pressão Mecânica Midea Preta e Inox 4L\n\n💵 De R$ 699 por R$ 239,11 (-66%)\n🎟️ Resgate o cupom: LARCONECTADO\n\n👉 https://meli.la/1LczFQj",
-   "preco": 239.11,
-   "preco_de": 699.0,
-   "link_original": "https://www.mercadolivre.com.br/panela-de-pressao-mecanica-preta-e-inox-4l-midea-cor-cinza/p/MLB45406063",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "mercado",
-   "fonte": "https://t.me/lobaopromo/220398",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:13:43.242059-03:00"
-  },
-  {
-   "ts": "2026-12-05T16:13:37.225845+00:00",
-   "message_id": null,
-   "titulo": "PRA AQUELA FEIJUCA TOP",
-   "texto_original": "PRA AQUELA FEIJUCA TOP\n\nPanela De Pressão Mecânica Preta E Inox 4l Midea\n\nDe R$ 699 Por R$ 239 💵\nUse o Cupom: LARCONECTADO 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2mATrkK",
-   "preco": 239.0,
-   "preco_de": 699.0,
-   "link_original": "https://www.mercadolivre.com.br/panela-de-pressao-mecanica-preta-e-inox-4l-midea-cor-cinza/p/MLB45406063",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "domesticos",
-   "fonte": "https://t.me/promonocontext/154683",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:13:43.242059-03:00"
-  },
-  {
    "ts": "2026-12-05T16:13:42.983050+00:00",
    "message_id": null,
    "titulo": "Tênis Vans Masculino e Feminino",
@@ -1444,6 +1399,36 @@
    "link_original": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-21v-bivolt-brushless-profissional/up/MLBU3703228227",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51522"
+  },
+  {
+   "ts": "2026-12-06T15:02:00.792998+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "ELAS AMAM",
+   "preco": 25.61,
+   "preco_de": 79.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139826"
+  },
+  {
+   "ts": "2026-12-06T15:02:03.618759+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRESENTE DE AMIGO SECRETO QUE ELA VAI USAR 🎁",
+   "preco": 25.61,
+   "preco_de": 79.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220801"
+  },
+  {
+   "ts": "2026-12-06T15:02:06.050412+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "O PRECIN DOS GLOSS",
+   "preco": 25.61,
+   "preco_de": 79.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51523"
   }
  ]
 }
