@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T13:19:20.940425+00:00",
-   "message_id": 266,
-   "titulo": "Tênis Fila Spry Feminino",
-   "texto_original": "Tênis Fila Spry Feminino\n\nDe R$ 559 Por R$ 220 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1G9YWfV",
-   "preco": 220.0,
-   "preco_de": 559.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-fila-spry-feminino-original-academia-confortavel/up/MLBU4117250205",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154596",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T10:20:01.373033-03:00"
-  },
-  {
    "ts": "2026-12-05T13:19:26.177658+00:00",
    "message_id": 268,
    "titulo": "Tênis New Balance Fresh Foam Arishi V4 Original Cores",
@@ -1499,6 +1484,21 @@
    "fonte": "https://t.me/lobaopromo/220703",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T09:18:37.958276-03:00"
+  },
+  {
+   "ts": "2026-12-06T12:22:54.462575+00:00",
+   "message_id": null,
+   "titulo": "70% OFF, CORREEE",
+   "texto_original": "70% OFF, CORREEE\n\n🫧 Shampoo Jf Sb Go Blonder Lightening John Frieda 245Ml\n\n🔥 DE 84,15 | POR 23,37 no Pix\n🔗 https://amzn.divulgador.link/cpN9I8Ts",
+   "preco": 23.37,
+   "preco_de": 84.15,
+   "link_original": "https://www.amazon.com.br/Blonder-Lightening-Shamp-245Ml-John-Frieda/dp/B01KZNQICA",
+   "marketplace": "amazon",
+   "veredito": "ok",
+   "topico": "cosmeticos",
+   "fonte": "https://t.me/gatunopromos/139770",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T09:22:57.655048-03:00"
   }
  ]
 }
