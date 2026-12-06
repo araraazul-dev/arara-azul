@@ -14588,5 +14588,85 @@
   "de_fonte": null,
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/urubupromo/44894"
+ },
+ {
+  "ts": "2026-12-06T16:39:15.286130+00:00",
+  "message_id": null,
+  "titulo": "🥉 SÓ FICA SEM TV QUEM QUER...",
+  "texto_original": "🥉 SÓ FICA SEM TV QUEM QUER...\n\nSmart TV Hisense FHD 43\" 43A4NV \n\n🎟 Cupom: PROMOTECH\npor 1.204 no pix\nhttps://meli.la/33Esf8o",
+  "preco": 1204.0,
+  "preco_de": 1568.07,
+  "link_original": "https://www.mercadolivre.com.br/smart-tv-hisense-fhd-43-polegadas-43a4nv-com-hdr10-dts-virtual-x-compatibilidade-alexa/p/MLB57724059",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 23.2% (de R$1568.07 por R$1204.00, referencia: outros sites R$1568-3029)",
+   "preco na pagina diverge do post (R$1328.97 vs R$1204.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "outros sites R$1568-3029",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/urubupromo/44895"
+ },
+ {
+  "ts": "2026-12-06T16:39:25.735906+00:00",
+  "message_id": 630,
+  "titulo": "🥉 ESSE É ALGO ENTRE A AIR FRYER E UM TRANSFORMERS",
+  "texto_original": "🥉 ESSE É ALGO ENTRE A AIR FRYER E UM TRANSFORMERS\n\nAir Fryer 8 em 1 Wap Barbecue Heat Digital\n\npor 529,90 em 10x sem juros\nhttps://meli.la/2bPQRqo",
+  "preco": 529.9,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/fritadeira-eletrica-air-fryer-8-em-1-wap-barbecue-heat-digital-wc-ab1030-220v/p/MLB55253153",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$529.90 nao esta abaixo de nenhuma referencia (outros sites R$86-370, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina diverge do post (R$695.13 vs R$529.90): posta com o preco do canal, causa registrada",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/urubupromo/44896"
+ },
+ {
+  "ts": "2026-12-06T16:39:27.953396+00:00",
+  "message_id": null,
+  "titulo": "ESSE É PRA USAR NO ROLÊ MAIS CEDO 👟",
+  "texto_original": "ESSE É PRA USAR NO ROLÊ MAIS CEDO 👟\n\nTênis Reserva Go Troy Confortável Coringa Leve Off White\n\n💵 De R$ 390 por R$ 240 (-38%)\n\n👉 https://meli.la/22Z2M4y",
+  "preco": 240.0,
+  "preco_de": 390.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-reserva-go-troy-confortavel-coringa-leve-off-white/up/MLBU4381113426",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 38.5% (de R$390.00 por R$240.00, referencia: post)",
+   "preco na pagina diverge do post (R$305.93 vs R$240.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/220853"
+ },
+ {
+  "ts": "2026-12-06T16:39:30.779828+00:00",
+  "message_id": null,
+  "titulo": "O SONHO DE TODO CORREDOR",
+  "texto_original": "O SONHO DE TODO CORREDOR\n\n⌚️ Relógio Garmin Forerunner 965 Preto Amoled 47mm Touchscreen\n\n🔥 DE 3.845 | POR 3.510 no Pix\n🎟 CUPOM: 0PMELI\n\n🔗 https://meli.la/2Ywc6rL",
+  "preco": 3510.0,
+  "preco_de": 3845.0,
+  "link_original": "https://www.mercadolivre.com.br/garmin-forerunner-965-preto-amoled-47mm-touchscreen/p/MLB29723733",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 8.7% (de R$3845.00 por R$3510.00, referencia: post)",
+   "preco na pagina confere com o post (R$3652.75)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139854"
  }
 ]
