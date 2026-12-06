@@ -27,13 +27,13 @@
   "ultima": "2026-12-06T11:06:34.793705+00:00"
  },
  "mercadolivre.com.br": {
-  "checagens": 1450,
-  "com_queda": 1110,
-  "oficial": 1449,
+  "checagens": 1453,
+  "com_queda": 1113,
+  "oficial": 1452,
   "primeira": "2026-12-05T10:46:00.435330+00:00",
   "reprovadas": 294,
-  "soma_queda_pct": 51576.2,
-  "ultima": "2026-12-06T20:18:09.468801+00:00"
+  "soma_queda_pct": 51692.0,
+  "ultima": "2026-12-06T20:22:29.905802+00:00"
  },
  "minhaloja.natura.com": {
   "checagens": 1,
@@ -45,12 +45,12 @@
   "ultima": "2026-12-06T18:48:49.674910+00:00"
  },
  "shopee.com.br": {
-  "checagens": 21,
+  "checagens": 23,
   "com_queda": 1,
   "oficial": 0,
   "primeira": "2026-12-05T12:25:51.912438+00:00",
-  "reprovadas": 20,
+  "reprovadas": 22,
   "soma_queda_pct": 33.4,
-  "ultima": "2026-12-06T18:57:13.912569+00:00"
+  "ultima": "2026-12-06T20:22:25.881439+00:00"
  }
 }
