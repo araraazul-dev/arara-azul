@@ -17766,5 +17766,65 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/220946"
+ },
+ {
+  "ts": "2026-12-06T19:51:15.775817+00:00",
+  "message_id": 667,
+  "titulo": "AGORA É TU QUE O VIZINHO VEM PEDIR",
+  "texto_original": "AGORA É TU QUE O VIZINHO VEM PEDIR\n\nParafusadeira Furadeira De Impacto A Bateria 21V The Black Tools\n\nPor R$ 89 💵\nUse o Cupom: ZTMELI 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2Es9Ft2",
+  "preco": 89.0,
+  "preco_de": 89.0,
+  "link_original": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-a-bateria-21v-38-bivolt-1400-rpm-com-acessorios-e-maleta-tb-21pzw-the-black-tools/p/MLB60012839",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$89.00 nao esta abaixo de nenhuma referencia (outros sites R$87-240, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina diverge do post (R$104.67 vs R$89.00): posta com o preco do canal, causa registrada",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/154999"
+ },
+ {
+  "ts": "2026-12-06T19:51:18.087108+00:00",
+  "message_id": null,
+  "titulo": "DOUTOR DELICIOSO",
+  "texto_original": "DOUTOR DELICIOSO\n\n🥜 Pasta de Amendoim Dr. Peanut Gourmet com Whey Protein Sabor Bombom Italiano 600g\n\n🔥 DE 62,50 | POR 36,54 no Pix\n🔗  https://meli.la/2YtCvnv",
+  "preco": 36.54,
+  "preco_de": 62.5,
+  "link_original": "https://www.mercadolivre.com.br/suplemento-em-pasta-dr-peanut-sodio-pasta-de-amendoim-sabor-bombom-italiano-x-600g/p/MLB50985307",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 41.5% (de R$62.50 por R$36.54, referencia: post)",
+   "preco na pagina confere com o post (R$36.54)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/139908"
+ },
+ {
+  "ts": "2026-12-06T19:51:21.826964+00:00",
+  "message_id": null,
+  "titulo": "PRA VOCÊ QUE COME COLHER DIRETO DO POTE 💪",
+  "texto_original": "PRA VOCÊ QUE COME COLHER DIRETO DO POTE 💪\n\nPasta de Amendoim Dr. Peanut Gourmet\n\n💵 De R$ 62,50 por R$ 36,54 (-42%) no Pix\n\n👉 https://meli.la/1Bd7UTy",
+  "preco": 36.54,
+  "preco_de": 62.5,
+  "link_original": "https://www.mercadolivre.com.br/suplemento-em-pasta-dr-peanut-sodio-pasta-de-amendoim-sabor-bombom-italiano-x-600g/p/MLB50985307",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 41.5% (de R$62.50 por R$36.54, referencia: post)",
+   "preco na pagina confere com o post (R$36.54)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "bazar",
+  "fonte": "https://t.me/lobaopromo/220948"
  }
 ]
