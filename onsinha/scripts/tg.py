@@ -2,8 +2,6 @@ import sys,json,subprocess
 sys.path.insert(0,'/downloads/state')
 from lint import check
 if sys.argv[1] in ('send','sendid','edit','media'):check(sys.argv[3] if sys.argv[1] in ('send','sendid','edit') else sys.argv[4])
-if sys.argv[1] in ('send','sendid'):
-    from brandrule import check_brand;check_brand(sys.argv[3])
 import hashlib,os
 if sys.argv[1] in ('send','media') and not os.environ.get('ALLOW_NOONCA'):
     _f=sys.argv[2] if sys.argv[1]=='send' else sys.argv[3]

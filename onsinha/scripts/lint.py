@@ -14,14 +14,17 @@ def lint(html):
     m=re.fullmatch(r'<a href="[^"]+">☆ ([^<]+)</a>',L[0])
     if not m:e.append('linha 1 deve ser <a href=LINK>☆ título</a>')
     elif m.group(1)!=m.group(1).lower():e.append('título deve ser minúsculo')
-    if re.search(r'<s>.*?</s>',html):
-        for s in re.findall(r'<a [^>]*>[^<]*</a>',html):
-            pass
-        if re.search(r'<a [^>]*>(?:(?!</a>).)*<s>',html) or re.search(r'<s>(?:(?!</s>).)*<a ',html):e.append('tachado não pode ter link')
-        if not re.search(r'<s>r\$[\d.]+,\d\d</s>(</b>)?',html):e.append('tachado deve ser <s>r$X,XX</s> (sem texto de loja)')
-    if len(L)>=3 and not re.search(r'<a href="[^"]+">r\$[\d.]+,\d\d( no pix| à vista)?[^<]*</a>',L[1]):e.append('linha de preço deve ter o preço linkado r$X,XX')
+    if re.search(r'<a [^>]*>(?:(?!</a>).)*<s>',html) or re.search(r'<s>(?:(?!</s>).)*<a ',html):e.append('preço antigo não pode ter link (regra 3)')
+    m2=re.fullmatch(r'(?:<b>)?<s>de: r\$([\d.,]+)</s>(?:</b>)? <a href="[^"]+">r\$([\d.,]+)([^<]*)</a>',L[1]) if len(L)>=2 else None
+    if not m2:e.append('linha 2 deve ser: [<b>]<s>de: r$X</s>[</b>] <a>r$Y (nota)</a> (antigo tachado, "de: r$", sem link)')
+    else:
+        de=float(m2.group(1).replace('.','').replace(',','.'));por=float(m2.group(2).replace('.','').replace(',','.'))
+        neg=L[1].startswith('<b><s>')
+        if de>1.3*por and por>10 and not neg:e.append('faltou NEGRITO no de: r$ (antes >30% acima e preço > r$10)')
+        if not(de>1.3*por and por>10) and neg:e.append('negrito indevido no de: r$')
+    if re.search(r'\(-?\d+%\)',re.sub(r'<[^>]+>','',html)):e.append('sem percentual no padrão novo')
     last=L[-1]
-    if not re.fullmatch(r'<a href="[^"]+">(%s) 🐆</a>'%'|'.join(MK),last):e.append('última linha deve ser <a>marketplace 🐆</a>')
+    if not re.fullmatch(r'<a href="[^"]+">(%s)( 🐆)?</a>'%'|'.join(MK),last):e.append('última linha deve ser <a>marketplace</a> em minúsculo')
     plain=re.sub(r'<[^>]+>','',html)
     for mm in re.finditer(r'\(([^)]*)\)',plain):
         if any(k in mm.group(1).lower() for k in MK+('magalu','cobasi','zaffari','panvel','sephora','amazon')):e.append(f'loja entre parênteses: ({mm.group(1)})')

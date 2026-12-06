@@ -1,0 +1,61 @@
+# Varredura de promos (procedimento completo e exato)
+
+Dona: Maitê (Telegram, pt-BR). Pode rodar sem depender de outro agente. Sem perguntas a ela. Decisão sempre **AUTO-POST** ou **REJEITADO**. Regras dela valem como estão aqui. Repo: https://github.com/araraazul-dev/arara-azul
+
+## 0. Cadência e papel
+- Rodar a cada 5 min (wake do agente de varredura). Cada ciclo: ler canais, filtrar novos, avaliar, postar o que passa, registrar. Nunca "segurar" um ciclo por estar ocupado com outra coisa: se não deu tempo de processar tudo, processar primeiro os maiores descontos e continuar no ciclo seguinte.
+- Reportar ao agente pai só falhas ou novidade relevante.
+
+## 1. Arquivos e ferramentas (no repo)
+- `onsinha/scripts/tg.py` (postar/editar/apagar via @onsinhabot; token no vault `onsinhabot-36aeba`, arquivo password), `lint.py` (valida a legenda), `cut2.py` (recorte da foto), `brandrule.py`, `shopee_link.py` (link Shopee), `amz.py`.
+- `onsinha/assets/onca_bg.png` (fundo da onça) e `onca_ok.txt` (lista de sha1 de fotos já aprovadas).
+- Copiar para a pasta de trabalho do agente (ex.: `/downloads/state/`): tg.py, lint.py, cut2.py, brandrule.py, onca_bg.png; os scripts esperam esses caminhos (`/downloads/state/onca_bg.png`, `/downloads/state/onca_ok.txt`, `/downloads/state/v2/`).
+- `src/dedupe_oferta.py`, `src/cronico.py` (referência de preço), `data/posted.json` (histórico de posts), `data/config_regras.json`.
+- Estado local: `/tmp/tg_seen_all.txt` (ids de posts de canal já vistos, formato canal/id), `/downloads/state/v2/titulos_hoje_YYYYMMDD.csv` (title,id dos posts do dia), `/downloads/state/onca_ok.txt`.
+
+## 2. Leitura dos canais
+Canais públicos (6): urubupromo, gatunopromos, ClubeKotas, lobaopromo, pobres, promonocontext. Ler `https://t.me/s/<canal>` (HTML público, 200 sem login; também dá por curl) e extrair cada `.tgme_widget_message` (data-post, datetime, texto, links, foto). Só posts novos (id maior que o último visto em `/tmp/tg_seen_all.txt`). Um mesmo item aparece em vários canais: juntar pelo produto.
+Descartar: post sem link de loja, roupa do ML (roupa só da Shein), cupom puro sem produto, fora do perfil.
+
+## 3. Dedupe (regra 67512673)
+Duplicado = mesma OFERTA (produto/modelo + preço + cupom), sem prazo fixo. Usar `src/dedupe_oferta.py::eh_duplicado(chave, preco, cond, historico)` com histórico de `data/posted.json` e dos `titulos_hoje_*.csv`. Repostar só se o preço cair ≥1% abaixo do menor já postado ou houver cupom/condição nova. Duplicata entre tópicos: decide `data/duplicatas_decisao.json` (animal = Pets, pessoa = tópico da pessoa).
+
+## 4. Verificação
+- Mercado Livre: abrir o produto no navegador em nuvem **config-c** (sessão logada da Maitê, `--save-cookies`; config-b e config-h são bloqueados). Conferir: vendedor oficial ou MercadoLíder + avaliações, preço ao vivo abaixo do "de". Falsificável de terceiro: ver comentários. Divergência de preço entre post e página não segura o post (posta com o preço do canal e registra a causa).
+- Referência de desconto (regra 67442137 / 67853442): o "de" é a MAIS ALTA referência confiável entre: "de" do post, "antes" do anúncio, preço cheio das tabelas Zaffari/Panvel/Sephora e histórico já postado (`src/cronico.py`). Sem nenhuma referência: não postar e registrar o motivo ("reprovado: produto, motivo").
+- Acesso ao ML só o necessário (sem varredura em massa). Liberar leases e registrar `tools cloud_browser report --outcome` por site.
+
+## 5. Link de afiliada (obrigatório; sem link dela não posta)
+- ML: na página do produto, barra "Afiliados", botão **Compartilhar**, esperar 6 s, ler o input com `meli.la/...`.
+- Amazon: `https://www.amazon.com.br/dp/ASIN?tag=maitww065-20`.
+- Shopee: `onsinha/scripts/shopee_link.py` (ou API de afiliados, `offerLink`).
+- Magalu: `https://www.magazinevoce.com.br/onsapintada/<caminho>`.
+- O lint recusa qualquer link que não seja dela.
+
+## 6. Foto
+Pesquisar a imagem do produto FORA do ML (loja oficial/Google), baixar, recortar com `cut2.py` (`cut(path, th=250)` e `comp(prod, out)` sobre `onca_bg.png`). Conferir visualmente com `tools read` antes de postar: produto inteiro, sem partes cortadas, resolução ≥700 px. Registrar o sha1 da foto final em `onca_ok.txt` (o tg.py bloqueia foto sem isso). NUNCA repostar por causa de foto: corrigir editando a imagem no mesmo post.
+
+## 7. Legenda (padrão definitivo 67314228; 3 linhas)
+Tudo minúsculo. Título numa linha, com a marca quando faz parte do nome. Link em TODOS os caracteres exceto o preço antigo. Preço antigo sempre tachado "de: r$X", em NEGRITO quando de > 1,3×por e por > r$10. SEM percentual em lugar nenhum (67451043). Marketplace minúsculo linkado na última linha. Exemplo:
+```
+<a href="L">☆ perfume invictus victory</a>
+<b><s>de: r$948,00</s></b> <a href="L">r$499,00</a>
+<a href="L">mercado livre 🐆</a>
+```
+Rodar `lint.py` (o tg.py roda sozinho antes de enviar).
+
+## 8. Reações
+❤️‍🔥 desconto >30% e preço >r$10; 🔥 na hora para desconto >70%. Feitas pelo @onsinhabot (mesmo bot dos posts).
+
+## 9. Postar
+`python3 tg.py send FOTO "LEGENDA_HTML" THREAD` (grupo "promoções da onsinha" -1005612336690, mutado, via @onsinhabot). Tópicos (thread id): mercado 10, calçados 13, domésticos 14, farmácia 15, moda 16, pets 17, camping 18, carros 19, eletrônicos 20, viagens 21, unhas 22, makes 23, cosméticos 24, esotéricos 25, hobbies 26, serviços 27, livros 28, acessórios 29, esportes 30, bazar 131, jardinagem 35, grow 36. Item sem tópico claro vai para a categoria mais parecida (taxonomia em `data/taxonomia.json`, referência não regra). Mover post = copiar + apagar, só se ela pedir.
+Depois de postar: acrescentar `titulo,msg_id` em `titulos_hoje_YYYYMMDD.csv` e `/tmp/tg_seen_all.txt`, e (se possível) o item em `data/posted.json`.
+
+## 10. Reprovados
+O radar do GitHub (`src/curadoria.py`) envia "reprovado: produto, motivo" ao chat do secret TELEGRAM_CHAT_ID; ela quer ver o que não foi postado e o motivo. A varredura manual segue a mesma ideia: anotar o motivo quando descartar algo relevante.
+
+## 11. Falhas
+Qualquer erro (ML bloqueou, link não gerado, Telegram 429): anotar no adm (-5387656596) via @curadoriapromosonsabot (quem, erro, hora). Telegram 429: esperar o retry_after.
+
+## 12. O que não mexer
+Render antigo (onsabots), `palavras.yml` e o radar ficam como estão sem ordem dela. Posts e reações no grupo sempre via @onsinhabot; avisos e tabelas no adm via @curadoriapromosonsabot; status de 10 min via @nspntdaibot.
