@@ -725,6 +725,7 @@ def main():
                 continue
             sigs_seen[sig] = datetime.now(timezone.utc).isoformat()
             message_id = None
+            print("veredito %s | %s | fonte_ref=%s | %s" % (status, post["url"], det.get("de_fonte"), "; ".join(str(m)[:90] for m in motivos[-2:])))
             if status != "ok":
                 # regra dela (05/12): o que passa nao vai pro grupo dela, so
                 # reprovado sobe (uma linha); o aprovado so registra
@@ -746,6 +747,8 @@ def main():
                                      or (post["links"][0] if post["links"] else ""),
                     "marketplace": marketplace_of(det.get("host", "")),
                     "veredito": status,
+                    "motivos": [str(m)[:160] for m in motivos][-4:],
+                    "de_fonte": det.get("de_fonte"),
                     "topico_sugerido": det.get("topico") or topico_sugerido(post["text"], cfg),
                     "fonte": post["url"],
                 })
