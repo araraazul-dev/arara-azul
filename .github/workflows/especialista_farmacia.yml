@@ -1,8 +1,9 @@
 name: Especialista farmacia (Panvel/Sephora x Shopee)
-# 08:05 UTC = 05:05 BRT: le as ultimas tabelas Panvel e Sephora do repo e compara com a Shopee.
+# 08:00 UTC = 05:00 BRT, ate 40 min de consulta, lista no adm antes das 05:45 BRT (slot farmacia 06:00)
+# : le as ultimas tabelas Panvel e Sephora do repo e compara com a Shopee.
 on:
   schedule:
-    - cron: "5 8 * * *"
+    - cron: "0 8 * * *"
   workflow_dispatch:
     inputs:
       marcas:
@@ -25,7 +26,7 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: |
-          ARGS="--marcas ${{ github.event.inputs.marcas || '400' }}"
+          ARGS="--marcas ${{ github.event.inputs.marcas || '400' }} --segundos 2400"
           if [ "${{ github.event.inputs.enviar }}" = "false" ]; then ARGS="$ARGS --sem-envio"; fi
           python3 bots/especialista/especialista.py $ARGS
       - name: Guarda os candidatos no repo

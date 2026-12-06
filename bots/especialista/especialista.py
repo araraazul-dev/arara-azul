@@ -126,17 +126,19 @@ def main():
     por_marca = {}
     for it in itens: por_marca.setdefault(norm(it[2]).strip(), []).append(it)
     marcas = sorted((m for m in por_marca if m and m != "panvel"), key=lambda m: -len(por_marca[m]))[:maxm]
-    cands, erros, consultas = [], 0, 0
+    cands, erros, consultas, seguidos = [], 0, 0, 0
+    limite = time.time() + int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else None
     for m in marcas:
+        if limite and time.time() > limite: print("tempo esgotado, parando nas marcas ja feitas"); break
         achados = []
         try:
             for pg in (1, 2):
-                nodes = shopee(m, pg, app, sec); consultas += 1; achados += nodes
+                nodes = shopee(m, pg, app, sec); consultas += 1; achados += nodes; seguidos = 0
                 if len(nodes) < 50: break
                 time.sleep(0.4)
         except Exception as e:
-            erros += 1; print("erro marca %s: %s" % (m, str(e)[:120]), file=sys.stderr)
-            if erros >= 8: avisar("API da Shopee falhando (%d erros seguidos): %s" % (erros, str(e)[:100])); sys.exit(3)
+            erros += 1; seguidos += 1; print("erro marca %s: %s" % (m, str(e)[:120]), file=sys.stderr)
+            if seguidos >= 8: avisar("API da Shopee falhando (%d erros seguidos): %s" % (erros, str(e)[:100])); sys.exit(3)
             continue
         for loja, nome, marca, preco, link in por_marca[m]:
             melhor = None
@@ -156,7 +158,24 @@ def main():
     if "--sem-envio" not in sys.argv:
         defasada = [l for l, dt in datas.items() if dt != hoje]
         aviso = (" Tabela defasada: " + ", ".join("%s de %s" % (l, datas[l]) for l in defasada) + ".") if defasada else ""
-        enviar("<b>Especialista farmácia</b>: %d candidatos contra a Shopee (%d marcas).%s" % (len(cands), len(marcas), aviso))
+        enviar_lista(cands, len(marcas), aviso)
+
+def desconto(c):
+    return c["preco_ref"] - c["shopee_preco"]
+
+def enviar_lista(cands, nmarcas, aviso):
+    """Lista do topico farmacia no adm (nao posta no grupo): maiores descontos em R$ primeiro."""
+    import html
+    ordem = sorted(cands, key=desconto, reverse=True)
+    cab = "<b>lista farmácia</b> (slot 06:00): %d candidatos, %d marcas.%s" % (len(ordem), nmarcas, aviso)
+    blocos, atual = [], cab
+    for i, c in enumerate(ordem[:60], 1):
+        linha = "\n%d. %s\nshopee r$%.2f (%s) | %s r$%.2f\n%s" % (i, html.escape(c["produto"]), c["shopee_preco"],
+            html.escape(str(c.get("shopee_loja") or "")), c["loja_ref"], c["preco_ref"], c.get("link_afiliado") or "")
+        if len(atual) + len(linha) > 3800: blocos.append(atual); atual = ""
+        atual += linha
+    blocos.append(atual)
+    for b in blocos: enviar(b); time.sleep(1)
 
 if __name__ == "__main__":
     main()
