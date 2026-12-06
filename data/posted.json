@@ -13853,5 +13853,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/ClubeKotas/51531"
+ },
+ {
+  "ts": "2026-12-06T15:50:38.794362+00:00",
+  "message_id": null,
+  "titulo": "BORA LAVA ESSA ROUPA",
+  "texto_original": "BORA LAVA ESSA ROUPA\n\n🫧 OMO Lava-Roupas Líquido Omo Ultra Power 1,8L\n\n🔥 DE 33 | POR 22,79\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/8YMtNRbV",
+  "preco": 22.79,
+  "preco_de": 33.0,
+  "link_original": "https://www.amazon.com.br/dp/B0CBCRP3BS",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 30.9% (de R$33.00 por R$22.79, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139842"
  }
 ]
