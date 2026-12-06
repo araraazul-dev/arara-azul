@@ -17526,5 +17526,85 @@
   "de_fonte": "post",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/promonocontext/154991"
+ },
+ {
+  "ts": "2026-12-06T19:37:47.968170+00:00",
+  "message_id": null,
+  "titulo": "Camiseta Básica Polo Wear",
+  "texto_original": "Camiseta Básica Polo Wear\n\nDe R$ 99 Por R$ 58 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2uxewvr",
+  "preco": 58.0,
+  "preco_de": 99.0,
+  "link_original": "https://www.mercadolivre.com.br/camiseta-basica-polo-wear/up/MLBU4193083379",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 41.4% (de R$99.00 por R$58.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/promonocontext/154992"
+ },
+ {
+  "ts": "2026-12-06T19:37:50.274447+00:00",
+  "message_id": null,
+  "titulo": "Camiseta Alive Tree Verde Original",
+  "texto_original": "Camiseta Alive Tree Verde Original\n\nDe R$ 139,99 Por R$ 42,90 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/2Zwqd9p",
+  "preco": 42.9,
+  "preco_de": 139.99,
+  "link_original": "https://www.mercadolivre.com.br/camiseta-alive-tree-unissex-verde/up/MLBU4254649538",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 69.4% (de R$139.99 por R$42.90, referencia: post)",
+   "preco na pagina abaixo do post (R$35.04): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/promonocontext/154993"
+ },
+ {
+  "ts": "2026-12-06T19:37:54.464024+00:00",
+  "message_id": null,
+  "titulo": "LANÇAR AQUELE MISTÃO",
+  "texto_original": "LANÇAR AQUELE MISTÃO\n\n🍞 Sanduicheira Grill Premium Mondial 800W 220V\n\n🔥 DE 125 | POR 75,91 no Pix\n🔗 https://amzn.divulgador.link/mO2gANtv",
+  "preco": 75.91,
+  "preco_de": 125.0,
+  "link_original": "https://www.amazon.com.br/Sanduicheira-Premium-Mondial-S-19-Vermelho/dp/B0779YFTB3",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 39.3% (de R$125.00 por R$75.91, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139905"
+ },
+ {
+  "ts": "2026-12-06T19:38:02.603441+00:00",
+  "message_id": null,
+  "titulo": "ACABOU O TEMPO DE CELULAR LENTO",
+  "texto_original": "ACABOU O TEMPO DE CELULAR LENTO\n\nSmartphone Samsung Galaxy A08 128GB, 4GB RAM, 6.000mAh, 6,7\" Verde\n\nDe R$ 1.099 por R$ 744 💵\nUse o Cupom: PROMOTECH 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2zvq38C",
+  "preco": 744.0,
+  "preco_de": 1099.0,
+  "link_original": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-67-verde/p/MLB79122898",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 32.3% (de R$1099.00 por R$744.00, referencia: post)",
+   "preco na pagina diverge do post (R$809.10 vs R$744.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/154995"
  }
 ]

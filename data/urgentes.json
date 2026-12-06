@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T18:50:15.156439+00:00",
-   "message_id": null,
-   "titulo": "PRA FAZER AQUELE DOCINHO FIT 💪",
-   "texto_original": "PRA FAZER AQUELE DOCINHO FIT 💪\n\nWhey Isolado Isofreak 900g Sabor Morango\n\n💵 De R$ 180 por R$ 63 (-65%)\n🎟️ Cupom: MELISUPERCLUB\n\n👉 https://meli.la/2umAbwN",
-   "preco": 63.0,
-   "preco_de": 180.0,
-   "link_original": "https://www.mercadolivre.com.br/whey-isolado-isofreak-900g-sabor-morango-formula-avancada-com-24g-de-proteina-por-dose/p/MLB21759398",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "farmacia",
-   "fonte": "https://t.me/lobaopromo/220472",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T15:50:19.002660-03:00"
-  },
-  {
    "ts": "2026-12-05T18:58:54.005304+00:00",
    "message_id": null,
    "titulo": "PRA BRINCAR DE CONSTRUTOR 🛠️",
@@ -1289,6 +1274,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-feminino-casual-moleca-original-liso-leve-confortavel/up/MLBU2995339644",
    "marketplace": "ml",
    "fonte": "https://t.me/pobres/46891"
+  },
+  {
+   "ts": "2026-12-06T19:37:50.273612+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Camiseta Alive Tree Verde Original",
+   "preco": 42.9,
+   "preco_de": 139.99,
+   "link_original": "https://www.mercadolivre.com.br/camiseta-alive-tree-unissex-verde/up/MLBU4254649538",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154993"
   }
  ]
 }
