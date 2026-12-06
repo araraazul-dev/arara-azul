@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T14:07:26.005557+00:00",
-   "message_id": null,
-   "titulo": "TORNEIRA NOVA PRA SUA COZINHA 🚰",
-   "texto_original": "TORNEIRA NOVA PRA SUA COZINHA 🚰\n\nTorneira Cozinha Parede Flexível Mangueira 360 Duplo Jato\n\n💵 De R$ 71 por R$ 26 (-63%)\n🎟️ Cupom: CORREQUETEM\n\n👉 https://meli.la/1GNH99m",
-   "preco": 26.0,
-   "preco_de": 71.0,
-   "link_original": "https://www.mercadolivre.com.br/torneira-cozinha-parede-mangueira-flexivel-360-triplo-jato/up/MLBU4146082523",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220325",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T11:07:33.319835-03:00"
-  },
-  {
    "ts": "2026-12-05T14:11:57.116751+00:00",
    "message_id": null,
    "titulo": "MUITO FACIL DE LEVAR 🔊",
@@ -1499,6 +1484,21 @@
    "fonte": "https://t.me/ClubeKotas/51494",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T10:54:53.799603-03:00"
+  },
+  {
+   "ts": "2026-12-06T13:59:44.532206+00:00",
+   "message_id": null,
+   "titulo": "KIT EMERGENCIAL DO HOMEM",
+   "texto_original": "KIT EMERGENCIAL DO HOMEM\n\nJogo De Bits Parafusadeira Aço 50 Peças\n\nDe R$ 135 por R$ 31\nUse o Cupom: MAISOFERTA 🎟️ + resgate o cupom de R$ 2 OFF\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2qJ44ZY\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+   "preco": 31.0,
+   "preco_de": 135.0,
+   "link_original": "https://www.mercadolivre.com.br/jogo-de-bits-parafusadeira-aco-50-pecas-magnetico-ponteira/up/MLBU3780620234",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "general",
+   "fonte": "https://t.me/ClubeKotas/51497",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T10:59:45.704937-03:00"
   }
  ]
 }
