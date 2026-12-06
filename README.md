@@ -139,3 +139,6 @@ Mesmo bot ou segundo bot? Por padrao os lembretes saem pelo MESMO bot das
 promos. Se um dia quiser um segundo bot so pros lembretes, e so criar dois
 secrets novos (`LEMBRETES_BOT_TOKEN` e `LEMBRETES_CHAT_ID`, secao 6) que
 eles passam na frente. Nao precisa mexer no codigo.
+
+## Validação do banco de imagens (Maitê)
+src/validar_banco.py: envia no @onsinhabot cada foto pendente com botões Aprovar/Reprovar; o toque grava no banco. `processar` precisa ser o único consumidor de callback_query do bot (poll.py de outro bot/offset não deve engolir). Fotos de antes de hoje: `banco_imagens.importar_anteriores` (entram aprovadas, menos creme roxo Elseve, que fica pendente).

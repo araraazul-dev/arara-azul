@@ -39,3 +39,34 @@ def aprovar(chave_ou_titulo,por='maite'):
     json.dump(ix,open(IDX,'w'),ensure_ascii=False,indent=1)
 def pendentes():
     return sorted({v['arquivo'] for v in _ler().values() if v.get('status')=='pendente'})
+
+
+def _gravar(ix):
+    json.dump(ix,open(IDX,'w'),ensure_ascii=False,indent=1)
+def reprovar(arquivo,motivo='reprovada pela Maitê',por='maite'):
+    """Reprova pelo arquivo (img/xxx.jpg). Nunca volta a ser servida por buscar(); a imagem deve ser refeita."""
+    ix=_ler()
+    for v in ix.values():
+        if v['arquivo']==arquivo: v['status']='reprovada';v['aprovada_por']=None;v['motivo']=motivo;v['revisada_por']=por
+    _gravar(ix)
+def aprovar_arquivo(arquivo,por='maite'):
+    ix=_ler()
+    for v in ix.values():
+        if v['arquivo']==arquivo: v['status']='aprovada';v['aprovada_por']=por;v.pop('motivo',None)
+    _gravar(ix)
+def nao_aprovadas():
+    """{arquivo: entrada} do que ainda NÃO está aprovado (pendente ou reprovada). É só isso que a Maitê vê."""
+    r={}
+    for v in _ler().values():
+        if v.get('status','aprovada')!='aprovada': r[v['arquivo']]=v
+    return r
+# Única foto anterior a hoje que NÃO entra aprovada (decisão da Maitê): creme roxo da Elseve.
+BLOQUEADAS_ANTERIORES=('elseve',)
+def importar_anteriores(itens):
+    """itens: lista de dicts {link,titulo,arquivo,msg_id}. Fotos de antes de hoje entram APROVADAS (aprovada_por='anterior_a_hoje'),
+    exceto o creme roxo da Elseve, que entra pendente para a Maitê ver. Fotos de hoje nunca passam por aqui."""
+    ix=_ler()
+    for it in itens:
+        t=_n(it['titulo']); bloq=any(b in t for b in BLOQUEADAS_ANTERIORES)
+        salvar(it.get('link',''),it['titulo'],it['arquivo'],it.get('msg_id'),
+               aprovada_por=None if bloq else 'anterior_a_hoje',status='pendente' if bloq else 'aprovada')
