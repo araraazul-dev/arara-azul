@@ -1,0 +1,32 @@
+name: bot sephora (tabela diaria)
+# 06:50 UTC = 03:50 BRT. Sleep aleatorio de 0 a 25 min + varredura (~20-30 min)
+# faz a tabela sair em horario variavel dentro de 4h-5h BRT.
+on:
+  schedule:
+    - cron: "50 6 * * *"
+  workflow_dispatch:
+    inputs:
+      sem_espera:
+        description: "pular o sleep aleatorio (teste)"
+        default: "true"
+jobs:
+  sephora:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: espera aleatoria (0-25 min)
+        if: github.event_name == 'schedule'
+        run: sleep $(( RANDOM % 1500 ))
+      - name: varrer e enviar
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.CURADORIA_BOT_TOKEN }}
+        run: python3 bots/sephora/bot_sephora.py --segundos 5000
+      - name: avisar erro no adm promos
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.CURADORIA_BOT_TOKEN }}
+        run: python3 -c "import sys; sys.path.insert(0,'bots/sephora'); import bot_sephora as b; b.avisar_erro('o run do GitHub Actions falhou (veja a aba Actions do repo)')"
