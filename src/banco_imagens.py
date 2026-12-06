@@ -1,43 +1,31 @@
-#!/usr/bin/env python3
-"""Banco de imagens: produto -> file_id do Telegram (regra dela, 05/12).
-
-A mesma creatina entra em promocao varias vezes no mes; quando um recorte
-sai correto, ele entra no banco e os proximos posts reutilizam o file_id,
-sem refazer a imagem e sem TeraBox/login. O file_id do Telegram e
-permanente enquanto a mensagem existir no grupo.
-
-Persiste em data/banco_imagens.json, commitado pelo workflow.
-"""
-import json
-import os
-import re
-import unicodedata
-
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BANCO_PATH = os.path.join(ROOT, "data", "banco_imagens.json")
-
-
-def chave(nome):
-    norm = unicodedata.normalize("NFKD", (nome or "").lower())
-    norm = "".join(c for c in norm if not unicodedata.combining(c))
-    return re.sub(r"[^a-z0-9]+", " ", norm).strip()[:80]
-
-
-def carregar():
-    try:
-        with open(BANCO_PATH, encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return {}
-
-
-def buscar(nome):
-    return carregar().get(chave(nome))
-
-
-def registrar(nome, file_id):
-    banco = carregar()
-    banco[chave(nome)] = file_id
-    os.makedirs(os.path.dirname(BANCO_PATH), exist_ok=True)
-    with open(BANCO_PATH, "w", encoding="utf-8") as f:
-        json.dump(banco, f, ensure_ascii=False, indent=1, sort_keys=True)
+"""Banco de imagens aprovadas. Índice por produto (ASIN/ML id/titulo normalizado).
+Uso: buscar(link, titulo) -> caminho da imagem aprovada ou None; salvar(link, titulo, arquivo, msg_id)
+Regra: se o produto já tem imagem aprovada, REUSAR; só refazer se a revisora reprovar."""
+import json,os,re,shutil,unicodedata
+D=os.path.join(os.path.dirname(__file__),'..','data','banco_imagens')
+IDX=os.path.join(D,'index.json')
+def _n(t):
+    t=unicodedata.normalize('NFKD',t.lower()).encode('ascii','ignore').decode()
+    return re.sub(r'[^a-z0-9]+',' ',t.replace('☆',' ')).strip()
+def chaves(link='',titulo=''):
+    k=[]
+    for m in re.finditer(r'(MLBU?\d{6,}|B0[A-Z0-9]{8}|meli\.la/[\w-]+)',link or ''): k.append(m.group(1).lower() if m.group(1).startswith('meli') else m.group(1))
+    if titulo: k.append('t:'+_n(titulo))
+    return k
+def _ler():
+    return json.load(open(IDX)) if os.path.exists(IDX) else {}
+def buscar(link='',titulo=''):
+    ix=_ler()
+    for k in chaves(link,titulo):
+        if k in ix and os.path.exists(os.path.join(D,ix[k]['arquivo'])): return os.path.join(D,ix[k]['arquivo'])
+    return None
+def salvar(link,titulo,arquivo,msg_id=None,aprovada_por='ponte'):
+    ix=_ler();nome=re.sub(r'\W+','_',_n(titulo))[:50]+'.jpg'
+    shutil.copy(arquivo,os.path.join(D,'img',nome))
+    for k in chaves(link,titulo): ix[k]={'arquivo':'img/'+nome,'titulo':titulo,'msg_id':msg_id,'aprovada_por':aprovada_por}
+    json.dump(ix,open(IDX,'w'),ensure_ascii=False,indent=1)
+def revisar_contra_banco(link,titulo,arquivo):
+    """Revisora: se há imagem aprovada para o produto, a nova só vale se for idêntica; senão devolve a do banco."""
+    b=buscar(link,titulo)
+    if not b: return 'novo',None
+    return 'usar_banco',b
