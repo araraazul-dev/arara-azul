@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T17:40:49.853985+00:00",
-   "message_id": null,
-   "titulo": "PEDALA SEM SAIR DO LUGAR E SEM PAGAR MENSALIDADE 🚲",
-   "texto_original": "PEDALA SEM SAIR DO LUGAR E SEM PAGAR MENSALIDADE 🚲\n\nBicicleta Spinning WCT Fitness 4kg\n\n💵 De R$ 1.120 por R$ 384,99 (-66%) no Pix\n\n👉 https://meli.la/1Ts5j6w",
-   "preco": 384.99,
-   "preco_de": 1120.0,
-   "link_original": "https://www.mercadolivre.com.br/bicicleta-spinning-wct-fitness-4kg-preto-suporta-100kg/up/MLBU5606708526",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "esportes",
-   "fonte": "https://t.me/lobaopromo/220434",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T14:40:51.765744-03:00"
-  },
-  {
-   "ts": "2026-12-05T17:57:55.950192+00:00",
-   "message_id": null,
-   "titulo": "TU SABE QUE NA FARMÁCIA É CARO",
-   "texto_original": "TU SABE QUE NA FARMÁCIA É CARO\n\n💧 Argan Óleo Reparador 50ml Lola Cosmetics\n\n🔥 DE 44 | POR 17,09\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/Ols4PoWj",
-   "preco": 17.09,
-   "preco_de": 44.0,
-   "link_original": "https://www.amazon.com.br/dp/B07SBXMSGB",
-   "marketplace": "amazon",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/gatunopromos/139607",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T14:58:15.152875-03:00"
-  },
-  {
    "ts": "2026-12-05T17:57:57.515018+00:00",
    "message_id": null,
    "titulo": "VC SABE QUE NA FARMÁCIA ISSO CUSTA MAIS",
@@ -1339,6 +1309,26 @@
    "link_original": "https://www.amazon.com.br/Smartwatch-Samsung-Galaxy-Display-Prata/dp/B0CVCG6S9C",
    "marketplace": "amazon",
    "fonte": "https://t.me/gatunopromos/139869"
+  },
+  {
+   "ts": "2026-12-06T17:55:25.623583+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "CADÊ OS MONTADORES DE PLAYLIST?",
+   "preco": 1101.0,
+   "preco_de": 2999.0,
+   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/MLB38650498",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139874"
+  },
+  {
+   "ts": "2026-12-06T17:55:28.153330+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "CADÊ OS MONTADORES DE PLAYLIST? CHEGOU A HORA 🔊",
+   "preco": 1101.0,
+   "preco_de": 2999.0,
+   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/MLB38650498",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220893"
   }
  ]
 }
