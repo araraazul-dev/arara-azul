@@ -9397,5 +9397,18 @@
   "veredito": "ok",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/lobaopromo/220679"
+ },
+ {
+  "ts": "2026-12-06T11:32:22.209263+00:00",
+  "message_id": null,
+  "titulo": "AQUI É FEITO O CAFÉ DA MANHÃ DOS HERÓIS",
+  "texto_original": "AQUI É FEITO O CAFÉ DA MANHÃ DOS HERÓIS\n\nOmeleteira Easy Mondial 200W 110V\n\nde 199,90 por 114,90\nem até 3x sem juros\nhttps://link.amazon/B0599n3jB",
+  "preco": 114.9,
+  "preco_de": 199.9,
+  "link_original": "https://www.amazon.com.br/Omeleteira-Easy-Omelet-Mondial-OM-02/dp/B07RJ21Y7K",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/pobres/46864"
  }
 ]
