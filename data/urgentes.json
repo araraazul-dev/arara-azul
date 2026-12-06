@@ -1394,6 +1394,21 @@
    "fonte": "https://t.me/promonocontext/154795",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-05T21:02:42.393460-03:00"
+  },
+  {
+   "ts": "2026-12-06T03:02:50.945372+00:00",
+   "message_id": null,
+   "titulo": "SEU TABLET NOVO É ESSE E NO PRECINHO 📱",
+   "texto_original": "SEU TABLET NOVO É ESSE E NO PRECINHO 📱\n\nTablet UJJ U3 de 10.1\"\n\n💵 De R$ 2.900 por R$ 725 (-75%)\n\n👉 https://meli.la/2LAsuVR",
+   "preco": 725.0,
+   "preco_de": 2900.0,
+   "link_original": "https://www.mercadolivre.com.br/tablet-ujj-u3-de-101-com-gemini-ai-android-15-128-gb-e-30-gb-ram-octa-core-20-ghz-8000-mah-5g-wifigms-widevine-l1-preto/p/MLB79725856",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "eletronicos",
+   "fonte": "https://t.me/lobaopromo/220618",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T00:02:51.798046-03:00"
   }
  ]
 }
