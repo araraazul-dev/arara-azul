@@ -4,6 +4,9 @@ on:
     - cron: "3 7 * * *"   # 04:03 BRT + espera aleatoria de 0-55 min = envio entre 4h e 5h
   workflow_dispatch:
     inputs:
+      forcar_erro:
+        description: "teste: forca um erro para checar o aviso no adm"
+        default: "nao"
       aleatorio:
         description: "esperar tempo aleatorio antes de comecar"
         default: "nao"
@@ -19,4 +22,14 @@ jobs:
         run: |
           ARGS=""
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria"; fi
+          if [ "${{ github.event.inputs.forcar_erro }}" = "sim" ]; then ARGS="$ARGS --forcar-erro"; fi
           python3 bots/zaffari/bot_zaffari.py --segundos 17000 $ARGS
+      - name: Avisa o erro no adm promos
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.ZAFFARI_BOT_TOKEN }}
+        run: |
+          H=$(TZ=America/Sao_Paulo date +%H:%M)
+          curl -s -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=-5387656596" --data-urlencode "disable_notification=true" \
+            --data-urlencode "text=⚠️ Bot 1 Zaffari: erro no run de hoje (${H} BRT). Tabela nao enviada; bots 3/4 usam a anterior. Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"

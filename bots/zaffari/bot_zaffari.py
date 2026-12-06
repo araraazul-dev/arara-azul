@@ -165,8 +165,11 @@ if __name__ == "__main__":
         import random
         e = random.randint(0, 55 * 60); print("espera aleatoria: %d s" % e); time.sleep(e)
     sem_envio = "--sem-envio" in sys.argv
+    if "--forcar-erro" in sys.argv: print("erro forcado (teste)", file=sys.stderr); sys.exit(3)
     seg = int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else 110
     if fatia(seg):
         linhas = json.loads(ESTADO.read_text(encoding="utf-8")).get("linhas", [])
         ESTADO.unlink(missing_ok=True)
         finalizar(linhas, sem_envio, "TESTE " if "--teste" in sys.argv else "")
+    elif "--segundos" in sys.argv and int(sys.argv[sys.argv.index("--segundos") + 1]) >= 10000:
+        print("varredura nao terminou no tempo (429/erro de rede?)", file=sys.stderr); sys.exit(4)
