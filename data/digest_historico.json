@@ -7241,5 +7241,85 @@
     "slot_horario": "08:30"
    }
   ]
+ },
+ {
+  "gerado_em": "2026-12-06T08:45:06.116294-03:00",
+  "turno": "manha",
+  "slot_horario": "09:00",
+  "topicos": [
+   "livros"
+  ],
+  "posts": [
+   {
+    "ts": "2026-12-06T11:19:23.889789+00:00",
+    "message_id": null,
+    "titulo": "CABELO MOLHADO NESSE FRIO NÃO TEM COMO",
+    "texto_original": "CABELO MOLHADO NESSE FRIO NÃO TEM COMO\n\n✅ Secador De Cabelo Stylle Profissional 2000w Taiff\n\n🔥 DE 404 | POR 170,12 no Pix\n🔗 https://meli.la/1SU2nMP",
+    "preco": 170.12,
+    "preco_de": 404.0,
+    "link_original": "https://www.mercadolivre.com.br/secador-de-cabelo-stylle-profissional-motor-ac-2000w-taiff-cor-preto/p/MLB26441604",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139746",
+    "slot_horario": "09:00"
+   },
+   {
+    "ts": "2026-12-06T11:19:24.696412+00:00",
+    "message_id": null,
+    "titulo": "SECA ESSE CABELO ANTES QUE O FRIO SECA VOCÊ 💈",
+    "texto_original": "SECA ESSE CABELO ANTES QUE O FRIO SECA VOCÊ 💈\n\nSecador de Cabelo Stylle Profissional 2000W Taiff\n\n💵 De R$ 404 por R$ 170,12 (-58%) no Pix\n\n👉 https://meli.la/1Gw67SU",
+    "preco": 170.12,
+    "preco_de": 404.0,
+    "link_original": "https://www.mercadolivre.com.br/secador-de-cabelo-stylle-profissional-motor-ac-2000w-taiff-cor-preto/p/MLB26441604",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/lobaopromo/220675",
+    "slot_horario": "09:00"
+   },
+   {
+    "ts": "2026-12-06T11:23:42.591490+00:00",
+    "message_id": null,
+    "titulo": "TAIFF É QUALIDADE",
+    "texto_original": "TAIFF É QUALIDADE\n\nSecador De Cabelo Stylle Profissional 2000w Taiff 220v\n- vendido por loja Oficial no Meli\n\nde 404,01 por 170,12 no pix\nhttps://meli.la/1TRCyAu",
+    "preco": 170.12,
+    "preco_de": 404.01,
+    "link_original": "https://www.mercadolivre.com.br/secador-de-cabelo-stylle-profissional-motor-ac-2000w-taiff-cor-preto/p/MLB26441604",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/pobres/46863",
+    "slot_horario": "09:00"
+   },
+   {
+    "ts": "2026-12-06T11:27:59.599077+00:00",
+    "message_id": null,
+    "titulo": "PRECIN BOM NO ÓLEO DE 100ML",
+    "texto_original": "PRECIN BOM NO ÓLEO DE 100ML\n\n💧 Óleo Capilar Koleston Poderoso 9 em 1-100ml\n\n🔥 POR 24,99\n🔗 https://amzn.divulgador.link/UAU60fNN",
+    "preco": 24.99,
+    "preco_de": 49.99,
+    "link_original": "https://www.amazon.com.br/Koleston-%C3%93leo-Poderoso/dp/B0FWKQ6RGY",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139749",
+    "slot_horario": "09:00"
+   },
+   {
+    "ts": "2026-12-06T11:45:05.915191+00:00",
+    "message_id": null,
+    "titulo": "PRA LEVAR PRA VIAGEM",
+    "texto_original": "PRA LEVAR PRA VIAGEM\n\n✅ Secador De Cabelos + Difusor + Chapinha Britânia\n\n🔥 DE 170 | POR 139,90\n🔗 https://meli.la/2xjhUiG",
+    "preco": 139.9,
+    "preco_de": 170.0,
+    "link_original": "https://www.mercadolivre.com.br/beleza-para-viagens-britania-secador-e-difusor/p/MLB20308712",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139756",
+    "slot_horario": "09:00"
+   }
+  ]
  }
 ]
