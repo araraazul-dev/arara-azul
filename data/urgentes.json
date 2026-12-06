@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T10:15:32.655835+00:00",
-   "message_id": null,
-   "titulo": "KITZÃO LINDO!!!",
-   "texto_original": "KITZÃO LINDO!!!\n\n🍵 Jogo De Jantar E Chá 20 Peças Unni Brisa Oxford\n\n🔥 DE 499 | POR 194,90 em até 6x\n🔗 https://meli.la/1mmjLJU",
-   "preco": 194.9,
-   "preco_de": 499.0,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/gatunopromos/139724",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T07:15:33.442161-03:00"
-  },
-  {
    "ts": "2026-12-06T10:15:33.298741+00:00",
    "message_id": null,
    "titulo": "QUANDO A VISITA CHEGAR VOCÊ ESTÁ PRONTO 🍲",
@@ -1169,6 +1154,16 @@
    "link_original": "https://www.mercadolivre.com.br/tommy-hilfiger-camiseta-masculina-preta-lg-original/up/MLBU5956143179",
    "marketplace": "ml",
    "fonte": "https://t.me/gatunopromos/139943"
+  },
+  {
+   "ts": "2026-12-06T23:03:16.825957+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Óculos de Sol Steampunk Alok Quadrado Uv400",
+   "preco": 63.0,
+   "preco_de": 199.0,
+   "link_original": "https://www.mercadolivre.com.br/oculos-de-sol-steampunk-redondo-alok-protecao-lateral-promo/up/MLBU1983397649",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155081"
   }
  ]
 }
