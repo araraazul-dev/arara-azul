@@ -610,6 +610,35 @@ def send_telegram(text, chat=None):
         return False, None
 
 
+def explica(motivos, det):
+    """Justificativa em portugues simples para o reprovado (68508438): sem jargao."""
+    m = " ".join(str(x) for x in (motivos or [])[-3:]).lower()
+    por = det.get("por")
+    pr = ("R$ %.2f" % por).replace(".", ",") if por else "o preco"
+    r = re.search(r"outros sites r\$(\d+)-(\d+)", m)
+    if "nao esta abaixo de nenhuma" in m and r:
+        return "%s nao e menor que o preco em outros sites (R$ %s a R$ %s)" % (pr, r.group(1), r.group(2))
+    if "sem referencia" in m or "desconto nao calculado" in m:
+        return "sem preco de comparacao em nenhuma das 5 fontes"
+    if "sem queda real" in m:
+        return "o preco nao caiu em relacao ao preco anterior"
+    if "vendedor fraco" in m:
+        return "vendedor com avaliacao fraca"
+    if "loja fora da base" in m:
+        return "loja desconhecida, nao deu para confirmar"
+    if "sem comentario" in m:
+        return "anuncio sem avaliacoes de compradores"
+    if "marca desconhecida" in m:
+        return "roupa de marca desconhecida ou duvidosa"
+    if "fora do perfil" in m:
+        return "produto fora do perfil do grupo"
+    if "sem link de loja" in m:
+        return "o post nao tem link de loja"
+    if "recusou a leitura" in m:
+        return "a loja nao deixou conferir o preco"
+    return None
+
+
 def format_message(post, status, motivos, det):
     """Uma linha so por item (regra dela, 05/12): produto identificavel,
     motivo, de/por e faixa em outros sites. Sem cabecalho, sem link.
@@ -618,6 +647,7 @@ def format_message(post, status, motivos, det):
     motivo = re.sub(r"\s+", " ", motivos[-1]).strip() if motivos else "sem motivo registrado"
     motivo = re.sub(r"\(?-?\d+(?:[.,]\d+)?\s*%\)?", "", motivo)  # % nunca vai em texto postado
     motivo = re.sub(r"\s+", " ", motivo)[:70].rstrip(" .,;")
+    motivo = explica(motivos, det) or motivo
     partes = ["%s: %s, %s" % (status, nome, motivo)]
     de, por = det.get("de"), det.get("por")
     if de and por:
