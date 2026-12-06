@@ -13993,5 +13993,82 @@
   "de_fonte": "post",
   "topico_sugerido": "domesticos",
   "fonte": "https://t.me/lobaopromo/220835"
+ },
+ {
+  "ts": "2026-12-06T15:59:24.483395+00:00",
+  "message_id": 616,
+  "titulo": "SILÊNCIO N ATRAPALHEM O DONY",
+  "texto_original": "SILÊNCIO N ATRAPALHEM O DONY\n\nDowny Amaciante Concentrado 3L\n- selecione Programe e Poupe (cancele quando quiser)\n\nà partir de 43,07 à vista\nBrisa de Verão: https://link.amazon/B0bcP0r1i\nLirios Do Campo: https://link.amazon/B04nMJD7Q\nBrisa Intenso: https://link.amazon/B03QRenor",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Amaciante-Concentrado-Downy-Brisa-Ver%C3%A3o/dp/B07MBXDB51",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46882"
+ },
+ {
+  "ts": "2026-12-06T15:59:41.984586+00:00",
+  "message_id": 617,
+  "titulo": "TOALHA DURA NÃO COMBINA COM VOCÊ",
+  "texto_original": "TOALHA DURA NÃO COMBINA COM VOCÊ\ne abraço de mãe tem cheiro de Downy\n\n🧹 Amaciante Concentrado Downy 3L\n💵 A partir de R$ 43,07 à vista\n- Selecione Programe e Poupe\n↩️ Compre em recorrência (cancele quando quiser)\n\nBrisa de Verão: https://amzlink.to/az0PM3NC0kv9B\nLirios Do Campo: https://amzlink.to/az0kGQ2VPMUQJ\nBrisa Intenso: https://amzlink.to/az09srGGEp8RR",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://amzlink.to/az0PM3NC0kv9B",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abre (HTTP sem resposta)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220836"
+ },
+ {
+  "ts": "2026-12-06T15:59:43.415599+00:00",
+  "message_id": null,
+  "titulo": "CHEIRINHO RELAXANTE",
+  "texto_original": "CHEIRINHO RELAXANTE\n\n🧴 Sabonete Líquido Johnson's Baby Hora do Sono, 200ml\n\n🔥 DE 26 | POR 15,95\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/A9YYebzG",
+  "preco": 15.95,
+  "preco_de": 26.0,
+  "link_original": "https://www.amazon.com.br/dp/B06XK9H4PM",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 38.7% (de R$26.00 por R$15.95, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139844"
+ },
+ {
+  "ts": "2026-12-06T15:59:48.242069+00:00",
+  "message_id": 619,
+  "titulo": "🥉 SEM CAFÉ O DIA NEM COMEÇA",
+  "texto_original": "🥉 SEM CAFÉ O DIA NEM COMEÇA\n\nCafé Pilão Torrado e Moído Tradicional Vácuo 250 gramas\n\npor 12,77 à vista\nhttps://link.amazon/B0gFKj9ro",
+  "preco": 12.77,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0044BW6U8",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/urubupromo/44891"
  }
 ]
