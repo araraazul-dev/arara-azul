@@ -13,6 +13,8 @@ jobs:
   sephora:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,6 +27,11 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.CURADORIA_BOT_TOKEN }}
         run: python3 bots/sephora/bot_sephora.py --segundos 5000
+      - name: guarda a tabela no repo
+        run: |
+          git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
+          git add bots/sephora/data
+          git diff --cached --quiet || (git commit -qm "sephora: tabela [skip ci]" && git pull -q --rebase && git push -q)
       - name: avisar erro no adm promos
         if: failure()
         env:
