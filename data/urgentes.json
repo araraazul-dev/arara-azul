@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T03:20:14.073048+00:00",
-   "message_id": null,
-   "titulo": "PRA NÃO PERDER AS HORAS ⌚",
-   "texto_original": "PRA NÃO PERDER AS HORAS ⌚\n\nSmartwatch Alexa Bluetooth Chamada Tela 1.83 Ip68 120 Esport\n\n💵 De R$ 499 por R$ 159 (-68%)\n\n👉 https://meli.la/2AGnPUr",
-   "preco": 159.0,
-   "preco_de": 499.0,
-   "link_original": "https://www.mercadolivre.com.br/smartwatch-alexa-bluetooth-chamada-tela-183-ip68-120-esport/up/MLBU5444643641",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220632",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T00:20:14.688241-03:00"
-  },
-  {
    "ts": "2026-12-06T03:24:35.855598+00:00",
    "message_id": null,
    "titulo": "AQUELE MONITOR QUE VOCÊ LEVA PRA QUALQUER LUGAR 🖥️",
@@ -1184,6 +1169,16 @@
    "link_original": "https://www.mercadolivre.com.br/relogio-masculino-saint-germain-murray-full-black-de-couro-sintetico-preto/p/MLB22898174",
    "marketplace": "ml",
    "fonte": "https://t.me/gatunopromos/139938"
+  },
+  {
+   "ts": "2026-12-06T22:32:41.569793+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "SMARTWATCH NÃO TEM O CHARME DESSE ⌚",
+   "preco": 86.54,
+   "preco_de": 246.79,
+   "link_original": "https://www.mercadolivre.com.br/relogio-masculino-saint-germain-murray-full-black-de-couro-sintetico-preto/p/MLB22898174",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221013"
   }
  ]
 }
