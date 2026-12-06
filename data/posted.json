@@ -14948,5 +14948,65 @@
   "de_fonte": null,
   "topico_sugerido": "bazar",
   "fonte": "https://t.me/lobaopromo/220865"
+ },
+ {
+  "ts": "2026-12-06T16:57:00.493197+00:00",
+  "message_id": null,
+  "titulo": "PRA GUARDAR A COMIDA QUE SOBROU DA CEIA",
+  "texto_original": "PRA GUARDAR A COMIDA QUE SOBROU DA CEIA\n\n✅ Conjunto de 5 Potes de Vidro Redondo, Tampa Plástica\n\n🔥 POR 26,90\n🔗 https://amzn.divulgador.link/iQBPdhUo",
+  "preco": 26.9,
+  "preco_de": 39.99,
+  "link_original": "https://www.amazon.com.br/Kit-Conjunto-Potes-Vidro-Redondo/dp/B0F7M4PCHK",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "VENDEDOR: vendido pela Amazon (aprova instantaneo)",
+   "queda de 32.7% (de R$39.99 por R$26.90, referencia: outros sites R$40-79)"
+  ],
+  "de_fonte": "outros sites R$40-79",
+  "topico_sugerido": "bazar",
+  "fonte": "https://t.me/gatunopromos/139858"
+ },
+ {
+  "ts": "2026-12-06T16:57:02.682966+00:00",
+  "message_id": null,
+  "titulo": "QUEM MANDA NO SOM DO ROLÊ É VOCÊ 🔊",
+  "texto_original": "QUEM MANDA NO SOM DO ROLÊ É VOCÊ 🔊\n\nCaixa De Som Bluetooth JBL PartyBox Encore Essential 2\n\n💵 De R$ 1.069 por R$ 877 (-18%) em 10x sem juros\n🎟️ Resgate o cupom: 0PMELI\n\n👉 https://meli.la/2FkbLNP",
+  "preco": 877.0,
+  "preco_de": 1069.0,
+  "link_original": "https://www.mercadolivre.com.br/caixa-de-som-portatil-jbl-partybox-encore-essential-2-jbl-pro-sound-ai-sound-boost-ate-15h-de-bateria-preta/p/MLB54470406",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 18.0% (de R$1069.00 por R$877.00, referencia: post)",
+   "preco na pagina abaixo do post (R$246.05): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/220866"
+ },
+ {
+  "ts": "2026-12-06T16:57:07.609362+00:00",
+  "message_id": 635,
+  "titulo": "🥉 SE LIGA NO POSSANTE",
+  "texto_original": "🥉 SE LIGA NO POSSANTE\n\nBicicleta Elétrica Xroymexroy Eb5 750w\n\n🎟Cupom: 0PMELI\npor 4.409 em 10x sem juros\nhttps://meli.la/2Fc5VuC",
+  "preco": 4409.0,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/bicicleta-eletrica-para-adultos-xroymexroy-eb5-750w-35-kmh/up/MLBU3750837883",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$4409.00 nao esta abaixo de nenhuma referencia (outros sites R$589-600, sem 'de' no post/anuncio/tabelas/historico)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "esportes",
+  "fonte": "https://t.me/urubupromo/44897"
  }
 ]
