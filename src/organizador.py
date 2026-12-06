@@ -115,7 +115,7 @@ def coletar(topicos):
             "link_original": p.get("link_original"),
             "marketplace": p.get("marketplace"),
             "veredito": p.get("veredito"),
-            "topico": ("farmacia" if "lola from rio" in ((p.get("texto_original") or "") + (p.get("titulo") or "")).lower() or "lola cosmetics" in ((p.get("texto_original") or "")).lower() else (norm(p.get("topico_sugerido")) or "general")),
+            "topico": ("farmacia" if (lambda t: "lola from rio" in t or "lola cosmetics" in t or "eudora" in t or ("kit" in t and any(k in t for k in ("shampoo","condicionador","máscara capilar","mascara capilar"))))(((p.get("texto_original") or "") + " " + (p.get("titulo") or "")).lower()) else (norm(p.get("topico_sugerido")) or "general")),
             "fonte": p.get("fonte"),
         })
     for caminho, origem in ((PESQUISA, "pesquisa"),):
