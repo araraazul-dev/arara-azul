@@ -14288,5 +14288,25 @@
   "de_fonte": "post",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/ClubeKotas/51535"
+ },
+ {
+  "ts": "2026-12-06T16:21:34.389562+00:00",
+  "message_id": null,
+  "titulo": "UM PANETTONE SEMPRE VAI BEM",
+  "texto_original": "UM PANETTONE SEMPRE VAI BEM\n\nSanta Edwiges Panettone Recheado Trufado Com Gotas De Chocolate 500G\n\nde 70,90 por 39,90 à vista\nhttps://link.amazon/B0jhJQ7K0",
+  "preco": 39.9,
+  "preco_de": 70.9,
+  "link_original": "https://www.amazon.com.br/Panettone-Trufado-Premium-500g-Edwiges/dp/B088RK7GB2",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "VENDEDOR: vendido pela Amazon (aprova instantaneo)",
+   "queda de 43.7% (de R$70.90 por R$39.90, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/pobres/46884"
  }
 ]
