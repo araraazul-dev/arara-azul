@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T16:04:59.411307+00:00",
-   "message_id": null,
-   "titulo": "Tênis Fila Racer Speedzone Masculino",
-   "texto_original": "Tênis Fila Racer Speedzone Masculino\n\nDe R$ 750 Por R$ 281 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2VQzqtA",
-   "preco": 281.0,
-   "preco_de": 750.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-fila-racer-speedzone-masculino/up/MLBU4495776429",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154676",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:04:59.713478-03:00"
-  },
-  {
-   "ts": "2026-12-05T16:09:15.676755+00:00",
-   "message_id": null,
-   "titulo": "Tênis New Balance 9060",
-   "texto_original": "Tênis New Balance 9060\n\nDe R$ 630 Por R$ 177 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/18wg2wb",
-   "preco": 177.0,
-   "preco_de": 630.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-new-lancamento-balance-academia-corrida-treino-crosfit/up/MLBU5783203651",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154679",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:09:16.870905-03:00"
-  },
-  {
    "ts": "2026-12-05T16:13:34.642950+00:00",
    "message_id": null,
    "titulo": "FAZER AQUELA FEIJUCA BRABA",
@@ -1454,6 +1424,26 @@
    "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/MLB38650498",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51517"
+  },
+  {
+   "ts": "2026-12-06T14:53:20.338683+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TEM QUE TA DE OLHO NA PRESSÃO LEK",
+   "preco": 36.79,
+   "preco_de": 96.81,
+   "link_original": "https://www.mercadolivre.com.br/medidor-de-pressao-digital-uso-profissional-automatico-residencial-pressao-de-braco-bracadeira-pulso-manguito-ajustavel-memoria-leitura-portatil-pares/p/MLB65272812",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139824"
+  },
+  {
+   "ts": "2026-12-06T14:53:21.364721+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "BRINQUEDO DE HOMEM",
+   "preco": 110.0,
+   "preco_de": 297.0,
+   "link_original": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-21v-bivolt-brushless-profissional/up/MLBU3703228227",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51522"
   }
  ]
 }
