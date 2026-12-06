@@ -19525,5 +19525,85 @@
   "de_fonte": "post",
   "topico_sugerido": "cosmeticos",
   "fonte": "https://t.me/promonocontext/155068"
+ },
+ {
+  "ts": "2026-12-06T22:23:53.081456+00:00",
+  "message_id": null,
+  "titulo": "TU NÃO VIVE SEM QUE EU SEI",
+  "texto_original": "TU NÃO VIVE SEM QUE EU SEI\n\n🍬 Chiclete Trident X Gamers Acid Berry - 6 Unidades\n\n🔥 DE 83 | POR 44,74 no Pix (7,46 cada)\n🔗 https://amzn.divulgador.link/Ib4mr303",
+  "preco": 44.74,
+  "preco_de": 83.0,
+  "link_original": "https://www.amazon.com.br/dp/B0DXR1M87B",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 46.1% (de R$83.00 por R$44.74, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139936"
+ },
+ {
+  "ts": "2026-12-06T22:23:55.002689+00:00",
+  "message_id": null,
+  "titulo": "VAI DEIXAR O CABELO LISO QUE NEM SEU BOLSO 💇‍♀️",
+  "texto_original": "VAI DEIXAR O CABELO LISO QUE NEM SEU BOLSO 💇‍♀️\n\nChapinha Lizze Profissional 480 Extreme\n\n💵 De R$ 459 por R$ 341 (-26%)\n🎟️ Adicione o cupom MELIB5\n\n👉 https://meli.la/284MMvb",
+  "preco": 341.0,
+  "preco_de": 459.0,
+  "link_original": "https://www.mercadolivre.com.br/lizze-extreme-480-chapinha-profissional/p/MLB44463715",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 25.7% (de R$459.00 por R$341.00, referencia: post)",
+   "preco na pagina diverge do post (R$359.07 vs R$341.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221008"
+ },
+ {
+  "ts": "2026-12-06T22:23:58.197928+00:00",
+  "message_id": null,
+  "titulo": "VC NÃO PASSA SEM ESSE AÍ",
+  "texto_original": "VC NÃO PASSA SEM ESSE AÍ\n\nChiclete Trident X Gamers Acid Berry - 6 Unidades\n\nDe R$ 83 Por R$ 44 no Pix (7,46 cada) 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/GBNRA9",
+  "preco": 44.0,
+  "preco_de": 83.0,
+  "link_original": "https://www.amazon.com.br/dp/B0DXR1M87B",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 47.0% (de R$83.00 por R$44.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155069"
+ },
+ {
+  "ts": "2026-12-06T22:24:00.331888+00:00",
+  "message_id": null,
+  "titulo": "LINDÃO E CONFORTÁVEL PRO SEU PÉ 👟",
+  "texto_original": "LINDÃO E CONFORTÁVEL PRO SEU PÉ 👟\n\nTênis adidas Masculino Hp7051\n\n💵 De R$ 900 por R$ 605 (-33%)\n🎟️ Aplique o cupom da ADIDAS\n\n👉 https://meli.la/1fHHh5y",
+  "preco": 605.0,
+  "preco_de": 900.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-adidas-masculino-hp7051/up/MLBU4116420937",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 32.8% (de R$900.00 por R$605.00, referencia: post)",
+   "preco na pagina diverge do post (R$640.29 vs R$605.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/221010"
  }
 ]
