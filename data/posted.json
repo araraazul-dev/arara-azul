@@ -20305,5 +20305,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/promonocontext/155089"
+ },
+ {
+  "ts": "2026-12-06T23:34:49.357130+00:00",
+  "message_id": null,
+  "titulo": "Máquina de Lavar 17kg Electrolux Essential Care Cesto Inox Jet&Clean e Ultra Filter - 127v",
+  "texto_original": "Máquina de Lavar 17kg Electrolux Essential Care Cesto Inox Jet&Clean e Ultra Filter - 127v\n\nDe R$ 2.599 por R$ 1.747 no Pix 💵\nUse o Cupom: MELIE9 📌 + Selecione Pix 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/175jy7P",
+  "preco": 1747.0,
+  "preco_de": 2599.0,
+  "link_original": "https://www.mercadolivre.com.br/maquina-de-lavar-17kg-electrolux-essential-care-com-cesto-inox-jetclean-e-ultra-filter-led17/p/MLB46017200",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 32.8% (de R$2599.00 por R$1747.00, referencia: post)",
+   "preco na pagina diverge do post (R$1842.03 vs R$1747.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155090"
  }
 ]
