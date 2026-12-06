@@ -720,16 +720,12 @@ def main():
             if status != "ok":
                 # regra dela (05/12): o que passa nao vai pro grupo dela, so
                 # reprovado sobe (uma linha); o aprovado so registra
-                # 67848790: sem referencia (desconto nao calculado) nao notifica;
-                # so fica registrado. Demais reprovados vao so pro adm.
-                if any("desconto nao calculado" in m for m in motivos):
-                    print("sem referencia, so registrado:", post["url"])
-                else:
-                    ok, message_id = send_telegram(format_message(post, status, motivos, det), chat=ADM_CHAT)
-                    if not ok:
-                        continue
-                    sent += 1
-                    time.sleep(1)
+                # 67865093: ela quer ver o que nao foi postado e o motivo, inclusive sem referencia
+                ok, message_id = send_telegram(format_message(post, status, motivos, det))
+                if not ok:
+                    continue
+                sent += 1
+                time.sleep(1)
             if not DRY_RUN:
                 posted.append({
                     "ts": datetime.now(timezone.utc).isoformat(),
