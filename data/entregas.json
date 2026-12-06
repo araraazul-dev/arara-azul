@@ -179,5 +179,16 @@
   "comecou_em": null,
   "postou_em": null,
   "itens": 5
+ },
+ {
+  "slot": "19:00",
+  "topicos": [
+   "domesticos"
+  ],
+  "rodada": 3,
+  "acionou_em": "2026-12-06T18:45:48.013622-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 15
  }
 ]
