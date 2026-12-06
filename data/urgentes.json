@@ -1,51 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T22:42:55.099688+00:00",
-   "message_id": null,
-   "titulo": "PODE FAZER AGACHAMENTO A VONTADE 👚",
-   "texto_original": "PODE FAZER AGACHAMENTO A VONTADE 👚\n\nKit 2 Conjuntos Fitness Feminino Academia Zero Transparência\n\n💵 De R$ 320 por R$ 111 (-65%) EM 4X\n🎟️ Cupom: MAISOFERTAS30\n\n👉 https://meli.la/2vS8hzB",
-   "preco": 111.0,
-   "preco_de": 320.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-2-conjuntos-fitness-feminino-academia-zero-transparencia/up/MLBU4203535835",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220563",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T19:42:55.291221-03:00"
-  },
-  {
-   "ts": "2026-12-06T00:02:42.192872+00:00",
-   "message_id": null,
-   "titulo": "Opk 8123 Relógio Masculino Quartzo A Prova D'água",
-   "texto_original": "Opk 8123 Relógio Masculino Quartzo A Prova D'água\n\nDe R$ 240 por R$ 60 💵\nUse o Cupom: VALEAPENANOML 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2t9zVaT",
-   "preco": 60.0,
-   "preco_de": 240.0,
-   "link_original": "https://www.mercadolivre.com.br/opk-8123-relogio-masculino-quartzo-a-prova-dagua-luminoso/up/MLBU4747137173",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "mercado",
-   "fonte": "https://t.me/promonocontext/154795",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T21:02:42.393460-03:00"
-  },
-  {
-   "ts": "2026-12-06T03:02:50.945372+00:00",
-   "message_id": null,
-   "titulo": "SEU TABLET NOVO É ESSE E NO PRECINHO 📱",
-   "texto_original": "SEU TABLET NOVO É ESSE E NO PRECINHO 📱\n\nTablet UJJ U3 de 10.1\"\n\n💵 De R$ 2.900 por R$ 725 (-75%)\n\n👉 https://meli.la/2LAsuVR",
-   "preco": 725.0,
-   "preco_de": 2900.0,
-   "link_original": "https://www.mercadolivre.com.br/tablet-ujj-u3-de-101-com-gemini-ai-android-15-128-gb-e-30-gb-ram-octa-core-20-ghz-8000-mah-5g-wifigms-widevine-l1-preto/p/MLB79725856",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220618",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T00:02:51.798046-03:00"
-  },
-  {
    "ts": "2026-12-06T03:07:04.579645+00:00",
    "message_id": null,
    "titulo": "JÁ ESCOLHE ONDE TU VAI DAR UMA PINTADA",
@@ -1219,6 +1174,36 @@
    "link_original": "https://www.mercadolivre.com.br/brinox-jogo-de-panelas-antiaderente-ceramic-life-6-pecas-easy-carbono/p/MLB32636500",
    "marketplace": "ml",
    "fonte": "https://t.me/gatunopromos/139932"
+  },
+  {
+   "ts": "2026-12-06T22:02:05.712059+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Kit C/ 4 Toalha De Banho Gigante 80x1,50",
+   "preco": 51.0,
+   "preco_de": 154.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-c-4-toalha-de-banho-gigante-80-x-150-cm-atacado-softmax/p/MLB29561684",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155060"
+  },
+  {
+   "ts": "2026-12-06T22:02:07.093760+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TROCA ESSA MEIA TODA FURADA AI ",
+   "preco": 44.84,
+   "preco_de": 199.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-12-pares-meias-lupo-soquete-invisivel-algodao-masculina/up/MLBU4225562119",
+   "marketplace": "ml",
+   "fonte": "https://t.me/pobres/46896"
+  },
+  {
+   "ts": "2026-12-06T22:02:08.260713+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "ACABOU O SORTEIO DE MEIA NA GAVETA 🧦",
+   "preco": 44.84,
+   "preco_de": 199.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-12-pares-meias-lupo-soquete-invisivel-algodao-masculina/up/MLBU4225562119",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221002"
   }
  ]
 }
