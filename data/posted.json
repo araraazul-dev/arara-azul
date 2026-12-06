@@ -14070,5 +14070,65 @@
   "de_fonte": null,
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/urubupromo/44891"
+ },
+ {
+  "ts": "2026-12-06T16:04:05.314160+00:00",
+  "message_id": null,
+  "titulo": "TOME DE CIFZADA",
+  "texto_original": "TOME DE CIFZADA\n\n🫧 Cif Cremoso Limpeza Milagrosa 450ml\n\n🔥 DE 22 | POR 13,29\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/VfwF2aJC",
+  "preco": 13.29,
+  "preco_de": 22.0,
+  "link_original": "https://www.amazon.com.br/dp/B07DTNB6SY",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 39.6% (de R$22.00 por R$13.29, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139845"
+ },
+ {
+  "ts": "2026-12-06T16:04:09.524408+00:00",
+  "message_id": null,
+  "titulo": "PRA VOCÊ QUE SEMPRE ESPERA UM CUPOM PRA COMPRAR",
+  "texto_original": "PRA VOCÊ QUE SEMPRE ESPERA UM CUPOM PRA COMPRAR\n\n10% OFF acima de R$ 999, limite R$ 150 OFF: 0PMELI\n Válido na Lista, clique \"mostrar mais\": https://meli.la/19bGYeY\n\n 15% OFF acima de R$ 299, limite R$ 80 OFF: MELI2A\n Válido na Lista, clique \"mostrar mais\": https://meli.la/2X3FhWA",
+  "preco": 491.85,
+  "preco_de": 568.98,
+  "link_original": "https://www.mercadolivre.com.br/bicicleta-ergometrica-spinning-bike-fitness-para-casa-volante-correia-silenciosa-lcd-guidao-e-banco-ajustaveis-com-garrafa/p/MLB61343052",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 13.6% (de R$568.98 por R$491.85, referencia: outros sites R$569-997)",
+   "preco na pagina confere com o post (R$491.85)"
+  ],
+  "de_fonte": "outros sites R$569-997",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220839"
+ },
+ {
+  "ts": "2026-12-06T16:04:13.911905+00:00",
+  "message_id": null,
+  "titulo": "Perfume Banderas The Secret Eau de Toilette 200ml",
+  "texto_original": "Perfume Banderas The Secret Eau de Toilette 200ml\n\nDe R$ 329 por R$ 188 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2edmYaW",
+  "preco": 188.0,
+  "preco_de": 329.0,
+  "link_original": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-secret-edt-200-ml/p/MLB1019175924",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 42.9% (de R$329.00 por R$188.00, referencia: post)",
+   "preco na pagina confere com o post (R$188.60)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/promonocontext/154926"
  }
 ]
