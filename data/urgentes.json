@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T17:57:58.553914+00:00",
-   "message_id": null,
-   "titulo": "Bicicleta Ergométrica Spinning Redfin com Roda de Inércia de 6kg",
-   "texto_original": "Bicicleta Ergométrica Spinning Redfin com Roda de Inércia de 6kg\n\nDe R$ 1.199 Por R$ 349 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1YpFrZB",
-   "preco": 349.0,
-   "preco_de": 1199.0,
-   "link_original": "https://www.mercadolivre.com.br/bicicleta-ergometrica-spinning-redfin-x11-rdf-al-com-roda-de-inercia-de-6kg-e-display-lcd-fitness/p/MLB64094334",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "esportes",
-   "fonte": "https://t.me/promonocontext/154738",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T14:58:15.152875-03:00"
-  },
-  {
    "ts": "2026-12-05T18:11:22.056980+00:00",
    "message_id": null,
    "titulo": "MELHOR AMIGO DO TEU IPHONE",
@@ -1324,6 +1309,16 @@
    "link_original": "https://www.mercadolivre.com.br/air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente/p/MLB37950056",
    "marketplace": "ml",
    "fonte": "https://t.me/gatunopromos/139877"
+  },
+  {
+   "ts": "2026-12-06T18:57:16.036722+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis On Cloud",
+   "preco": 216.0,
+   "preco_de": 800.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-academia-caminhada-corrida-tenis-on-running-on-cloud/up/MLBU5833797079",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154956"
   }
  ]
 }

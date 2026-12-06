@@ -16867,5 +16867,84 @@
   "de_fonte": null,
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/gatunopromos/139895"
+ },
+ {
+  "ts": "2026-12-06T18:57:03.050541+00:00",
+  "message_id": null,
+  "titulo": "PRA TI ESCOLHER ONDE POR ESSA BELEZURA",
+  "texto_original": "PRA TI ESCOLHER ONDE POR ESSA BELEZURA\n\n🧊 Frigobar Philco 47 Litros Compacto Porta Reversível\n\n🔥 DE 1.500 | POR 643\n🎟 CUPOM: PROMOTECH\n\n🔗 https://meli.la/2aspkDo",
+  "preco": 643.0,
+  "preco_de": 1500.0,
+  "link_original": "https://www.mercadolivre.com.br/frigobar-philco-47-litros-compacto-porta-reversivel-ph50n/p/MLB14660268",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 57.1% (de R$1500.00 por R$643.00, referencia: post)",
+   "preco na pagina diverge do post (R$783.02 vs R$643.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139896"
+ },
+ {
+  "ts": "2026-12-06T18:57:05.005769+00:00",
+  "message_id": null,
+  "titulo": "CERVEJA GELADA SEM LEVANTAR DO SOFÁ 🧊",
+  "texto_original": "CERVEJA GELADA SEM LEVANTAR DO SOFÁ 🧊\n\nFrigobar Philco 47 Litros Compacto Porta Reversível\n\n💵 De R$ 1.500 por R$ 643 (-57%)\n🎟️ Resgate o cupom: PROMOTECH\n\n👉 https://meli.la/1EoFhcC",
+  "preco": 643.0,
+  "preco_de": 1500.0,
+  "link_original": "https://www.mercadolivre.com.br/frigobar-philco-47-litros-compacto-porta-reversivel-ph50n/p/MLB14660268",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 57.1% (de R$1500.00 por R$643.00, referencia: post)",
+   "preco na pagina diverge do post (R$783.02 vs R$643.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/lobaopromo/220925"
+ },
+ {
+  "ts": "2026-12-06T18:57:13.457636+00:00",
+  "message_id": 656,
+  "titulo": "A MAIS TEC NO PRECINHO",
+  "texto_original": "A MAIS TEC NO PRECINHO\n\n👕 Camiseta Light T-shirt Insider\n\n🔥 POR 54\n🔗 https://s.shopee.com.br/AUw8uVjFWB",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://shopee.com.br/opaanlp/1462595809/51417153718",
+  "marketplace": "shopee",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "marketplace (shopee.com.br)",
+   "sem comentario descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/gatunopromos/139897"
+ },
+ {
+  "ts": "2026-12-06T18:57:16.038385+00:00",
+  "message_id": null,
+  "titulo": "Tênis On Cloud",
+  "texto_original": "Tênis On Cloud\n\nDe R$ 800 Por R$ 216 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2tmyVWf",
+  "preco": 216.0,
+  "preco_de": 800.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-academia-caminhada-corrida-tenis-on-running-on-cloud/up/MLBU5833797079",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 73.0% (de R$800.00 por R$216.00, referencia: post)",
+   "preco na pagina abaixo do post (R$142.79): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154956"
  }
 ]
