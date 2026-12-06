@@ -1351,7 +1351,13 @@
   "promonocontext/154841": "2026-12-06T12:35:48.342891+00:00",
   "promonocontext/154842": "2026-12-06T12:35:48.342911+00:00",
   "promonocontext/154843": "2026-12-06T12:36:38.414815+00:00",
-  "gatunopromos/139775": "2026-12-06T12:37:52.406166+00:00"
+  "gatunopromos/139775": "2026-12-06T12:37:52.406166+00:00",
+  "ClubeKotas/51462": "2026-12-06T12:40:05.361338+00:00",
+  "lobaopromo/220715": "2026-12-06T12:40:06.624879+00:00",
+  "lobaopromo/220716": "2026-12-06T12:40:06.624894+00:00",
+  "lobaopromo/220717": "2026-12-06T12:40:06.624897+00:00",
+  "pobres/46873": "2026-12-06T12:40:07.218463+00:00",
+  "promonocontext/154844": "2026-12-06T12:40:07.825104+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -2127,7 +2133,12 @@
   "mercadolivre.com.br|/social/pobredasofertas|175.95": "2026-12-06T12:35:49.889105+00:00",
   "mercadolivre.com.br|/social/agenciarice|175.95": "2026-12-06T12:35:50.525887+00:00",
   "mercadolivre.com.br|/social/ofcprominho|172.00": "2026-12-06T12:35:51.088643+00:00",
-  "mercadolivre.com.br|/social/ofcprominho|205.00": "2026-12-06T12:36:40.069650+00:00"
+  "mercadolivre.com.br|/social/ofcprominho|205.00": "2026-12-06T12:36:40.069650+00:00",
+  "mercadolivre.com.br|/social/pobredasofertas|22.69": "2026-12-06T12:40:09.341783+00:00",
+  "mercadolivre.com.br|/social/agenciarice|22.69": "2026-12-06T12:40:10.184458+00:00",
+  "amazon.com.br|/Integralmedica-Crisp-Trufa-Avel%C3%A3-Unidades/dp/B07G7KBWBW|69.95": "2026-12-06T12:40:12.353926+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|251.00": "2026-12-06T12:40:12.943131+00:00",
+  "mercadolivre.com.br|/social/clubekotas|170.12": "2026-12-06T12:40:13.671942+00:00"
  },
  "bootstrap_done": true
 }
