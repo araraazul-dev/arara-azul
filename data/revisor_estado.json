@@ -1,5 +1,5 @@
 {
- "ultimo_id": 509,
+ "ultimo_id": 518,
  "avisados": {
   "385": [
    "caracteres fora do link em maiusculo"
@@ -136,6 +136,9 @@
   ],
   "506": [
    "recorte ruim: 10 area(s) de branco/cinza chapado em vao, alca, entre pecas ou colado no contorno (ultima em x531-577 y1011-1051); devia mostrar a onca"
+  ],
+  "518": [
+   "foto borrada/baixa resolucao (nitidez 9, minimo 25)"
   ]
  },
  "corrigidos": {
@@ -156,5 +159,5 @@
    "jogo 6 copos de vidro"
   ]
  },
- "rodou_em": "2026-12-06T21:13:15+0000"
+ "rodou_em": "2026-12-06T21:16:14+0000"
 }
