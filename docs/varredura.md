@@ -88,5 +88,5 @@ Secador de cabelo, chapinha, modelador de cachos e escova secadora: topico DOMES
 - Titulo = produto + marca, so isso (ex: "shampoo john frieda"), sem linha/modelo ("go blonder"), sem abreviar marca ("jf"). Conferir contra o anuncio antes de postar.
 - Causa do post 403: recorte por limiar branco comeu a tampa clara; titulo abreviado "jf" e com a linha. Corrigido por edicao (jf2.jpg).
 
-## Regra de imagem (68172218, 68172547)
-NÃO usar imagem gerada ou refeita por IA que mude o produto. Só recorte do produto real (foto do anúncio/Google). A IA só pode isolar o produto exato sem inventar nada e só se o resultado for idêntico ao real; na dúvida, o item fica de fora até haver foto real isolável. Feito 06/12: post 406 (porta temperos) apagado por não ser fiel.
+## Regra de imagem (68174097, 68174300, 68174726)
+Imagem por IA/edição VALE só se ficar fiel (material, proporção, cor, formato) ao produto real, conferido lado a lado contra as fotos do anúncio; foto de cena do anúncio pode ser isolada. Infiel = não posta (06/12: o porta temperos 406 virou porta-toalha de metal estreito, o real é prateleira de madeira larga; apagado). Comparativo anúncio x final antes de repostar.
