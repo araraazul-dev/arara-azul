@@ -99,6 +99,31 @@ def eh_urgente(item, desconto_min, palavras):
     return None
 
 
+# O topico vem do TIPO DO PRODUTO, nao da fonte (Maite: eletronicos e domesticos estavam caindo em carros).
+_CARRO = ("automotiv", "para-brisa", "parabrisa", "pneu", "oleo de motor", "oleo motor", "aditivo", "capa de banco",
+          "tapete automotivo", "cera automotiva", "bateria automotiva", "pastilha de freio", "palheta", "estepe",
+          "multimidia", "som automotivo", "polidora", "cheirinho", "aromatizante veicular", "limpa vidro automotivo")
+_ELETRO = ("camera veicular", "dashcam", "dash cam", "fone", "caixa de som", "smart tv", " tv ", "monitor", "celular",
+           "smartphone", "smartwatch", "relogio inteligente", "carregador", "power bank", "tablet", "notebook",
+           "roteador", "tv box", "streaming", "alexa", "echo dot", "mouse", "teclado", "webcam", "gopro", "drone")
+_DOMEST = ("lavadora", "aspirador", "air fryer", "airfryer", "fritadeira", "ventilador", "ferro de passar", "ferro a vapor",
+           "cafeteira", "liquidificador", "batedeira", "panela", "omeleteira", "purificador", "microondas", "forno eletrico",
+           "geladeira", "fogao", "secador de cabelo", "chapinha", "umidificador", "sanduicheira", "processador")
+
+
+def reclassificar_topico(titulo, texto, topico):
+    t = " " + norm(" ".join(str(x or "") for x in (titulo, texto))) + " "
+    if topico not in ("carros", "general", "bazar", "camping", "viagens", "esportes"):
+        return topico
+    if any(k in t for k in _CARRO) and "camera veicular" not in t and "dashcam" not in t and "lavadora" not in t:
+        return "carros"
+    if any(k in t for k in _ELETRO):
+        return "eletronicos"
+    if any(k in t for k in _DOMEST):
+        return "domesticos"
+    return topico
+
+
 def coletar(topicos):
     """Todos os itens aprovados novos, ja com topico normalizado."""
     itens = []
@@ -129,6 +154,7 @@ def coletar(topicos):
             item["fonte"] = item.get("fonte") or origem
             itens.append(item)
     for it in itens:
+        it["topico"] = reclassificar_topico(it.get("titulo"), it.get("texto_original"), it["topico"])
         if it["topico"] not in topicos:
             it["topico"] = "general"
     return itens
