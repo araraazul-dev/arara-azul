@@ -58,6 +58,7 @@
  },
  "titulo": {
   "regra": "so 'o que e o produto + nome da marca' (ex: shampoo john frieda), sem modelo/linha/detalhes extras; conferido contra o anuncio antes de postar; nunca abreviar a marca (jf)",
-  "fonte": "67967035 (06/12)"
+  "fonte": "67967035 (06/12)",
+  "excecao": "eletrodomestico e eletroportatil pode incluir a potencia (ex: secador taiff 2000w) (67981278)"
  }
 }
