@@ -16488,5 +16488,45 @@
   "de_fonte": "post",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/lobaopromo/220910"
+ },
+ {
+  "ts": "2026-12-06T18:30:34.942629+00:00",
+  "message_id": null,
+  "titulo": "FALTA SÓ SEU PLAYER 2",
+  "texto_original": "FALTA SÓ SEU PLAYER 2\n\nControle PlayStation DualSense Branco\n- cupom de 15% OFF na finalização do pedido \n\nde 562,02 por 315,21 no pix\nou 339,15 em até 6x sem juros\nhttps://link.amazon/B0iMMPedQ",
+  "preco": 315.21,
+  "preco_de": 562.02,
+  "link_original": "https://www.amazon.com.br/Controle-sem-fio-PlayStation-DualSenseTM/dp/B0FY6X2XXY",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 43.9% (de R$562.02 por R$315.21, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46889"
+ },
+ {
+  "ts": "2026-12-06T18:30:43.056618+00:00",
+  "message_id": null,
+  "titulo": "PRO ARROZIN SAIR GOSTOSUDO",
+  "texto_original": "PRO ARROZIN SAIR GOSTOSUDO\n\n🍚 Panela de Arroz Mondial Bianca Rice 5 | 400W, 110V\n\n🔥 DE 229 | POR 122,26 no Pix\n🔗 https://amzn.divulgador.link/NIZbDcCe",
+  "preco": 122.26,
+  "preco_de": 229.0,
+  "link_original": "https://www.amazon.com.br/Panela-Arroz-Bianca-Mondial-NPE-05-5X/dp/B07QCVJHN5",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "VENDEDOR: vendido pela Amazon (aprova instantaneo)",
+   "queda de 46.6% (de R$229.00 por R$122.26, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139886"
  }
 ]
