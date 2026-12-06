@@ -1,10 +1,6 @@
 name: Notificacoes por palavra-chave
 
 on:
-  schedule:
-    # a cada 5 minutos (horario UTC; o GitHub pode atrasar alguns minutos
-    # em horarios de pico, e normal)
-    # - cron desativado (ela mandou nao ativar)
   workflow_dispatch: {}   # permite rodar na mao pelo botao "Run workflow"
 
 permissions:

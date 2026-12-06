@@ -1,8 +1,6 @@
 name: Especialista Shopee
 
 on:
-  schedule:
-    # - cron desativado (especialista generico nao pedido; so por nicho)
   workflow_dispatch: {}
 
 permissions:
