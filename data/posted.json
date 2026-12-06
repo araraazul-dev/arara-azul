@@ -16828,5 +16828,25 @@
   "de_fonte": "post",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/lobaopromo/220923"
+ },
+ {
+  "ts": "2026-12-06T18:48:52.095382+00:00",
+  "message_id": 653,
+  "titulo": "HIDRATA E DEIXA CHEIROSA",
+  "texto_original": "HIDRATA E DEIXA CHEIROSA\n\n🌬 Creme Hidratante Corporal Nutritivo Tododia Ameixa e Flor de Baunilha\n\n🔥 DE 78,90 | POR 41,58\n🎟 CUPOM: DESCONTO\n\n🔗 https://natura.divulgador.link/yE3lAf4U\n\n⚠️ Descontos e cupons aplicáveis somente pelo link acima",
+  "preco": 41.58,
+  "preco_de": 78.9,
+  "link_original": "https://www.minhaloja.natura.com/p/creme-desodorante-nutritivo-para-o-corpo-tododia-ameixa-e-flor-de-baunilha-400-ml/NATBRA-99818?position=12&listTitle=manual+showcase+-+leve+o+que+visitou+antes+que+esgote&consultoria=mateusvieiratorres1996&marca=natura",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (minhaloja.natura.com)",
+   "queda de 47.3% (de R$78.90 por R$41.58, referencia: post)",
+   "preco na pagina diverge do post (R$48.92 vs R$41.58): posta com o preco do canal, causa registrada",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/139894"
  }
 ]
