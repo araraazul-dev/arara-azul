@@ -39,8 +39,13 @@ PAG = 50
 
 ERROS = []  # paginas puladas (500 persistente), vao no relatorio
 
+PRAZO = [None]  # instante limite global (definido no main)
+
 def gj(url, texto=False):
-    for t in range(8):
+    t = -1
+    while True:
+        t += 1
+        if PRAZO[0] and time.time() > PRAZO[0]: return None
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=30) as resp:
@@ -49,15 +54,15 @@ def gj(url, texto=False):
                 return corpo if texto else json.loads(corpo)
         except urllib.error.HTTPError as e:
             if e.code == 429:
-                espera = min(60 * (t + 1), 300)
-                print("429, esperando %ds (%d/8)" % (espera, t + 1), file=sys.stderr); time.sleep(espera); continue
+                espera = min(60 * (t + 1), 600)  # 429: espera crescente ate 10 min, tenta ate o prazo global
+                print("429, esperando %ds (tentativa %d)" % (espera, t + 1), file=sys.stderr); time.sleep(espera); continue
             print("HTTP %s em %s (tentativa %d/3)" % (e.code, url[:120], t + 1), file=sys.stderr)
             time.sleep(PAUSA * 2)
             if t >= 2: ERROS.append(url); return []  # pagina com erro persistente: pula, nao trava a varredura
             continue
         except Exception as e:
             print("falha %s (%s)" % (url[:100], e), file=sys.stderr); time.sleep(10)
-    return None
+            if t >= 5: return None
 
 def folhas():
     t = gj(BASE + "/category/tree/3") or []
@@ -172,6 +177,7 @@ if __name__ == "__main__":
     sem_envio = "--sem-envio" in sys.argv
     if "--forcar-erro" in sys.argv: print("erro forcado (teste)", file=sys.stderr); sys.exit(3)
     seg = int(sys.argv[sys.argv.index("--segundos") + 1]) if "--segundos" in sys.argv else 110
+    PRAZO[0] = time.time() + seg
     if fatia(seg):
         linhas = json.loads(ESTADO.read_text(encoding="utf-8")).get("linhas", [])
         ESTADO.unlink(missing_ok=True)

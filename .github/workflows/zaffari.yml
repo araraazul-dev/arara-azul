@@ -25,7 +25,7 @@ jobs:
           ARGS=""
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.aleatorio }}" = "sim" ]; then ARGS="--espera-aleatoria"; fi
           if [ "${{ github.event.inputs.forcar_erro }}" = "sim" ]; then ARGS="$ARGS --forcar-erro"; fi
-          python3 bots/zaffari/bot_zaffari.py --segundos 17000 $ARGS
+          python3 bots/zaffari/bot_zaffari.py --segundos 14000 $ARGS
       - name: Guarda a tabela no repo (bots 3/4 e revisor usam)
         run: |
           git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
