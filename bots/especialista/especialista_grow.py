@@ -108,7 +108,7 @@ def main():
     app, sec = os.environ.get("SHOPEE_APP_ID", "").strip(), os.environ.get("SHOPEE_SECRET", "").strip()
     if not app or not sec: avisar("faltam os secrets da Shopee"); sys.exit(2)
     refs, datas = carregar()
-    if not refs: avisar("nenhuma referencia de grow com marca identificavel (tabela.json/posted.json); adicione marcas em data/marcas_grow.json"); sys.exit(2)
+    if not refs: avisar("nenhuma referencia de grow com marca identificavel (tabela.json/posted.json); adicione marcas em data/marcas_grow.json"); sys.exit(0)
     por_marca = referencia_mais_alta(refs)
     marcas = sorted((m for m in por_marca if m and m != "panvel"), key=lambda m: -len(por_marca[m]))[:maxm]
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d")
