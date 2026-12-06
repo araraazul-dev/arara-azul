@@ -313,7 +313,7 @@
     "regular_diario": 5
   },
   "especialista_shopee": {
-    "ativado": true,
+    "ativado": false,
     "desconto_min_pct": 30,
     "preco_min": 10,
     "rating_min": 4.5,
