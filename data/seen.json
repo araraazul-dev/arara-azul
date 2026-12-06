@@ -1280,7 +1280,9 @@
   "gatunopromos/139751": "2026-12-06T11:34:37.330664+00:00",
   "lobaopromo/220681": "2026-12-06T11:34:37.969095+00:00",
   "gatunopromos/139752": "2026-12-06T11:36:33.856415+00:00",
-  "lobaopromo/220682": "2026-12-06T11:36:34.429030+00:00"
+  "lobaopromo/220682": "2026-12-06T11:36:34.429030+00:00",
+  "gatunopromos/139753": "2026-12-06T11:38:52.235585+00:00",
+  "lobaopromo/220683": "2026-12-06T11:38:53.025110+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -2014,7 +2016,9 @@
   "amazon.com.br|/dp/B07RJ21Y7K|114.90": "2026-12-06T11:32:22.209260+00:00",
   "mercadolivre.com.br|/social/gatuna|289.00": "2026-12-06T11:34:40.514308+00:00",
   "amazon.com.br|/dp/B08PPKQTFB|19.57": "2026-12-06T11:36:38.173812+00:00",
-  "amazon.com.br|/Danos-Vorazes-Leave-Lola-Cosmetics/dp/B08PPKQTFB|19.57": "2026-12-06T11:36:39.821477+00:00"
+  "amazon.com.br|/Danos-Vorazes-Leave-Lola-Cosmetics/dp/B08PPKQTFB|19.57": "2026-12-06T11:36:39.821477+00:00",
+  "mercadolivre.com.br|/social/gatuna|197.10": "2026-12-06T11:38:56.379038+00:00",
+  "mercadolivre.com.br|/social/agenciarice|197.10": "2026-12-06T11:38:57.234489+00:00"
  },
  "bootstrap_done": true
 }
