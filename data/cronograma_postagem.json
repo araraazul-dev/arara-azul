@@ -1,0 +1,263 @@
+{
+ "_fonte": "67702718 (ela). Horarios em BRT. 'A>B>C' no mesmo horario = em sequencia. Cada especialista entrega a lista do seu topico 15 min antes do slot (a confirmar para todos).",
+ "antes_min": 15,
+ "05:00": "carta do dia (tarot)",
+ "05:00-06:00": "tabelas Zaffari/Panvel (horario aleatorio)",
+ "rodadas": {
+  "1": [
+   {
+    "hora": "06:00",
+    "topicos": [
+     "bazar",
+     "farmácia",
+     "pets"
+    ]
+   },
+   {
+    "hora": "06:30",
+    "topicos": [
+     "mercado"
+    ]
+   },
+   {
+    "hora": "07:00",
+    "topicos": [
+     "domésticos"
+    ]
+   },
+   {
+    "hora": "07:30",
+    "topicos": [
+     "eletrônicos"
+    ]
+   },
+   {
+    "hora": "08:00",
+    "topicos": [
+     "esportes"
+    ]
+   },
+   {
+    "hora": "08:30",
+    "topicos": [
+     "cosméticos"
+    ]
+   },
+   {
+    "hora": "09:00",
+    "topicos": [
+     "livros"
+    ]
+   },
+   {
+    "hora": "09:30",
+    "topicos": [
+     "makes"
+    ]
+   },
+   {
+    "hora": "10:00",
+    "topicos": [
+     "tabacaria",
+     "grow",
+     "jardinagem"
+    ]
+   },
+   {
+    "hora": "10:30",
+    "topicos": [
+     "serviços",
+     "hobbies"
+    ]
+   },
+   {
+    "hora": "11:00",
+    "topicos": [
+     "viagens",
+     "camping",
+     "carros"
+    ]
+   },
+   {
+    "hora": "11:30",
+    "topicos": [
+     "esotéricos",
+     "unhas",
+     "calçados",
+     "acessórios",
+     "moda"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "hora": "12:00",
+    "topicos": [
+     "mercado",
+     "farmácia",
+     "pets"
+    ]
+   },
+   {
+    "hora": "12:30",
+    "topicos": [
+     "bazar"
+    ]
+   },
+   {
+    "hora": "13:00",
+    "topicos": [
+     "domésticos"
+    ]
+   },
+   {
+    "hora": "13:30",
+    "topicos": [
+     "eletrônicos"
+    ]
+   },
+   {
+    "hora": "14:00",
+    "topicos": [
+     "esportes"
+    ]
+   },
+   {
+    "hora": "14:30",
+    "topicos": [
+     "cosméticos"
+    ]
+   },
+   {
+    "hora": "15:00",
+    "topicos": [
+     "livros"
+    ]
+   },
+   {
+    "hora": "15:30",
+    "topicos": [
+     "makes"
+    ]
+   },
+   {
+    "hora": "16:00",
+    "topicos": [
+     "tabacaria",
+     "grow",
+     "jardinagem"
+    ]
+   },
+   {
+    "hora": "16:30",
+    "topicos": [
+     "serviços",
+     "hobbies"
+    ]
+   },
+   {
+    "hora": "17:00",
+    "topicos": [
+     "viagens",
+     "camping",
+     "carros"
+    ]
+   },
+   {
+    "hora": "17:30",
+    "topicos": [
+     "esotéricos",
+     "unhas",
+     "calçados",
+     "acessórios",
+     "moda"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "hora": "18:00",
+    "topicos": [
+     "mercado",
+     "farmácia",
+     "pets"
+    ]
+   },
+   {
+    "hora": "18:30",
+    "topicos": [
+     "bazar"
+    ]
+   },
+   {
+    "hora": "19:00",
+    "topicos": [
+     "domésticos"
+    ]
+   },
+   {
+    "hora": "19:30",
+    "topicos": [
+     "eletrônicos"
+    ]
+   },
+   {
+    "hora": "20:00",
+    "topicos": [
+     "esportes"
+    ]
+   },
+   {
+    "hora": "20:30",
+    "topicos": [
+     "cosméticos"
+    ]
+   },
+   {
+    "hora": "21:00",
+    "topicos": [
+     "livros"
+    ]
+   },
+   {
+    "hora": "21:30",
+    "topicos": [
+     "makes"
+    ]
+   },
+   {
+    "hora": "22:00",
+    "topicos": [
+     "tabacaria",
+     "grow",
+     "jardinagem"
+    ]
+   },
+   {
+    "hora": "22:30",
+    "topicos": [
+     "serviços",
+     "hobbies"
+    ]
+   },
+   {
+    "hora": "23:00",
+    "topicos": [
+     "viagens",
+     "camping",
+     "carros"
+    ]
+   },
+   {
+    "hora": "23:30",
+    "topicos": [
+     "esotéricos",
+     "unhas",
+     "calçados",
+     "acessórios",
+     "moda"
+    ]
+   }
+  ]
+ }
+}
