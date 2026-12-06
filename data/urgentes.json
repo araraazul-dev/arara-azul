@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T17:01:26.473827+00:00",
-   "message_id": null,
-   "titulo": "Tênis Olympikus Corre",
-   "texto_original": "Tênis Olympikus Corre\n\nDe R$ 600 Por R$ 144 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1rKfVts",
-   "preco": 144.0,
-   "preco_de": 600.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-olympikus-corre-lancamento-premium-unissex-caminhada/up/MLBU6087589817",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154707",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T14:01:27.571984-03:00"
-  },
-  {
    "ts": "2026-12-05T17:05:48.400823+00:00",
    "message_id": null,
    "titulo": "Tênis Mizuno Rider 26",
@@ -1389,6 +1374,16 @@
    "link_original": "https://www.mercadolivre.com.br/kit-6-pares-meia-esportiva-cano-medio-branca-treino-corrida/up/MLBU5994661905",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220823"
+  },
+  {
+   "ts": "2026-12-06T15:46:12.565494+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "O POBRE CUIDA DA SUA SAÚDE",
+   "preco": 36.79,
+   "preco_de": 96.81,
+   "link_original": "https://www.mercadolivre.com.br/medidor-de-pressao-digital-uso-profissional-automatico-residencial-pressao-de-braco-bracadeira-pulso-manguito-ajustavel-memoria-leitura-portatil-pares/p/MLB65272812",
+   "marketplace": "ml",
+   "fonte": "https://t.me/pobres/46881"
   }
  ]
 }
