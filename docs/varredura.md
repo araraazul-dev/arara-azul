@@ -59,3 +59,10 @@ Qualquer erro (ML bloqueou, link não gerado, Telegram 429): anotar no adm (-538
 
 ## 12. O que não mexer
 Render antigo (onsabots), `palavras.yml` e o radar ficam como estão sem ordem dela. Posts e reações no grupo sempre via @onsinhabot; avisos e tabelas no adm via @curadoriapromosonsabot; status de 10 min via @nspntdaibot.
+
+## Checklist do revisor de imagem (obrigatorio, antes de postar, em zoom)
+1. Produto inteiro, exato (modelo/cor), sem logo ou texto de promocao de outra marca.
+2. Resolucao: foto final 1000x1000, fonte >= 700px.
+3. FUROS INTERNOS: alcas, lacos, vaos entre pecas nao podem mostrar branco/bege do fundo antigo; devem mostrar a onca (cut2.py remove regioes brancas internas). Conferir em zoom.
+4. Baixar a imagem do proprio post no Telegram e conferir de novo (nao so o arquivo local).
+Defeito encontrado em 06/12 (posts wap 397 e secador 398), corrigido por editMessageMedia.
