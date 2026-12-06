@@ -16748,5 +16748,85 @@
   "de_fonte": "outros sites R$55-74",
   "topico_sugerido": "general",
   "fonte": "https://t.me/promonocontext/154952"
+ },
+ {
+  "ts": "2026-12-06T18:48:11.156937+00:00",
+  "message_id": 650,
+  "titulo": "TROCA O HD VELHO E VÊ O PC VOAR 💾",
+  "texto_original": "TROCA O HD VELHO E VÊ O PC VOAR 💾\n\nSSD Sandisk Plus 1TB NVMe M.2 2280\n\n💵 R$ 753 em 10x sem juros\n\n👉 https://amzlink.to/az0TAOO08Rt9t",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/SSD-Sandisk-Plus-Leitura-Grava%C3%A7%C3%A3o/dp/B0CN3N3591",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/220921"
+ },
+ {
+  "ts": "2026-12-06T18:48:12.990871+00:00",
+  "message_id": null,
+  "titulo": "CHEGA DE DELIVERY",
+  "texto_original": "CHEGA DE DELIVERY\n\n🥘 Jogo De Panelas Brinox Smart Style 10 Peças Revestimento\n\n🔥 DE 449 | POR 246 no Pix\n🎟 CUPOM: ZTMELI\n\n🔗 https://meli.la/1agWvP9",
+  "preco": 246.0,
+  "preco_de": 489.9,
+  "link_original": "https://www.mercadolivre.com.br/jogo-de-panelas-brinox-smart-style-10-pecas-revestimento/up/MLBU5405380870",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 49.8% (de R$489.90 por R$246.00, referencia: outros sites R$490-639)",
+   "preco na pagina diverge do post (R$273.59 vs R$246.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "outros sites R$490-639",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/gatunopromos/139893"
+ },
+ {
+  "ts": "2026-12-06T18:48:14.444523+00:00",
+  "message_id": null,
+  "titulo": "CHEGA DE DELIVERY TODO DIA 🍳",
+  "texto_original": "CHEGA DE DELIVERY TODO DIA 🍳\n\nJogo De Panelas Brinox Smart Style 10 Peças Revestimento\n\n💵 De R$ 449 por R$ 246 (-45%) no Pix\n🎟️ Resgate o cupom: ZTMELI\n\n👉 https://meli.la/26qCbxv",
+  "preco": 246.0,
+  "preco_de": 489.9,
+  "link_original": "https://www.mercadolivre.com.br/jogo-de-panelas-brinox-smart-style-10-pecas-revestimento/up/MLBU5405380870",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 49.8% (de R$489.90 por R$246.00, referencia: outros sites R$490-639)",
+   "preco na pagina diverge do post (R$273.59 vs R$246.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "outros sites R$490-639",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/lobaopromo/220922"
+ },
+ {
+  "ts": "2026-12-06T18:48:17.405317+00:00",
+  "message_id": null,
+  "titulo": "CALÇA QUE VESTE BEM COM TUDO E NÃO PESA NO BOLSO 👖",
+  "texto_original": "CALÇA QUE VESTE BEM COM TUDO E NÃO PESA NO BOLSO 👖\n\nCalça Wide Leg Canelada Feminina Cintura Alta Confortável\n\n💵 De R$ 110,90 por R$ 51,28 (-54%) no Pix\n🎟️ CUPOM MELIVIP35 OU SUPERPROMO35\n\n👉 https://meli.la/1BsRqw6",
+  "preco": 51.28,
+  "preco_de": 110.9,
+  "link_original": "https://www.mercadolivre.com.br/calca-wide-leg-canelada-feminina-cintura-alta-confortavel/up/MLBU4060245522",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 53.8% (de R$110.90 por R$51.28, referencia: post)",
+   "preco na pagina diverge do post (R$56.38 vs R$51.28): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/lobaopromo/220923"
  }
 ]
