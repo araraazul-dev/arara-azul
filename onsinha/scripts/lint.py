@@ -1,6 +1,6 @@
 import re,sys
-MK=('mercado livre','shopee','amazon','nike')
-LINK=re.compile(r'^https://(meli\.la/[\w-]+|s\.shopee\.com\.br/[\w-]+|link\.amazon/[\w-]+|www\.amazon\.com\.br/dp/[A-Z0-9]{10}\?tag=maitww065-20|www\.awin1\.com/cread\.php\?awinmid=17652&awinaffid=3175004&ued=\S+)$')
+MK=('mercado livre','shopee','amazon','nike','shein')
+LINK=re.compile(r'^https://(onelink\.shein\.com/63/\w+\?shc=[\w-]+|meli\.la/[\w-]+|s\.shopee\.com\.br/[\w-]+|link\.amazon/[\w-]+|www\.amazon\.com\.br/dp/[A-Z0-9]{10}\?tag=maitww065-20|www\.awin1\.com/cread\.php\?awinmid=17652&awinaffid=3175004&ued=\S+)$')
 def lint(html):
     """Retorna lista de erros; vazia = ok. Padrão: linha1 <a>☆ título</a>; [linha2 <s>..</s> <a>r$..</a>] ; última <a>marketplace 🐆</a>"""
     e=[]
