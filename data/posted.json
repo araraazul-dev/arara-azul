@@ -12653,5 +12653,25 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/ClubeKotas/51512"
+ },
+ {
+  "ts": "2026-12-06T14:45:01.536092+00:00",
+  "message_id": null,
+  "titulo": "Tênis Fila Sprint Masculino",
+  "texto_original": "Tênis Fila Sprint Masculino\n\nDe R$ 289 Por R$ 182 em 6x 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/31RFpBh",
+  "preco": 182.0,
+  "preco_de": 289.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-fila-sprint-masculino-academia-caminhada-treino-leve/up/MLBU5331305268",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 37.0% (de R$289.00 por R$182.00, referencia: post)",
+   "preco na pagina diverge do post (R$201.39 vs R$182.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154916"
  }
 ]
