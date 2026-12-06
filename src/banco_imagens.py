@@ -17,15 +17,25 @@ def _ler():
 def buscar(link='',titulo=''):
     ix=_ler()
     for k in chaves(link,titulo):
-        if k in ix and os.path.exists(os.path.join(D,ix[k]['arquivo'])): return os.path.join(D,ix[k]['arquivo'])
+        if k in ix and ix[k].get('status','aprovada')=='aprovada' and os.path.exists(os.path.join(D,ix[k]['arquivo'])): return os.path.join(D,ix[k]['arquivo'])
     return None
-def salvar(link,titulo,arquivo,msg_id=None,aprovada_por='ponte'):
+def salvar(link,titulo,arquivo,msg_id=None,aprovada_por=None,status='pendente'):
     ix=_ler();nome=re.sub(r'\W+','_',_n(titulo))[:50]+'.jpg'
     shutil.copy(arquivo,os.path.join(D,'img',nome))
-    for k in chaves(link,titulo): ix[k]={'arquivo':'img/'+nome,'titulo':titulo,'msg_id':msg_id,'aprovada_por':aprovada_por}
+    for k in chaves(link,titulo): ix[k]={'arquivo':'img/'+nome,'titulo':titulo,'msg_id':msg_id,'aprovada_por':aprovada_por,'status':status}
     json.dump(ix,open(IDX,'w'),ensure_ascii=False,indent=1)
 def revisar_contra_banco(link,titulo,arquivo):
     """Revisora: se há imagem aprovada para o produto, a nova só vale se for idêntica; senão devolve a do banco."""
     b=buscar(link,titulo)
     if not b: return 'novo',None
     return 'usar_banco',b
+
+def aprovar(chave_ou_titulo,por='maite'):
+    """So a Maite aprova (via pai). Marca todas as chaves do mesmo arquivo como aprovadas."""
+    ix=_ler();k=chave_ou_titulo if chave_ou_titulo in ix else 't:'+_n(chave_ou_titulo)
+    arq=ix[k]['arquivo']
+    for v in ix.values():
+        if v['arquivo']==arq: v['status']='aprovada';v['aprovada_por']=por
+    json.dump(ix,open(IDX,'w'),ensure_ascii=False,indent=1)
+def pendentes():
+    return sorted({v['arquivo'] for v in _ler().values() if v.get('status')=='pendente'})
