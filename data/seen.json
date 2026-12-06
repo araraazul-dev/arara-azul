@@ -1209,7 +1209,9 @@
   "gatunopromos/139719": "2026-12-06T03:54:29.752238+00:00",
   "lobaopromo/220644": "2026-12-06T03:56:44.667303+00:00",
   "lobaopromo/220645": "2026-12-06T03:56:44.667328+00:00",
-  "gatunopromos/139720": "2026-12-06T03:58:22.732239+00:00"
+  "gatunopromos/139720": "2026-12-06T03:58:22.732239+00:00",
+  "lobaopromo/220646": "2026-12-06T03:58:45.032061+00:00",
+  "lobaopromo/220647": "2026-12-06T03:58:45.032081+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -1898,7 +1900,8 @@
   "amazon.com.br|/dp/B09W4CSX53|71.34": "2026-12-06T03:45:47.022849+00:00",
   "amazon.com.br|/Rapunzel-Shampoo-T%C3%B4nico-Milk-Spray/dp/B0GHP4NL1J|59.14": "2026-12-06T03:50:28.601005+00:00",
   "amazon.com.br|/dp/B0BQ3MDQF1|699.93": "2026-12-06T03:54:33.873433+00:00",
-  "amazon.com.br|/dp/B09B16MNQQ|76.90": "2026-12-06T03:58:26.064555+00:00"
+  "amazon.com.br|/dp/B09B16MNQQ|76.90": "2026-12-06T03:58:26.064555+00:00",
+  "mercadolivre.com.br|/social/agenciarice|406.00": "2026-12-06T03:58:47.478350+00:00"
  },
  "bootstrap_done": true
 }
