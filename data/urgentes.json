@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T22:17:26.318190+00:00",
-   "message_id": null,
-   "titulo": "PRA VISITA TER ONDE COMER 🍲",
-   "texto_original": "PRA VISITA TER ONDE COMER 🍲\n\nJogo De Jantar E Chá 20 Peças Unni Brisa Oxford\n\n💵 De R$ 499 por R$ 194 (-61%)\n\n👉 https://meli.la/2Crcp7K",
-   "preco": 194.0,
-   "preco_de": 499.0,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220551",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T19:17:29.288044-03:00"
-  },
-  {
    "ts": "2026-12-05T22:42:55.099688+00:00",
    "message_id": null,
    "titulo": "PODE FAZER AGACHAMENTO A VONTADE 👚",
@@ -1224,6 +1209,16 @@
    "link_original": "https://www.mercadolivre.com.br/mixer-eletrico-portatil-2-em-1-recarregavel-potente-misturador-de-bebidas-e-ovos-3-velocidades-usb-batedor-e-fue-fouet-woosh/p/MLB20306137",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220985"
+  },
+  {
+   "ts": "2026-12-06T21:59:06.166268+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TÁ NA HORA DE TROCAR AS PANELAS AMASSADAS",
+   "preco": 242.0,
+   "preco_de": 899.0,
+   "link_original": "https://www.mercadolivre.com.br/brinox-jogo-de-panelas-antiaderente-ceramic-life-6-pecas-easy-carbono/p/MLB32636500",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139932"
   }
  ]
 }
