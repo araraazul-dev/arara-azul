@@ -40,9 +40,6 @@ jobs:
           TABELA_CHAT_ID: ${{ secrets.TABELA_CHAT_ID }}
         run: python3 src/tabela.py
 
-      - name: Organizador (digest do proximo turno pro posts agent)
-        run: python3 src/organizador.py
-
       - name: Salva o estado e a ponte (data/*.json)
         run: |
           git config user.name "github-actions[bot]"

@@ -1,0 +1,37 @@
+name: Organizador (T-15 por topico)
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: organizador
+  cancel-in-progress: false
+jobs:
+  organizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Organizador
+        env:
+          TELEGRAM_BOT_TOKEN_ORGANIZADOR: ${{ secrets.TELEGRAM_BOT_TOKEN_ORGANIZADOR }}
+        run: python3 src/organizador_novo.py
+      - name: Salva o estado
+        run: |
+          git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
+          git add data/digest.json data/entregas.json data/organizador_novo_estado.json
+          git diff --cached --quiet || (git commit -qm "organizador: entrega do slot [skip ci]" && git pull -q --rebase && git push -q)
+      - name: Avisa o erro no adm promos
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ORGANIZADOR }}
+        run: |
+          H=$(TZ=America/Sao_Paulo date +%H:%M)
+          curl -s -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=-5387656596" --data-urlencode "disable_notification=true" \
+            --data-urlencode "text=⚠️ Organizador: erro no run (${H} BRT). Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
