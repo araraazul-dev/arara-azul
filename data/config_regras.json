@@ -1,7 +1,11 @@
 {
-  "dedupe": {
-    "regra": "mesma oferta = duplicado, sem prazo fixo (67512673). Repostar so se a oferta mudou.",
-    "queda_minima_pct": 1.0,
-    "cupom_novo_conta": true
-  }
+ "dedupe": {
+  "regra": "mesma oferta = duplicado, sem prazo fixo (67512673). Repostar so se a oferta mudou.",
+  "queda_minima_pct": 1.0,
+  "cupom_novo_conta": true
+ },
+ "especialistas": {
+  "limiar_desconto_pct": 5.0,
+  "fonte": "67654722: 5% mais barato ja conta (farmacia e mercado)"
+ }
 }
