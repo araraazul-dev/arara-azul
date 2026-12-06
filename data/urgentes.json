@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T16:52:44.927475+00:00",
-   "message_id": null,
-   "titulo": "Tênis Rainha VL2500",
-   "texto_original": "Tênis Rainha VL2500\n\nDe R$ 300 Por R$ 114 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2dfe7WA",
-   "preco": 114.0,
-   "preco_de": 300.0,
-   "link_original": "https://www.mercadolivre.com.br/chuteira-futsal-umbr-pro-5-club-salao-quadra-macia-leve/up/MLBU3989509082",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154700",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T13:52:47.994812-03:00"
-  },
-  {
    "ts": "2026-12-05T16:57:03.597498+00:00",
    "message_id": null,
    "titulo": "SEI QUE VOCÊ TAVA ESPERANDO BAIXAR",
@@ -1399,6 +1384,16 @@
    "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220815"
+  },
+  {
+   "ts": "2026-12-06T15:29:48.606962+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "FONEZINHO BOM PRA OUVIR A BOA 🎧",
+   "preco": 105.0,
+   "preco_de": 300.0,
+   "link_original": "https://www.mercadolivre.com.br/fone-de-ouvido-monster-open-ear-bluetooth-60-com-cancelamento-de-ruido-e-tws/p/MLB54070519",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220819"
   }
  ]
 }
