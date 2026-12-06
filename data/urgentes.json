@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T13:20:00.130950+00:00",
-   "message_id": 280,
-   "titulo": "Tênis Freeday Último 43",
-   "texto_original": "Tênis Freeday Último 43\n\nDe R$ 299 Por R$ 87 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/2oncRXD",
-   "preco": 87.0,
-   "preco_de": 299.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-freeday-nomade-unissex-preto-branco-branco/up/MLBU6186317726",
-   "marketplace": "ml",
-   "veredito": "duvida",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154604",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T10:20:01.373033-03:00"
-  },
-  {
    "ts": "2026-12-05T13:27:10.040277+00:00",
    "message_id": null,
    "titulo": "Tênis Freeday Último 35",
@@ -1499,6 +1484,21 @@
    "fonte": "https://t.me/promonocontext/154864",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T10:07:03.744726-03:00"
+  },
+  {
+   "ts": "2026-12-06T13:19:14.696002+00:00",
+   "message_id": null,
+   "titulo": "QUEBROU TODOS E FICOU BEBENDO NA CANECA 🍲",
+   "texto_original": "QUEBROU TODOS E FICOU BEBENDO NA CANECA 🍲\n\nKit 6 Copos Oca Nadir 300ml Vidro\n\n💵 R$ 25,29 (4,21 cada)\n\n👉 https://meli.la/24mAyXA",
+   "preco": 22.75,
+   "preco_de": 57.73,
+   "link_original": "https://www.mercadolivre.com.br/kit-6-copos-oca-nadir-300ml-vidro-para-agua-e-suco/p/MLB32105423",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "bazar",
+   "fonte": "https://t.me/lobaopromo/220738",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T10:19:17.780750-03:00"
   }
  ]
 }
