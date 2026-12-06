@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T13:19:36.897164+00:00",
-   "message_id": 272,
-   "titulo": "Tênis Freeday Último 33",
-   "texto_original": "Tênis Freeday Último 33\n\nDe R$ 299 Por R$ 69 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/2jpenhV",
-   "preco": 69.0,
-   "preco_de": 299.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-freeday-bronx-black-gold-unissex-preto-branco/up/MLBU3804632043",
-   "marketplace": "ml",
-   "veredito": "duvida",
-   "topico": "calcados",
-   "fonte": "https://t.me/promonocontext/154599",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T10:20:01.373033-03:00"
-  },
-  {
    "ts": "2026-12-05T13:19:41.875144+00:00",
    "message_id": 274,
    "titulo": "Tênis Freeday Fractal Último 34",
@@ -1499,6 +1484,21 @@
    "fonte": "https://t.me/gatunopromos/139774",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T09:33:37.534772-03:00"
+  },
+  {
+   "ts": "2026-12-06T12:40:55.661749+00:00",
+   "message_id": null,
+   "titulo": "SOM DE QUALIDADE E AINDA VEM DESPERTADOR JUNTO 🔊",
+   "texto_original": "SOM DE QUALIDADE E AINDA VEM DESPERTADOR JUNTO 🔊\n\nCaixa De Som Bluetooth Sem fio inova\n\n💵 De R$ 125 por R$ 41 (-67%)\n🎟️ Cupom QUEROPROMOS25\n\n👉 https://meli.la/2G6fAy5",
+   "preco": 41.0,
+   "preco_de": 125.0,
+   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-sem-fio-inova-com-despertador-radio-fm-relogio-led-luz-rgb/p/MLB77579126",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "eletronicos",
+   "fonte": "https://t.me/lobaopromo/220718",
+   "urgente_motivo": "diferenca absurda de preco",
+   "gerado_em": "2026-12-06T09:40:55.843578-03:00"
   }
  ]
 }
