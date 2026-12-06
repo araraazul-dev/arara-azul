@@ -20285,5 +20285,25 @@
   "de_fonte": "outros sites R$80-80",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/promonocontext/155086"
+ },
+ {
+  "ts": "2026-12-06T23:30:19.701500+00:00",
+  "message_id": null,
+  "titulo": "Polo Lacoste Slim Fit",
+  "texto_original": "Polo Lacoste Slim Fit\n\nDe R$ 499 por R$ 222 💵\nUse o Cupom: MELIB5 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1HVUzQv",
+  "preco": 222.0,
+  "preco_de": 499.0,
+  "link_original": "https://www.mercadolivre.com.br/camisa-polo-masculina-polo-wear-piquet/up/MLBU3819579705",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 55.5% (de R$499.00 por R$222.00, referencia: post)",
+   "preco na pagina abaixo do post (R$142.49): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155089"
  }
 ]
