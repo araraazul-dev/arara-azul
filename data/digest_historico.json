@@ -6134,5 +6134,44 @@
     "slot_horario": "22:00"
    }
   ]
+ },
+ {
+  "gerado_em": "2026-12-05T22:16:13.522743-03:00",
+  "turno": "noite",
+  "slot_horario": "22:30",
+  "topicos": [
+   "servicos",
+   "hobbies"
+  ],
+  "posts": [
+   {
+    "ts": "2026-12-06T00:54:36.956746+00:00",
+    "message_id": null,
+    "titulo": "SÓ NÃO VAI FAZER CONTA PRA VER O HORÁRIO ",
+    "texto_original": "SÓ NÃO VAI FAZER CONTA PRA VER O HORÁRIO \n\n⌚️ Relógio Technos Steel Analógico\n\n🔥 DE 385 | POR 234,08 em 6x\n🎟️  Aplique o cupom de 12% OFF abaixo do preço\n\n🔗 https://meli.la/1Dphkix",
+    "preco": 234.08,
+    "preco_de": 385.0,
+    "link_original": "https://www.mercadolivre.com.br/relogio-technos-masculino-steel-aco-prata-azul-analogico-50m/up/MLBU4409376975",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/gatunopromos/139689",
+    "slot_horario": "22:30"
+   },
+   {
+    "ts": "2026-12-06T01:16:13.247522+00:00",
+    "message_id": null,
+    "titulo": "TEM FILME DO CINEMA PRA VOCÊ VER 📽️",
+    "texto_original": "TEM FILME DO CINEMA PRA VOCÊ VER 📽️\n\nProjetor Smart LED Full HD 1080p Android 14\n\n💵 De R$ 999 por R$ 513 (-49%)\n\n👉 https://meli.la/2Hx22Ey",
+    "preco": 513.0,
+    "preco_de": 999.0,
+    "link_original": "https://www.mercadolivre.com.br/projetor-smart-led-full-hd-1080p-android-14-com-foco-automatico-e-wi-fi-6/p/MLB76785756",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/lobaopromo/220592",
+    "slot_horario": "22:30"
+   }
+  ]
  }
 ]
