@@ -63,6 +63,13 @@ def main():
 
     print("tabela: %d produtos unicos, %d itens de medicamentos/servicos fora" % (len(linhas), excluidos))
 
+    # regra dela (06/12): tabela pequena demais = coleta quebrada; falha
+    # o run pra disparar o aviso de erro no grupo (passo if: failure())
+    minimo = int(os.environ.get("PANVEL_MIN_PRODUTOS", "8000"))
+    if len(linhas) < minimo:
+        print("ERRO: tabela com %d produtos, abaixo do minimo %d" % (len(linhas), minimo))
+        raise SystemExit(1)
+
     if os.environ.get("PANVEL_ENVIAR", "1").lower() in ("0", "false", "nao"):
         print("PANVEL_ENVIAR desligado: so gravou os arquivos")
         return
