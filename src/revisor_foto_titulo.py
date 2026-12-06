@@ -23,6 +23,7 @@ def titulo(html):
     t = m.group(1)
     if t != t.lower(): e.append("titulo nao esta em minusculas")
     if len("☆ " + t) > 30: e.append("titulo > 30 caracteres com ☆")
+    e += regra_titulo(t)
     txt = re.sub(r"<[^>]+>", "", html)
     if txt != txt.lower(): e.append("caracteres fora do link em maiusculo")
     if re.search(r"\(-?\d+%\)", txt): e.append("sem percentual no padrao novo")
@@ -39,6 +40,24 @@ def titulo(html):
     if not m3: e.append("linha 3 deve ser o marketplace inteiro linkado")
     elif re.sub(r"<[^>]+>", "", L[2]) != re.sub(r"<[^>]+>", "", L[2]).lower(): e.append("marketplace em minusculo")
     return e
+
+ELETRO = r"air ?fryer|secador|chapinha|ventilador|batedeira|omeleteira|liquidificador|aspirador|ferro|cafeteira|torradeira|sanduicheira|fritadeira|purificador|grill|processador|mixer|microondas|forno|lavadora|prancha|escova|modelador|aquecedor|panela el[eé]trica|moedor|chaleira|climatizador"
+def regra_titulo(t):
+    """Regra dela (69805558/69808013/69808431): [o que e] + marca; peso SO em racao; potencia SO em eletro."""
+    e = []; tl = t.lower()
+    if re.search(r"\b\d+[.,]?\d*\s?(kg|g|mg|ml|l|un|cm)\b", tl) and "ração" not in tl and "racao" not in tl:
+        e.append("titulo com peso/volume/medida (so racao leva peso)")
+    if re.search(r"\b\d+\s?w\b", tl) and not re.search(ELETRO, tl):
+        e.append("titulo com potencia fora de eletro")
+    return e
+def corrige_titulo(t):
+    """Correcao deterministica: tira peso/volume (fora de racao) e watts (fora de eletro)."""
+    tl = t
+    if "ração" not in tl.lower() and "racao" not in tl.lower():
+        tl = re.sub(r"\s+\d+[.,]?\d*\s?(kg|g|mg|ml|l|un|cm)\b", "", tl, flags=re.I)
+    if not re.search(ELETRO, tl.lower()):
+        tl = re.sub(r"\s+\d+\s?w\b", "", tl, flags=re.I)
+    return tl.strip()
 def legenda(t, de, por, link, mkt, nota=""):
     """Monta a legenda no padrao definitivo. de/por: strings '949,00'."""
     d = float(de.replace(".", "").replace(",", ".")); p = float(por.replace(".", "").replace(",", "."))
