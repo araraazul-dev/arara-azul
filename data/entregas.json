@@ -212,5 +212,16 @@
   "comecou_em": null,
   "postou_em": null,
   "itens": 2
+ },
+ {
+  "slot": "20:30",
+  "topicos": [
+   "cosmeticos"
+  ],
+  "rodada": 3,
+  "acionou_em": "2026-12-06T20:18:03.291673-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 12
  }
 ]
