@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T21:25:56.693578+00:00",
-   "message_id": null,
-   "titulo": "PRA VOCE NUNCA MAIS TER QUE SE PREOCUPAR COM ISSO 🛠️",
-   "texto_original": "PRA VOCE NUNCA MAIS TER QUE SE PREOCUPAR COM ISSO 🛠️\n\nJogo Soquetes Catracas Ferramentas Kit Chave 216 Peças\n\n💵 De R$ 799 por R$ 239 (-70%)\n🎟️ CUPOM TOPACHADO OU ESPECIAL\n\n👉 https://meli.la/2QZE6yx",
-   "preco": 239.0,
-   "preco_de": 799.0,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-ferramentas-kit-com-216-pecas-de-soquetes-e-catracas-de-aco-cromo-vanadio-inova-cases/p/MLB63442876",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220534",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T18:26:00.120539-03:00"
-  },
-  {
-   "ts": "2026-12-05T21:30:15.898718+00:00",
-   "message_id": null,
-   "titulo": "SEM FIO TE ATRAPALHANDO 🎧",
-   "texto_original": "SEM FIO TE ATRAPALHANDO 🎧\n\nFones De Ouvido Occiam P91 Bluetooth Anc/enc Sem Fio Baixo Cor Preto\n\n💵 De R$ 369 por R$ 89 (-76%)\n🎟️ Cupom: VALEAGORA30\n\n👉 https://meli.la/1NmK2Tq",
-   "preco": 89.0,
-   "preco_de": 369.0,
-   "link_original": "https://www.mercadolivre.com.br/fones-de-ouvido-occiam-p91-bluetooth-ancenc-sem-fio-baixo-cor-preto-bom/p/MLB41173483",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220536",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T18:30:16.111830-03:00"
-  },
-  {
    "ts": "2026-12-05T21:56:02.921164+00:00",
    "message_id": null,
    "titulo": "ADEUS GAMBIARRA 🔌",
@@ -1239,6 +1209,26 @@
    "link_original": "https://www.mercadolivre.com.br/box-bau-casal-colchao-nuvia-airtech-superpocket-ortobom-cinza/p/MLB73437605",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/220982"
+  },
+  {
+   "ts": "2026-12-06T21:18:31.323163+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Vizzano Feminino",
+   "preco": 96.0,
+   "preco_de": 240.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-vizzano-feminino-1455-102/up/MLBU3911127182",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155048"
+  },
+  {
+   "ts": "2026-12-06T21:18:38.661128+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "FACILITA TEU OMELETE",
+   "preco": 19.49,
+   "preco_de": 64.29,
+   "link_original": "https://www.mercadolivre.com.br/mixer-eletrico-portatil-2-em-1-recarregavel-potente-misturador-de-bebidas-e-ovos-3-velocidades-usb-batedor-e-fue-fouet-woosh/p/MLB20306137",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139925"
   }
  ]
 }
