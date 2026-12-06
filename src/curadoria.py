@@ -685,6 +685,8 @@ def marketplace_of(host):
 
 def topico_sugerido(texto, cfg):
     low = texto.lower()
+    if "lola from rio" in low or "lola cosmetics" in low or "lola cosmétics" in low:
+        return "farmacia"  # regra dela: Lola from Rio e farmacia
     for topico, kws in cfg.get("topic_keywords", {}).items():
         for kw in kws:
             if kw in low:
