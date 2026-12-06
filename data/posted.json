@@ -19245,5 +19245,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139929"
+ },
+ {
+  "ts": "2026-12-06T21:45:25.867192+00:00",
+  "message_id": null,
+  "titulo": "Tenda Gazebo 2x2m the black tools",
+  "texto_original": "Tenda Gazebo 2x2m the black tools\n\nDe R$ 599 por R$ 312 💵\nUse o Cupom: MELI2A 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/31hVurr",
+  "preco": 312.0,
+  "preco_de": 599.0,
+  "link_original": "https://www.mercadolivre.com.br/tenda-gazebo-sanfonado-articulada-dobravel-2x2m-praia-jardim/up/MLBU805599731",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 47.9% (de R$599.00 por R$312.00, referencia: post)",
+   "preco na pagina diverge do post (R$367.91 vs R$312.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155056"
  }
 ]
