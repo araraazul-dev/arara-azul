@@ -1,5 +1,5 @@
 {
- "ultimo_id": 492,
+ "ultimo_id": 505,
  "avisados": {
   "385": [
    "caracteres fora do link em maiusculo"
@@ -116,6 +116,23 @@
   "483": [
    "produto descentralizado (0.50,0.60)",
    "produto pequeno demais (45% do quadro)"
+  ],
+  "493": [
+   "produto descentralizado (0.50,0.64)",
+   "produto pequeno demais (44% do quadro)"
+  ],
+  "501": [
+   "produto descentralizado (0.68,0.50)",
+   "produto pequeno demais (29% do quadro)"
+  ],
+  "503": [
+   "produto descentralizado (0.40,0.46)"
+  ],
+  "504": [
+   "produto descentralizado (0.36,0.50)"
+  ],
+  "505": [
+   "produto descentralizado (0.64,0.49)"
   ]
  },
  "corrigidos": {
@@ -136,5 +153,5 @@
    "jogo 6 copos de vidro"
   ]
  },
- "rodou_em": "2026-12-06T20:21:12+0000"
+ "rodou_em": "2026-12-06T20:24:37+0000"
 }
