@@ -94,5 +94,19 @@
   "comecou_em": null,
   "postou_em": null,
   "itens": 4
+ },
+ {
+  "slot": "16:00",
+  "topicos": [
+   "tabacaria",
+   "grow",
+   "jardinagem"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-06T16:02:33.512420-03:00",
+  "comecou_em": null,
+  "postou_em": "2026-12-06T16:02:33.512420-03:00",
+  "itens": 0,
+  "obs": "sem itens novos"
  }
 ]
