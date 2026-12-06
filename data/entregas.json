@@ -71,5 +71,28 @@
   "comecou_em": "2026-12-06T14:24:30.846175-03:00",
   "postou_em": "2026-12-06T14:24:30.846175-03:00",
   "itens": 8
+ },
+ {
+  "slot": "15:00",
+  "topicos": [
+   "livros"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-06T15:15:36.562256-03:00",
+  "comecou_em": null,
+  "postou_em": "2026-12-06T15:15:36.562256-03:00",
+  "itens": 0,
+  "obs": "sem itens novos"
+ },
+ {
+  "slot": "15:30",
+  "topicos": [
+   "makes"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-06T15:15:36.562256-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 4
  }
 ]

@@ -1,113 +1,61 @@
 {
- "gerado_em": "2026-12-06T14:15:59.446608-03:00",
- "slot": "14:30",
+ "gerado_em": "2026-12-06T15:15:36.562256-03:00",
+ "slot": "15:30",
  "topicos": [
-  "cosmeticos"
+  "makes"
  ],
  "posts": [
   {
-   "ts": "2026-12-06T03:50:28.601010+00:00",
+   "ts": "2026-12-06T12:06:03.926283+00:00",
    "message_id": null,
-   "titulo": "CABELO DE RAPUNZEL SEM PRECISAR DE TORRE 🧴",
-   "texto_original": "CABELO DE RAPUNZEL SEM PRECISAR DE TORRE 🧴\n\nKit Rapunzel Shampoo + Tônico + Milk Spray - Lola From Rio\n\n💵 De R$ 108,90 por R$ 59,14 (-46%)\n\n↩️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n👉 https://amzlink.to/az0m3MUEncita",
-   "preco": 59.14,
-   "preco_de": 108.9,
-   "link_original": "https://www.amazon.com.br/Rapunzel-Shampoo-T%C3%B4nico-Milk-Spray/dp/B0GHP4NL1J",
-   "marketplace": "amazon",
-   "veredito": "ok",
-   "topico": "cosmeticos",
-   "fonte": "https://t.me/lobaopromo/220642"
-  },
-  {
-   "ts": "2026-12-06T10:21:51.713514+00:00",
-   "message_id": null,
-   "titulo": "PENSA NUM CHEIRO BOM",
-   "texto_original": "PENSA NUM CHEIRO BOM\n\n🧴 Eudora Siàge Kit Nutri Acid.Complex: Shampoo 200ml + Condicionador 125ml + Óleo em Creme 30ml\n\n🔥 DE 82 | POR 58,65 no Pix\n🔗 https://amzn.divulgador.link/DBcGjH96",
-   "preco": 58.65,
-   "preco_de": 82.0,
-   "link_original": "https://www.amazon.com.br/dp/B0HFY8X9JD?tag=gatuna.tel-20",
-   "marketplace": "amazon",
-   "veredito": "ok",
-   "topico": "cosmeticos",
-   "fonte": "https://t.me/gatunopromos/139726"
-  },
-  {
-   "ts": "2026-12-06T11:43:43.612836+00:00",
-   "message_id": null,
-   "titulo": "KIT PROFISSA",
-   "texto_original": "KIT PROFISSA\n\n🫧 Wella Invigo Nutri Enrich Kit Shampoo/Condicionador 1l + Máscara 150ml\n\n🔥 DE 629 | POR 347,71\n🔗 https://meli.la/1SkVHQR",
-   "preco": 347.71,
-   "preco_de": 629.0,
-   "link_original": "https://www.mercadolivre.com.br/wella-invigo-nutri-enrich-kit-shampoocondicionador-1l-mascara-150ml/p/MLB48187462",
+   "titulo": "CHEGA DAS ROUPAS FICAREM PARECENDO 🔌",
+   "texto_original": "CHEGA DAS ROUPAS FICAREM PARECENDO 🔌\n\nFerro de Passar Seco/Vapor Electrolux Efficient Base antiaderente\n\n💵 De R$ 151 por R$ 98 (-35%)\n\n👉 https://meli.la/1YVPbw5",
+   "preco": 98.0,
+   "preco_de": 151.0,
+   "link_original": "https://www.mercadolivre.com.br/ferro-de-passar-secovapor-electrolux-efficient-base-antiaderente-vapor-vertical-extra-1200w-esi11/p/MLB19867726",
    "marketplace": "ml",
    "veredito": "ok",
-   "topico": "cosmeticos",
-   "fonte": "https://t.me/gatunopromos/139755"
+   "topico": "makes",
+   "fonte": "https://t.me/lobaopromo/220696"
   },
   {
-   "ts": "2026-12-06T12:22:54.462575+00:00",
+   "ts": "2026-12-06T12:53:39.257136+00:00",
    "message_id": null,
-   "titulo": "70% OFF, CORREEE",
-   "texto_original": "70% OFF, CORREEE\n\n🫧 Shampoo Jf Sb Go Blonder Lightening John Frieda 245Ml\n\n🔥 DE 84,15 | POR 23,37 no Pix\n🔗 https://amzn.divulgador.link/cpN9I8Ts",
-   "preco": 23.37,
-   "preco_de": 84.15,
-   "link_original": "https://www.amazon.com.br/Blonder-Lightening-Shamp-245Ml-John-Frieda/dp/B01KZNQICA",
+   "titulo": "ESSE É PARA AS PODEROSAS",
+   "texto_original": "ESSE É PARA AS PODEROSAS\n\n🌬 Perfume Carolina Herrera Good Girl Blush Elixir 30ml\n\n🔥 DE 548 | POR 314,10 em até 6x\n🎟 CUPOM: 9LMELI\n\n🔗 https://meli.la/2fp9gWt",
+   "preco": 314.1,
+   "preco_de": 548.0,
+   "link_original": "https://www.mercadolivre.com.br/elixir-de-blush-feminino-carolina-herrera-good-girl-edp-30-ml/p/MLB37640138",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "makes",
+   "fonte": "https://t.me/gatunopromos/139781"
+  },
+  {
+   "ts": "2026-12-06T15:02:06.051821+00:00",
+   "message_id": null,
+   "titulo": "O PRECIN DOS GLOSS",
+   "texto_original": "O PRECIN DOS GLOSS\n\n✅ Kit Fran Chillicake Kit By Franciny Ehlke\n\n🔥 DE 79 | POR 25,61 (6,40 cada)\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1baAmmG\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+   "preco": 25.61,
+   "preco_de": 79.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
+   "marketplace": "ml",
+   "veredito": "ok",
+   "topico": "makes",
+   "fonte": "https://t.me/ClubeKotas/51523"
+  },
+  {
+   "ts": "2026-12-06T16:48:11.067183+00:00",
+   "message_id": null,
+   "titulo": "TU NÃO SE RENDE PRO ALONGAMENTO ",
+   "texto_original": "TU NÃO SE RENDE PRO ALONGAMENTO \n\n✅ Máscara de Cílios à Prova D'água Cílios Sensacionais Maybelline 9,5ml\n\n🔥 DE 87,19 | POR 19\n🔗 https://amzn.divulgador.link/SL1o63vO",
+   "preco": 19.0,
+   "preco_de": 87.19,
+   "link_original": "https://www.amazon.com.br/M%C3%A1scara-C%C3%ADlios-Sensacionais-Prova-Maybelline/dp/B077BY5XQH",
    "marketplace": "amazon",
    "veredito": "ok",
-   "topico": "cosmeticos",
-   "fonte": "https://t.me/gatunopromos/139770"
-  },
-  {
-   "ts": "2026-12-06T13:07:54.855718+00:00",
-   "message_id": null,
-   "titulo": "ESSE SEU CABELO TA PRECISANDO DE LOLA",
-   "texto_original": "ESSE SEU CABELO TA PRECISANDO DE LOLA\n\n✨ Kit Morte Súbita - Shampoo e Máscara Edição comemorativa - Lola From Rio\n\n🔥 DE 89,90 | POR 49,45\n🔗 https://amzn.divulgador.link/iQNzZw4f",
-   "preco": 49.45,
-   "preco_de": 89.9,
-   "link_original": "https://www.amazon.com.br/dp/B0GZWH9D3W",
-   "marketplace": "amazon",
-   "veredito": "ok",
-   "topico": "cosmeticos",
-   "fonte": "https://t.me/gatunopromos/139786"
-  },
-  {
-   "ts": "2026-12-06T15:11:18.324470+00:00",
-   "message_id": null,
-   "titulo": "WAKA WAKA",
-   "texto_original": "WAKA WAKA\n\n✅ Eau de Toilette Shakira Dance Midnight Star de 80 ml\n\n🔥 DE 219 | POR 87,67 no Pix\n🔗 https://meli.la/2rmHqTQ",
-   "preco": 87.67,
-   "preco_de": 219.0,
-   "link_original": "https://www.mercadolivre.com.br/eau-de-toilette-shakira-dance-midnight-star-de-80-ml/p/MLB29024559",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "cosmeticos",
-   "fonte": "https://t.me/gatunopromos/139830"
-  },
-  {
-   "ts": "2026-12-06T16:04:13.911905+00:00",
-   "message_id": null,
-   "titulo": "Perfume Banderas The Secret Eau de Toilette 200ml",
-   "texto_original": "Perfume Banderas The Secret Eau de Toilette 200ml\n\nDe R$ 329 por R$ 188 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2edmYaW",
-   "preco": 188.0,
-   "preco_de": 329.0,
-   "link_original": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-secret-edt-200-ml/p/MLB1019175924",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "cosmeticos",
-   "fonte": "https://t.me/promonocontext/154926"
-  },
-  {
-   "ts": "2026-12-06T16:43:46.130016+00:00",
-   "message_id": null,
-   "titulo": "AQUELE PERFUME QUE COMBINA COM O DIA FRESCO 🧴",
-   "texto_original": "AQUELE PERFUME QUE COMBINA COM O DIA FRESCO 🧴\n\nPerfume Granado Carioca 100ml | Cítrico Floral Vegano\n\n💵 De R$ 350 por R$ 238 (-32%)\n\n👉 https://meli.la/1d2ZBYb",
-   "preco": 238.0,
-   "preco_de": 350.0,
-   "link_original": "https://www.mercadolivre.com.br/perfume-granado-carioca-100ml-citrico-floral-vegano/p/MLB52116774",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "cosmeticos",
-   "fonte": "https://t.me/lobaopromo/220855"
+   "topico": "makes",
+   "fonte": "https://t.me/gatunopromos/139856"
   }
  ]
 }
