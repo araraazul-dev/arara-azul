@@ -12,4 +12,4 @@
 - Foto errada se corrige editando a imagem no mesmo post (editMessageMedia). Nunca apagar e repostar.
 
 ## Duplicado
-- Não repetir o mesmo produto/modelo (janela de pelo menos 7 dias, olhando o histórico do grupo). Marca igual com modelo diferente pode. Não existe limite por marca.
+- Não repetir o mesmo produto/modelo (janela em data/config_regras.json (dedupe_dias_produto), olhando o histórico do grupo). Marca igual com modelo diferente pode. Não existe limite por marca.
