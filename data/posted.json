@@ -19825,5 +19825,45 @@
   "de_fonte": "post",
   "topico_sugerido": "cosmeticos",
   "fonte": "https://t.me/lobaopromo/221019"
+ },
+ {
+  "ts": "2026-12-06T22:45:40.262553+00:00",
+  "message_id": null,
+  "titulo": "ESSE CALÇA LEGAL 👟",
+  "texto_original": "ESSE CALÇA LEGAL 👟\n\nTênis Feminino Ramarim Fly High Branco - Origina\n\n💵 De R$ 250 por R$ 120 (-52%)\n\n👉 https://meli.la/14gYUtW",
+  "preco": 120.0,
+  "preco_de": 250.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-casual-feminino-ramarim-plataforma-chunky-25-86201/up/MLBU3803031840",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 52.0% (de R$250.00 por R$120.00, referencia: post)",
+   "preco na pagina diverge do post (R$169.20 vs R$120.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/221021"
+ },
+ {
+  "ts": "2026-12-06T22:45:41.371413+00:00",
+  "message_id": null,
+  "titulo": "MUITO LINDO E COM DESCONTO 👟",
+  "texto_original": "MUITO LINDO E COM DESCONTO 👟\n\nTênis Response Runner 2 adidas\n\n💵 De R$ 400 por R$ 293 (-27%)\n🎟️ Cupom no anuncio\n\nLoja oficial da Adidas:\n👉 https://meli.la/1JPFYxx",
+  "preco": 293.0,
+  "preco_de": 429.9,
+  "link_original": "https://www.mercadolivre.com.br/tenis-feminino-response-runner-2-adidas/up/MLBU5220315122",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 31.8% (de R$429.90 por R$293.00, referencia: outros sites R$430-974)",
+   "preco na pagina confere com o post (R$303.04)"
+  ],
+  "de_fonte": "outros sites R$430-974",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/221022"
  }
 ]
