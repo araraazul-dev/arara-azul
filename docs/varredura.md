@@ -76,3 +76,9 @@ Resultado do teste (06/12): alca com furo OK (mostra a onca); produto branco (ci
 - Vidro (portas, tampas, copos): nunca deixar fundo branco no vidro. Passar `vidro=[(x,y),...]` (poligono do vidro em px da foto original) e o recorte deixa o vidro semitransparente (30%), com a onca visivel atras. Se nao resolver, recriar o vidro por edicao de imagem.
 - Checklist do revisor de imagem, itens adicionais: (5) sombra no chao/base removida; (6) vidro semitransparente, sem branco.
 - Exemplo: post 400 (air fryer bella cuccina) corrigido por editMessageMedia.
+
+### Procedimento do vidro (regra dela 67929881/67930303)
+Recriar SOMENTE o trecho do vidro e colar por cima da imagem original; o resto do produto fica intacto. Nunca regenerar o produto inteiro. O vidro deve aparecer (tom azul-acinzentado, reflexo diagonal, onca vista atras, forno/produto visivel atras), nunca sumir nem ficar branco. No cut2.py: `cut(path, th=250, vidro=[poligono do vidro], vidro_alpha=0.62)`; conferir em zoom. Exemplo: air fryer (post 400).
+
+### Roteamento (67928404)
+Secador de cabelo, chapinha, modelador de cachos e escova secadora: topico DOMESTICOS (14), taxonomia "Domesticos > Eletroportateis de cuidados pessoais" (data/config_regras.json "roteamento").

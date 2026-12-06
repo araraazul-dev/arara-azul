@@ -1,7 +1,7 @@
 import numpy as np,os
 from PIL import Image,ImageFilter
 from scipy import ndimage as ndi
-def cut(path,th=246,holes=True,shadow=True,vidro=None):
+def cut(path,th=246,holes=True,shadow=True,vidro=None,vidro_alpha=0.55,vidro_tom=(165,195,210)):
     im=Image.open(path).convert('RGB');a=np.asarray(im).astype(int)
     white=(a.min(2)>=th)
     lab,n=ndi.label(white)
@@ -46,7 +46,17 @@ def cut(path,th=246,holes=True,shadow=True,vidro=None):
         pa=np.asarray(pm)>0
         light=(a.min(2)>=200)&((a.max(2)-a.min(2))<=18)
         al=np.asarray(m).astype(float)
-        al[pa&light&(al>0)]=al[pa&light&(al>0)]*0.30
+        sel=pa&light&(al>0)
+        al[sel]=al[sel]*vidro_alpha
+        arr=np.asarray(r).copy().astype(float)
+        # tom de vidro (azul-acinzentado) + reflexo diagonal mais claro/opaco
+        yy,xx=np.mgrid[0:arr.shape[0],0:arr.shape[1]]
+        ys2,xs2=np.where(sel);cx=(xs2.min()+xs2.max())/2 if len(xs2) else 0
+        refl=sel&(((xx-yy*0.9)%140)<22)
+        arr[sel]=0.35*arr[sel]+0.65*np.array(vidro_tom)
+        arr[refl]=0.4*arr[refl]+0.6*np.array([245,250,252])
+        al[refl]=np.minimum(255,al[refl]*1.5)
+        r=Image.fromarray(arr.clip(0,255).astype('uint8'))
         # vidro: tom levemente azulado/escuro para nao ficar apagado
         m=Image.fromarray(al.astype('uint8'))
     r.putalpha(m);return r.crop(r.getbbox())
