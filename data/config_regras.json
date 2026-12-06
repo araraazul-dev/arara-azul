@@ -5,7 +5,20 @@
   "cupom_novo_conta": true
  },
  "especialistas": {
-  "limiar_desconto_pct": 5.0,
-  "fonte": "67654722: 5% mais barato ja conta (farmacia e mercado)"
+  "status": "PROPOSTA, aguardando confirmacao dela (67655133)",
+  "faixas": [
+   {
+    "ate": 20,
+    "pct": 15.0
+   },
+   {
+    "ate": 100,
+    "pct": 10.0
+   },
+   {
+    "ate": null,
+    "pct": 5.0
+   }
+  ]
  }
 }
