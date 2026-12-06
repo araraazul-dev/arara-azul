@@ -17486,5 +17486,45 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/pobres/46891"
+ },
+ {
+  "ts": "2026-12-06T19:33:49.422362+00:00",
+  "message_id": null,
+  "titulo": "Tênis Oakley Voyage III Masculino",
+  "texto_original": "Tênis Oakley Voyage III Masculino\n\nDe R$ 450 Por R$ 225 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1j7S4wN",
+  "preco": 225.0,
+  "preco_de": 450.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-masculino-voyage-iii-oakley/p/MLB62435415",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 50.0% (de R$450.00 por R$225.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154990"
+ },
+ {
+  "ts": "2026-12-06T19:33:50.830977+00:00",
+  "message_id": null,
+  "titulo": "Camiseta Alive Tiger Preto",
+  "texto_original": "Camiseta Alive Tiger Preto\n\nDe R$ 109 Por R$ 47 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/2dgpkkP",
+  "preco": 47.0,
+  "preco_de": 109.0,
+  "link_original": "https://www.mercadolivre.com.br/camiseta-alive-tiger-preto-promocao/up/MLBU4255037656",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 56.9% (de R$109.00 por R$47.00, referencia: post)",
+   "preco na pagina diverge do post (R$85.42 vs R$47.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/promonocontext/154991"
  }
 ]
