@@ -82,3 +82,8 @@ Recriar SOMENTE o trecho do vidro e colar por cima da imagem original; o resto d
 
 ### Roteamento (67928404)
 Secador de cabelo, chapinha, modelador de cachos e escova secadora: topico DOMESTICOS (14), taxonomia "Domesticos > Eletroportateis de cuidados pessoais" (data/config_regras.json "roteamento").
+
+### Checklist: tampa/topo e titulo (67966429, 67967035)
+- Tampa e topo do frasco/tubo INTEIROS na foto final (tampa transparente/branca/cinza some no recorte por limiar). Se a fonte for PNG com transparencia real, usar o alpha (comp direto, sem achatar em branco). Conferir o topo e a base em zoom.
+- Titulo = produto + marca, so isso (ex: "shampoo john frieda"), sem linha/modelo ("go blonder"), sem abreviar marca ("jf"). Conferir contra o anuncio antes de postar.
+- Causa do post 403: recorte por limiar branco comeu a tampa clara; titulo abreviado "jf" e com a linha. Corrigido por edicao (jf2.jpg).

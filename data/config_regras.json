@@ -55,5 +55,9 @@
    "taxonomia": "Domésticos > Eletroportáteis de cuidados pessoais",
    "fonte": "67928404 (06/12): secador de cabelo é domésticos, não cosméticos"
   }
+ },
+ "titulo": {
+  "regra": "so 'o que e o produto + nome da marca' (ex: shampoo john frieda), sem modelo/linha/detalhes extras; conferido contra o anuncio antes de postar; nunca abreviar a marca (jf)",
+  "fonte": "67967035 (06/12)"
  }
 }
