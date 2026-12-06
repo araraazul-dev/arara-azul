@@ -35,8 +35,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 PASTA = Path(__file__).resolve().parent
-SAIDA_JSON = PASTA / "tabela_sephora.json"
-SAIDA_TXT = PASTA / "tabela_sephora.txt"
+(PASTA / "data").mkdir(exist_ok=True)
+SAIDA_JSON = PASTA / "data" / "tabela_sephora.json"
+SAIDA_TXT = PASTA / "data" / "tabela_sephora.txt"
 ESTADO = PASTA / "estado.json"
 BASE = "https://www.sephora.com.br/"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
