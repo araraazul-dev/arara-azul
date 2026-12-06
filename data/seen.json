@@ -1138,7 +1138,10 @@
   "gatunopromos/139701": "2026-12-06T02:24:12.979399+00:00",
   "lobaopromo/220603": "2026-12-06T02:24:13.631455+00:00",
   "gatunopromos/139702": "2026-12-06T02:28:31.181769+00:00",
-  "lobaopromo/220604": "2026-12-06T02:28:31.801300+00:00"
+  "lobaopromo/220604": "2026-12-06T02:28:31.801300+00:00",
+  "gatunopromos/139703": "2026-12-06T02:37:00.150457+00:00",
+  "lobaopromo/220605": "2026-12-06T02:37:01.022420+00:00",
+  "promonocontext/154823": "2026-12-06T02:37:02.647588+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -1787,7 +1790,9 @@
   "mercadolivre.com.br|/social/ofcprominho|108.00": "2026-12-06T02:15:37.858027+00:00",
   "amazon.com.br|/dp/B08LQK1423|?": "2026-12-06T02:20:00.051258+00:00",
   "amazon.com.br|/dp/B076X67NZ6|7.46": "2026-12-06T02:24:15.916440+00:00",
-  "amazon.com.br|/dp/B076X67NZ6|?": "2026-12-06T02:24:19.242264+00:00"
+  "amazon.com.br|/dp/B076X67NZ6|?": "2026-12-06T02:24:19.242264+00:00",
+  "amazon.com.br|/Chocolate-Twix-Original-Minis-180g/dp/B0G94HCD1K|12.61": "2026-12-06T02:37:04.254671+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|142.00": "2026-12-06T02:37:05.840495+00:00"
  },
  "bootstrap_done": true
 }

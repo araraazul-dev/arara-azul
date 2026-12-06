@@ -8344,5 +8344,31 @@
   "veredito": "reprovado",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/220603"
+ },
+ {
+  "ts": "2026-12-06T02:37:04.254674+00:00",
+  "message_id": null,
+  "titulo": "VOCÊ MERECE UM DOCINHO",
+  "texto_original": "VOCÊ MERECE UM DOCINHO\n\n🍫 Chocolate Twix Original Minis 180g\n\n🔥 DE 20 | POR 12,61 no Pix\n🔗 https://amzn.divulgador.link/QkvjdxpP",
+  "preco": 12.61,
+  "preco_de": 20.0,
+  "link_original": "https://www.amazon.com.br/Chocolate-Twix-Original-Minis-180g/dp/B0G94HCD1K",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139703"
+ },
+ {
+  "ts": "2026-12-06T02:37:10.786857+00:00",
+  "message_id": 494,
+  "titulo": "Tênis Casual Converse (34 ao 38)",
+  "texto_original": "Tênis Casual Converse (34 ao 38)\n\nPor R$ 142 no Pix 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1zb1gew",
+  "preco": 142.0,
+  "preco_de": 142.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-sem-genero-sport-casual-cano-curto-converse/up/MLBU4895290410",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/154823"
  }
 ]
