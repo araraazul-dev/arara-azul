@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T10:15:33.298741+00:00",
-   "message_id": null,
-   "titulo": "QUANDO A VISITA CHEGAR VOCÊ ESTÁ PRONTO 🍲",
-   "texto_original": "QUANDO A VISITA CHEGAR VOCÊ ESTÁ PRONTO 🍲\n\nJogo De Jantar E Chá 20 Peças Unni Brisa Oxford\n\n💵 De R$ 499 por R$ 194,90 (-61%) em até 6x\n\n👉 https://meli.la/1wg9HLK",
-   "preco": 194.9,
-   "preco_de": 499.0,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220651",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T07:15:33.442161-03:00"
-  },
-  {
    "ts": "2026-12-06T11:36:38.173816+00:00",
    "message_id": null,
    "titulo": "SEU CABELO TÁ NA LUTA NÉ",
@@ -1164,6 +1149,16 @@
    "link_original": "https://www.mercadolivre.com.br/oculos-de-sol-steampunk-redondo-alok-protecao-lateral-promo/up/MLBU1983397649",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155081"
+  },
+  {
+   "ts": "2026-12-06T23:21:30.050506+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Camiseta Básica Masculina Slim Fit Algodão Lisa",
+   "preco": 20.0,
+   "preco_de": 79.9,
+   "link_original": "https://www.mercadolivre.com.br/camiseta-masculina-basica-gangster-azul-marinho/up/MLBU5965893333",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155086"
   }
  ]
 }
