@@ -1,96 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-05T15:06:10.019733+00:00",
-   "message_id": null,
-   "titulo": "Por R$ 40 acima de R$ 129 💵",
-   "texto_original": "Por R$ 40 acima de R$ 129 💵\nUse o Cupom: MELIH3 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1T8Xh1W",
-   "preco": 40.0,
-   "preco_de": 129.0,
-   "link_original": "https://www.mercadolivre.com.br/capa-impermeavel-para-movel-sob-medida-56c-x-34l-x-116a/up/MLBU5842601266",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/promonocontext/154669",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T12:06:10.201113-03:00"
-  },
-  {
-   "ts": "2026-12-05T15:14:46.282271+00:00",
-   "message_id": null,
-   "titulo": "SEU CABELO NUNCA FOI TÃO BEM TRATADO",
-   "texto_original": "SEU CABELO NUNCA FOI TÃO BEM TRATADO\n\n✅ Wella Professionals Oil Reflections Light 100ml\n\n🔥 DE 295 | POR 92,65 no Pix\n🔗 https://meli.la/2NMbTxR",
-   "preco": 92.65,
-   "preco_de": 295.0,
-   "link_original": "https://www.mercadolivre.com.br/wella-professionals-oil-reflections-light-oleo-100ml-blz/up/MLBU726972413",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/gatunopromos/139572",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T12:14:46.907043-03:00"
-  },
-  {
-   "ts": "2026-12-05T15:14:46.721894+00:00",
-   "message_id": null,
-   "titulo": "ESSE EU MANDAVA PRO GRUPO DA FAMÍLIA 💈",
-   "texto_original": "ESSE EU MANDAVA PRO GRUPO DA FAMÍLIA 💈\n\nWella Professionals Oil Reflections Light 100ml\n\n💵 De R$ 295 por R$ 92,65 (-69%) no Pix\n\n👉 https://meli.la/2LgDbde",
-   "preco": 92.65,
-   "preco_de": 295.0,
-   "link_original": "https://www.mercadolivre.com.br/wella-professionals-oil-reflections-light-oleo-100ml-blz/up/MLBU726972413",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220372",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T12:14:46.907043-03:00"
-  },
-  {
-   "ts": "2026-12-05T15:19:02.863254+00:00",
-   "message_id": null,
-   "titulo": "SEM CAIR DA CABEÇA DURANTE O TREINO 🎧",
-   "texto_original": "SEM CAIR DA CABEÇA DURANTE O TREINO 🎧\n\nFone De Ouvido Bluetooth Monster Mission 100 Headphone Bluetooth Tempo\n\n💵 De R$ 450 por R$ 108 (-76%)\n\n👉 https://meli.la/1fq9Typ",
-   "preco": 108.0,
-   "preco_de": 450.0,
-   "link_original": "https://www.mercadolivre.com.br/fone-de-ouvido-gamer-headset-rgb-led-com-microfone-headphone-usb-p-pc-ps3-ps4-ps5-xbox-celular-notebook-surround-51-arsecell/p/MLB84330901",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220374",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T12:19:03.975518-03:00"
-  },
-  {
-   "ts": "2026-12-05T15:32:00.509043+00:00",
-   "message_id": null,
-   "titulo": "NAO VAZA NADA PRO COLCHÃO 🛏",
-   "texto_original": "NAO VAZA NADA PRO COLCHÃO 🛏\n\nCapa Protetora Colchão Box Casal Matelado Impermeável (11 Cores)\n\n💵 De R$ 78 por R$ 25 (-68%)\n\n👉 https://meli.la/2Xxazib",
-   "preco": 25.0,
-   "preco_de": 78.0,
-   "link_original": "https://www.mercadolivre.com.br/protetor-de-colchao-solteiro-impermeavel-matelado-ultrassonico-capa-protetora-casa-laura-enxovais-cor-cinza/p/MLB46505825",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220379",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T12:32:03.916860-03:00"
-  },
-  {
-   "ts": "2026-12-05T15:49:07.750955+00:00",
-   "message_id": null,
-   "titulo": "SEM MOLHADEIRO POR AI",
-   "texto_original": "SEM MOLHADEIRO POR AI\n\n✅ Lyor Tapete de Pedra Diatomita para Banheiro 60cm x 39cm\n\n🔥 DE 121,60 | POR 47,65 em 2x\n🔗 https://amzn.divulgador.link/ZbzA6rOF",
-   "preco": 47.65,
-   "preco_de": 121.6,
-   "link_original": "https://www.amazon.com.br/dp/B0DNY5FQY3",
-   "marketplace": "amazon",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/gatunopromos/139581",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-05T12:49:08.698408-03:00"
-  },
-  {
    "ts": "2026-12-05T15:57:35.388791+00:00",
    "message_id": null,
    "titulo": "Tênis Adidas Duramo RC2",
@@ -1499,6 +1409,66 @@
    "fonte": "https://t.me/promonocontext/154890",
    "urgente_motivo": "diferenca absurda de preco",
    "gerado_em": "2026-12-06T11:09:04.895463-03:00"
+  },
+  {
+   "ts": "2026-12-06T14:34:02.671844+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PROS HOMENS CHIQUES",
+   "preco": 43.0,
+   "preco_de": 129.0,
+   "link_original": "https://www.mercadolivre.com.br/bermuda-masculina-plus-size-50-a-56-algodao-sarja-jeans-full/up/MLBU3850712047",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51500"
+  },
+  {
+   "ts": "2026-12-06T14:34:29.405132+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "REGULAR O PH DO CABELÃO",
+   "preco": 18.7,
+   "preco_de": 59.99,
+   "link_original": "https://www.amazon.com.br/Densidade-Acidificante-250-Lola-Cosmetics/dp/B09KCYYZNG",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/gatunopromos/139811"
+  },
+  {
+   "ts": "2026-12-06T14:34:36.586056+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRA MEDIR SUA PRESSÃO ",
+   "preco": 36.0,
+   "preco_de": 96.81,
+   "link_original": "https://www.mercadolivre.com.br/medidor-de-pressao-digital-uso-profissional-automatico-residencial-pressao-de-braco-bracadeira-pulso-manguito-ajustavel-memoria-leitura-portatil-pares/p/MLB65272812",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51504"
+  },
+  {
+   "ts": "2026-12-06T14:34:48.768559+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "AQUELE SIMPLÃO QUE ENTREGA PERFOMANCE 👟",
+   "preco": 96.0,
+   "preco_de": 400.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-asics-revelation-caminhada-academia-treino-macio-leve/up/MLBU6005853319",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/220783"
+  },
+  {
+   "ts": "2026-12-06T14:34:56.381006+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Óculos Esportivo Pace",
+   "preco": 46.0,
+   "preco_de": 199.0,
+   "link_original": "https://www.mercadolivre.com.br/oculos-esportivo-unissex-bike-corrida-ciclismo-pedal-uv400/up/MLBU4007430445",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/154908"
+  },
+  {
+   "ts": "2026-12-06T14:35:03.142302+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TEM QUE TER UM KIT DESSES PÔ",
+   "preco": 48.0,
+   "preco_de": 135.0,
+   "link_original": "https://www.mercadolivre.com.br/jogo-de-bits-parafusadeira-aco-50-pecas-magnetico-ponteira/up/MLBU3780620234",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/139815"
   }
  ]
 }
