@@ -25,6 +25,7 @@
     "pct": 5.0
    }
   ],
-  "tabelas": "lidas do repo (ultima versao, com data); se ML bloquear a busca, comeca por Amazon/Magalu/Shopee"
+  "tabelas": "lidas do repo (ultima versao, com data); se ML bloquear a busca, comeca por Amazon/Magalu/Shopee",
+  "referencia_sem_tabela": "preço crônico/habitual do produto (histórico), não o 'antes' do anúncio (67719743). Livros: baixa prioridade, 11 categorias, Shopee provisório."
  }
 }
