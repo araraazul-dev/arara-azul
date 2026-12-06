@@ -201,5 +201,16 @@
   "comecou_em": null,
   "postou_em": null,
   "itens": 18
+ },
+ {
+  "slot": "20:00",
+  "topicos": [
+   "esportes"
+  ],
+  "rodada": 3,
+  "acionou_em": "2026-12-06T19:48:32.981595-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 2
  }
 ]
