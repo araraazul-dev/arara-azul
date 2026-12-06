@@ -50,7 +50,7 @@ def gj(url, texto=False):
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=30) as resp:
                 corpo = resp.read().decode("utf-8", "replace")
-                time.sleep(PAUSA)
+                time.sleep(PAUSA * random.uniform(0.6, 1.8))  # ritmo de pessoa: pausas variaveis
                 return corpo if texto else json.loads(corpo)
         except urllib.error.HTTPError as e:
             if e.code == 429:
