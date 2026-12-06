@@ -37,6 +37,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+ADM_CHAT = "-5387656596"  # reprovados e avisos vao so pro adm, nunca pro grupo de posts (67848790)
 DRY_RUN = os.environ.get("CURADORIA_DRY_RUN", "").strip() == "1" or not (BOT_TOKEN and CHAT_ID)
 
 
@@ -536,7 +537,7 @@ def verify(post, cfg):
 
 # ----------------------------------------------------------------- telegram
 
-def send_telegram(text):
+def send_telegram(text, chat=None):
     """Retorna (ok, message_id)."""
     if DRY_RUN:
         print("---- mensagem (dry run) ----")
@@ -544,7 +545,7 @@ def send_telegram(text):
         return True, None
     api = "https://api.telegram.org/bot%s/sendMessage" % BOT_TOKEN
     payload = json.dumps({
-        "chat_id": CHAT_ID,
+        "chat_id": chat or CHAT_ID,
         "text": text,
         "disable_web_page_preview": False,
         "disable_notification": True,   # regra dela: tudo no grupo chega mutado
@@ -698,11 +699,16 @@ def main():
             if status != "ok":
                 # regra dela (05/12): o que passa nao vai pro grupo dela, so
                 # reprovado sobe (uma linha); o aprovado so registra
-                ok, message_id = send_telegram(format_message(post, status, motivos, det))
-                if not ok:
-                    continue
-                sent += 1
-                time.sleep(1)
+                # 67848790: sem referencia (desconto nao calculado) nao notifica;
+                # so fica registrado. Demais reprovados vao so pro adm.
+                if any("desconto nao calculado" in m for m in motivos):
+                    print("sem referencia, so registrado:", post["url"])
+                else:
+                    ok, message_id = send_telegram(format_message(post, status, motivos, det), chat=ADM_CHAT)
+                    if not ok:
+                        continue
+                    sent += 1
+                    time.sleep(1)
             if not DRY_RUN:
                 posted.append({
                     "ts": datetime.now(timezone.utc).isoformat(),
