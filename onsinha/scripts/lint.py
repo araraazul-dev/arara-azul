@@ -40,6 +40,10 @@ def check(html):
         if _w in _low: e.append('produto vetado (boticário/beleza na web (perfume liberado por ela 5/dez)): '+_w)
     if _t and len('☆ '+_t.group(1).strip())>30 and not __import__('os').environ.get('ALLOW_LONG'): e.append('título maior que 30 caracteres com ☆ (precisa caber em 1 linha; ALLOW_LONG=1 só p/ título ditado por ela)')
     if _t:
+        _tt=_t.group(1).lower()
+        if re.search(r'\b\d+[.,]?\d*\s?(kg|g|mg|ml|l|un|cm)\b',_tt) and 'ração' not in _tt and 'racao' not in _tt: e.append('título sem peso/volume/medida (só ração leva peso) - regra 69805558/69808013')
+        if re.search(r'\b\d+\s?w\b',_tt) and not re.search(r'air ?fryer|secador|chapinha|ventilador|batedeira|omeleteira|liquidificador|aspirador|ferro|cafeteira|torradeira|sanduicheira|fritadeira|purificador|grill|processador|mixer|microondas|forno|lavadora|prancha|escova|modelador|aquecedor|panela elétrica|panela eletrica',_tt): e.append('potência só em eletro')
+    if _t:
         for _w in ('gourmet','castrado','castrados'):
             if _w in _t.group(1).lower(): e.append('título não pode ter "%s" (ordem dela)'%_w)
     if e:
