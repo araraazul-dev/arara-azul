@@ -6015,5 +6015,71 @@
     "slot_horario": "21:00"
    }
   ]
+ },
+ {
+  "gerado_em": "2026-12-05T21:15:42.662370-03:00",
+  "turno": "noite",
+  "slot_horario": "21:30",
+  "topicos": [
+   "makes"
+  ],
+  "posts": [
+   {
+    "ts": "2026-12-05T22:29:07.277624+00:00",
+    "message_id": null,
+    "titulo": "IMAGINA ACABA A BATERIA NO MEIO DO GTA....",
+    "texto_original": "IMAGINA ACABA A BATERIA NO MEIO DO GTA....\n\n🎮 Base de Carregamento Dualsense PlayStation 5\n\n🔥 DE 249 | POR 177,65 no Pix\n🔗 https://amzn.divulgador.link/R7bCbZbA",
+    "preco": 177.65,
+    "preco_de": 249.0,
+    "link_original": "https://www.amazon.com.br/Base-Carregamento-Do-Dualsense-PlayStation/dp/B09JH4PD8Q",
+    "marketplace": "amazon",
+    "veredito": "ok",
+    "topico": "makes",
+    "fonte": "https://t.me/gatunopromos/139668",
+    "slot_horario": "21:30"
+   },
+   {
+    "ts": "2026-12-05T23:58:22.793349+00:00",
+    "message_id": null,
+    "titulo": "Boné Tommy Hilfiger Classic",
+    "texto_original": "Boné Tommy Hilfiger Classic\n\nDe R$ 319 Por R$ 132 no Pix 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1ASoqAL",
+    "preco": 132.0,
+    "preco_de": 319.0,
+    "link_original": "https://www.mercadolivre.com.br/bone-tommy-hilfiger-masculino-classic-cap-flag-tape-vermelho/up/MLBU3379478063",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/promonocontext/154793",
+    "slot_horario": "21:30"
+   },
+   {
+    "ts": "2026-12-06T00:12:16.603549+00:00",
+    "message_id": null,
+    "titulo": "Kit Celebre O Boticário 2 Itens",
+    "texto_original": "Kit Celebre O Boticário 2 Itens\n\nDe R$ 177 por R$ 119 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/32z98W9",
+    "preco": 119.0,
+    "preco_de": 177.0,
+    "link_original": "https://www.mercadolivre.com.br/celebre-masculino-kit-presente-o-boticario-2-itens/up/MLBU5365312151",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/promonocontext/154802",
+    "slot_horario": "21:30"
+   },
+   {
+    "ts": "2026-12-06T00:15:42.401809+00:00",
+    "message_id": null,
+    "titulo": "Magnésio Inositol 210g Body Action",
+    "texto_original": "Magnésio Inositol 210g Body Action\n\nDe R$ 72 Por R$ 42 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2hGutg8",
+    "preco": 42.0,
+    "preco_de": 72.0,
+    "link_original": "https://www.mercadolivre.com.br/mineralvitamina-bodyaction-nutri-science-magnesio-e-inositol-taurina-melatonina-210g-em-po-sabor-maracuja-x-210g/p/MLB35959035",
+    "marketplace": "ml",
+    "veredito": "ok",
+    "topico": "general",
+    "fonte": "https://t.me/promonocontext/154803",
+    "slot_horario": "21:30"
+   }
+  ]
  }
 ]
