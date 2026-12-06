@@ -131,9 +131,15 @@
   ],
   "rodada": 2,
   "acionou_em": "2026-12-06T16:48:47.562146-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 4
+  "comecou_em": "2026-12-06T17:18:00-03:00",
+  "postou_em": "2026-12-06T17:21:00-03:00",
+  "itens": 4,
+  "postados_msg_ids": [
+   502,
+   503,
+   504,
+   505
+  ]
  },
  {
   "slot": "17:30",
