@@ -1,0 +1,26 @@
+[
+ {
+  "slot": "12:00",
+  "topicos": [
+   "mercado",
+   "farmacia",
+   "pets"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-06T12:21:46.358963-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 24
+ },
+ {
+  "slot": "12:30",
+  "topicos": [
+   "bazar"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-06T12:21:46.358963-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 6
+ }
+]
