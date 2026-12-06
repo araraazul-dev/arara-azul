@@ -2119,7 +2119,11 @@
   "lobaopromo/220985": "2026-12-06T21:19:43.138853+00:00",
   "lobaopromo/220986": "2026-12-06T21:19:43.138871+00:00",
   "lobaopromo/220987": "2026-12-06T21:19:43.138875+00:00",
-  "promonocontext/155051": "2026-12-06T21:19:43.138882+00:00"
+  "promonocontext/155051": "2026-12-06T21:19:43.138882+00:00",
+  "lobaopromo/220988": "2026-12-06T21:22:53.800667+00:00",
+  "lobaopromo/220989": "2026-12-06T21:22:53.800682+00:00",
+  "lobaopromo/220990": "2026-12-06T21:22:53.800685+00:00",
+  "pobres/46895": "2026-12-06T21:22:53.800688+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -3385,7 +3389,9 @@
   "mercadolivre.com.br|/social/gatuna|19.49": "2026-12-06T21:18:38.660715+00:00",
   "mercadolivre.com.br|/social/agenciarice|17.50": "2026-12-06T21:19:46.537454+00:00",
   "mercadolivre.com.br|/social/agenciarice|163.32": "2026-12-06T21:19:48.881136+00:00",
-  "mercadolivre.com.br|/social/agenciarice|319.00": "2026-12-06T21:19:54.002328+00:00"
+  "mercadolivre.com.br|/social/agenciarice|319.00": "2026-12-06T21:19:54.002328+00:00",
+  "amazon.com.br|/Refil-Barbear-Gillette-Mach3-Unidades/dp/B08VCP7GMD|84.42": "2026-12-06T21:22:59.326103+00:00",
+  "mercadolivre.com.br|/social/agenciarice|202.26": "2026-12-06T21:23:03.549644+00:00"
  },
  "bootstrap_done": true
 }
