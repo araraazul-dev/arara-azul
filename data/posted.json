@@ -18765,5 +18765,25 @@
   "de_fonte": "post",
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/gatunopromos/139922"
+ },
+ {
+  "ts": "2026-12-06T21:03:01.942306+00:00",
+  "message_id": null,
+  "titulo": "PRA COMEÇAR O DIA DIREITINHO",
+  "texto_original": "PRA COMEÇAR O DIA DIREITINHO\n\nNescau Cereal Matinal Tradicional 770g\n\nDe R$ 32 Por R$ 17 💵\nSelecione \"programe e poupe\". Cancele quando quiser. 📌\n\nLoja na Amazon:\nhttps://amazn.pro/r/SSF4fm",
+  "preco": 17.0,
+  "preco_de": 32.0,
+  "link_original": "https://www.amazon.com.br/Cereal-Matinal-Tradicional-Nescau-770g/dp/B081QVY2TD",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 46.9% (de R$32.00 por R$17.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155039"
  }
 ]
