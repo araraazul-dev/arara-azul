@@ -5,20 +5,26 @@
   "cupom_novo_conta": true
  },
  "especialistas": {
-  "status": "PROPOSTA, aguardando confirmacao dela (67655133)",
+  "fonte": "67666117 (fechada por ela)",
+  "regra": "desconto minimo para o item ser candidato, pela faixa do preco cheio de referencia",
   "faixas": [
    {
-    "ate": 20,
-    "pct": 15.0
+    "ate": 10,
+    "desconto_reais_maior_que": 1.5
    },
    {
-    "ate": 100,
+    "ate": 50,
     "pct": 10.0
+   },
+   {
+    "ate": 150,
+    "pct": 7.0
    },
    {
     "ate": null,
     "pct": 5.0
    }
-  ]
+  ],
+  "tabelas": "lidas do repo (ultima versao, com data); se ML bloquear a busca, comeca por Amazon/Magalu/Shopee"
  }
 }
