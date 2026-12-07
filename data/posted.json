@@ -28735,5 +28735,25 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/140059"
+ },
+ {
+  "ts": "2026-12-07T13:35:26.185904+00:00",
+  "message_id": null,
+  "titulo": "PARA DAR DE PRESENTE",
+  "texto_original": "PARA DAR DE PRESENTE\n\n🍞 Panettone Kopenhagen 690g\n\n🔥 DE 125,90 | POR 97,90\n🔗 https://amzn.divulgador.link/rRNhEquh",
+  "preco": 97.9,
+  "preco_de": 125.9,
+  "link_original": "https://www.amazon.com.br/dp/B0H7TCHRQJ?tag=gatuna.tel-20",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 22.2% (de R$125.90 por R$97.90, referencia: post)",
+   "nao consegui reler o preco na pagina da loja"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140060"
  }
 ]
