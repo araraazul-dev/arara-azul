@@ -9,13 +9,13 @@
   "ultima": "2026-12-07T13:25:14.927709+00:00"
  },
  "amazon.com.br": {
-  "checagens": 743,
-  "com_queda": 507,
+  "checagens": 745,
+  "com_queda": 509,
   "oficial": 43,
   "primeira": "2026-12-05T10:45:54.528391+00:00",
   "reprovadas": 223,
-  "soma_queda_pct": 21177.0,
-  "ultima": "2026-12-07T15:50:36.569385+00:00"
+  "soma_queda_pct": 21282.5,
+  "ultima": "2026-12-07T15:56:50.634586+00:00"
  },
  "lobaodaspromocoes.com": {
   "checagens": 3,
@@ -36,13 +36,13 @@
   "ultima": "2026-12-07T14:12:27.058077+00:00"
  },
  "mercadolivre.com.br": {
-  "checagens": 2177,
-  "com_queda": 1748,
-  "oficial": 2176,
+  "checagens": 2180,
+  "com_queda": 1751,
+  "oficial": 2179,
   "primeira": "2026-12-05T10:46:00.435330+00:00",
   "reprovadas": 383,
-  "soma_queda_pct": 82586.4,
-  "ultima": "2026-12-07T15:52:37.494022+00:00"
+  "soma_queda_pct": 82738.8,
+  "ultima": "2026-12-07T15:56:41.989171+00:00"
  },
  "minhaloja.natura.com": {
   "checagens": 1,

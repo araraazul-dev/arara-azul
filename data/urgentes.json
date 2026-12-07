@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T16:30:25.683331+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "EU SÓ BEBO ÁGUA SE FOR NUM DESSE",
-   "preco": 100.8,
-   "preco_de": 289.0,
-   "link_original": "https://www.amazon.com.br/Stanley-Copo-Quencher-Cream-591ML/dp/B0GT25X4FT",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/pobres/46885"
-  },
-  {
    "ts": "2026-12-06T16:30:28.606423+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "BONITO E CASUAL PRO DIA A DIA 👟",
@@ -999,6 +989,16 @@
    "link_original": "https://www.amazon.com.br/gp/product/B0C2ZNDWK6",
    "marketplace": "amazon",
    "fonte": "https://t.me/pobres/46972"
+  },
+  {
+   "ts": "2026-12-07T15:56:29.218323+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Conjunto com 03 Bowls Tigelas de Inox c/ Tampa Electrolux",
+   "preco": 63.0,
+   "preco_de": 159.0,
+   "link_original": "https://www.amazon.com.br/Conjunto-Bowls-Tigelas-Pl%C3%A1stica-Electrolux/dp/B0C2ZNDWK6",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/promonocontext/155436"
   }
  ]
 }
