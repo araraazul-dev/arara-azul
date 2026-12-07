@@ -33389,5 +33389,85 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/ClubeKotas/51616"
+ },
+ {
+  "ts": "2026-12-07T16:37:12.029886+00:00",
+  "message_id": 1505,
+  "titulo": "NESSE PRECINHO TÁ FORTE",
+  "texto_original": "NESSE PRECINHO TÁ FORTE\n\nKit Starlink Mini Via Satélite Wi-Fi\n- use o cupom OFERTATECHCASA\n\nde 474,55 por 339,79 no pix\nhttps://meli.la/1gjkZrS",
+  "preco": 339.79,
+  "preco_de": 599.0,
+  "link_original": "https://meli.la/1gjkZrS",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 43.3% (de R$599.00 por R$339.79, referencia: historico)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46980"
+ },
+ {
+  "ts": "2026-12-07T16:37:36.132480+00:00",
+  "message_id": 1506,
+  "titulo": "SE DÊ UM DESSE DE PRESENTE",
+  "texto_original": "SE DÊ UM DESSE DE PRESENTE\n\n🍞 Santa Edwiges Panettone Recheado Trufado com Gotas de Chocolate 500g\n\n🔥 DE 70,90 | POR 39,90\n🔗 https://amzn.divulgador.link/QRzYMJ0Q",
+  "preco": 39.9,
+  "preco_de": 70.9,
+  "link_original": "https://amzn.divulgador.link/QRzYMJ0Q",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (amzn.divulgador.link)",
+   "queda de 43.7% (de R$70.90 por R$39.90, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/140107"
+ },
+ {
+  "ts": "2026-12-07T16:38:01.130613+00:00",
+  "message_id": 1507,
+  "titulo": "SEM SINAL NO SÍTIO NÃO COLA MAIS 📡",
+  "texto_original": "SEM SINAL NO SÍTIO NÃO COLA MAIS 📡\n\nKit Starlink Mini Via Satélite Wi-Fi\n\n💵 De R$ 474,55 por R$ 339,79 (-28%) no Pix\n🎟️ Resgate o cupom: OFERTATECHCASA\n\n👉 https://meli.la/32YCvjE",
+  "preco": 339.79,
+  "preco_de": 599.0,
+  "link_original": "https://meli.la/32YCvjE",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 43.3% (de R$599.00 por R$339.79, referencia: historico)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221559"
+ },
+ {
+  "ts": "2026-12-07T16:38:26.808882+00:00",
+  "message_id": 1508,
+  "titulo": "PANETTONE TRUFADO PRA NÃO LEVAR SÓ VINHO NA CEIA 🎁",
+  "texto_original": "PANETTONE TRUFADO PRA NÃO LEVAR SÓ VINHO NA CEIA 🎁\n\nPanettone Recheado Trufado com Gotas de Chocolate Santa Edwiges 500g\n\n💵 De R$ 70,90 por R$ 39,90 (-44%)\n\n👉 https://amzlink.to/az0I1rPNj4GKL",
+  "preco": 39.9,
+  "preco_de": 70.9,
+  "link_original": "https://amzlink.to/az0I1rPNj4GKL",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (amzlink.to)",
+   "queda de 43.7% (de R$70.90 por R$39.90, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/lobaopromo/221560"
  }
 ]
