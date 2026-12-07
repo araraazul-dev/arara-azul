@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-06 20:54",
+ "gerado": "2026-12-06 21:41",
  "topico": "domesticos",
  "thread": 14,
- "erros": 2,
+ "erros": 1,
  "candidatos": [
   {
    "categoria": "organizador de cozinha",
@@ -13,8 +13,9 @@
    "loja": "Inova Moveis",
    "nota": "4.7",
    "vendas": 1433,
-   "link_afiliado": "https://s.shopee.com.br/3LSyg7t2Eq",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mtppv2b0s83l4f"
+   "link_produto": "https://shopee.com.br/product/333773458/48868456456",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mtppv2b0s83l4f",
+   "turno": "manha"
   },
   {
    "categoria": "chapinha",
@@ -25,8 +26,9 @@
    "loja": "Lizze",
    "nota": "5",
    "vendas": 413,
-   "link_afiliado": "https://s.shopee.com.br/7AfhEe0dlI",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcck-m6hdlogg8cyi0d"
+   "link_produto": "https://shopee.com.br/product/1254184335/22693732007",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcck-m6hdlogg8cyi0d",
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -37,8 +39,9 @@
    "loja": "Lizze",
    "nota": "5",
    "vendas": 632,
-   "link_afiliado": "https://s.shopee.com.br/8fUV1KwXtc",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m90nz72wrard61"
+   "link_produto": "https://shopee.com.br/product/1254184335/20699713322",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m90nz72wrard61",
+   "turno": "noite"
   },
   {
    "categoria": "secador de cabelo",
@@ -49,8 +52,9 @@
    "loja": "GOKOCO Offical Shop.BR",
    "nota": "4.9",
    "vendas": 1767,
-   "link_afiliado": "https://s.shopee.com.br/1W1KUA1Lh3",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msbaticu1ix02e"
+   "link_produto": "https://shopee.com.br/product/1078551010/23598844177",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msbaticu1ix02e",
+   "turno": "manha"
   },
   {
    "categoria": "panela antiaderente",
@@ -61,20 +65,9 @@
    "loja": "Mimorada Store",
    "nota": "4.9",
    "vendas": 412,
-   "link_afiliado": "https://s.shopee.com.br/AAJInxgndY",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcge6chp30vm41"
-  },
-  {
-   "categoria": "aspirador de po",
-   "produto": "Extratora e Higienizadora Portatil WAP SpotCleaner W3 1450W",
-   "de": 1204.06,
-   "por": 589.99,
-   "taxa": 51.0,
-   "loja": "LOI BRASIL",
-   "nota": "5",
-   "vendas": 1412,
-   "link_afiliado": "https://s.shopee.com.br/3qPFGoJ7YG",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g6-mpdlazjzzaq5f5"
+   "link_produto": "https://shopee.com.br/product/842996464/20999187990",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcge6chp30vm41",
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -85,8 +78,9 @@
    "loja": "GOKOCO Offical Shop.BR",
    "nota": "4.9",
    "vendas": 2274,
-   "link_afiliado": "https://s.shopee.com.br/gSDUd4WNo",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead"
+   "link_produto": "https://shopee.com.br/product/1078551010/23694347564",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
+   "turno": "noite"
   },
   {
    "categoria": "secador de cabelo",
@@ -97,8 +91,9 @@
    "loja": "GOKOCO FULL Oficial Shop",
    "nota": "4.9",
    "vendas": 433,
-   "link_afiliado": "https://s.shopee.com.br/9KkBqrK6Yj",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-msbb78hp07pg4b"
+   "link_produto": "https://shopee.com.br/product/1766899907/58213469788",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-msbb78hp07pg4b",
+   "turno": "manha"
   },
   {
    "categoria": "cafeteira",
@@ -109,8 +104,9 @@
    "loja": "Mercado Fácil",
    "nota": "5",
    "vendas": 355,
-   "link_afiliado": "https://s.shopee.com.br/8AYEQDypPP",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82615-mkl5io6361hc21"
+   "link_produto": "https://shopee.com.br/product/1062544851/22894856825",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82615-mkl5io6361hc21",
+   "turno": "tarde"
   },
   {
    "categoria": "air fryer",
@@ -121,8 +117,22 @@
    "loja": "Kazza",
    "nota": "4.9",
    "vendas": 295,
-   "link_afiliado": "https://s.shopee.com.br/7Kz7QyYjOv",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlfsz7i49ix363"
+   "link_produto": "https://shopee.com.br/product/1574084758/58205868634",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlfsz7i49ix363",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ferro de passar",
+   "produto": "Ferro de Passar Roupa a Seco BLACK+DECKER VFA1110TM2 Preto 110V",
+   "de": 558.95,
+   "por": 106.2,
+   "taxa": 81.0,
+   "loja": "TNTinfoLoja",
+   "nota": "4.9",
+   "vendas": 1053,
+   "link_produto": "https://shopee.com.br/product/344381236/49912641892",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gh-mpsdxv2cwbv06a",
+   "turno": "manha"
   },
   {
    "categoria": "secador de cabelo",
@@ -133,8 +143,9 @@
    "loja": "Philco Oficial",
    "nota": "4.9",
    "vendas": 1332,
-   "link_afiliado": "https://s.shopee.com.br/2VtrfzxXfL",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxvxel1qfwicd"
+   "link_produto": "https://shopee.com.br/product/811034337/58261060170",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxvxel1qfwicd",
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -145,8 +156,9 @@
    "loja": "Bettdow",
    "nota": "4.9",
    "vendas": 492,
-   "link_afiliado": "https://s.shopee.com.br/1W1KUANpRp",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1gr7rbgb9ec1"
+   "link_produto": "https://shopee.com.br/product/1114645438/18999256423",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1gr7rbgb9ec1",
+   "turno": "noite"
   },
   {
    "categoria": "aspirador de po",
@@ -157,20 +169,9 @@
    "loja": "IDALI LIFE",
    "nota": "4.9",
    "vendas": 1625,
-   "link_afiliado": "https://s.shopee.com.br/2LaRU3Opar",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwh-lxr9gcah5u3jd7"
-  },
-  {
-   "categoria": "liquidificador",
-   "produto": "Liquidificador Portátil Blender Elgin Daily Blend 350w 750ml 2 Copos Preto",
-   "de": 507.56,
-   "por": 126.89,
-   "taxa": 75.0,
-   "loja": "BUMPER MAGAZINE",
-   "nota": "4.9",
-   "vendas": 892,
-   "link_afiliado": "https://s.shopee.com.br/60Tjq7NVVh",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msa71dbnloue12"
+   "link_produto": "https://shopee.com.br/product/1175743084/23197569048",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwh-lxr9gcah5u3jd7",
+   "turno": "manha"
   },
   {
    "categoria": "chapinha",
@@ -181,8 +182,35 @@
    "loja": "Beleza Renovada Oficial",
    "nota": "5",
    "vendas": 626,
-   "link_afiliado": "https://s.shopee.com.br/4LLVrPlQrw",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822y9-moe6md6c39q892"
+   "link_produto": "https://shopee.com.br/product/1186779187/23892560159",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822y9-moe6md6c39q892",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ferro de passar",
+   "produto": "Gaabor 1200W Ferro de Passar Seco e Úmido Vertical Horizontal Roupa Casa Viagem HM-M03A",
+   "de": 496.43,
+   "por": 139.0,
+   "taxa": 72.0,
+   "loja": "DOMUS STORE_",
+   "nota": "4.9",
+   "vendas": 597,
+   "link_produto": "https://shopee.com.br/product/1541348350/58266008781",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mthjyew6d4w3ed",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ferro de passar",
+   "produto": "Gaabor Ferro Vapor e Seco 1200W Base Cerâmica Antiaderente HM-M03A",
+   "de": 496.43,
+   "por": 139.0,
+   "taxa": 72.0,
+   "loja": "Vitatrading",
+   "nota": "4.9",
+   "vendas": 358,
+   "link_produto": "https://shopee.com.br/product/1782022476/58216026554",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mthlycemtfybd8",
+   "turno": "manha"
   },
   {
    "categoria": "jogo de panelas",
@@ -193,8 +221,9 @@
    "loja": "Na Web Group De Marcas",
    "nota": "4.9",
    "vendas": 155,
-   "link_afiliado": "https://s.shopee.com.br/6L6aFHdIpE",
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lv-mqygt8lrf7r9a0"
+   "link_produto": "https://shopee.com.br/product/325008325/50059450214",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lv-mqygt8lrf7r9a0",
+   "turno": "tarde"
   },
   {
    "categoria": "jogo de panelas",
@@ -205,8 +234,9 @@
    "loja": "ATOZ DISTRIBUIDORA",
    "nota": "4.9",
    "vendas": 384,
-   "link_afiliado": "https://s.shopee.com.br/3qPFGK4uUk",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821et-mgn7erjudrt983"
+   "link_produto": "https://shopee.com.br/product/1404215442/50400782269",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821et-mgn7erjudrt983",
+   "turno": "noite"
   },
   {
    "categoria": "jogo de panelas",
@@ -217,8 +247,9 @@
    "loja": "Pratitudo Essencial",
    "nota": "4.8",
    "vendas": 485,
-   "link_afiliado": "https://s.shopee.com.br/9pgSPLi4Ja",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrsz6v5v5fd2b9"
+   "link_produto": "https://shopee.com.br/product/332059670/54507963246",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrsz6v5v5fd2b9",
+   "turno": "manha"
   },
   {
    "categoria": "chapinha",
@@ -229,8 +260,9 @@
    "loja": "MAIMEITE Oficial",
    "nota": "4.8",
    "vendas": 387,
-   "link_afiliado": "https://s.shopee.com.br/907LQ0tf2b",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-muydj5bs7fup8b"
+   "link_produto": "https://shopee.com.br/product/1720990350/58204349628",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-muydj5bs7fup8b",
+   "turno": "tarde"
   },
   {
    "categoria": "chapinha",
@@ -241,8 +273,9 @@
    "loja": "MAIMEITE Oficial",
    "nota": "4.8",
    "vendas": 344,
-   "link_afiliado": "https://s.shopee.com.br/7fbxpYyjkT",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msfgivuanz7oc3"
+   "link_produto": "https://shopee.com.br/product/1720990350/58254687759",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msfgivuanz7oc3",
+   "turno": "noite"
   },
   {
    "categoria": "aspirador de po",
@@ -253,8 +286,9 @@
    "loja": "DOMUS STORE_",
    "nota": "4.9",
    "vendas": 457,
-   "link_afiliado": "https://s.shopee.com.br/1W1KUWo8iQ",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mr5cbswjnz0n87"
+   "link_produto": "https://shopee.com.br/product/1541348350/58264273644",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mr5cbswjnz0n87",
+   "turno": "manha"
   },
   {
    "categoria": "panela antiaderente",
@@ -265,8 +299,9 @@
    "loja": "ATOZ DISTRIBUIDORA",
    "nota": "4.9",
    "vendas": 1779,
-   "link_afiliado": "https://s.shopee.com.br/BVwtZfGqg",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33"
+   "link_produto": "https://shopee.com.br/product/1404215442/47550807236",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -277,8 +312,9 @@
    "loja": "Polishop",
    "nota": "4.9",
    "vendas": 437,
-   "link_afiliado": "https://s.shopee.com.br/5Aucqu9s0N",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffi-m3gulrau6qn4cb"
+   "link_produto": "https://shopee.com.br/product/810071078/19999563103",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffi-m3gulrau6qn4cb",
+   "turno": "noite"
   },
   {
    "categoria": "secador de cabelo",
@@ -289,8 +325,9 @@
    "loja": "GOKOCO Offical Shop.BR",
    "nota": "4.9",
    "vendas": 1232,
-   "link_afiliado": "https://s.shopee.com.br/8KrecibKpW",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msbapxbqlh52fe"
+   "link_produto": "https://shopee.com.br/product/1078551010/23199035279",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msbapxbqlh52fe",
+   "turno": "manha"
   },
   {
    "categoria": "secador de cabelo",
@@ -301,8 +338,9 @@
    "loja": "GOKOCO Offical Shop.BR",
    "nota": "4.9",
    "vendas": 576,
-   "link_afiliado": "https://s.shopee.com.br/7Kz7Qt1cbU",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-msbapxbqmvpi08"
+   "link_produto": "https://shopee.com.br/product/1078551010/22692999950",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-msbapxbqmvpi08",
+   "turno": "tarde"
   },
   {
    "categoria": "cafeteira",
@@ -313,8 +351,9 @@
    "loja": "Philco Oficial",
    "nota": "4.9",
    "vendas": 352,
-   "link_afiliado": "https://s.shopee.com.br/1153t3hmPU",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mudieluk3eh2f8"
+   "link_produto": "https://shopee.com.br/product/811034337/58270563756",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mudieluk3eh2f8",
+   "turno": "noite"
   },
   {
    "categoria": "cafeteira",
@@ -325,8 +364,9 @@
    "loja": "Nescafé Dolce Gusto",
    "nota": "5",
    "vendas": 386,
-   "link_afiliado": "https://s.shopee.com.br/1CWhyB08o",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f5-mgzl7miimia394"
+   "link_produto": "https://shopee.com.br/product/1531827759/58200578982",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f5-mgzl7miimia394",
+   "turno": "manha"
   },
   {
    "categoria": "panela antiaderente",
@@ -337,8 +377,22 @@
    "loja": "Mimorada Store",
    "nota": "4.9",
    "vendas": 405,
-   "link_afiliado": "https://s.shopee.com.br/3qPEweQt53",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcki2ab4b2f96"
+   "link_produto": "https://shopee.com.br/product/842996464/27842488742",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcki2ab4b2f96",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "batedeira",
+   "produto": "Batedeira Planetária Britânia BBP760P Power Plus Preta 700W",
+   "de": 499.79,
+   "por": 239.9,
+   "taxa": 52.0,
+   "loja": "Britânia Oficial",
+   "nota": "4.9",
+   "vendas": 2014,
+   "link_produto": "https://shopee.com.br/product/811879342/22296095229",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-muw81f9dw4ju4e",
+   "turno": "noite"
   },
   {
    "categoria": "cafeteira",
@@ -349,8 +403,9 @@
    "loja": "Nescafé Dolce Gusto",
    "nota": "5",
    "vendas": 504,
-   "link_afiliado": "https://s.shopee.com.br/907LQVcjsK",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mrrdpcso9seed3"
+   "link_produto": "https://shopee.com.br/product/1531827759/58215949856",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mrrdpcso9seed3",
+   "turno": "manha"
   },
   {
    "categoria": "secador de cabelo",
@@ -361,8 +416,9 @@
    "loja": "Beleza Renovada Oficial",
    "nota": "4.9",
    "vendas": 339,
-   "link_afiliado": "https://s.shopee.com.br/2qWi4cIkjx",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwk-m1d2ehidujdhf5"
+   "link_produto": "https://shopee.com.br/product/1186779187/22997647570",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwk-m1d2ehidujdhf5",
+   "turno": "tarde"
   },
   {
    "categoria": "aspirador de po",
@@ -373,8 +429,9 @@
    "loja": " Domus",
    "nota": "4.9",
    "vendas": 768,
-   "link_afiliado": "https://s.shopee.com.br/5VXTFsCmAx",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdn9hljmkb7d68"
+   "link_produto": "https://shopee.com.br/product/445163047/23197588768",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdn9hljmkb7d68",
+   "turno": "noite"
   },
   {
    "categoria": "ventilador",
@@ -385,8 +442,9 @@
    "loja": "Melhor para Você",
    "nota": "4.9",
    "vendas": 2172,
-   "link_afiliado": "https://s.shopee.com.br/3VmOrn49vS",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mivobz12jx1e76"
+   "link_produto": "https://shopee.com.br/product/275158536/47053971674",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mivobz12jx1e76",
+   "turno": "manha"
   },
   {
    "categoria": "aspirador de po",
@@ -397,8 +455,9 @@
    "loja": "123 Comprou!",
    "nota": "4.9",
    "vendas": 1235,
-   "link_afiliado": "https://s.shopee.com.br/5LE33ZDPVu",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffa-m9hpz2eslwa1e1"
+   "link_produto": "https://shopee.com.br/product/564780452/42350102136",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffa-m9hpz2eslwa1e1",
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -409,8 +468,9 @@
    "loja": "Beleza Renovada Oficial",
    "nota": "4.9",
    "vendas": 338,
-   "link_afiliado": "https://s.shopee.com.br/3B9YTEHU43",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822y1-moe6fix56ubw37"
+   "link_produto": "https://shopee.com.br/product/1186779187/21897631761",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822y1-moe6fix56ubw37",
+   "turno": "noite"
   },
   {
    "categoria": "processador de alimentos",
@@ -421,8 +481,9 @@
    "loja": "DOMUS STORE_",
    "nota": "5",
    "vendas": 771,
-   "link_afiliado": "https://s.shopee.com.br/8pnutT458w",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mck2mbr8g64h4c"
+   "link_produto": "https://shopee.com.br/product/1541348350/20898185797",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mck2mbr8g64h4c",
+   "turno": "manha"
   },
   {
    "categoria": "processador de alimentos",
@@ -433,8 +494,9 @@
    "loja": "AVELLAR STORE_",
    "nota": "5",
    "vendas": 527,
-   "link_afiliado": "https://s.shopee.com.br/4qHmSqNjcc",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meibk8t7al1d75"
+   "link_produto": "https://shopee.com.br/product/1542039589/22498712332",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meibk8t7al1d75",
+   "turno": "tarde"
   },
   {
    "categoria": "processador de alimentos",
@@ -445,44 +507,22 @@
    "loja": "Kazza",
    "nota": "5",
    "vendas": 454,
-   "link_afiliado": "https://s.shopee.com.br/2qWi5AVLgI",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra3r-mbnaxn4i20fb0a"
+   "link_produto": "https://shopee.com.br/product/1574084758/23294226328",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra3r-mbnaxn4i20fb0a",
+   "turno": "noite"
   },
   {
-   "categoria": "chapinha",
-   "produto": "Chapinha prancha mq max 480 slim profissional cabelos bivolt",
-   "de": 671.2,
-   "por": 442.99,
-   "taxa": 34.0,
-   "loja": "Beleza Renovada Oficial",
+   "categoria": "air fryer",
+   "produto": "Fritadeira Elétrica 4L com Cesto de Vidro 1500W AFV-101 Air Fryer Travessa de vidro com Tampa Kian",
+   "de": 604.82,
+   "por": 374.99,
+   "taxa": 38.0,
+   "loja": "BUMPER MAGAZINE",
    "nota": "5",
-   "vendas": 242,
-   "link_afiliado": "https://s.shopee.com.br/3LSyfbFEY3",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pf-moiddjg0obgj82"
-  },
-  {
-   "categoria": "secador de cabelo",
-   "produto": "Secador de Cabelos Britânia 6 Combinações 2100W BSC2000",
-   "de": 327.06,
-   "por": 111.2,
-   "taxa": 66.0,
-   "loja": "Britânia Oficial",
-   "nota": "4.9",
-   "vendas": 479,
-   "link_afiliado": "https://s.shopee.com.br/6L6aF35QdS",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mut6xdjbp2ixa3"
-  },
-  {
-   "categoria": "secador de cabelo",
-   "produto": "Secador De Cabelo Profissional Lizze Extreme",
-   "de": 595.3,
-   "por": 380.99,
-   "taxa": 36.0,
-   "loja": "Lizze",
-   "nota": "5",
-   "vendas": 1018,
-   "link_afiliado": "https://s.shopee.com.br/2BH1HNyoLF",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f"
+   "vendas": 1621,
+   "link_produto": "https://shopee.com.br/product/342086228/45665166927",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aq-mtfcjtdfxatj39",
+   "turno": "manha"
   }
  ]
 }
