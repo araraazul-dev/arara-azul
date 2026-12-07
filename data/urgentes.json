@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:53:21.364721+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "BRINQUEDO DE HOMEM",
-   "preco": 110.0,
-   "preco_de": 297.0,
-   "link_original": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-21v-bivolt-brushless-profissional/up/MLBU3703228227",
-   "marketplace": "ml",
-   "fonte": "https://t.me/ClubeKotas/51522"
-  },
-  {
    "ts": "2026-12-06T15:02:00.792998+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "ELAS AMAM",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/polo-masculina-reserva-regular-new-basic/up/MLBU3926957879",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51577"
+  },
+  {
+   "ts": "2026-12-07T14:02:06.110948+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Fila Comet 2",
+   "preco": 171.0,
+   "preco_de": 479.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-fila-comet-2-corrida-treino-confortavel-estavel-preto/up/MLBU4262102256",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155326"
   }
  ]
 }
