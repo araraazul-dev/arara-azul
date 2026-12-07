@@ -22609,5 +22609,25 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/140005"
+ },
+ {
+  "ts": "2026-12-07T10:27:50.505240+00:00",
+  "message_id": 850,
+  "titulo": "AJUDA SEU CABELO AI BB",
+  "texto_original": "AJUDA SEU CABELO AI BB\n\n💈 Revlon Profissional Uniq One- 150ml\n\n🔥 DE 119,90 l POR 63,07 no Pix\n🔗 https://amzn.divulgador.link/ImN4szGZ",
+  "preco": 63.07,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Uniq-One-Hair-Treatment-Leave/dp/B00CZC5F0G",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140006"
  }
 ]
