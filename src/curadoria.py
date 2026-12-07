@@ -601,7 +601,13 @@ def verify(post, cfg):
     if vendedor == "duvida":
         return "reprovado", motivos + ["loja fora da base conhecida, sem validacao possivel: descarta"], det
     if pct is None or preco_ok is False:
-        return "reprovado", motivos + ["desconto nao calculado no post: descarta"], det
+        # regra dela (07/12, 74156051): reprova so quando comprovadamente nao e promocao.
+        # Falta de referencia nao reprova: segue aprovado SEM "de" (de_fonte=sem_referencia);
+        # quem posta so publica com de/por real (checa Google antes), nunca inventa.
+        if det.get("outros_sites_erro") is None and fx and por_ref and fx[0] <= por_ref * 0.97:
+            return "reprovado", motivos + ["preco acima da faixa de outros sites: nao e promocao"], det
+        det["de_fonte"] = "sem_referencia"
+        return "ok", motivos + ["sem referencia de preco: aprovado sem 'de' (nao reprova); postar so com de real"], det
     return "ok", motivos, det
 
 
