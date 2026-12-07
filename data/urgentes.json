@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T16:48:11.065527+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TU NÃO SE RENDE PRO ALONGAMENTO ",
-   "preco": 19.0,
-   "preco_de": 87.19,
-   "link_original": "https://www.amazon.com.br/M%C3%A1scara-C%C3%ADlios-Sensacionais-Prova-Maybelline/dp/B077BY5XQH",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/gatunopromos/139856"
-  },
-  {
    "ts": "2026-12-06T17:10:36.169335+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "BORA RENOVAR SUA GAVETA DE CUECAS 🩲",
@@ -999,6 +989,16 @@
    "link_original": "https://www.amazon.com.br/Phebo-Caixa-Sabonetes-Vinho-unidades/dp/B0F8KD3YGQ",
    "marketplace": "amazon",
    "fonte": "https://t.me/gatunopromos/140102"
+  },
+  {
+   "ts": "2026-12-07T16:34:04.353278+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRO CLT OUVIR A PLAYLIST BRABA NO BUSÃO",
+   "preco": 96.0,
+   "preco_de": 249.0,
+   "link_original": "https://www.amazon.com.br/soundcore-Bluetooth-Resist%C3%AAncia-Microfones-Personaliz%C3%A1vel/dp/B0BTYCRJSS",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/pobres/46979"
   }
  ]
 }

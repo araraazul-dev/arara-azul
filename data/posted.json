@@ -33271,5 +33271,83 @@
   "de_fonte": "sem_referencia",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221556"
+ },
+ {
+  "ts": "2026-12-07T16:33:25.864653+00:00",
+  "message_id": 1485,
+  "titulo": "Antena de Internet Via Satélite Starlink Mini + Roteador",
+  "texto_original": "Antena de Internet Via Satélite Starlink Mini + Roteador\n\nPor R$ 339 no Pix 💵\nUse o Cupom: OFERTATECHCASA 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1DSiSa4",
+  "preco": 339.0,
+  "preco_de": 599.0,
+  "link_original": "https://meli.la/1DSiSa4",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 43.4% (de R$599.00 por R$339.00, referencia: historico)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155446"
+ },
+ {
+  "ts": "2026-12-07T16:33:51.049092+00:00",
+  "message_id": 1486,
+  "titulo": "DAR UMA VARIADA AÍ QUE TU SÓ TEM JEANS AZUL",
+  "texto_original": "DAR UMA VARIADA AÍ QUE TU SÓ TEM JEANS AZUL\n\n👖 Calça Sarja Bolso Faca Embutido Lycra\n\n🔥 DE 129,35 | POR 55,23\n🎟 CUPOM: SONOMELI + CUPOM DA LOJA\n\n🔗 https://meli.la/2539DFg",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://meli.la/2539DFg",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abriu pra robo (HTTP sem resposta): segue com os dados do post",
+   "loja fora da base conhecida (meli.la)",
+   "roupa de marca desconhecida ou duvidosa (so Shein ou marca famosa)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/gatunopromos/140106"
+ },
+ {
+  "ts": "2026-12-07T16:34:04.354522+00:00",
+  "message_id": null,
+  "titulo": "PRO CLT OUVIR A PLAYLIST BRABA NO BUSÃO",
+  "texto_original": "PRO CLT OUVIR A PLAYLIST BRABA NO BUSÃO\noferta exclusiva prime\n\nFone de ouvido Bluetooth Anker Soundcore P20i\n- 5 cores disponíveis \n- resgate o cupom de 15% do anúncio\n\nde 249,00 por 96,00 no pix\nou 102,00 em até 4x sem juros\nhttps://link.amazon/B0eMYLHmF",
+  "preco": 96.0,
+  "preco_de": 249.0,
+  "link_original": "https://www.amazon.com.br/soundcore-Bluetooth-Resist%C3%AAncia-Microfones-Personaliz%C3%A1vel/dp/B0BTYCRJSS",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 61.4% (de R$249.00 por R$96.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/pobres/46979"
+ },
+ {
+  "ts": "2026-12-07T16:34:17.164281+00:00",
+  "message_id": 1487,
+  "titulo": "JEANS AZUL DE NOVO NÃO DÁ MAIS 👖",
+  "texto_original": "JEANS AZUL DE NOVO NÃO DÁ MAIS 👖\n\nCalça Sarja Bolso Faca Embutido Lycra\n\n💵 De R$ 129,35 por R$ 55,23 (-57%)\n🎟️ Resgate o cupom: SONOMELI\n\n👉 https://meli.la/2vAAA4M",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://meli.la/2vAAA4M",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abriu pra robo (HTTP sem resposta): segue com os dados do post",
+   "loja fora da base conhecida (meli.la)",
+   "roupa de marca desconhecida ou duvidosa (so Shein ou marca famosa)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/lobaopromo/221557"
  }
 ]
