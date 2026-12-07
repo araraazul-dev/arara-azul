@@ -2789,7 +2789,26 @@
   "promonocontext/155210": "2026-12-07T12:39:40.015284+00:00",
   "promonocontext/155211": "2026-12-07T12:39:40.015285+00:00",
   "pobres/46927": "2026-12-07T12:40:35.942221+00:00",
-  "promonocontext/155212": "2026-12-07T12:40:35.942237+00:00"
+  "promonocontext/155212": "2026-12-07T12:40:35.942237+00:00",
+  "ClubeKotas/51552": "2026-12-07T12:44:32.485261+00:00",
+  "ClubeKotas/51553": "2026-12-07T12:44:32.485273+00:00",
+  "ClubeKotas/51554": "2026-12-07T12:44:32.485277+00:00",
+  "gatunopromos/140046": "2026-12-07T12:44:32.485279+00:00",
+  "lobaopromo/221329": "2026-12-07T12:44:32.485281+00:00",
+  "lobaopromo/221330": "2026-12-07T12:44:32.485283+00:00",
+  "lobaopromo/221331": "2026-12-07T12:44:32.485284+00:00",
+  "lobaopromo/221333": "2026-12-07T12:44:32.485286+00:00",
+  "lobaopromo/221334": "2026-12-07T12:44:32.485287+00:00",
+  "lobaopromo/221336": "2026-12-07T12:44:32.485289+00:00",
+  "lobaopromo/221337": "2026-12-07T12:44:32.485291+00:00",
+  "pobres/46928": "2026-12-07T12:44:32.485292+00:00",
+  "promonocontext/155213": "2026-12-07T12:44:32.485294+00:00",
+  "promonocontext/155214": "2026-12-07T12:44:32.485296+00:00",
+  "promonocontext/155215": "2026-12-07T12:44:32.485297+00:00",
+  "promonocontext/155216": "2026-12-07T12:44:32.485299+00:00",
+  "promonocontext/155217": "2026-12-07T12:44:32.485300+00:00",
+  "promonocontext/155218": "2026-12-07T12:44:32.485302+00:00",
+  "urubupromo/44930": "2026-12-07T12:44:32.485304+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4435,7 +4454,19 @@
   "mercadolivre.com.br|/social/ofcprominho|68.00": "2026-12-07T12:40:09.566073+00:00",
   "mercadolivre.com.br|/social/ofcprominho|380.00": "2026-12-07T12:40:16.596460+00:00",
   "mercadolivre.com.br|/social/ofcprominho|180.00": "2026-12-07T12:40:38.381902+00:00",
-  "amazon.com.br|/dp/B08HK41RHJ|29.59": "2026-12-07T12:40:39.436547+00:00"
+  "amazon.com.br|/dp/B08HK41RHJ|29.59": "2026-12-07T12:40:39.436547+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|255.00": "2026-12-07T12:44:36.091014+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|246.00": "2026-12-07T12:44:38.217235+00:00",
+  "amazon.com.br|/dp/B0H6VJZDHL|?": "2026-12-07T12:44:40.880133+00:00",
+  "magazinevoce.com.br|/magazinetododiapromoseco/camera-seguranca-analogica-ip-bullet-weg-wcam-branco-h|29.89": "2026-12-07T12:44:48.569082+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|365.00": "2026-12-07T12:44:58.763589+00:00",
+  "amazon.com.br|/dp/B0F6D7MQQB|?": "2026-12-07T12:45:01.951985+00:00",
+  "amazon.com.br|/dp/B0DCCGJQZS|49.00": "2026-12-07T12:45:06.443724+00:00",
+  "amzlinks.in|/B05MPgwsF|?": "2026-12-07T12:45:22.517353+00:00",
+  "mercadolivre.com.br|/social/clubekotas|177.00": "2026-12-07T12:45:29.924442+00:00",
+  "mercadolivre.com.br|/social/gatuna|365.79": "2026-12-07T12:45:32.453941+00:00",
+  "mercadolivre.com.br|/social/agenciarice|365.79": "2026-12-07T12:45:34.142750+00:00",
+  "mercadolivre.com.br|/social/clubekotas|1518.10": "2026-12-07T12:45:38.860084+00:00"
  },
  "bootstrap_done": true
 }
