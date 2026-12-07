@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T21:19:46.538069+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "ACABOU A DESCULPA DE ODIAR BATER OVO 🔌",
-   "preco": 17.5,
-   "preco_de": 64.29,
-   "link_original": "https://www.mercadolivre.com.br/mixer-eletrico-portatil-2-em-1-recarregavel-potente-misturador-de-bebidas-e-ovos-3-velocidades-usb-batedor-e-fue-fouet-woosh/p/MLB20306137",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220985"
-  },
-  {
    "ts": "2026-12-06T21:59:06.166268+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "TÁ NA HORA DE TROCAR AS PANELAS AMASSADAS",
@@ -999,6 +989,16 @@
    "link_original": "https://meli.la/1FpG1hz",
    "marketplace": "outro",
    "fonte": "https://t.me/promonocontext/155564"
+  },
+  {
+   "ts": "2026-12-07T20:32:54.314784+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "7 Organizadores De Malas Bolsas De Viagem",
+   "preco": 23.0,
+   "preco_de": 78.66,
+   "link_original": "https://meli.la/2DEh7n6",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155566"
   }
  ]
 }
