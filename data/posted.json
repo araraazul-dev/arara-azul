@@ -28615,5 +28615,85 @@
   "de_fonte": "post",
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/lobaopromo/221413"
+ },
+ {
+  "ts": "2026-12-07T13:34:16.601520+00:00",
+  "message_id": 1289,
+  "titulo": "Geladeira Inverse 347L HQ Inverter Black Inox HQ-347BMFFFS",
+  "texto_original": "Geladeira Inverse 347L HQ Inverter Black Inox HQ-347BMFFFS\n\nPor R$ 2.629 💵\nUse o Cupom: OFERTATECHCASA 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1va2H64",
+  "preco": 2629.0,
+  "preco_de": 2.0,
+  "link_original": "https://www.mercadolivre.com.br/geladeirainverse-347l-hq-inverter-black-inox-hq-347bmfffs/up/MLBU5806082525",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$2629.00 nao esta abaixo de nenhuma referencia (outros sites R$2559-2999, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina diverge do post (R$4900.03 vs R$2629.00): posta com o preco do canal, causa registrada",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155285"
+ },
+ {
+  "ts": "2026-12-07T13:34:22.179391+00:00",
+  "message_id": null,
+  "titulo": "ESSA AQUI AGUENTA O TRANCO 🎒",
+  "texto_original": "ESSA AQUI AGUENTA O TRANCO 🎒\n\nMochila sem gênero, impermeável\n\n💵 De R$ 216 por R$ 65 (-70%) em até 3x sem juros\n\n👉 https://meli.la/31wqRrW",
+  "preco": 65.0,
+  "preco_de": 216.0,
+  "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 69.9% (de R$216.00 por R$65.00, referencia: post)",
+   "preco na pagina diverge do post (R$101.19 vs R$65.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221415"
+ },
+ {
+  "ts": "2026-12-07T13:34:24.759236+00:00",
+  "message_id": null,
+  "titulo": "iPhone 17 Pro 1TB",
+  "texto_original": "iPhone 17 Pro 1TB\n\nDe R$ 15.499 Por R$ 10.799 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/canrb6",
+  "preco": 10799.0,
+  "preco_de": 15499.0,
+  "link_original": "https://www.amazon.com.br/dp/B0FQHX64GT",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 30.3% (de R$15499.00 por R$10799.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/155286"
+ },
+ {
+  "ts": "2026-12-07T13:34:27.309579+00:00",
+  "message_id": null,
+  "titulo": "A BRABA TEM NOME 💪",
+  "texto_original": "A BRABA TEM NOME 💪\n\nCreatina (250g) Creapure - G.supplements Sabor Sem Sabor\n\n💵 De R$ 139,90 por R$ 124,90 (-11%) em 12x\n\n👉 https://meli.la/1qZvRUj",
+  "preco": 124.9,
+  "preco_de": 139.9,
+  "link_original": "https://www.mercadolivre.com.br/creatina-250g-creapure-gsupplements-sabor-sem-sabor/p/MLB51205377",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 10.7% (de R$139.90 por R$124.90, referencia: post)",
+   "preco na pagina abaixo do post (R$66.40): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/221416"
  }
 ]

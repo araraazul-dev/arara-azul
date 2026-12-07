@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:34:29.405132+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "REGULAR O PH DO CABELÃO",
-   "preco": 18.7,
-   "preco_de": 59.99,
-   "link_original": "https://www.amazon.com.br/Densidade-Acidificante-250-Lola-Cosmetics/dp/B09KCYYZNG",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/gatunopromos/139811"
-  },
-  {
    "ts": "2026-12-06T14:34:36.586056+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "PRA MEDIR SUA PRESSÃO ",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/relogio-smartwatch-w11-pro-mini-42mm-amoled-gps-nfc-whatsapp/up/MLBU5308390148",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221413"
+  },
+  {
+   "ts": "2026-12-07T13:34:22.178450+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "ESSA AQUI AGUENTA O TRANCO 🎒",
+   "preco": 65.0,
+   "preco_de": 216.0,
+   "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221415"
   }
  ]
 }
