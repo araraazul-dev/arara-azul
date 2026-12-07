@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:08:03.619649+00:00",
-   "message_id": null,
-   "titulo": "SEU TECLADO NOVO É AQUI COM O LOBÃO ⌨️",
-   "texto_original": "SEU TECLADO NOVO É AQUI COM O LOBÃO ⌨️\n\nTeclado Gamer Gurumania Semi Mecanico Rgb Led Anti-Ghosting Usb Pc\n\n💵 De R$ 95 por R$ 37 (-61%) no pix\n🎟️ CUPOM LEVEAGORA15\n\n👉 https://meli.la/1cSKM5R",
-   "preco": 37.0,
-   "preco_de": 119.0,
-   "link_original": "https://www.mercadolivre.com.br/teclado-gamer-gurumania-semi-mecanico-rgb-led-anti-ghosting-usb-pc-xbox-ps4-ps5/p/MLB48947564",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220769",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T11:08:07.730143-03:00"
-  },
-  {
    "ts": "2026-12-06T14:08:06.378805+00:00",
    "message_id": null,
    "titulo": "TA AI TUA MOCHILA NOVA",
@@ -1019,6 +1004,16 @@
    "link_original": "https://www.amazon.com.br/dp/B0CQ31ZMWQ",
    "marketplace": "amazon",
    "fonte": "https://t.me/pobres/46934"
+  },
+  {
+   "ts": "2026-12-07T13:16:33.034734+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Cetaphil Skin Activator Loção Hidratante e Firmadora 473ml",
+   "preco": 45.0,
+   "preco_de": 154.0,
+   "link_original": "https://www.amazon.com.br/dp/B0HKNNHBGX",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/promonocontext/155273"
   }
  ]
 }
