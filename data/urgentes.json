@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T15:02:00.792998+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "ELAS AMAM",
-   "preco": 25.61,
-   "preco_de": 79.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139826"
-  },
-  {
    "ts": "2026-12-06T15:02:03.618759+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "PRESENTE DE AMIGO SECRETO QUE ELA VAI USAR 🎁",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-fila-comet-2-corrida-treino-confortavel-estavel-preto/up/MLBU4262102256",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155326"
+  },
+  {
+   "ts": "2026-12-07T14:12:30.666817+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "DEIXA SUAS MADEIXAS MACIAS E SEDOSAS",
+   "preco": 18.41,
+   "preco_de": 59.9,
+   "link_original": "https://www.amazon.com.br/dp/B074LSYFTJ",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/pobres/46949"
   }
  ]
 }

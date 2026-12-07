@@ -3119,7 +3119,14 @@
   "promonocontext/155344": "2026-12-07T14:11:35.241360+00:00",
   "promonocontext/155345": "2026-12-07T14:11:35.241362+00:00",
   "promonocontext/155346": "2026-12-07T14:11:35.241363+00:00",
-  "promonocontext/155347": "2026-12-07T14:11:35.241365+00:00"
+  "promonocontext/155347": "2026-12-07T14:11:35.241365+00:00",
+  "gatunopromos/140071": "2026-12-07T14:12:18.397431+00:00",
+  "lobaopromo/221458": "2026-12-07T14:12:18.397446+00:00",
+  "lobaopromo/221459": "2026-12-07T14:12:18.397449+00:00",
+  "lobaopromo/221460": "2026-12-07T14:12:18.397451+00:00",
+  "lobaopromo/221461": "2026-12-07T14:12:18.397453+00:00",
+  "pobres/46949": "2026-12-07T14:12:18.397455+00:00",
+  "promonocontext/155348": "2026-12-07T14:12:18.397456+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4953,7 +4960,12 @@
   "amazon.com.br|/dp/B0BKCJ1QCX|77.88": "2026-12-07T14:07:53.639912+00:00",
   "magazinevoce.com.br|/magazinetododiapromoseco/monitor-gamer-lg-27g411b-b-awzm-27-full-hd-preto-ultra|?": "2026-12-07T14:08:01.766219+00:00",
   "mercadolivre.com.br|/social/agenciarice|416.00": "2026-12-07T14:11:40.943070+00:00",
-  "magazinevoce.com.br|/magazinetododiapromoseco/monitor-gamer-tcl-24g54-24-full-hd-branco-bivolt/p/242|719.10": "2026-12-07T14:11:44.801794+00:00"
+  "magazinevoce.com.br|/magazinetododiapromoseco/monitor-gamer-tcl-24g54-24-full-hd-branco-bivolt/p/242|719.10": "2026-12-07T14:11:44.801794+00:00",
+  "mercadolivre.com.br|/social/gatuna|322.18": "2026-12-07T14:12:20.956232+00:00",
+  "mercadolivre.com.br|/social/agenciarice|322.18": "2026-12-07T14:12:24.025192+00:00",
+  "magazinevoce.com.br|/magazinetododiapromoseco/smart-tv-49-philco-uhd-4k-dled-roku-p49cra/p/fjehf3b33|?": "2026-12-07T14:12:27.058111+00:00",
+  "amazon.com.br|/dp/B074LSYFTJ|18.41": "2026-12-07T14:12:30.666412+00:00",
+  "amazon.com.br|/dp/B0FK1NBZ4P|?": "2026-12-07T14:12:31.245975+00:00"
  },
  "bootstrap_done": true
 }
