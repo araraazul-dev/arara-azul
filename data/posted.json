@@ -29855,5 +29855,45 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/140069"
+ },
+ {
+  "ts": "2026-12-07T14:02:49.768249+00:00",
+  "message_id": null,
+  "titulo": "ELE AINDA É CHEIROSINHO 😍",
+  "texto_original": "ELE AINDA É CHEIROSINHO 😍\n\nSérum Kérastase Nutritive 8H Magic Night 90ml\n\nde 399,00 por 299,00\nem até 9x sem juros\nhttps://link.amazon/B0529F9FS",
+  "preco": 299.0,
+  "preco_de": 399.0,
+  "link_original": "https://www.amazon.com.br/dp/B0BZZJWGPQ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 25.1% (de R$399.00 por R$299.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/46946"
+ },
+ {
+  "ts": "2026-12-07T14:02:53.518253+00:00",
+  "message_id": null,
+  "titulo": "ARZÃO PRA VOCÊ DORMIR SEM LENÇOL ❄️",
+  "texto_original": "ARZÃO PRA VOCÊ DORMIR SEM LENÇOL ❄️\n\nAr Condicionado Inverter Hisense 12.000 BTUs Eco Plus II Frio 220v\n\n💵 De R$ 2.377,90 por R$ 1.691,88 (-29%) no Pix\n🎟️ Resgate o cupom: OFERTATECHCASA\n\n👉 https://meli.la/2qf9oBw",
+  "preco": 1691.88,
+  "preco_de": 2377.9,
+  "link_original": "https://www.mercadolivre.com.br/ar-condicionado-inverter-12k-hisense-eco-plus-ii-frio-220v/up/MLBU5532422050",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 28.8% (de R$2377.90 por R$1691.88, referencia: post)",
+   "preco na pagina diverge do post (R$1829.88 vs R$1691.88): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221445"
  }
 ]
