@@ -33529,5 +33529,44 @@
   "de_fonte": "historico",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/pobres/46981"
+ },
+ {
+  "ts": "2026-12-07T16:43:11.243581+00:00",
+  "message_id": 1522,
+  "titulo": "SUPER CONFORTÁVEL",
+  "texto_original": "SUPER CONFORTÁVEL\n\n👟 Tênis Mizuno Neo Pryzma\n\n🔥 DE 399,99 | POR 279,99 em 6x\n🎟 CUPOM: LOOKDODIA\n\n🔗 https://meli.la/21LEM59",
+  "preco": 279.99,
+  "preco_de": 399.99,
+  "link_original": "https://meli.la/21LEM59",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 30.0% (de R$399.99 por R$279.99, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/gatunopromos/140108"
+ },
+ {
+  "ts": "2026-12-07T16:43:22.138181+00:00",
+  "message_id": 1523,
+  "titulo": "CALÇADA SUJA NUNCA MAIS",
+  "texto_original": "CALÇADA SUJA NUNCA MAIS\nloja oficial do Meli\n\nWAP Lavadora de Alta Pressão 1400W 1500psi 127/220v\n- use o cupom BASEFORTE\n\nde 575,00 por 279,00\nem até 6x sem juros\nhttps://meli.la/26fNiMJ",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://meli.la/26fNiMJ",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abriu pra robo (HTTP sem resposta): segue com os dados do post",
+   "loja fora da base conhecida (meli.la)",
+   "roupa de marca desconhecida ou duvidosa (so Shein ou marca famosa)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/pobres/46982"
  }
 ]
