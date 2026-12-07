@@ -307,17 +307,30 @@ def outros_sites_faixa(nome):
     q = query_busca(nome)
     if not q:
         return None
-    slug = re.sub(r"[^a-z0-9]+", "-", q.lower()).strip("-")[:60]
+    # Causa do "sem preco de comparacao" (07/12): ML devolve so casca JS (sem preco),
+    # Magalu da 403 e o Buscape devolve 0 resultado quando a busca tem 6 termos. Agora
+    # tenta consultas cada vez mais curtas no Buscape ate achar >=3 precos.
+    toks = q.split()
+    toks_core = [t for t in toks if not re.fullmatch(r"\d+|kit|conjunto|jogo|pecas?|pcs", t.lower())] or toks
+    consultas = []
+    for base in (toks, toks_core):
+        for n in (len(base), 4, 3, 2):
+            c_ = " ".join(base[:n])
+            if c_ and c_ not in consultas:
+                consultas.append(c_)
     precos = []
-    for url in ("https://lista.mercadolivre.com.br/" + slug,
-                "https://www.buscape.com.br/search?q=" + urllib.parse.quote(q),
-                "https://magazineluiza.com.br/busca/" + slug + "/"):
-        try:
-            _, st, page = fetch(url)
-            if st == 200 and page:
-                precos += _precos_da_pagina(page)
-        except Exception:
-            continue
+    for c_ in consultas:
+        slug = re.sub(r"[^a-z0-9]+", "-", c_.lower()).strip("-")[:60]
+        for url in ("https://www.buscape.com.br/search?q=" + urllib.parse.quote(c_),
+                    "https://lista.mercadolivre.com.br/" + slug):
+            try:
+                _, st, page = fetch(url)
+                if st == 200 and page:
+                    precos += _precos_da_pagina(page)
+            except Exception:
+                continue
+        if len(precos) >= 3:
+            break
     if len(precos) < 3:
         return None
     precos.sort()
