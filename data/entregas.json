@@ -1,507 +1,508 @@
 [
- {
-  "slot": "12:00",
-  "topicos": [
-   "mercado",
-   "farmacia",
-   "pets"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T12:21:46.358963-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T12:56:00-03:00",
-  "itens": 24
- },
- {
-  "slot": "12:30",
-  "topicos": [
-   "bazar"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T12:21:46.358963-03:00",
-  "comecou_em": "2026-12-06T12:30:00-03:00",
-  "postou_em": "2026-12-06T12:44:17.799417-03:00",
-  "itens": 6,
-  "postados_msg_ids": [
-   410,
-   411,
-   412,
-   413,
-   414,
-   415
-  ]
- },
- {
-  "slot": "13:00",
-  "topicos": [
-   "domesticos"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T12:47:11.067824-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T12:56:00-03:00",
-  "itens": 10
- },
- {
-  "slot": "13:30",
-  "topicos": [
-   "eletronicos"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T13:16:40.836968-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T13:23:00-03:00",
-  "itens": 17,
-  "postados_msg_ids": [
-   440,
-   441,
-   442,
-   443,
-   444,
-   445
-  ]
- },
- {
-  "slot": "14:30",
-  "topicos": [
-   "cosmeticos"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T14:15:59.446608-03:00",
-  "comecou_em": "2026-12-06T14:24:30.846175-03:00",
-  "postou_em": "2026-12-06T14:24:30.846175-03:00",
-  "itens": 8
- },
- {
-  "slot": "15:00",
-  "topicos": [
-   "livros"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T15:15:36.562256-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T15:15:36.562256-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "15:30",
-  "topicos": [
-   "makes"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T15:15:36.562256-03:00",
-  "comecou_em": "2026-12-06T16:46:15.065493-03:00",
-  "postou_em": "2026-12-06T16:46:15.065493-03:00",
-  "itens": 4
- },
- {
-  "slot": "16:00",
-  "topicos": [
-   "tabacaria",
-   "grow",
-   "jardinagem"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T16:02:33.512420-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T16:02:33.512420-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "16:30",
-  "topicos": [
-   "servicos",
-   "hobbies"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T16:32:04.491385-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T16:32:04.491385-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "17:00",
-  "topicos": [
-   "viagens",
-   "camping",
-   "carros"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T16:48:47.562146-03:00",
-  "comecou_em": "2026-12-06T17:18:00-03:00",
-  "postou_em": "2026-12-06T17:21:00-03:00",
-  "itens": 4,
-  "postados_msg_ids": [
-   502,
-   503,
-   504,
-   505
-  ]
- },
- {
-  "slot": "17:30",
-  "topicos": [
-   "esotericos",
-   "unhas",
-   "calcados",
-   "acessorios",
-   "moda"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-06T17:18:05.069931-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 81
- },
- {
-  "slot": "18:00",
-  "topicos": [
-   "mercado",
-   "farmacia",
-   "pets"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T17:47:20.660316-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 22
- },
- {
-  "slot": "18:30",
-  "topicos": [
-   "bazar"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T18:16:36.743956-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 5
- },
- {
-  "slot": "19:00",
-  "topicos": [
-   "domesticos"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T18:45:48.013622-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 15
- },
- {
-  "slot": "19:30",
-  "topicos": [
-   "eletronicos"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T19:15:04.511669-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 18
- },
- {
-  "slot": "20:00",
-  "topicos": [
-   "esportes"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T19:48:32.981595-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 2
- },
- {
-  "slot": "20:30",
-  "topicos": [
-   "cosmeticos"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T20:18:03.291673-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 12
- },
- {
-  "slot": "21:00",
-  "topicos": [
-   "livros"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T21:01:24.495462-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T21:01:24.495462-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "21:30",
-  "topicos": [
-   "makes"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T21:18:07.055901-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 2
- },
- {
-  "slot": "22:00",
-  "topicos": [
-   "tabacaria",
-   "grow",
-   "jardinagem"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T22:00:07.833657-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T22:00:07.833657-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "22:30",
-  "topicos": [
-   "servicos",
-   "hobbies"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T22:33:43.788430-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-06T22:33:43.788430-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "23:00",
-  "topicos": [
-   "viagens",
-   "camping",
-   "carros"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T22:46:22.095338-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 1
- },
- {
-  "slot": "23:30",
-  "topicos": [
-   "esotericos",
-   "unhas",
-   "calcados",
-   "acessorios",
-   "moda"
-  ],
-  "rodada": 3,
-  "acionou_em": "2026-12-06T23:15:46.203946-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 23
- },
- {
-  "slot": "06:00",
-  "topicos": [
-   "bazar",
-   "farmacia",
-   "pets"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T05:47:56.525431-03:00",
-  "comecou_em": "2026-12-07T06:06:26.756285-03:00",
-  "postou_em": "2026-12-07T06:06:26.756285-03:00",
-  "itens": 7,
-  "obs": "1 postado (creatina growth, msg 630). 5 ML sem link dela (bloqueio) e 1 Amazon com preco divergente ficaram de fora."
- },
- {
-  "slot": "06:30",
-  "topicos": [
-   "mercado"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T06:17:14.362883-03:00",
-  "comecou_em": "2026-12-07T06:23:13.862989-03:00",
-  "postou_em": "2026-12-07T06:23:13.862989-03:00",
-  "itens": 5,
-  "obs": "2 postados (nescau 631, hellmanns 632). Flormel e starbucks ja postados antes; tempero com preco ao vivo diferente do canal."
- },
- {
-  "slot": "07:00",
-  "topicos": [
-   "domesticos"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T06:46:41.296279-03:00",
-  "comecou_em": "2026-12-07T07:06:00.130845-03:00",
-  "postou_em": "2026-12-07T07:06:00.130845-03:00",
-  "itens": 8
- },
- {
-  "slot": "07:30",
-  "topicos": [
-   "eletronicos"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T07:15:57.570087-03:00",
-  "comecou_em": "2026-12-07T07:30:14.308934-03:00",
-  "postou_em": "2026-12-07T07:30:14.308934-03:00",
-  "itens": 5
- },
- {
-  "slot": "08:00",
-  "topicos": [
-   "esportes"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T08:02:12.999928-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-07T08:02:12.999928-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "08:30",
-  "topicos": [
-   "cosmeticos"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T08:31:30.538218-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-07T08:31:30.538218-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "09:00",
-  "topicos": [
-   "livros"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T09:00:51.804446-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-07T09:00:51.804446-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "09:30",
-  "topicos": [
-   "makes"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T09:17:37.745855-03:00",
-  "comecou_em": "2026-12-07T09:30:08.982303-03:00",
-  "postou_em": "2026-12-07T09:30:08.982303-03:00",
-  "itens": 2,
-  "obs": "0 postados: tenis ML sem link dela; pinceis amazon foto apagaria produto"
- },
- {
-  "slot": "10:00",
-  "topicos": [
-   "tabacaria",
-   "grow",
-   "jardinagem"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T10:03:37.238047-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-07T10:03:37.238047-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "10:30",
-  "topicos": [
-   "servicos",
-   "hobbies"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T10:32:50.953537-03:00",
-  "comecou_em": null,
-  "postou_em": "2026-12-07T10:32:50.953537-03:00",
-  "itens": 0,
-  "obs": "sem itens novos"
- },
- {
-  "slot": "11:00",
-  "topicos": [
-   "viagens",
-   "camping",
-   "carros"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T10:45:34.421148-03:00",
-  "comecou_em": "2026-12-07T11:04:44.070315-03:00",
-  "postou_em": "2026-12-07T11:04:44.070315-03:00",
-  "itens": 1,
-  "obs": "amazon compressor sem foto limpa (so infograficos/modelo), nao postado; 1 shopee camping postado (642)"
- },
- {
-  "slot": "11:30",
-  "topicos": [
-   "esotericos",
-   "unhas",
-   "calcados",
-   "acessorios",
-   "moda"
-  ],
-  "rodada": 1,
-  "acionou_em": "2026-12-07T11:19:10.741087-03:00",
-  "comecou_em": "2026-12-07T11:30:32.060059-03:00",
-  "postou_em": "2026-12-07T11:30:32.060059-03:00",
-  "itens": 35,
-  "obs": "35 itens do organizador todos ML (sem meli.la dela); postados 644 smartwatch, 645 tenis vizzano (acessorios/calcados via especialista Shopee, foto Google Imagens), 646 smartwatch haylou"
- },
- {
-  "slot": "12:00",
-  "topicos": [
-   "mercado",
-   "farmacia",
-   "pets"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-07T11:48:32.130250-03:00",
-  "comecou_em": "2026-12-07T12:06:17.773891-03:00",
-  "postou_em": "2026-12-07T12:06:17.773891-03:00",
-  "itens": 40,
-  "obs": "amazon: so 5 com preco vivo igual ao do canal (3 postados: 651 granado, 652 lola, 653 truss; cafe sem foto limpa, loreal titulo >30); demais Amazon com preco vivo diferente do canal; 16 ML sem meli.la; 648 areia kadi dos especialistas"
- },
- {
-  "slot": "12:30",
-  "topicos": [
-   "bazar"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-07T12:17:45.353415-03:00",
-  "comecou_em": "2026-12-07T12:24:33.361200-03:00",
-  "postou_em": "2026-12-07T12:24:33.361200-03:00",
-  "itens": 2,
-  "obs": "2 stanley amazon: preco vivo 158,71 e 180,56 contra 126 e 108,33 do canal (cupom), nao posta"
- },
- {
-  "slot": "13:00",
-  "topicos": [
-   "domesticos"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-07T12:47:11.246982-03:00",
-  "comecou_em": "2026-12-07T13:04:12.114434-03:00",
-  "postou_em": "2026-12-07T13:04:12.114434-03:00",
-  "itens": 22,
-  "obs": "2 postados (ferro gaabor 655, mop giratório flash limp 656). ML sem meli.la (12 itens); Amazon: só o mop passou preço ao vivo e foto limpa."
- },
- {
-  "slot": "13:30",
-  "topicos": [
-   "eletronicos"
-  ],
-  "rodada": 2,
-  "acionou_em": "2026-12-07T13:16:32.823042-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 23
- }
+  {
+    "slot": "12:00",
+    "topicos": [
+      "mercado",
+      "farmacia",
+      "pets"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T12:21:46.358963-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T12:56:00-03:00",
+    "itens": 24
+  },
+  {
+    "slot": "12:30",
+    "topicos": [
+      "bazar"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T12:21:46.358963-03:00",
+    "comecou_em": "2026-12-06T12:30:00-03:00",
+    "postou_em": "2026-12-06T12:44:17.799417-03:00",
+    "itens": 6,
+    "postados_msg_ids": [
+      410,
+      411,
+      412,
+      413,
+      414,
+      415
+    ]
+  },
+  {
+    "slot": "13:00",
+    "topicos": [
+      "domesticos"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T12:47:11.067824-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T12:56:00-03:00",
+    "itens": 10
+  },
+  {
+    "slot": "13:30",
+    "topicos": [
+      "eletronicos"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T13:16:40.836968-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T13:23:00-03:00",
+    "itens": 17,
+    "postados_msg_ids": [
+      440,
+      441,
+      442,
+      443,
+      444,
+      445
+    ]
+  },
+  {
+    "slot": "14:30",
+    "topicos": [
+      "cosmeticos"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T14:15:59.446608-03:00",
+    "comecou_em": "2026-12-06T14:24:30.846175-03:00",
+    "postou_em": "2026-12-06T14:24:30.846175-03:00",
+    "itens": 8
+  },
+  {
+    "slot": "15:00",
+    "topicos": [
+      "livros"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T15:15:36.562256-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T15:15:36.562256-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "15:30",
+    "topicos": [
+      "makes"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T15:15:36.562256-03:00",
+    "comecou_em": "2026-12-06T16:46:15.065493-03:00",
+    "postou_em": "2026-12-06T16:46:15.065493-03:00",
+    "itens": 4
+  },
+  {
+    "slot": "16:00",
+    "topicos": [
+      "tabacaria",
+      "grow",
+      "jardinagem"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T16:02:33.512420-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T16:02:33.512420-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "16:30",
+    "topicos": [
+      "servicos",
+      "hobbies"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T16:32:04.491385-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T16:32:04.491385-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "17:00",
+    "topicos": [
+      "viagens",
+      "camping",
+      "carros"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T16:48:47.562146-03:00",
+    "comecou_em": "2026-12-06T17:18:00-03:00",
+    "postou_em": "2026-12-06T17:21:00-03:00",
+    "itens": 4,
+    "postados_msg_ids": [
+      502,
+      503,
+      504,
+      505
+    ]
+  },
+  {
+    "slot": "17:30",
+    "topicos": [
+      "esotericos",
+      "unhas",
+      "calcados",
+      "acessorios",
+      "moda"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-06T17:18:05.069931-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 81
+  },
+  {
+    "slot": "18:00",
+    "topicos": [
+      "mercado",
+      "farmacia",
+      "pets"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T17:47:20.660316-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 22
+  },
+  {
+    "slot": "18:30",
+    "topicos": [
+      "bazar"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T18:16:36.743956-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 5
+  },
+  {
+    "slot": "19:00",
+    "topicos": [
+      "domesticos"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T18:45:48.013622-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 15
+  },
+  {
+    "slot": "19:30",
+    "topicos": [
+      "eletronicos"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T19:15:04.511669-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 18
+  },
+  {
+    "slot": "20:00",
+    "topicos": [
+      "esportes"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T19:48:32.981595-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 2
+  },
+  {
+    "slot": "20:30",
+    "topicos": [
+      "cosmeticos"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T20:18:03.291673-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 12
+  },
+  {
+    "slot": "21:00",
+    "topicos": [
+      "livros"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T21:01:24.495462-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T21:01:24.495462-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "21:30",
+    "topicos": [
+      "makes"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T21:18:07.055901-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 2
+  },
+  {
+    "slot": "22:00",
+    "topicos": [
+      "tabacaria",
+      "grow",
+      "jardinagem"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T22:00:07.833657-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T22:00:07.833657-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "22:30",
+    "topicos": [
+      "servicos",
+      "hobbies"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T22:33:43.788430-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-06T22:33:43.788430-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "23:00",
+    "topicos": [
+      "viagens",
+      "camping",
+      "carros"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T22:46:22.095338-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 1
+  },
+  {
+    "slot": "23:30",
+    "topicos": [
+      "esotericos",
+      "unhas",
+      "calcados",
+      "acessorios",
+      "moda"
+    ],
+    "rodada": 3,
+    "acionou_em": "2026-12-06T23:15:46.203946-03:00",
+    "comecou_em": null,
+    "postou_em": null,
+    "itens": 23
+  },
+  {
+    "slot": "06:00",
+    "topicos": [
+      "bazar",
+      "farmacia",
+      "pets"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T05:47:56.525431-03:00",
+    "comecou_em": "2026-12-07T06:06:26.756285-03:00",
+    "postou_em": "2026-12-07T06:06:26.756285-03:00",
+    "itens": 7,
+    "obs": "1 postado (creatina growth, msg 630). 5 ML sem link dela (bloqueio) e 1 Amazon com preco divergente ficaram de fora."
+  },
+  {
+    "slot": "06:30",
+    "topicos": [
+      "mercado"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T06:17:14.362883-03:00",
+    "comecou_em": "2026-12-07T06:23:13.862989-03:00",
+    "postou_em": "2026-12-07T06:23:13.862989-03:00",
+    "itens": 5,
+    "obs": "2 postados (nescau 631, hellmanns 632). Flormel e starbucks ja postados antes; tempero com preco ao vivo diferente do canal."
+  },
+  {
+    "slot": "07:00",
+    "topicos": [
+      "domesticos"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T06:46:41.296279-03:00",
+    "comecou_em": "2026-12-07T07:06:00.130845-03:00",
+    "postou_em": "2026-12-07T07:06:00.130845-03:00",
+    "itens": 8
+  },
+  {
+    "slot": "07:30",
+    "topicos": [
+      "eletronicos"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T07:15:57.570087-03:00",
+    "comecou_em": "2026-12-07T07:30:14.308934-03:00",
+    "postou_em": "2026-12-07T07:30:14.308934-03:00",
+    "itens": 5
+  },
+  {
+    "slot": "08:00",
+    "topicos": [
+      "esportes"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T08:02:12.999928-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-07T08:02:12.999928-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "08:30",
+    "topicos": [
+      "cosmeticos"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T08:31:30.538218-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-07T08:31:30.538218-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "09:00",
+    "topicos": [
+      "livros"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T09:00:51.804446-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-07T09:00:51.804446-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "09:30",
+    "topicos": [
+      "makes"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T09:17:37.745855-03:00",
+    "comecou_em": "2026-12-07T09:30:08.982303-03:00",
+    "postou_em": "2026-12-07T09:30:08.982303-03:00",
+    "itens": 2,
+    "obs": "0 postados: tenis ML sem link dela; pinceis amazon foto apagaria produto"
+  },
+  {
+    "slot": "10:00",
+    "topicos": [
+      "tabacaria",
+      "grow",
+      "jardinagem"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T10:03:37.238047-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-07T10:03:37.238047-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "10:30",
+    "topicos": [
+      "servicos",
+      "hobbies"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T10:32:50.953537-03:00",
+    "comecou_em": null,
+    "postou_em": "2026-12-07T10:32:50.953537-03:00",
+    "itens": 0,
+    "obs": "sem itens novos"
+  },
+  {
+    "slot": "11:00",
+    "topicos": [
+      "viagens",
+      "camping",
+      "carros"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T10:45:34.421148-03:00",
+    "comecou_em": "2026-12-07T11:04:44.070315-03:00",
+    "postou_em": "2026-12-07T11:04:44.070315-03:00",
+    "itens": 1,
+    "obs": "amazon compressor sem foto limpa (so infograficos/modelo), nao postado; 1 shopee camping postado (642)"
+  },
+  {
+    "slot": "11:30",
+    "topicos": [
+      "esotericos",
+      "unhas",
+      "calcados",
+      "acessorios",
+      "moda"
+    ],
+    "rodada": 1,
+    "acionou_em": "2026-12-07T11:19:10.741087-03:00",
+    "comecou_em": "2026-12-07T11:30:32.060059-03:00",
+    "postou_em": "2026-12-07T11:30:32.060059-03:00",
+    "itens": 35,
+    "obs": "35 itens do organizador todos ML (sem meli.la dela); postados 644 smartwatch, 645 tenis vizzano (acessorios/calcados via especialista Shopee, foto Google Imagens), 646 smartwatch haylou"
+  },
+  {
+    "slot": "12:00",
+    "topicos": [
+      "mercado",
+      "farmacia",
+      "pets"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-07T11:48:32.130250-03:00",
+    "comecou_em": "2026-12-07T12:06:17.773891-03:00",
+    "postou_em": "2026-12-07T12:06:17.773891-03:00",
+    "itens": 40,
+    "obs": "amazon: so 5 com preco vivo igual ao do canal (3 postados: 651 granado, 652 lola, 653 truss; cafe sem foto limpa, loreal titulo >30); demais Amazon com preco vivo diferente do canal; 16 ML sem meli.la; 648 areia kadi dos especialistas"
+  },
+  {
+    "slot": "12:30",
+    "topicos": [
+      "bazar"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-07T12:17:45.353415-03:00",
+    "comecou_em": "2026-12-07T12:24:33.361200-03:00",
+    "postou_em": "2026-12-07T12:24:33.361200-03:00",
+    "itens": 2,
+    "obs": "2 stanley amazon: preco vivo 158,71 e 180,56 contra 126 e 108,33 do canal (cupom), nao posta"
+  },
+  {
+    "slot": "13:00",
+    "topicos": [
+      "domesticos"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-07T12:47:11.246982-03:00",
+    "comecou_em": "2026-12-07T13:04:12.114434-03:00",
+    "postou_em": "2026-12-07T13:04:12.114434-03:00",
+    "itens": 22,
+    "obs": "2 postados (ferro gaabor 655, mop giratório flash limp 656). ML sem meli.la (12 itens); Amazon: só o mop passou preço ao vivo e foto limpa."
+  },
+  {
+    "slot": "13:30",
+    "topicos": [
+      "eletronicos"
+    ],
+    "rodada": 2,
+    "acionou_em": "2026-12-07T13:16:32.823042-03:00",
+    "comecou_em": "2026-12-07T13:30:19.202262-03:00",
+    "postou_em": "2026-12-07T13:30:19.202262-03:00",
+    "itens": 23,
+    "obs": "1 postado (iphone apple 658, amazon, preço vivo 3.035 confere, foto packshot limpa). ML (13 itens) sem meli.la; Amazon: Moto G37 sem foto confirmada do modelo, smartwatch bettdow preço vivo ~100 vs 115, TVs sem ASIN/foto, iPhone 16 Plus/17 Pro sem foto verificada a tempo."
+  }
 ]
