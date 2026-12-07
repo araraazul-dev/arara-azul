@@ -349,5 +349,17 @@
   "comecou_em": "2026-12-07T07:30:14.308934-03:00",
   "postou_em": "2026-12-07T07:30:14.308934-03:00",
   "itens": 5
+ },
+ {
+  "slot": "08:00",
+  "topicos": [
+   "esportes"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T08:02:12.999928-03:00",
+  "comecou_em": null,
+  "postou_em": "2026-12-07T08:02:12.999928-03:00",
+  "itens": 0,
+  "obs": "sem itens novos"
  }
 ]
