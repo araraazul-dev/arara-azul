@@ -32811,5 +32811,85 @@
   "de_fonte": "post",
   "topico_sugerido": "cosmeticos",
   "fonte": "https://t.me/lobaopromo/221536"
+ },
+ {
+  "ts": "2026-12-07T16:07:40.041097+00:00",
+  "message_id": null,
+  "titulo": "ROUPA DO DIA A DIA PRA ELAS 👚",
+  "texto_original": "ROUPA DO DIA A DIA PRA ELAS 👚\n\nKit 4 Blusas Feminina Suplex Estilosa T Shirt Básica Casual\n\n💵 De R$ 119 por R$ 61 (-49%)\n\n👉 https://meli.la/1pCZdDo",
+  "preco": 61.0,
+  "preco_de": 119.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-4-blusas-femininas-suplex-estilosa-casual-elegante/up/MLBU4248401786",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 48.7% (de R$119.00 por R$61.00, referencia: post)",
+   "preco na pagina diverge do post (R$66.89 vs R$61.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/lobaopromo/221539"
+ },
+ {
+  "ts": "2026-12-07T16:07:48.492323+00:00",
+  "message_id": null,
+  "titulo": "BOLSA DE HOMEM",
+  "texto_original": "BOLSA DE HOMEM\noferta exclusiva no APP\n\nMochila Transversal Lenovo para notebook 15.6\"\n- resgate o cupom de 40% no anuncio \n\nde 99,00 por 38,36 no pix\nhttps://link.amazon/B0hoDzKpn",
+  "preco": 38.36,
+  "preco_de": 99.0,
+  "link_original": "https://www.amazon.com.br/dp/B075Y73SDV?social_share=cm_sw_r_apan_dp_JRCXPQDB9ETG5JTTHFWH&th=1&psc=1&linkCode=sl2&tag=pob-tele-20&linkId=7e9e903c7632d06f2d0166fc37fe2ff0&ref_=as_li_ss_tl&ascsubtag=srctok-2fb5827f73b3a171&btn_type=ss&btn_ref=srctok-2fb5827f73b3a171",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 61.3% (de R$99.00 por R$38.36, referencia: post)",
+   "nao consegui reler o preco na pagina da loja"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/pobres/46974"
+ },
+ {
+  "ts": "2026-12-07T16:08:01.110227+00:00",
+  "message_id": null,
+  "titulo": "ESPELHO DE CORPO INTEIRO PRA VOCE SE ARRUMAR 🪞",
+  "texto_original": "ESPELHO DE CORPO INTEIRO PRA VOCE SE ARRUMAR 🪞\n\nEspelho Mirano Oval Berlim 100x40cm Lapidado Design Moderno\n\n💵 De R$ 200 por R$ 97 (-52%)\n🎟️ Aplique o cupom por seguir a loja\n\n👉 https://meli.la/25RfDV5",
+  "preco": 97.0,
+  "preco_de": 200.0,
+  "link_original": "https://www.mercadolivre.com.br/espelho-mirano-oval-berlim-100x40cm-lapidado-design-moderno/up/MLBU5229169170",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 51.5% (de R$200.00 por R$97.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221540"
+ },
+ {
+  "ts": "2026-12-07T16:08:13.972669+00:00",
+  "message_id": 1442,
+  "titulo": "PEGA O FERIAS20 E ESVAZIA O CARRINHO",
+  "texto_original": "PEGA O FERIAS20 E ESVAZIA O CARRINHO\n\n🎟 Cupom Magalu: 20% OFF em compras até R$ 500\n- Resgate o cupom: FERIAS20\n- Válido no APP Magalu\n\nhttps://www.magazinevoce.com.br/magazinetododiapromoseco/notebook-asus-vivobook-go-15-intel-core-i3-n305-8gb-ram-ssd-256gb-full-hd-windows-11-e1504ga-nj434w/p/238752800/in/nass",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.magazinevoce.com.br/az-request-verify?url=https%3A%2F%2Fwww.magazinevoce.com.br%2Fmagazinetododiapromoseco%2Fnotebook-asus-vivobook-go-15-intel-core-i3-n305-8gb-ram-ssd-256gb-full-hd-windows-11-e1504ga-nj434w%2Fp%2F238752800%2Fin%2Fnass",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "loja fora da base conhecida (magazinevoce.com.br)",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221541"
  }
 ]

@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T16:30:28.606423+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "BONITO E CASUAL PRO DIA A DIA 👟",
-   "preco": 151.0,
-   "preco_de": 380.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-aramis-daily-knit-confortavel-macio-azul-marinho/up/MLBU5097797296",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220849"
-  },
-  {
    "ts": "2026-12-06T16:43:50.315564+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "BORA TROCAR AS PANELAS VELHAS 🥘",
@@ -999,6 +989,16 @@
    "link_original": "https://www.amazon.com.br/Conjunto-Bowls-Tigelas-Pl%C3%A1stica-Electrolux/dp/B0C2ZNDWK6",
    "marketplace": "amazon",
    "fonte": "https://t.me/promonocontext/155436"
+  },
+  {
+   "ts": "2026-12-07T16:07:48.491515+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "BOLSA DE HOMEM",
+   "preco": 38.36,
+   "preco_de": 99.0,
+   "link_original": "https://www.amazon.com.br/dp/B075Y73SDV?social_share=cm_sw_r_apan_dp_JRCXPQDB9ETG5JTTHFWH&th=1&psc=1&linkCode=sl2&tag=pob-tele-20&linkId=7e9e903c7632d06f2d0166fc37fe2ff0&ref_=as_li_ss_tl&ascsubtag=srctok-2fb5827f73b3a171&btn_type=ss&btn_ref=srctok-2fb5827f73b3a171",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/pobres/46974"
   }
  ]
 }
