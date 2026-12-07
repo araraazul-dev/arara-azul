@@ -23806,5 +23806,65 @@
   "de_fonte": "post",
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/lobaopromo/221253"
+ },
+ {
+  "ts": "2026-12-07T11:29:47.822559+00:00",
+  "message_id": null,
+  "titulo": "CAFEZITOOO?",
+  "texto_original": "CAFEZITOOO?\n\n☕️ Nescafe Dolce Gusto Espresso 10 Cápsulas\n\n🔥 DE 22 | POR 16,90\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/LbGVieN2",
+  "preco": 16.9,
+  "preco_de": 22.0,
+  "link_original": "https://www.amazon.com.br/dp/B07H45XJ2D",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 23.2% (de R$22.00 por R$16.90, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/140024"
+ },
+ {
+  "ts": "2026-12-07T11:29:49.862645+00:00",
+  "message_id": null,
+  "titulo": "Tênis Puma Suede XL",
+  "texto_original": "Tênis Puma Suede XL\n\nDe R$ 400 Por R$ 90 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/15YR3Co",
+  "preco": 90.0,
+  "preco_de": 400.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-puma-suede-xl-skatista-academia-treino-macio-envio-ful/up/MLBU5592296397",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 77.5% (de R$400.00 por R$90.00, referencia: post)",
+   "preco na pagina abaixo do post (R$63.86): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155137"
+ },
+ {
+  "ts": "2026-12-07T11:29:51.340665+00:00",
+  "message_id": null,
+  "titulo": "ADIANTA DEMAIS A LIMPEZA DO CAFOFO",
+  "texto_original": "ADIANTA DEMAIS A LIMPEZA DO CAFOFO\n\nMop Fit Flash Limp Lava e Seca MOP6088\n\nde 159,88 por 71,87 à vista\nhttps://link.amazon/B04nW6RvU",
+  "preco": 71.87,
+  "preco_de": 159.88,
+  "link_original": "https://www.amazon.com.br/MOP6088-Flash-Limp-verde-altura/dp/B08HRBW8NF",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 55.0% (de R$159.88 por R$71.87, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/pobres/46916"
  }
 ]
