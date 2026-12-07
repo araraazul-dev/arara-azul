@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-07 10:06",
+ "gerado": "2026-12-07 16:06",
  "topico": "hobbies",
  "thread": 26,
- "erros": 2,
+ "erros": 4,
  "candidatos": [
   {
    "categoria": "violao",
@@ -20,8 +20,8 @@
   {
    "categoria": "violao",
    "produto": "Guitarra Elétrica Stratocaster Queen's 6 Cordas P10 Para o Amplificador Instrumento Profissional",
-   "de": 1018.33,
-   "por": 549.9,
+   "de": 1018.24,
+   "por": 549.85,
    "taxa": 46.0,
    "loja": "Linha Evolux Oficial",
    "nota": "4.9",
@@ -57,19 +57,6 @@
    "turno": "manha"
   },
   {
-   "categoria": "kit de pintura",
-   "produto": "Kit Pistola de Pintura HVLP 2 Unidades 3 Bicos Regulador Pressão Filtro Separador Água Óleo Para Oficina Automotiva",
-   "de": 397.73,
-   "por": 175.0,
-   "taxa": 56.0,
-   "loja": "QBuen",
-   "nota": "4.9",
-   "vendas": 427,
-   "link_produto": "https://shopee.com.br/product/1611271950/58200621231",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mqln5chz05qa7a",
-   "turno": "tarde"
-  },
-  {
    "categoria": "violao",
    "produto": "Violão Acústico Clássico para Iniciantes Destros Cordas de Aço 6 Cordas Instrumento Musical Estudo e Lazer",
    "de": 392.26,
@@ -80,7 +67,7 @@
    "vendas": 1685,
    "link_produto": "https://shopee.com.br/product/762383390/20397514848",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mtfatooilvcxf8",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "violao",
@@ -93,7 +80,7 @@
    "vendas": 462,
    "link_produto": "https://shopee.com.br/product/582386382/19196940231",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mvhlpaaodji97b",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "lego",
@@ -106,20 +93,7 @@
    "vendas": 43,
    "link_produto": "https://shopee.com.br/product/1537682554/40984139818",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-msms3zhhkdtw99",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "violao",
-   "produto": "Violão Acústico 38\" Sonn 6 cordas em Nylon SNG-38C-NT- bk com Tensor e Tarraxas Cromadas para iniciantes",
-   "de": 300.27,
-   "por": 219.2,
-   "taxa": 27.0,
-   "loja": "sonn_live",
-   "nota": "4.9",
-   "vendas": 166,
-   "link_produto": "https://shopee.com.br/product/1418840072/56416936278",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mumd4g5j9n2971",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "lego",
@@ -132,19 +106,6 @@
    "vendas": 32,
    "link_produto": "https://shopee.com.br/product/1537682554/43984142513",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-muul8i4n6txc77",
-   "turno": "manha"
-  },
-  {
-   "categoria": "massinha de modelar",
-   "produto": "15 Maleta+ 15 Cortador Forminha + 15 Massinha De Modelar + 15 Geleca Slime + 15 Giz Mini Lembracinha",
-   "de": 198.65,
-   "por": 148.99,
-   "taxa": 25.0,
-   "loja": "Bolinha Mágica",
-   "nota": "4.9",
-   "vendas": 172,
-   "link_produto": "https://shopee.com.br/product/1045133925/22792443235",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mrm3la7fecxw19",
    "turno": "tarde"
   },
   {
@@ -174,16 +135,16 @@
    "turno": "manha"
   },
   {
-   "categoria": "kit de pintura",
-   "produto": "Kit Pistola de Pintura Automotiva Profissional HVLP 3 Bicos 1,2 1,5 1,8mm Gravidade Titanium Platina",
-   "de": 90.24,
-   "por": 68.58,
-   "taxa": 24.0,
-   "loja": "Titanium do Brasil",
+   "categoria": "massinha de modelar",
+   "produto": "15 Maleta+ 15 Cortador Forminha + 15 Massinha De Modelar + 15 Geleca Slime + 15 Giz Mini Lembracinha",
+   "de": 198.92,
+   "por": 165.1,
+   "taxa": 17.0,
+   "loja": "Bolinha Mágica",
    "nota": "4.9",
-   "vendas": 464,
-   "link_produto": "https://shopee.com.br/product/1226987671/22698244560",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mrrrerkyylmsc0",
+   "vendas": 172,
+   "link_produto": "https://shopee.com.br/product/1045133925/22792443235",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mrm3la7fecxw19",
    "turno": "tarde"
   },
   {
@@ -291,6 +252,19 @@
    "turno": "manha"
   },
   {
+   "categoria": "caderno de desenho",
+   "produto": "Kit com 2 Cadernos De Desenho 80 Folhas STELLA - JANDAIA",
+   "de": 29.96,
+   "por": 26.96,
+   "taxa": 10.0,
+   "loja": "SPK Papelaria ",
+   "nota": "5",
+   "vendas": 306,
+   "link_produto": "https://shopee.com.br/product/721033344/55918238721",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258s-mv60cq89q5mxcf",
+   "turno": "tarde"
+  },
+  {
    "categoria": "violao",
    "produto": "Suporte de Parede Violão Cavaquinho Ukulele Guitarra Violino + 2 Palhetas",
    "de": 15.86,
@@ -301,7 +275,7 @@
    "vendas": 684,
    "link_produto": "https://shopee.com.br/product/442397041/8960478834",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4j75howpkxh89",
-   "turno": "tarde"
+   "turno": "noite"
   }
  ]
 }
