@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:34:48.768559+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "AQUELE SIMPLÃO QUE ENTREGA PERFOMANCE 👟",
-   "preco": 96.0,
-   "preco_de": 400.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-asics-revelation-caminhada-academia-treino-macio-leve/up/MLBU6005853319",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220783"
-  },
-  {
-   "ts": "2026-12-06T14:34:56.381006+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Óculos Esportivo Pace",
-   "preco": 46.0,
-   "preco_de": 199.0,
-   "link_original": "https://www.mercadolivre.com.br/oculos-esportivo-unissex-bike-corrida-ciclismo-pedal-uv400/up/MLBU4007430445",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/154908"
-  },
-  {
    "ts": "2026-12-06T14:35:03.142302+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "TEM QUE TER UM KIT DESSES PÔ",
@@ -999,6 +979,26 @@
    "link_original": "https://www.amazon.com.br/dp/B0F6VXQYQ9",
    "marketplace": "amazon",
    "fonte": "https://t.me/pobres/46940"
+  },
+  {
+   "ts": "2026-12-07T13:38:50.231370+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "CHEGA DE USAR CUECA VELHA 🩲",
+   "preco": 113.91,
+   "preco_de": 288.63,
+   "link_original": "https://www.mercadolivre.com.br/cueca-slip-lupo-masculina-micromodal-sem-costura-00681-001/up/MLBU5832824576",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221418"
+  },
+  {
+   "ts": "2026-12-07T13:39:00.716624+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "GOAT DE MARCA DE MEIA",
+   "preco": 51.0,
+   "preco_de": 129.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-6-pares-meias-lupo-algodao-cano-medio-alto-original/up/MLBU1714154995",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51568"
   }
  ]
 }
