@@ -31600,5 +31600,45 @@
   "de_fonte": null,
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/lobaopromo/221496"
+ },
+ {
+  "ts": "2026-12-07T15:13:00.529443+00:00",
+  "message_id": 1392,
+  "titulo": "SOBREMESA DE VÓ PRA CEIA CHEIA 🍲",
+  "texto_original": "SOBREMESA DE VÓ PRA CEIA CHEIA 🍲\n\nSagu de Mandioca Da Terrinha 400g — Pack com 12 Unidades\n\n💵 R$ 5\n\n👉 https://amzlink.to/az0CYomjVvIJ1",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0G1NH32G2",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221497"
+ },
+ {
+  "ts": "2026-12-07T15:13:13.469906+00:00",
+  "message_id": null,
+  "titulo": "SEU MELHOR AMIGO NO VERÃO",
+  "texto_original": "SEU MELHOR AMIGO NO VERÃO\n\n❄️ Ar Condicionado Split Hi Wall Vix 9000 Btu/h Frio\n\n🔥 DE 1.718 | POR 1.348\n🎟 CUPOM: OFERTATECHCASA\n\n🔗 https://meli.la/2vX8cx6",
+  "preco": 1348.0,
+  "preco_de": 1718.0,
+  "link_original": "https://www.mercadolivre.com.br/ar-condicionado-split-hi-wall-vix-9000-btuh-frio-as-09cr2sl/up/MLBU3227125419",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 21.5% (de R$1718.00 por R$1348.00, referencia: post)",
+   "preco na pagina diverge do post (R$3308.94 vs R$1348.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140087"
  }
 ]

@@ -3271,7 +3271,9 @@
   "promonocontext/155415": "2026-12-07T15:10:41.612169+00:00",
   "promonocontext/155416": "2026-12-07T15:10:41.612171+00:00",
   "promonocontext/155417": "2026-12-07T15:10:41.612172+00:00",
-  "promonocontext/155418": "2026-12-07T15:10:41.612174+00:00"
+  "promonocontext/155418": "2026-12-07T15:10:41.612174+00:00",
+  "gatunopromos/140087": "2026-12-07T15:12:41.088875+00:00",
+  "lobaopromo/221497": "2026-12-07T15:12:41.088891+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -5182,7 +5184,9 @@
   "amazon.com.br|/dp/B0FW5JZM9P|115.25": "2026-12-07T15:07:53.748792+00:00",
   "amazon.com.br|/dp/B09CPTN2K4|169.00": "2026-12-07T15:08:13.612874+00:00",
   "amazon.com.br|/Frigideira-Alum%C3%ADnio-Revestimento-Cer%C3%A2mico-Granilite/dp/B0C7DLQYWS|35.00": "2026-12-07T15:11:03.123845+00:00",
-  "amzlink.to|/az0tCBvz6P5Wn|?": "2026-12-07T15:11:18.167764+00:00"
+  "amzlink.to|/az0tCBvz6P5Wn|?": "2026-12-07T15:11:18.167764+00:00",
+  "amazon.com.br|/dp/B0G1NH32G2|?": "2026-12-07T15:12:42.151498+00:00",
+  "mercadolivre.com.br|/social/gatuna|1348.00": "2026-12-07T15:13:13.469873+00:00"
  },
  "bootstrap_done": true
 }
