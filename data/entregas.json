@@ -480,5 +480,16 @@
   "postou_em": "2026-12-07T12:24:33.361200-03:00",
   "itens": 2,
   "obs": "2 stanley amazon: preco vivo 158,71 e 180,56 contra 126 e 108,33 do canal (cupom), nao posta"
+ },
+ {
+  "slot": "13:00",
+  "topicos": [
+   "domesticos"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T12:47:11.246982-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 22
  }
 ]
