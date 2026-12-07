@@ -22512,5 +22512,25 @@
   "de_fonte": null,
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/lobaopromo/221192"
+ },
+ {
+  "ts": "2026-12-07T10:09:34.179876+00:00",
+  "message_id": null,
+  "titulo": "HORA DE TOMAR UM CAFÉ QUENTINHO",
+  "texto_original": "HORA DE TOMAR UM CAFÉ QUENTINHO\n\nKit 5 un. Coffee++ Café Especial 250g\n\nde 129,90 por 102,76 no pix\nou 108,17 em até 6x sem juros\nhttps://link.amazon/B0gccIwJf",
+  "preco": 102.76,
+  "preco_de": 129.9,
+  "link_original": "https://www.amazon.com.br/dp/B0CHSHN67G",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 20.9% (de R$129.90 por R$102.76, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/pobres/46903"
  }
 ]
