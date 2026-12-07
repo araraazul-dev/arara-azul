@@ -1,35 +1,9 @@
 {
- "gerado": "2026-12-06 21:56",
+ "gerado": "2026-12-07 11:07",
  "topico": "calcados",
  "thread": 13,
- "erros": 0,
+ "erros": 3,
  "candidatos": [
-  {
-   "categoria": "tenis masculino",
-   "produto": "Tênis De Corrida Masculino Qiaodan TG 2.0 SE Almofada Rocker Grossa Leve Treinamento De Longa Distância LEILI",
-   "de": 612.89,
-   "por": 379.99,
-   "taxa": 38.0,
-   "loja": "Qiaodan Store",
-   "nota": "5",
-   "vendas": 1895,
-   "link_produto": "https://shopee.com.br/product/1535859203/53064516146",
-   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvo276d4jpj875",
-   "turno": "manha"
-  },
-  {
-   "categoria": "tenis masculino",
-   "produto": "Tênis De Corrida Masculino Qiaodan TG 2.0 , Estável , Grosso , Almofada Rocker , Leve , Treinamento De Longa Distância ,",
-   "de": 612.89,
-   "por": 379.99,
-   "taxa": 38.0,
-   "loja": "Qiaodan Store",
-   "nota": "5",
-   "vendas": 1152,
-   "link_produto": "https://shopee.com.br/product/1535859203/50364521192",
-   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlfd3bx5a892a",
-   "turno": "tarde"
-  },
   {
    "categoria": "bota feminina",
    "produto": "Bota Feminina GiGiL Montaria Cano Alto Bico Fino Salto Bloco Detalhe Metal Elegante Sofisticado",
@@ -38,10 +12,10 @@
    "taxa": 73.0,
    "loja": "GiGiL",
    "nota": "4.9",
-   "vendas": 865,
+   "vendas": 808,
    "link_produto": "https://shopee.com.br/product/387348115/29031605598",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m84ygycx0nhte8",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "bota feminina",
@@ -51,22 +25,9 @@
    "taxa": 61.0,
    "loja": "GiGiL",
    "nota": "4.9",
-   "vendas": 415,
+   "vendas": 401,
    "link_produto": "https://shopee.com.br/product/387348115/23293827748",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8luys2i8oep28",
-   "turno": "manha"
-  },
-  {
-   "categoria": "sapatenis",
-   "produto": "Tênis Infantil Menino Klin Original Capri Mini Sapatênis Kids Confortável Leve Escola Dia a Dia",
-   "de": 297.85,
-   "por": 139.99,
-   "taxa": 53.0,
-   "loja": "Usee Brasil Sports",
-   "nota": "5",
-   "vendas": 451,
-   "link_produto": "https://shopee.com.br/product/1559054473/41219088511",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhmakcjpis5d2f",
    "turno": "tarde"
   },
   {
@@ -77,23 +38,10 @@
    "taxa": 51.0,
    "loja": "Lumiss",
    "nota": "4.9",
-   "vendas": 245,
+   "vendas": 242,
    "link_produto": "https://shopee.com.br/product/323760756/47406261844",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mofsvb7dz01vd1",
    "turno": "noite"
-  },
-  {
-   "categoria": "tenis masculino",
-   "produto": "Tenis Infantil Masculino Led Menino Aranha Tenis De Menino Masculino Tenis Infantil Menino",
-   "de": 199.71,
-   "por": 67.9,
-   "taxa": 66.0,
-   "loja": "Club_Happy",
-   "nota": "4.9",
-   "vendas": 2222,
-   "link_produto": "https://shopee.com.br/product/499950777/23292945743",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mrinmyko7pc401",
-   "turno": "manha"
   },
   {
    "categoria": "tenis feminino",
@@ -106,6 +54,19 @@
    "vendas": 1358,
    "link_produto": "https://shopee.com.br/product/499950777/41324817947",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mrhgxq5hh79ga2",
+   "turno": "manha"
+  },
+  {
+   "categoria": "tenis infantil",
+   "produto": "Tenis Infantil Masculino Led Menino Aranha Tenis De Menino Masculino Tenis Infantil Menino",
+   "de": 199.71,
+   "por": 67.9,
+   "taxa": 66.0,
+   "loja": "Club_Happy",
+   "nota": "4.9",
+   "vendas": 2358,
+   "link_produto": "https://shopee.com.br/product/499950777/23292945743",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mrinmyko7pc401",
    "turno": "tarde"
   },
   {
@@ -129,7 +90,7 @@
    "taxa": 62.0,
    "loja": "Club_Happy",
    "nota": "5",
-   "vendas": 933,
+   "vendas": 946,
    "link_produto": "https://shopee.com.br/product/499950777/47767182971",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msy1v6auud53d4",
    "turno": "manha"
@@ -174,7 +135,7 @@
    "turno": "manha"
   },
   {
-   "categoria": "tenis masculino",
+   "categoria": "tenis feminino",
    "produto": "Kappa Tênis Pulse RX Masculino Feminino",
    "de": 290.31,
    "por": 179.99,
@@ -194,23 +155,10 @@
    "taxa": 42.0,
    "loja": "GiGiL",
    "nota": "5",
-   "vendas": 585,
+   "vendas": 603,
    "link_produto": "https://shopee.com.br/product/387348115/50556298127",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztx-mky7pu9g2wao90",
    "turno": "noite"
-  },
-  {
-   "categoria": "tenis masculino",
-   "produto": "Kappa Run 200 Tenis Feminino Masculino  Original Confortável Corrida Caminhada Treino Academia",
-   "de": 189.87,
-   "por": 89.24,
-   "taxa": 53.0,
-   "loja": "Kappa Oficial",
-   "nota": "4.8",
-   "vendas": 1063,
-   "link_produto": "https://shopee.com.br/product/1515894191/23398420630",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mu45fsw5np4x7a",
-   "turno": "manha"
   },
   {
    "categoria": "sandalia feminina",
@@ -223,7 +171,7 @@
    "vendas": 1741,
    "link_produto": "https://shopee.com.br/product/323760756/41721001761",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9inl3qdlhg90",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "rasteirinha",
@@ -233,10 +181,10 @@
    "taxa": 66.0,
    "loja": "Lumiss",
    "nota": "4.9",
-   "vendas": 636,
+   "vendas": 565,
    "link_produto": "https://shopee.com.br/product/323760756/40920813131",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf05iszpq5mu27",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "bota feminina",
@@ -246,10 +194,10 @@
    "taxa": 47.0,
    "loja": "GiGiL",
    "nota": "4.9",
-   "vendas": 188,
+   "vendas": 166,
    "link_produto": "https://shopee.com.br/product/387348115/23498300221",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8luys2iiidt9d",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "bota feminina",
@@ -259,10 +207,10 @@
    "taxa": 48.0,
    "loja": "GiGiL",
    "nota": "4.9",
-   "vendas": 405,
+   "vendas": 422,
    "link_produto": "https://shopee.com.br/product/387348115/9315675115",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "tenis feminino",
@@ -275,7 +223,7 @@
    "vendas": 2609,
    "link_produto": "https://shopee.com.br/product/800864347/53906798892",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mu9absqxz9j43f",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "bota feminina",
@@ -288,20 +236,7 @@
    "vendas": 233,
    "link_produto": "https://shopee.com.br/product/323760756/23598365903",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
-   "turno": "manha"
-  },
-  {
-   "categoria": "sapatenis",
-   "produto": "Tênis Feminino Plataforma Casual Benévola Branco Preto Macio Sapatenis Confortável Estiloso Leve",
-   "de": 199.98,
-   "por": 119.99,
-   "taxa": 40.0,
-   "loja": "Osure",
-   "nota": "4.9",
-   "vendas": 437,
-   "link_produto": "https://shopee.com.br/product/371728614/23697635991",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mus9o7mem0w080",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "bota feminina",
@@ -311,10 +246,10 @@
    "taxa": 38.0,
    "loja": "Lumiss",
    "nota": "4.9",
-   "vendas": 134,
+   "vendas": 135,
    "link_produto": "https://shopee.com.br/product/323760756/23497434970",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mlm70bx3sikl69",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "bota feminina",
@@ -327,7 +262,7 @@
    "vendas": 349,
    "link_produto": "https://shopee.com.br/product/387348115/26634816533",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8z3yxdx4qo221",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "tenis feminino",
@@ -337,22 +272,9 @@
    "taxa": 39.0,
    "loja": "Krokodilus Oficial",
    "nota": "4.9",
-   "vendas": 1268,
+   "vendas": 1244,
    "link_produto": "https://shopee.com.br/product/324536294/43670760225",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mttmoip0893614",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "tenis feminino",
-   "produto": "Tenis Vizzano Feminino Casual Moda 1444.100",
-   "de": 201.38,
-   "por": 130.9,
-   "taxa": 35.0,
-   "loja": "Krokodilus Oficial",
-   "nota": "5",
-   "vendas": 1286,
-   "link_produto": "https://shopee.com.br/product/324536294/21298000067",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mrpvjgt0vw2049",
    "turno": "noite"
   },
   {
@@ -376,7 +298,7 @@
    "taxa": 44.0,
    "loja": "Deccó",
    "nota": "5",
-   "vendas": 3691,
+   "vendas": 3880,
    "link_produto": "https://shopee.com.br/product/800864347/40360368378",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mptaumkcjc3nfc",
    "turno": "tarde"
@@ -389,23 +311,10 @@
    "taxa": 41.0,
    "loja": "Lorizze",
    "nota": "4.9",
-   "vendas": 1901,
+   "vendas": 2006,
    "link_produto": "https://shopee.com.br/product/367507085/44014376749",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mv3fmkm2xla8b0",
    "turno": "noite"
-  },
-  {
-   "categoria": "sapatenis",
-   "produto": "Tênis Feminino Casual Kolosh Original Confortável Sapatênis Branco Academia Leve Anatômico",
-   "de": 200.31,
-   "por": 136.21,
-   "taxa": 32.0,
-   "loja": "Usee Brasil Sports",
-   "nota": "4.9",
-   "vendas": 345,
-   "link_produto": "https://shopee.com.br/product/1559054473/40518240254",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mvqgwtltst8h3b",
-   "turno": "manha"
   },
   {
    "categoria": "bota feminina",
@@ -418,20 +327,7 @@
    "vendas": 236,
    "link_produto": "https://shopee.com.br/product/323760756/4158008477",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "tenis masculino",
-   "produto": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
-   "de": 140.18,
-   "por": 79.9,
-   "taxa": 43.0,
-   "loja": " MISTERBOOT",
-   "nota": "4.6",
-   "vendas": 1287,
-   "link_produto": "https://shopee.com.br/product/324642050/20597347457",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "tenis infantil",
@@ -444,7 +340,7 @@
    "vendas": 752,
    "link_produto": "https://shopee.com.br/product/376576138/22998063620",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3anb1l1a0nv44",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "tenis feminino",
@@ -454,10 +350,23 @@
    "taxa": 43.0,
    "loja": "GiGiL",
    "nota": "5",
-   "vendas": 1194,
+   "vendas": 1249,
    "link_produto": "https://shopee.com.br/product/387348115/48416219605",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-ms172e55shdx30",
-   "turno": "tarde"
+   "turno": "noite"
+  },
+  {
+   "categoria": "tenis feminino",
+   "produto": "Tenis Vizzano Feminino Casual Moda 1444.100",
+   "de": 200.58,
+   "por": 142.41,
+   "taxa": 29.0,
+   "loja": "Krokodilus Oficial",
+   "nota": "5",
+   "vendas": 1264,
+   "link_produto": "https://shopee.com.br/product/324536294/21298000067",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mrpvjgt0vw2049",
+   "turno": "manha"
   },
   {
    "categoria": "tenis infantil",
@@ -467,10 +376,10 @@
    "taxa": 58.0,
    "loja": "KidstepCalcados",
    "nota": "4.9",
-   "vendas": 835,
+   "vendas": 793,
    "link_produto": "https://shopee.com.br/product/376576138/22293577075",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3anb1layd6dbf",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "tenis feminino",
@@ -483,7 +392,7 @@
    "vendas": 1176,
    "link_produto": "https://shopee.com.br/product/387348115/56256066862",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mru78teqjh8l4c",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "bota feminina",
@@ -496,10 +405,10 @@
    "vendas": 440,
    "link_produto": "https://shopee.com.br/product/387348115/17222082495",
    "imagem": "https://cf.shopee.com.br/file/a920373854fc2b8efc1814511f323a7a",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
-   "categoria": "sapatenis",
+   "categoria": "tenis infantil",
    "produto": "Tênis Infantil Menino Masculino Casual Sapatenis Infantil",
    "de": 105.53,
    "por": 58.04,
@@ -509,19 +418,110 @@
    "vendas": 1152,
    "link_produto": "https://shopee.com.br/product/287287585/23492477701",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98q-lm6hytak80mjaf",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "bota feminina",
+   "produto": "Coturno Feminino Falcucci  Bota Plataforma Tratorado Cano Curto",
+   "de": 99.41,
+   "por": 55.67,
+   "taxa": 44.0,
+   "loja": " MISTERBOOT",
+   "nota": "4.8",
+   "vendas": 235,
+   "link_produto": "https://shopee.com.br/product/324642050/20557599679",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-or8syzdny4ivcf",
    "turno": "noite"
   },
   {
-   "categoria": "tenis masculino",
-   "produto": "Kit 2 Tênis Polo Fran Sapatenis Masculino Casual Cano Baixo Miami",
-   "de": 130.79,
-   "por": 86.32,
-   "taxa": 34.0,
+   "categoria": "tenis infantil",
+   "produto": "Tenis Casual Infantil Masculino Funfy Menino 3475 Confortável e Leve.",
+   "de": 80.22,
+   "por": 36.9,
+   "taxa": 54.0,
+   "loja": "Funfy",
+   "nota": "4.9",
+   "vendas": 2629,
+   "link_produto": "https://shopee.com.br/product/320253389/18799096812",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m04t7ueqidex9e",
+   "turno": "manha"
+  },
+  {
+   "categoria": "bota feminina",
+   "produto": "Bota feminina Gigil Bico Quadrado Salto Médio Com Zíper e Stretch Estica Na Perna",
+   "de": 119.7,
+   "por": 76.61,
+   "taxa": 36.0,
+   "loja": "GiGiL",
+   "nota": "4.9",
+   "vendas": 274,
+   "link_produto": "https://shopee.com.br/product/387348115/19126697569",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk2gbwa1y1a9cd",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "bota feminina",
+   "produto": "Bota Feminina Lumiss Salto Alto Grosso Cano Curto Bico Quadrado Calce Fácil Zíper Confortável",
+   "de": 140.7,
+   "por": 99.9,
+   "taxa": 29.0,
+   "loja": "Lumiss",
+   "nota": "4.9",
+   "vendas": 323,
+   "link_produto": "https://shopee.com.br/product/323760756/19071764317",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn737ld7b5812",
+   "turno": "noite"
+  },
+  {
+   "categoria": "papete",
+   "produto": "Sandália Papete Infantil Menina Feminino Transparente Aranha Glitter Confortável Promoção juvenil",
+   "de": 65.53,
+   "por": 24.9,
+   "taxa": 62.0,
+   "loja": "Ortopasso",
+   "nota": "4.9",
+   "vendas": 909,
+   "link_produto": "https://shopee.com.br/product/346271016/43622486197",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820ls-mqyb1fcxy96ufb",
+   "turno": "manha"
+  },
+  {
+   "categoria": "tenis feminino",
+   "produto": "Tenis Feminino Lóris Casual Retro Estiloso Solado Macio Confortavel 727",
+   "de": 130.85,
+   "por": 92.9,
+   "taxa": 29.0,
+   "loja": "Lorizze",
+   "nota": "4.9",
+   "vendas": 923,
+   "link_produto": "https://shopee.com.br/product/367507085/44814487927",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mspo4kzi5ngkf3",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "tenis infantil",
+   "produto": "Tenis Infantil Menino Masculino Sapato Infantil Menino Tenis Infantil Masculino",
+   "de": 99.84,
+   "por": 63.9,
+   "taxa": 36.0,
+   "loja": "Club_Happy",
+   "nota": "5",
+   "vendas": 2629,
+   "link_produto": "https://shopee.com.br/product/499950777/22198012044",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-msy1v6auq5frc1",
+   "turno": "noite"
+  },
+  {
+   "categoria": "bota feminina",
+   "produto": "Bota Coturno Feminino Falcucci Blogueira Militar Tratorado Plataforma Confort",
+   "de": 89.79,
+   "por": 55.67,
+   "taxa": 38.0,
    "loja": " MISTERBOOT",
-   "nota": "4.6",
-   "vendas": 1306,
-   "link_produto": "https://shopee.com.br/product/324642050/19397295042",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lkqsiv3lpw8j7e",
+   "nota": "4.8",
+   "vendas": 370,
+   "link_produto": "https://shopee.com.br/product/324642050/8339037168",
+   "imagem": "https://cf.shopee.com.br/file/06483a6f8dec2cd0e3940eceb49a767f",
    "turno": "manha"
   }
  ]
