@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T13:29:40.206238+00:00",
-   "message_id": null,
-   "titulo": "PRO SONIN FICAR COMO",
-   "texto_original": "PRO SONIN FICAR COMO\n\nMagnésio Inositol 210g Body Action\n\nde 72,59 por 42,11 à vista\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1eU8hBt\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
-   "preco": 42.11,
-   "preco_de": 138.23,
-   "link_original": "https://www.mercadolivre.com.br/mineralvitamina-bodyaction-nutri-science-magnesio-e-inositol-taurina-melatonina-210g-em-po-sabor-maracuja-x-210g/p/MLB35959035",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/ClubeKotas/51480",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T10:29:40.373946-03:00"
-  },
-  {
    "ts": "2026-12-06T13:50:32.413353+00:00",
    "message_id": null,
    "titulo": "PRA COMEÇAR SEU NOVO HOBBY",
@@ -1064,6 +1049,16 @@
    "link_original": "https://www.mercadolivre.com.br/smart-tv-aoc-32-led-hd-32s515578g-roku-wifi-hdmi-dolby/up/MLBU3902332151",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51551"
+  },
+  {
+   "ts": "2026-12-07T12:39:43.778562+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Perfume Delina Exclusif Parfums de Marly 75ml Feminino",
+   "preco": 10.0,
+   "preco_de": 2669.85,
+   "link_original": "https://www.amazon.com.br/Exclusif-Parfums-Perfumes-pulverizador-Mulheres/dp/B07DRD4R2T",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/promonocontext/155207"
   }
  ]
 }
