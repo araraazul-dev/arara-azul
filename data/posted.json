@@ -1,57 +1,5 @@
 [
  {
-  "ts": "2026-12-05T13:13:09.999673+00:00",
-  "message_id": 255,
-  "titulo": "DÁ UMA CADEIRA PRA SUA MINA IRMÃO",
-  "texto_original": "DÁ UMA CADEIRA PRA SUA MINA IRMÃO\n\n🪑 Cadeira Escritório Executiva Relax Ergonômica\n\n🔥 POR 179,99\n\n⭐️Anúncio | ML\nhttps://meli.la/1dbvdnJ\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
-  "preco": 179.99,
-  "preco_de": null,
-  "link_original": "https://www.mercadolivre.com.br/cadeira-escritorio-executiva-diretor-relax-ergonomica-apoio-de-cabeca-oficial-webshop-preto/p/MLB45820838",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/ClubeKotas/51435"
- },
- {
-  "ts": "2026-12-05T13:13:12.237508+00:00",
-  "message_id": 256,
-  "titulo": "BÁSICA PRO DIA A DIA 👕",
-  "texto_original": "BÁSICA PRO DIA A DIA 👕\n\nCamiseta Básica Masculina Slim Koenig 100% Algodão Atacado\n\n💵 De R$ 49 por R$ 22 (-55%)\n🎟️ Cupom: SUPERPROMO35\n\n👉 https://meli.la/2L1jTQX",
-  "preco": 22.0,
-  "preco_de": 49.0,
-  "link_original": "https://www.mercadolivre.com.br/tommy-hilfiger-camiseta-masculina-preta-lg-original/up/MLBU5956143179",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "moda",
-  "fonte": "https://t.me/lobaopromo/220295"
- },
- {
-  "ts": "2026-12-05T13:13:14.265422+00:00",
-  "message_id": 257,
-  "titulo": "PRO DIA A DIA",
-  "texto_original": "PRO DIA A DIA\n\nTênis Kappa Run 200 Original\n\nDe: 169 | Por: R$63 pix 💵\n\nhttps://meli.la/2vWcez3",
-  "preco": 63.0,
-  "preco_de": 169.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-academia-masculino-corrida-musculacao-caminhada-treino/up/MLBU4745331221",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154594"
- },
- {
-  "ts": "2026-12-05T13:19:20.940425+00:00",
-  "message_id": 266,
-  "titulo": "Tênis Fila Spry Feminino",
-  "texto_original": "Tênis Fila Spry Feminino\n\nDe R$ 559 Por R$ 220 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1G9YWfV",
-  "preco": 220.0,
-  "preco_de": 559.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-fila-spry-feminino-original-academia-confortavel/up/MLBU4117250205",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154596"
- },
- {
   "ts": "2026-12-05T13:19:23.421292+00:00",
   "message_id": 267,
   "titulo": "Tênis Qix Combat Original",
@@ -34541,5 +34489,85 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221627"
+ },
+ {
+  "ts": "2026-12-07T18:01:48.064162+00:00",
+  "message_id": 2065,
+  "titulo": "MALA NOVA PRA PRÓXIMA VIAGEM 🧳",
+  "texto_original": "MALA NOVA PRA PRÓXIMA VIAGEM 🧳\n\nMala De Bordo Rígida Sweet Studio Em Abs\n\n💵 De R$ 347,99 por R$ 153,57 (-56%) no pix ou R$174,51 em outros meios\n🎟️ Cupom: LOOKDODIA\n\n👉 https://meli.la/2p8puKA",
+  "preco": 153.57,
+  "preco_de": 347.99,
+  "link_original": "https://meli.la/2p8puKA",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 55.9% (de R$347.99 por R$153.57, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221628"
+ },
+ {
+  "ts": "2026-12-07T18:02:00.092535+00:00",
+  "message_id": 2066,
+  "titulo": "É HORA DE ESVAZIAR AQUELA LISTA DE DESEJOS",
+  "texto_original": "É HORA DE ESVAZIAR AQUELA LISTA DE DESEJOS\n\nR$ 200 OFF acima de R$ 1599: KFMELI\n Válido na Lista, clique \"mostrar mais\": https://meli.la/1TmXZRk\n\n 15% OFF acima de R$ 149, limite R$ 40 OFF: MELI4J\n Válido na Lista, clique \"mostrar mais\": https://meli.la/2AsuSnA\n\n 15% OFF acima de R$ 159, limite R$ 30 OFF: 02MELI\n Válido na Lista, clique \"mostrar mais\": https://meli.la/2DLhDH4",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://meli.la/1TmXZRk",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221629"
+ },
+ {
+  "ts": "2026-12-07T18:02:00.092862+00:00",
+  "message_id": null,
+  "titulo": "A TV, O CELULAR OU A GELADEIRA QUE VOCÊ VIVE ADIANDO",
+  "texto_original": "A TV, O CELULAR OU A GELADEIRA QUE VOCÊ VIVE ADIANDO\n\nR$ 200 OFF acima de R$ 1599: KFMELI\nLista: https://mercadolivre.com/sec/2iV9F6h\n\nanúncio",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://mercadolivre.com/sec/2iV9F6h",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "nao consegui reler o preco na pagina da loja",
+   "sem referencia de preco: aprovado sem 'de' (nao reprova); postar so com de real"
+  ],
+  "de_fonte": "sem_referencia",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221630"
+ },
+ {
+  "ts": "2026-12-07T18:02:24.616913+00:00",
+  "message_id": 2067,
+  "titulo": "LITRÃO PRA LAVAR O CABELO ATÉ O ANO QUE VEM 🧴",
+  "texto_original": "LITRÃO PRA LAVAR O CABELO ATÉ O ANO QUE VEM 🧴\n\nShampoo L'Oréal Professionnel Absolut Repair 1L\n\n💵 De R$ 259,90 por R$ 148,99 (-43%) em até 7x sem juros\n\n👉 https://amzlink.to/az03VZVgmG3Dn",
+  "preco": 148.99,
+  "preco_de": 259.9,
+  "link_original": "https://amzlink.to/az03VZVgmG3Dn",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (amzlink.to)",
+   "queda de 42.7% (de R$259.90 por R$148.99, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/221631"
  }
 ]
