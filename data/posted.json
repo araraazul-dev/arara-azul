@@ -22552,5 +22552,25 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/promonocontext/155113"
+ },
+ {
+  "ts": "2026-12-07T10:18:51.809969+00:00",
+  "message_id": null,
+  "titulo": "PÓZINHO TU NÃO GOSTA NÉ?",
+  "texto_original": "PÓZINHO TU NÃO GOSTA NÉ?\n\n💪 ‍Creatina Hardcore Integralmédica 120 Cápsulas\n\n🔥 DE 78 | POR 29,99\n🔗 https://meli.la/2Dz2onY",
+  "preco": 29.99,
+  "preco_de": 78.0,
+  "link_original": "https://www.mercadolivre.com.br/creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un/p/MLB19540092",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 61.6% (de R$78.00 por R$29.99, referencia: post)",
+   "preco na pagina abaixo do post (R$26.37): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/140004"
  }
 ]
