@@ -22213,5 +22213,85 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221164"
+ },
+ {
+  "ts": "2026-12-07T03:51:53.972423+00:00",
+  "message_id": 806,
+  "titulo": "CABEÇA É UMA SÓ E ESSE AQUI TEM INMETRO 🪖",
+  "texto_original": "CABEÇA É UMA SÓ E ESSE AQUI TEM INMETRO 🪖\n\nCapacete Aberto PRO TORK New Liberty 3 Elite Fosco Azul Celeste Tam\n\n💵 R$ 92\n\n👉 https://amzlink.to/az0wav9bZ66QD",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B083PTHB5Q",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221169"
+ },
+ {
+  "ts": "2026-12-07T03:51:57.865717+00:00",
+  "message_id": null,
+  "titulo": "ESSA MESA DE JANTAR VAI SER SUA 🪑",
+  "texto_original": "ESSA MESA DE JANTAR VAI SER SUA 🪑\n\nMesa De Jantar Retangular De Madeira Maciça - 250 X 110 Cm\n\n💵 De R$ 3.168 por R$ 1.999 (-37%)\n\n👉 https://meli.la/2ynU97P",
+  "preco": 1999.0,
+  "preco_de": 3168.0,
+  "link_original": "https://www.mercadolivre.com.br/mesa-de-jantar-retangular-de-madeira-macica-250-x-110-cm/up/MLBU5744273994",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 36.9% (de R$3168.00 por R$1999.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221171"
+ },
+ {
+  "ts": "2026-12-07T03:52:01.658463+00:00",
+  "message_id": 807,
+  "titulo": "SUA VISITA MERECE COMER EM PRATO DE VERDADE 🍲",
+  "texto_original": "SUA VISITA MERECE COMER EM PRATO DE VERDADE 🍲\n\nJogo de Pratos Tramontina Magnólia em Porcelana Decorada 12 Peças\n\n💵 R$ 196\n\n👉 https://amzlink.to/az01R7x2ruGsK",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Pratos-Tramontina-Magn%C3%B3lia-Porcelana-Decorada/dp/B0D9C47CKD",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221172"
+ },
+ {
+  "ts": "2026-12-07T03:52:03.422806+00:00",
+  "message_id": null,
+  "titulo": "PRA TU FAZER A FESTA",
+  "texto_original": "PRA TU FAZER A FESTA\n\n🥂 Salton Espumante Moscatel 750mL\n\n🔥 DE 37,61 | POR 28,88\n🔗 https://amzn.divulgador.link/b6ji6rtZ",
+  "preco": 28.88,
+  "preco_de": 37.61,
+  "link_original": "https://www.amazon.com.br/Salton-Espumante-Moscatel-750Ml/dp/B07XLMJBWQ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 23.2% (de R$37.61 por R$28.88, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139996"
  }
 ]
