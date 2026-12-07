@@ -1,8 +1,26 @@
 {
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "tabelas": {
   "zaffari": "06/12/2026"
  },
- "consultas": 206,
- "candidatos": []
+ "consultas": 352,
+ "candidatos": [
+  {
+   "produto": "Loção de Limpeza Leite de Colônia Original 200ml",
+   "marca": "",
+   "preco_ref": 10.8,
+   "fontes_ref": {
+    "zaffari": 10.8
+   },
+   "link_ref": "https://www.zaffari.com.br/locao-de-limpeza-leite-de-colonia-original-200ml-1118114/p",
+   "shopee_nome": "Loção de Limpeza Leite de Colônia Final Fantástic 200ml",
+   "shopee_preco": 9.29,
+   "desconto_pct": 14.0,
+   "extrema": false,
+   "shopee_loja": "Qualidoc Farmácia Digital",
+   "shopee_nota": "5",
+   "link_produto": "https://shopee.com.br/product/1050887704/58266756865",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82599-ms7s4p5153wle3"
+  }
+ ]
 }
