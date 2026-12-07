@@ -44,12 +44,55 @@ DRY_RUN = os.environ.get("CURADORIA_DRY_RUN", "").strip() == "1" or not (BOT_TOK
 
 # ---------------------------------------------------------------- util http
 
+def _acesso_amazon_ok():
+    """Regra dela (07/12, 74232342): Amazon so 1 vez a cada 30 min, em lote (janela de 3 min),
+    e para em bloqueio. Estado em data/acesso_limite.json."""
+    import time as _t
+    p = os.path.join(ROOT, "data", "acesso_limite.json")
+    try:
+        st = json.load(open(p))
+    except Exception:
+        st = {}
+    agora = _t.time()
+    a = st.get("amazon", {})
+    if a.get("bloqueado_ate", 0) > agora:
+        return False
+    ini = a.get("inicio", 0)
+    if agora - ini < 180:
+        return True            # ainda no mesmo lote
+    if agora - ini >= 1800:
+        st["amazon"] = {"inicio": agora}
+        try:
+            json.dump(st, open(p, "w"))
+        except Exception:
+            pass
+        return True
+    return False
+
+
+def amazon_bloqueou():
+    import time as _t
+    p = os.path.join(ROOT, "data", "acesso_limite.json")
+    try:
+        st = json.load(open(p))
+    except Exception:
+        st = {}
+    st["amazon"] = {"inicio": st.get("amazon", {}).get("inicio", 0), "bloqueado_ate": _t.time() + 1800}
+    try:
+        json.dump(st, open(p, "w"))
+    except Exception:
+        pass
+
+
 def fetch(url, method="GET", timeout=15, max_redirects=5):
     """Baixa uma URL seguindo redirects. Retorna (url_final, status, corpo_texto)."""
     # regra dela (07/12, 74230382): NAO abrir/consultar o Mercado Livre em loop. Nenhum request
     # automatico a mercadolivre/mercadolibre/meli.la; o item segue so com os dados do post.
     if re.search(r"mercadoli(vre|bre)\.com|meli\.la", url or "", re.I):
         return url, 0, ""
+    if re.search(r"amazon\.com\.br|amzn\.|amzlink\.to|amazn\.pro|link\.amazon", url or "", re.I):
+        if not _acesso_amazon_ok():
+            return url, 0, ""
     current = url
     for _ in range(max_redirects + 1):
         req = urllib.request.Request(current, method=method,
@@ -478,6 +521,8 @@ def verify(post, cfg):
 
     nao_abriu = False
     if status != 200:
+        if eh_amazon and status in (429, 503):
+            amazon_bloqueou()   # throttling/captcha: para por 30 min, sem insistir
         if eh_amazon:
             # regra dela (05/12): a Amazon bloqueia robo; quando nao da pra
             # conferir vendedor/avaliacao, posta mesmo assim
