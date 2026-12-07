@@ -24502,5 +24502,25 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/urubupromo/44920"
+ },
+ {
+  "ts": "2026-12-07T12:06:07.964517+00:00",
+  "message_id": null,
+  "titulo": "PRA VOCÊ QUE JOGA NO MONITOR VELHO 🖥️",
+  "texto_original": "PRA VOCÊ QUE JOGA NO MONITOR VELHO 🖥️\ne ainda culpa o ping\n\nMonitor Gamer Phillips 24\" Evnia IPS 144Hz 0.5ms Wide Fullhd Preto\n\n💵 De R$ 1.000 por R$ 477 (-52%)\n🎟️ Resgate o cupom: OFERTATECHCASA\n\n👉 https://meli.la/2rLCvPM",
+  "preco": 477.0,
+  "preco_de": 1000.0,
+  "link_original": "https://www.mercadolivre.com.br/monitor-gamer-phillips-24-evnia-ips-144hz-05ms-wide-fullhd-preto-127220v/p/MLB67306384",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 52.3% (de R$1000.00 por R$477.00, referencia: post)",
+   "preco na pagina diverge do post (R$530.68 vs R$477.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221275"
  }
 ]
