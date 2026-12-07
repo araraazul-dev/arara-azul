@@ -71,4 +71,11 @@ Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a p
 - Amazon: acesso no máximo 1 lote a cada 30 min; para em throttling/captcha/bloqueio.
 - AliExpress: loja conhecida (ela é afiliada). Links s.click.aliexpress.com gerados pelo gerador do portal de afiliados dela (portals.aliexpress.com, Link Generator), por navegador em nuvem.
 
-Ultima revisao: 07/12 14:03 BRT
+## Reprovados, nao-posts e slot vazio (07/12, via Maitê)
+- Reprovados nao geram mensagem por item: vao para data/reprovados_log.jsonl e sai no maximo 1 resumo por slot no grupo adm (data/reprovados_resumo.json).
+- Todo item aprovado que nao foi postado tem o motivo gravado em data/naopost_log.jsonl (duplicado, ML sem acesso, foto, sem link).
+- Nunca fechar slot vazio: sem entrega util do organizador, buscar candidatos nos pools dos especialistas (Shopee, AliExpress via portal, Amazon em lote), ate 10 melhores com foto.
+- Foto sempre com fundo externo removido; foto rejeitada por qualidade: Google Imagens (mesmo modelo). Relogio: pulseira nunca cortada.
+- Varredura Shein (aprovada): data/shein_varredura.json, 31 lojas, itens com selo >=40%; lista nao traz "de" real, so por e %.
+
+Ultima revisao: 07/12 18:05 BRT
