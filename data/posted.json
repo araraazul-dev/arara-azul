@@ -32337,5 +32337,42 @@
   "de_fonte": "post",
   "topico_sugerido": "bazar",
   "fonte": "https://t.me/gatunopromos/140093"
+ },
+ {
+  "ts": "2026-12-07T15:40:42.467943+00:00",
+  "message_id": 1419,
+  "titulo": "UM HOMEM SEM UMA DESSA É APENAS UM GAROTO",
+  "texto_original": "UM HOMEM SEM UMA DESSA É APENAS UM GAROTO\n\nParafusadeira Furadeira 48V 2 Baterias Com Maleta e Acessórios\n\nde 149,99 por 95,00 no pix\nou 100,00 em até 6x sem juros\nhttps://link.amazon/B04pXq3Sf",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://amzlinks.in/B04pXq3Sf",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abre (HTTP sem resposta)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46969"
+ },
+ {
+  "ts": "2026-12-07T15:40:51.783799+00:00",
+  "message_id": null,
+  "titulo": "AGORA VOCÊ MONTA O GUARDA-ROUPA SEM CHAMAR O CUNHADO 🔌",
+  "texto_original": "AGORA VOCÊ MONTA O GUARDA-ROUPA SEM CHAMAR O CUNHADO 🔌\n\nParafusadeira Furadeira 48V 2 Baterias Com Maleta e Acessórios\n\n💵 De R$ 149,99 por R$ 95,00 (-37%) no Pix ou 100,00 em 6x sem juros\n\n👉 https://amzlink.to/az0hazmuhjsdR",
+  "preco": 95.0,
+  "preco_de": 149.99,
+  "link_original": "https://www.amazon.com.br/dp/B0GMYQN74L",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 36.7% (de R$149.99 por R$95.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "unhas",
+  "fonte": "https://t.me/lobaopromo/221524"
  }
 ]
