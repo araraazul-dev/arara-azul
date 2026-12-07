@@ -22749,5 +22749,45 @@
   "de_fonte": "post",
   "topico_sugerido": "makes",
   "fonte": "https://t.me/lobaopromo/221202"
+ },
+ {
+  "ts": "2026-12-07T10:48:43.748373+00:00",
+  "message_id": null,
+  "titulo": "ENTREGA MAIS QUE MUITAS MARCAS CARAS!",
+  "texto_original": "ENTREGA MAIS QUE MUITAS MARCAS CARAS!\n\nEudora Siàge Hair-Plastia Máscara Capilar 250g\n- selecione Programe e Poupe (cancele quando quiser)\n\nde 85,99 por 35,91 à vista\nhttps://link.amazon/B02CBqSbE",
+  "preco": 35.91,
+  "preco_de": 85.99,
+  "link_original": "https://www.amazon.com.br/Si%C3%A0ge-M%C3%A1scara-Capilar-Hair-Plastia-250G/dp/B09HW92VTZ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 58.2% (de R$85.99 por R$35.91, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/46905"
+ },
+ {
+  "ts": "2026-12-07T10:48:51.329158+00:00",
+  "message_id": null,
+  "titulo": "Panela De Pressão Elétrica 5l Nutripro Preta Midea Cor Preto 127v",
+  "texto_original": "Panela De Pressão Elétrica 5l Nutripro Preta Midea Cor Preto 127v\n\nPor R$ 359 no pix 💵\n\nLoja verificada ELETROSID no ML:\nhttps://meli.la/1Ukjte7",
+  "preco": 359.0,
+  "preco_de": 399.0,
+  "link_original": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-5l-nutripro-preta-midea-cor-preto/p/MLB53602800",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 10.0% (de R$399.00 por R$359.00, referencia: outros sites R$399-531)",
+   "preco na pagina confere com o post (R$359.91)"
+  ],
+  "de_fonte": "outros sites R$399-531",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/promonocontext/155122"
  }
 ]
