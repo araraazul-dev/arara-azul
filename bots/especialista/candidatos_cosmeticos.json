@@ -1,10 +1,131 @@
 {
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "tabelas": {
   "sephora": "06/12/2026",
   "panvel": "2026-12-06",
   "zaffari": "06/12/2026"
  },
- "consultas": 183,
- "candidatos": []
+ "consultas": 382,
+ "candidatos": [
+  {
+   "produto": "Agua Autobronzeadora Panvel Glow Escuro 150ml",
+   "marca": "",
+   "preco_ref": 76.99,
+   "fontes_ref": {
+    "panvel": 76.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/agua-autobronzeadora-panvel-glow-escuro-150ml/p-88608",
+   "shopee_nome": "Agua Autobronzeadora Panvel Glow Escuro 150ml",
+   "shopee_preco": 62.99,
+   "desconto_pct": 18.2,
+   "extrema": false,
+   "shopee_loja": "Panvel Farmácias",
+   "shopee_nota": "4.6",
+   "link_produto": "https://shopee.com.br/product/1609010660/58211222842",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qy-mok08c8tjjt867"
+  },
+  {
+   "produto": "Agua Autobronzeadora Panvel Glow Médio 150ml",
+   "marca": "",
+   "preco_ref": 59.99,
+   "fontes_ref": {
+    "panvel": 59.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/agua-autobronzeadora-panvel-glow-medio-150ml/p-95253",
+   "shopee_nome": "Agua Autobronzeadora Panvel Glow Médio 150ml",
+   "shopee_preco": 42.99,
+   "desconto_pct": 28.3,
+   "extrema": false,
+   "shopee_loja": "Panvel Farmácias",
+   "shopee_nota": "5",
+   "link_produto": "https://shopee.com.br/product/1609010660/58200495996",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-mgcdm3p7gr2k00"
+  },
+  {
+   "produto": "Desodorante Aerosol Dove Men Sem Perfume 150ml",
+   "marca": "",
+   "preco_ref": 23.99,
+   "fontes_ref": {
+    "panvel": 23.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/desodorante-aerosol-dove-men-sem-perfume-150ml/p-594590",
+   "shopee_nome": "Desodorante Aerosol Dove Men+Care Sem Perfume Pele Sensível 72h 150ml",
+   "shopee_preco": 14.59,
+   "desconto_pct": 39.2,
+   "extrema": false,
+   "shopee_loja": "Farmacia Indiana",
+   "shopee_nota": "5",
+   "link_produto": "https://shopee.com.br/product/1648150131/58256576951",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mt9ktugt3e9ufe"
+  },
+  {
+   "produto": "Loção Autobronzeadora Panvel Glow Escuro 120g",
+   "marca": "",
+   "preco_ref": 44.99,
+   "fontes_ref": {
+    "panvel": 44.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/locao-autobronzeadora-panvel-glow-escuro-120g/p-113933",
+   "shopee_nome": "Loção Autobronzeadora Panvel Glow Escuro 120g",
+   "shopee_preco": 32.99,
+   "desconto_pct": 26.7,
+   "extrema": false,
+   "shopee_loja": "Panvel Farmácias",
+   "shopee_nota": "4.9",
+   "link_produto": "https://shopee.com.br/product/1609010660/23199169496",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823p0-mozibznbpuz20e"
+  },
+  {
+   "produto": "Loção Autobronzeadora Panvel Glow Médio 120g",
+   "marca": "",
+   "preco_ref": 32.99,
+   "fontes_ref": {
+    "panvel": 32.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/locao-autobronzeadora-panvel-glow-medio-120g/p-447250",
+   "shopee_nome": "Loção Autobronzeadora Panvel Glow Médio 120g",
+   "shopee_preco": 22.99,
+   "desconto_pct": 30.3,
+   "extrema": false,
+   "shopee_loja": "Panvel Farmácias",
+   "shopee_nota": "4.9",
+   "link_produto": "https://shopee.com.br/product/1609010660/58200496120",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zk-mj5tju8ai8zp0c"
+  },
+  {
+   "produto": "Loção De Limpeza Leite De Colônia Original 200ml",
+   "marca": "",
+   "preco_ref": 10.8,
+   "fontes_ref": {
+    "panvel": 10.49,
+    "zaffari": 10.8
+   },
+   "link_ref": "https://www.zaffari.com.br/locao-de-limpeza-leite-de-colonia-original-200ml-1118114/p",
+   "shopee_nome": "Loção de Limpeza Leite de Colônia Final Fantástic 200ml",
+   "shopee_preco": 9.29,
+   "desconto_pct": 14.0,
+   "extrema": false,
+   "shopee_loja": "Qualidoc Farmácia Digital",
+   "shopee_nota": "5",
+   "link_produto": "https://shopee.com.br/product/1050887704/58266756865",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82599-ms7s4p5153wle3"
+  },
+  {
+   "produto": "Água  Autobronzeadora Skelt 150ml",
+   "marca": "",
+   "preco_ref": 119.99,
+   "fontes_ref": {
+    "panvel": 119.99
+   },
+   "link_ref": "https://www.panvel.com/panvel/agua-autobronzeadora-skelt-150ml/p-117301",
+   "shopee_nome": "Água Autobronzeadora 150ML - Skelt",
+   "shopee_preco": 110.42,
+   "desconto_pct": 8.0,
+   "extrema": false,
+   "shopee_loja": "Skelt Cosmetics",
+   "shopee_nota": "4.9",
+   "link_produto": "https://shopee.com.br/product/1542778484/23899136176",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f6-mgi9xtqedb7w9e"
+  }
+ ]
 }
