@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T13:28:00.631996+00:00",
-   "message_id": null,
-   "titulo": "JOGA FORA AS DO ELÁSTICO FROUXO 🩲",
-   "texto_original": "JOGA FORA AS DO ELÁSTICO FROUXO 🩲\n\nKit 10 Cuecas Boxer Lupo Algodão Confortável Box Original\n\n💵 De R$ 449 por R$ 161 (-64%)\n🎟️ Cupom: 9LMELI\n\n👉 https://meli.la/1VwGpg3",
-   "preco": 161.0,
-   "preco_de": 449.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-4-cuecas-boxer-polo-wear-microfibra-poliamida-masculina/up/MLBU5949128167",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220745",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T10:28:12.620344-03:00"
-  },
-  {
    "ts": "2026-12-06T13:28:08.903677+00:00",
    "message_id": null,
    "titulo": "VAI FICAR GRANDÃO 💪",
@@ -1079,6 +1064,16 @@
    "link_original": "https://www.mercadolivre.com.br/smart-tv-aoc-32-led-hd-32s515578g-roku-wifi-hdmi-dolby/up/MLBU3902332151",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155185"
+  },
+  {
+   "ts": "2026-12-07T12:29:37.929229+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "BOTA NO QUARTO PRA VER SUA SERIE EM PAZ",
+   "preco": 775.16,
+   "preco_de": 2054.0,
+   "link_original": "https://www.mercadolivre.com.br/smart-tv-aoc-32-led-hd-32s515578g-roku-wifi-hdmi-dolby/up/MLBU3902332151",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/140041"
   }
  ]
 }
