@@ -26327,5 +26327,45 @@
   "de_fonte": "outros sites R$882-1521",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/155211"
+ },
+ {
+  "ts": "2026-12-07T12:40:38.381940+00:00",
+  "message_id": null,
+  "titulo": "Tênis Qix 90s Og Damascena Unissex",
+  "texto_original": "Tênis Qix 90s Og Damascena Unissex\n\nDe R$ 400 Por R$ 180 💵\nUse o Cupom: LOOKDODIA 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2UeZVoc",
+  "preco": 180.0,
+  "preco_de": 400.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-qix-90s-og-damascena-unissex/up/MLBU4003597795",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 55.0% (de R$400.00 por R$180.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155212"
+ },
+ {
+  "ts": "2026-12-07T12:40:39.436573+00:00",
+  "message_id": null,
+  "titulo": "ROUPA DE NENÉM TEM Q LAVAR SEPARADO EM",
+  "texto_original": "ROUPA DE NENÉM TEM Q LAVAR SEPARADO EM\n\nKit Vida Macia\n\nde 42,20 por 29,59 à vista\nhttps://link.amazon/B0158X9UB",
+  "preco": 29.59,
+  "preco_de": 42.2,
+  "link_original": "https://www.amazon.com.br/dp/B08HK41RHJ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 29.9% (de R$42.20 por R$29.59, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46927"
  }
 ]
