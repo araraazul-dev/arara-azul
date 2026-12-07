@@ -1,7 +1,8 @@
 {
  "slot": "07/12 18:30",
  "cont": {
-  "loja fora da base": 3
+  "loja fora da base": 4,
+  "outro": 1
  },
- "lido_ate": 11308
+ "lido_ate": 11795
 }

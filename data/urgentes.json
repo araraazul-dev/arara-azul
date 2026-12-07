@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-07T12:09:57.158501+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PRA TE AJUDAR NAS METAS",
-   "preco": 88.31,
-   "preco_de": 330.0,
-   "link_original": "https://www.mercadolivre.com.br/suplemento-proteico-cleanpro-whey-chocolate-450g-nutrify/up/MLBU2626615089",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/140035"
-  },
-  {
-   "ts": "2026-12-07T12:10:01.120005+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PRA VOCÊ QUE JURA QUE VAI TREINAR SEGUNDA 💪",
-   "preco": 88.31,
-   "preco_de": 330.0,
-   "link_original": "https://www.mercadolivre.com.br/suplemento-proteico-cleanpro-whey-chocolate-450g-nutrify/up/MLBU2626615089",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/221278"
-  },
-  {
    "ts": "2026-12-07T12:19:43.966348+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "Stanley Copo Quencher Cream 1.18L",
@@ -999,6 +979,26 @@
    "link_original": "https://meli.la/1Zntgnj",
    "marketplace": "outro",
    "fonte": "https://t.me/ClubeKotas/51661"
+  },
+  {
+   "ts": "2026-12-07T21:57:45.209648+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "🥉 SEU CABELO AINDA TEM SALVAÇÃO...",
+   "preco": 20.46,
+   "preco_de": 59.9,
+   "link_original": "https://link.amazon/B0cMB1BFq",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/urubupromo/44949"
+  },
+  {
+   "ts": "2026-12-07T21:58:43.232441+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "FILA PRA CORRIDA",
+   "preco": 159.0,
+   "preco_de": 399.0,
+   "link_original": "https://meli.la/2dHWCvD",
+   "marketplace": "outro",
+   "fonte": "https://t.me/ClubeKotas/51668"
   }
  ]
 }
