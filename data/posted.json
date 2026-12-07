@@ -32494,5 +32494,45 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/ClubeKotas/51605"
+ },
+ {
+  "ts": "2026-12-07T15:46:00.031937+00:00",
+  "message_id": 1430,
+  "titulo": "ADEUS VASSOURA, ESSE AQUI ASSOPRA TUDO 🍃",
+  "texto_original": "ADEUS VASSOURA, ESSE AQUI ASSOPRA TUDO 🍃\n\nSoprador de Folhas sem Fio Craftsman V20, 300 km/h\n\n💵 R$ 264 no app\n🎟️ Resgate o cupom no anúncio\n\n👉 https://amzlink.to/az0sp204ZryXC",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B07MFD673S",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221527"
+ },
+ {
+  "ts": "2026-12-07T15:46:09.394308+00:00",
+  "message_id": null,
+  "titulo": "COOKTOP OFICIAL DO POBRE",
+  "texto_original": "COOKTOP OFICIAL DO POBRE\n\nFogão Elétrico Portátil Elgin Cooktop 2 Bocas 110v\n\nde 129,90 por 64,29 no pix\nou 67,67 em até 5x sem juros\nhttps://link.amazon/B00x0CVs9",
+  "preco": 64.29,
+  "preco_de": 129.9,
+  "link_original": "https://www.amazon.com.br/dp/B0DCM31SDG",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 50.5% (de R$129.90 por R$64.29, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46971"
  }
 ]
