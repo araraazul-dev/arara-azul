@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T13:27:58.313516+00:00",
-   "message_id": null,
-   "titulo": "BORA CONSTRUIR ESSA MASSA MUSCULAR 💪",
-   "texto_original": "BORA CONSTRUIR ESSA MASSA MUSCULAR 💪\n\nCreatina Dark Lab Premium Pure em pó Sem sabor x 300g\n\n💵 De R$ 78 por R$ 28 (-64%)\n\n👉 https://meli.la/14KCvYc",
-   "preco": 28.0,
-   "preco_de": 78.0,
-   "link_original": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-300g/p/MLB19506691",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "farmacia",
-   "fonte": "https://t.me/lobaopromo/220744",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T10:28:12.620344-03:00"
-  },
-  {
    "ts": "2026-12-06T13:28:00.631996+00:00",
    "message_id": null,
    "titulo": "JOGA FORA AS DO ELÁSTICO FROUXO 🩲",
@@ -1084,6 +1069,16 @@
    "link_original": "https://www.amazon.com.br/dp/B07NDYX5W4",
    "marketplace": "amazon",
    "fonte": "https://t.me/promonocontext/155178"
+  },
+  {
+   "ts": "2026-12-07T12:25:02.654730+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Smart Tv Aoc 32 Led Hd 32s5155/78g Roku Wifi Hdmi Dolby",
+   "preco": 775.0,
+   "preco_de": 2054.0,
+   "link_original": "https://www.mercadolivre.com.br/smart-tv-aoc-32-led-hd-32s515578g-roku-wifi-hdmi-dolby/up/MLBU3902332151",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155185"
   }
  ]
 }
