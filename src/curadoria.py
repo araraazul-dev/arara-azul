@@ -528,8 +528,9 @@ def verify(post, cfg):
         # tipica (1o quartil) e referencia valida de desconto; so conta se for maior que o preco
         try:
             fx = outros_sites_faixa(nome_ref)
-        except Exception:
+        except Exception as _e:
             fx = None
+            det["outros_sites_erro"] = str(_e)[:80]
         if fx and fx[0] > por_ref:
             cands_ref.append((fx[0], "outros sites R$%.0f-%.0f" % fx))
     if cands_ref:
@@ -616,10 +617,14 @@ def explica(motivos, det):
     por = det.get("por")
     pr = ("R$ %.2f" % por).replace(".", ",") if por else "o preco"
     r = re.search(r"outros sites r\$(\d+)-(\d+)", m)
-    if "nao esta abaixo de nenhuma" in m and r:
-        return "%s nao e menor que o preco em outros sites (R$ %s a R$ %s)" % (pr, r.group(1), r.group(2))
+    if "nao esta abaixo de nenhuma" in m:
+        if r:
+            return "%s nao e menor que o preco em outros sites (R$ %s a R$ %s)" % (pr, r.group(1), r.group(2))
+        return "%s nao e menor que as referencias achadas, entao nao ha desconto real" % pr
+    if det.get("outros_sites_erro"):
+        return "sem preco de comparacao: a consulta a outros sites falhou, so post/anuncio/historico foram conferidos"
     if "sem referencia" in m or "desconto nao calculado" in m:
-        return "sem preco de comparacao em nenhuma das 5 fontes"
+        return "sem preco de comparacao no post, anuncio, tabelas, historico ou outros sites"
     if "sem queda real" in m:
         return "o preco nao caiu em relacao ao preco anterior"
     if "vendedor fraco" in m:
