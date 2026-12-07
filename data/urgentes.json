@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T21:18:31.323163+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Tênis Vizzano Feminino",
-   "preco": 96.0,
-   "preco_de": 240.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-vizzano-feminino-1455-102/up/MLBU3911127182",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/155048"
-  },
-  {
-   "ts": "2026-12-06T21:18:38.661128+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "FACILITA TEU OMELETE",
-   "preco": 19.49,
-   "preco_de": 64.29,
-   "link_original": "https://www.mercadolivre.com.br/mixer-eletrico-portatil-2-em-1-recarregavel-potente-misturador-de-bebidas-e-ovos-3-velocidades-usb-batedor-e-fue-fouet-woosh/p/MLB20306137",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139925"
-  },
-  {
    "ts": "2026-12-06T21:19:46.538069+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "ACABOU A DESCULPA DE ODIAR BATER OVO 🔌",
@@ -999,6 +979,26 @@
    "link_original": "https://meli.la/2k99ADd",
    "marketplace": "outro",
    "fonte": "https://t.me/lobaopromo/221737"
+  },
+  {
+   "ts": "2026-12-07T20:27:07.990864+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRA DEIXAR SEU NIKE LIMPINHO",
+   "preco": 29.0,
+   "preco_de": 4999.0,
+   "link_original": "https://meli.la/1aAiD8H",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155563"
+  },
+  {
+   "ts": "2026-12-07T20:27:43.502702+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Sandrini Aero Run (4 Cores)",
+   "preco": 39.0,
+   "preco_de": 149.0,
+   "link_original": "https://meli.la/1FpG1hz",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155564"
   }
  ]
 }

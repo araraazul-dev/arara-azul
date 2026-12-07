@@ -1,57 +1,5 @@
 [
  {
-  "ts": "2026-12-05T16:22:30.362515+00:00",
-  "message_id": null,
-  "titulo": "Tênis Skechers Max Cushioning Endeavour Masculino",
-  "texto_original": "Tênis Skechers Max Cushioning Endeavour Masculino\n\nDe R$ 640 Por R$ 346 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1PzDF1W",
-  "preco": 346.0,
-  "preco_de": 640.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-skechers-max-cushioning-endeavour-masculino-corrida/up/MLBU4864531227",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154688"
- },
- {
-  "ts": "2026-12-05T16:22:34.344143+00:00",
-  "message_id": 365,
-  "titulo": "FAZ SEUS 5 LITROS DE FRANGO FAZ",
-  "texto_original": "FAZ SEUS 5 LITROS DE FRANGO FAZ\n\nAir Fryer Dako 5L Inox Digital 1700W\n\n🎟 Cupom: LARCONECTADO\npor 209,25 à vista\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2vftqHg\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
-  "preco": 209.25,
-  "preco_de": null,
-  "link_original": "https://www.mercadolivre.com.br/air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente/p/MLB37950056",
-  "marketplace": "ml",
-  "veredito": "reprovado",
-  "topico_sugerido": "domesticos",
-  "fonte": "https://t.me/ClubeKotas/51450"
- },
- {
-  "ts": "2026-12-05T16:26:53.305178+00:00",
-  "message_id": 366,
-  "titulo": "🥉 PERFUME OFICIAL DA MULHER FIEL",
-  "texto_original": "🥉 PERFUME OFICIAL DA MULHER FIEL\n\nPerfume Sedutor Árabe Sabah 100ml Original\n\n🎟 Cupom: MELIDK\npor 106,85 no pix\nhttps://meli.la/2PPb2gH",
-  "preco": 106.85,
-  "preco_de": null,
-  "link_original": "https://www.mercadolivre.com.br/perfume-sedutor-arabe-sabah-100ml-original-feminino/up/MLBU3507022583",
-  "marketplace": "ml",
-  "veredito": "reprovado",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/urubupromo/44845"
- },
- {
-  "ts": "2026-12-05T16:26:54.110008+00:00",
-  "message_id": null,
-  "titulo": "Tênis Oakley Battle Masculino",
-  "texto_original": "Tênis Oakley Battle Masculino\n\nDe R$ 600 Por R$ 240 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/31Zewok",
-  "preco": 240.0,
-  "preco_de": 600.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-battle-masculino-oakley-liso-42-br/up/MLBU3816640830",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154690"
- },
- {
   "ts": "2026-12-05T16:31:08.505889+00:00",
   "message_id": null,
   "titulo": "PRA LEVAR SUA COISINHAS 💻",
@@ -36129,5 +36077,85 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/155561"
+ },
+ {
+  "ts": "2026-12-07T20:26:59.272721+00:00",
+  "message_id": null,
+  "titulo": "Brigadeiro de Colher Flormel Zero Açúcar 200g",
+  "texto_original": "Brigadeiro de Colher Flormel Zero Açúcar 200g\n\nDe R$ 29 Por R$ 14 no Pix 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/WNDSr4",
+  "preco": 14.0,
+  "preco_de": 29.0,
+  "link_original": "https://www.amazon.com.br/Brigadeiro-Colher-Flormel-200-gramas/dp/B0B6LG6C73",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 51.7% (de R$29.00 por R$14.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/promonocontext/155562"
+ },
+ {
+  "ts": "2026-12-07T20:27:07.991944+00:00",
+  "message_id": null,
+  "titulo": "PRA DEIXAR SEU NIKE LIMPINHO",
+  "texto_original": "PRA DEIXAR SEU NIKE LIMPINHO\n\nDe R$ 47 Por R$ 29 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1aAiD8H",
+  "preco": 29.0,
+  "preco_de": 4999.0,
+  "link_original": "https://meli.la/1aAiD8H",
+  "marketplace": "outro",
+  "veredito": "ok",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 99.4% (de R$4999.00 por R$29.00, referencia: historico)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base, mas queda real de 99.4% contra a referencia: aprovada"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155563"
+ },
+ {
+  "ts": "2026-12-07T20:27:21.610483+00:00",
+  "message_id": null,
+  "titulo": "GOSTOSINHO E PERIGOSO",
+  "texto_original": "GOSTOSINHO E PERIGOSO\n\n🥃 Jack Daniel's Apple Tennessee Whiskey 700ml\n\n🔥 DE 144,90 | POR 79,91 no Pix\n🔗 https://amzn.divulgador.link/g2R7c2pb",
+  "preco": 79.91,
+  "preco_de": 144.9,
+  "link_original": "https://www.amazon.com.br/Whisky-Jack-Daniels-Apple-americano/dp/B07T9LP2C3",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 44.9% (de R$144.90 por R$79.91, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140168"
+ },
+ {
+  "ts": "2026-12-07T20:27:43.503783+00:00",
+  "message_id": null,
+  "titulo": "Tênis Sandrini Aero Run (4 Cores)",
+  "texto_original": "Tênis Sandrini Aero Run (4 Cores)\n\nDe R$ 149 por R$ 39 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1FpG1hz",
+  "preco": 39.0,
+  "preco_de": 149.0,
+  "link_original": "https://meli.la/1FpG1hz",
+  "marketplace": "outro",
+  "veredito": "ok",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 73.8% (de R$149.00 por R$39.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base, mas queda real de 73.8% contra a referencia: aprovada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155564"
  }
 ]
