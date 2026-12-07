@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T15:46:12.565494+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "O POBRE CUIDA DA SUA SAÚDE",
-   "preco": 36.79,
-   "preco_de": 96.81,
-   "link_original": "https://www.mercadolivre.com.br/medidor-de-pressao-digital-uso-profissional-automatico-residencial-pressao-de-braco-bracadeira-pulso-manguito-ajustavel-memoria-leitura-portatil-pares/p/MLB65272812",
-   "marketplace": "ml",
-   "fonte": "https://t.me/pobres/46881"
-  },
-  {
-   "ts": "2026-12-06T16:04:50.997535+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "16 PEÇAS NESSE PREÇO É LOUCURA 🥘",
-   "preco": 359.0,
-   "preco_de": 899.0,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-panelas-tuut-ecoglide-com-grill-16-pecas-antiaderente-ceramica-para-inducao/p/MLB78877115",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220840"
-  },
-  {
    "ts": "2026-12-06T16:17:17.812591+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "TUDO SEM FURO",
@@ -999,6 +979,26 @@
    "link_original": "https://www.amazon.com.br/dp/B075Y73SDV",
    "marketplace": "amazon",
    "fonte": "https://t.me/ClubeKotas/51600"
+  },
+  {
+   "ts": "2026-12-07T15:44:57.653974+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "MEIA VEIA CHEIA DE BURACO E VC NÃO TROCA",
+   "preco": 68.39,
+   "preco_de": 179.22,
+   "link_original": "https://www.mercadolivre.com.br/kit-6-pares-meias-lupo-algodao-cano-medio-alto-original/up/MLBU1714154995",
+   "marketplace": "ml",
+   "fonte": "https://t.me/pobres/46970"
+  },
+  {
+   "ts": "2026-12-07T15:45:10.624044+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "DEDÃO DE FORA SÓ NO CHINELO 🧦",
+   "preco": 68.39,
+   "preco_de": 179.22,
+   "link_original": "https://www.mercadolivre.com.br/kit-6-pares-meias-lupo-algodao-cano-medio-alto-original/up/MLBU1714154995",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221526"
   }
  ]
 }
