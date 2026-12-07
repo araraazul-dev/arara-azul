@@ -1,31 +1,5 @@
 [
  {
-  "ts": "2026-12-05T13:13:02.928942+00:00",
-  "message_id": 252,
-  "titulo": "ECONOMIZA NO IFOOD E LEVA DE CASA 🍲",
-  "texto_original": "ECONOMIZA NO IFOOD E LEVA DE CASA 🍲\n\nBolsa Térmica Marmita Lancheira Alça Transversal Ajustável\n\n💵 De R$ 52 por R$ 26,24 (-50%)\n🎟️ Resgate o cupom: SONOMELI\n\n👉 https://meli.la/1rkQBLn",
-  "preco": 26.24,
-  "preco_de": 52.0,
-  "link_original": "https://www.mercadolivre.com.br/bolsa-termica-marmita-lancheira-135l-2-compartimentos-frasqueira-dupla-camada-alca-de-ombro-fitness-trabalho-preta-preto/p/MLB84073232",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "moda",
-  "fonte": "https://t.me/lobaopromo/220294"
- },
- {
-  "ts": "2026-12-05T13:13:06.077489+00:00",
-  "message_id": 253,
-  "titulo": "LANCHEIRA DE QUEM TRABALHA",
-  "texto_original": "LANCHEIRA DE QUEM TRABALHA\n\nBolsa Térmica Marmita Lancheira Alça Transversal Ajustável\n\nDe R$ 52 Por R$ 26 💵\nUse o Cupom: SONOMELI 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2KcFjwR",
-  "preco": 26.0,
-  "preco_de": 52.0,
-  "link_original": "https://www.mercadolivre.com.br/bolsa-termica-marmita-lancheira-135l-2-compartimentos-frasqueira-dupla-camada-alca-de-ombro-fitness-trabalho/p/MLB70684014",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "moda",
-  "fonte": "https://t.me/promonocontext/154593"
- },
- {
   "ts": "2026-12-05T13:13:08.053855+00:00",
   "message_id": 254,
   "titulo": "🥉 CAMA NOVA PRO SEU URUBUZINHO",
@@ -34520,5 +34494,45 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/gatunopromos/140128"
+ },
+ {
+  "ts": "2026-12-07T17:56:41.744635+00:00",
+  "message_id": 2059,
+  "titulo": "PRA PRAIA SEM VIRAR LAGOSTA 🧴",
+  "texto_original": "PRA PRAIA SEM VIRAR LAGOSTA 🧴\n\nProtetor Solar Facial Clareador Dahuer FPS 70 60g — 2 unidades\n\n💵 De R$ 106 por R$ 45,61 (-57%) (22,80 cada) no Pix\n\n👉 https://meli.la/2fUxnQv",
+  "preco": 45.61,
+  "preco_de": 106.0,
+  "link_original": "https://meli.la/2fUxnQv",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 57.0% (de R$106.00 por R$45.61, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/221625"
+ },
+ {
+  "ts": "2026-12-07T17:57:02.867336+00:00",
+  "message_id": 2060,
+  "titulo": "TA SAINDO QUASE 23 CONTO CADA",
+  "texto_original": "TA SAINDO QUASE 23 CONTO CADA\nloja oficial Anasol no Meli\n\nKit 2 un. Protetor Solar Facial Anasol Clareador FPS 70 60g\n\nde 106,25 por 45,61 no pix\nhttps://meli.la/1d8kk5S",
+  "preco": 45.61,
+  "preco_de": 106.25,
+  "link_original": "https://meli.la/1d8kk5S",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 57.1% (de R$106.25 por R$45.61, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/47003"
  }
 ]
