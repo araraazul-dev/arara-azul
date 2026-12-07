@@ -1,12 +1,12 @@
 {
  "aliexpress.com": {
-  "checagens": 2,
+  "checagens": 3,
   "com_queda": 0,
   "oficial": 0,
   "primeira": "2026-12-07T01:58:00.339721+00:00",
-  "reprovadas": 2,
+  "reprovadas": 3,
   "soma_queda_pct": 0.0,
-  "ultima": "2026-12-07T03:25:55.312720+00:00"
+  "ultima": "2026-12-07T03:30:26.300736+00:00"
  },
  "amazon.com.br": {
   "checagens": 396,
@@ -54,12 +54,12 @@
   "ultima": "2026-12-06T18:48:49.674910+00:00"
  },
  "shopee.com.br": {
-  "checagens": 45,
+  "checagens": 46,
   "com_queda": 1,
   "oficial": 0,
   "primeira": "2026-12-05T12:25:51.912438+00:00",
-  "reprovadas": 44,
+  "reprovadas": 45,
   "soma_queda_pct": 33.4,
-  "ultima": "2026-12-07T03:29:43.276210+00:00"
+  "ultima": "2026-12-07T03:30:25.705385+00:00"
  }
 }
