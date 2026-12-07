@@ -20445,5 +20445,45 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139957"
+ },
+ {
+  "ts": "2026-12-07T00:13:42.756887+00:00",
+  "message_id": null,
+  "titulo": "VC LISO DE TODAS AS FORMAS",
+  "texto_original": "VC LISO DE TODAS AS FORMAS\n\n02 un. Lâminas de Reposição Philips OneBlade\n- selecione Programe e Poupe (cancele quando quiser)\n\nde 159,90 por 89,91\nem até 7x sem juros\nhttps://link.amazon/B0d3YOaUP",
+  "preco": 89.91,
+  "preco_de": 159.9,
+  "link_original": "https://www.amazon.com.br/Reposi%C3%A7%C3%A3o-Originais-OneBlade-Inoxid%C3%A1vel-Contornar/dp/B00T5AVD0C",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 43.8% (de R$159.90 por R$89.91, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46901"
+ },
+ {
+  "ts": "2026-12-07T00:13:46.527386+00:00",
+  "message_id": null,
+  "titulo": "É ZERO, TU COMO ATÉ COM ARROZ",
+  "texto_original": "É ZERO, TU COMO ATÉ COM ARROZ\n\n🍅 Ketchup Hellmann's Supreme Zero 335g\n\n🔥 DE 15,99 | POR 11,99\n🔗 https://amzn.divulgador.link/rpveEPtD",
+  "preco": 11.99,
+  "preco_de": 15.99,
+  "link_original": "https://www.amazon.com.br/dp/B0H9PBSNGY",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 25.0% (de R$15.99 por R$11.99, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139959"
  }
 ]

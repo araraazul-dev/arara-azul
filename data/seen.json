@@ -2253,7 +2253,11 @@
   "gatunopromos/139957": "2026-12-06T23:56:38.132619+00:00",
   "lobaopromo/221037": "2026-12-06T23:56:38.132631+00:00",
   "gatunopromos/139958": "2026-12-07T00:05:08.360514+00:00",
-  "lobaopromo/221038": "2026-12-07T00:05:08.360528+00:00"
+  "lobaopromo/221038": "2026-12-07T00:05:08.360528+00:00",
+  "gatunopromos/139959": "2026-12-07T00:13:39.966649+00:00",
+  "lobaopromo/221039": "2026-12-07T00:13:39.966666+00:00",
+  "lobaopromo/221040": "2026-12-07T00:13:39.966669+00:00",
+  "pobres/46901": "2026-12-07T00:13:39.966670+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -3589,7 +3593,9 @@
   "mercadolivre.com.br|/social/ofcprominho|329.00": "2026-12-06T23:43:38.773561+00:00",
   "mercadolivre.com.br|/social/ofcprominho|95.00": "2026-12-06T23:47:59.554919+00:00",
   "mercadolivre.com.br|/social/ofcprominho|280.00": "2026-12-06T23:48:05.694233+00:00",
-  "amazon.com.br|/Reebok-Masculinas-Microfibra-Costura-Sortidos/dp/B0CW246HNL|94.50": "2026-12-06T23:56:41.613814+00:00"
+  "amazon.com.br|/Reebok-Masculinas-Microfibra-Costura-Sortidos/dp/B0CW246HNL|94.50": "2026-12-06T23:56:41.613814+00:00",
+  "amazon.com.br|/Reposi%C3%A7%C3%A3o-Originais-OneBlade-Inoxid%C3%A1vel-Contornar/dp/B00T5AVD0C|89.91": "2026-12-07T00:13:42.756849+00:00",
+  "amazon.com.br|/dp/B0H9PBSNGY|11.99": "2026-12-07T00:13:46.527356+00:00"
  },
  "bootstrap_done": true
 }
