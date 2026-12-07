@@ -1,56 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-07T10:18:51.809048+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PÓZINHO TU NÃO GOSTA NÉ?",
-   "preco": 29.99,
-   "preco_de": 78.0,
-   "link_original": "https://www.mercadolivre.com.br/creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un/p/MLB19540092",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/140004"
-  },
-  {
-   "ts": "2026-12-07T10:19:14.465963+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TOMAR O PÓ NÃO TEM GRAÇA, ENGOLE A CÁPSULA 💪",
-   "preco": 29.99,
-   "preco_de": 78.0,
-   "link_original": "https://www.mercadolivre.com.br/creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un/p/MLB19540092",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/221197"
-  },
-  {
-   "ts": "2026-12-07T11:16:15.444477+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Conjunto Yescasa Jardim 1 Sofá 2 Poltronas E Mesa",
-   "preco": 557.0,
-   "preco_de": 1687.48,
-   "link_original": "https://www.mercadolivre.com.br/conjunto-yescasa-jardim-1-sofa-2-poltronas-e-mesa/up/MLBU2837405163",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/155124"
-  },
-  {
-   "ts": "2026-12-07T11:29:49.861340+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Tênis Puma Suede XL",
-   "preco": 90.0,
-   "preco_de": 400.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-puma-suede-xl-skatista-academia-treino-macio-envio-ful/up/MLBU5592296397",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/155137"
-  },
-  {
-   "ts": "2026-12-07T11:43:08.848863+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Perfume Armani Beauty Stronger With You EDT 50ml",
-   "preco": 203.0,
-   "preco_de": 549.0,
-   "link_original": "https://www.amazon.com.br/dp/B0719S9TPB",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/promonocontext/155151"
-  },
-  {
    "ts": "2026-12-07T12:05:32.712327+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "Tênis Puma Bmw Motorsport Masculino",
@@ -999,6 +949,56 @@
    "link_original": "https://meli.la/27cL5pP",
    "marketplace": "outro",
    "fonte": "https://t.me/pobres/47030"
+  },
+  {
+   "ts": "2026-12-07T21:45:27.841243+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRA USAR NOS DIAS QUENTES  👕",
+   "preco": 23.0,
+   "preco_de": 79.0,
+   "link_original": "https://meli.la/2xzTvCr",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221781"
+  },
+  {
+   "ts": "2026-12-07T21:45:52.345468+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Kit com 2 Camisetas Tommy Hilfiger",
+   "preco": 216.0,
+   "preco_de": 649.0,
+   "link_original": "https://meli.la/1y9on3w",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155590"
+  },
+  {
+   "ts": "2026-12-07T21:46:04.029880+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "SOBE AÍ E ENCARA A VERDADE 🩺",
+   "preco": 22.39,
+   "preco_de": 72.62,
+   "link_original": "https://meli.la/1w8qEe8",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221783"
+  },
+  {
+   "ts": "2026-12-07T21:46:17.662232+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "COM FACA CEGA NÃO SAI CHURRASCO 🔪",
+   "preco": 12.0,
+   "preco_de": 76.33,
+   "link_original": "https://meli.la/2Eg7n68o",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221784"
+  },
+  {
+   "ts": "2026-12-07T21:46:31.977117+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRO LOBO CICLISTA 😎",
+   "preco": 47.0,
+   "preco_de": 199.0,
+   "link_original": "https://meli.la/1ny7u5V",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221785"
   }
  ]
 }
