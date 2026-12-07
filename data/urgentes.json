@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T15:02:06.050412+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "O PRECIN DOS GLOSS",
-   "preco": 25.61,
-   "preco_de": 79.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
-   "marketplace": "ml",
-   "fonte": "https://t.me/ClubeKotas/51523"
-  },
-  {
    "ts": "2026-12-06T15:11:14.119782+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "PRA QUEM GOSTA DE MEIA SOQUETE, TA BARATEZA",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-calvin-klein-jeans-couro-sash-logo-basico-preto/up/MLBU4547525819",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155356"
+  },
+  {
+   "ts": "2026-12-07T14:21:19.818855+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Camiseta Aramis Crewneck Basic",
+   "preco": 92.0,
+   "preco_de": 289.0,
+   "link_original": "https://www.mercadolivre.com.br/camiseta-mcd-atemporal-lateral-preto-dbs-original-lancamento/up/MLBU5967408706",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155364"
   }
  ]
 }
