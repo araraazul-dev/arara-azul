@@ -424,5 +424,18 @@
   "postou_em": "2026-12-07T10:32:50.953537-03:00",
   "itens": 0,
   "obs": "sem itens novos"
+ },
+ {
+  "slot": "11:00",
+  "topicos": [
+   "viagens",
+   "camping",
+   "carros"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T10:45:34.421148-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 1
  }
 ]

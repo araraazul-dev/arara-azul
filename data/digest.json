@@ -1,35 +1,24 @@
 {
- "gerado_em": "2026-12-07T09:17:37.745855-03:00",
- "slot": "09:30",
+ "gerado_em": "2026-12-07T10:45:34.421148-03:00",
+ "slot": "11:00",
  "topicos": [
-  "makes"
+  "viagens",
+  "camping",
+  "carros"
  ],
  "posts": [
   {
-   "ts": "2026-12-07T01:23:10.829178+00:00",
+   "ts": "2026-12-07T11:56:46.521093+00:00",
    "message_id": null,
-   "titulo": "LANÇAMENTO DO JACARÉZÃO 👟",
-   "texto_original": "LANÇAMENTO DO JACARÉZÃO 👟\n\nTênis Lacoste T-base Lancamento\n\n💵 De R$ 489,99 por R$ 219 (-55%)\n\n👉 https://meli.la/2EgBjxg",
-   "preco": 219.0,
-   "preco_de": 489.99,
-   "link_original": "https://www.mercadolivre.com.br/tenis-freeday-grandir-unissex-branco-branco/up/MLBU5809536714",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "makes",
-   "fonte": "https://t.me/lobaopromo/221051"
-  },
-  {
-   "ts": "2026-12-07T10:41:13.969177+00:00",
-   "message_id": null,
-   "titulo": "PRA VOCÊ QUE ESPALHA BASE COM O DEDO 💈",
-   "texto_original": "PRA VOCÊ QUE ESPALHA BASE COM O DEDO 💈\n\nKit Pincéis de Maquiagem com 8 Peças\n\n💵 De R$ 32,90 por R$ 28,79 (-12%) (3,59 cada)\n\n👉 https://amzlink.to/az0gM62N3a5GC",
-   "preco": 28.79,
-   "preco_de": 32.9,
-   "link_original": "https://www.amazon.com.br/Kit-Pinc%C3%A9is-Maquiagem-com-Pe%C3%A7as/dp/B0G5QQY6RZ",
+   "titulo": "UM DESSE AQUI PODE TE SALVAR",
+   "texto_original": "UM DESSE AQUI PODE TE SALVAR\n\nBomba de Ar Compressor 150psi c/ LED\n\nde 75,90 por 56,89 no pix\nhttps://link.amazon/B0clYkrn5",
+   "preco": 56.89,
+   "preco_de": 75.9,
+   "link_original": "https://www.amazon.com.br/Calibrador-Compressor-Port%C3%A1til-Lanterna-Bicicleta/dp/B0FP9FF295",
    "marketplace": "amazon",
    "veredito": "ok",
-   "topico": "makes",
-   "fonte": "https://t.me/lobaopromo/221202"
+   "topico": "carros",
+   "fonte": "https://t.me/pobres/46920"
   }
  ]
 }
