@@ -30987,5 +30987,85 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221483"
+ },
+ {
+  "ts": "2026-12-07T14:47:28.671604+00:00",
+  "message_id": null,
+  "titulo": "Smart TV LG HD 32\" AI Search HD LB650",
+  "texto_original": "Smart TV LG HD 32\" AI Search HD LB650\n\nDe R$ 1.279 Por R$ 987 no Pix 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/3T99CM",
+  "preco": 987.0,
+  "preco_de": 1279.0,
+  "link_original": "https://www.amazon.com.br/dp/B0H5F85BZC",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 22.8% (de R$1279.00 por R$987.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/155398"
+ },
+ {
+  "ts": "2026-12-07T14:47:39.223208+00:00",
+  "message_id": null,
+  "titulo": "Tênis X_plr Path Adidas Unissex",
+  "texto_original": "Tênis X_plr Path Adidas Unissex\n\nDe R$400 Por R$287💵\nUse o Cupom LOOKDODIA📌\n\nLink\nhttps://meli.la/1XKLqkZ",
+  "preco": 287.0,
+  "preco_de": 400.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-masculino-grand-court-base-30-adidas/up/MLBU5253462147",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 28.2% (de R$400.00 por R$287.00, referencia: post)",
+   "preco na pagina abaixo do post (R$237.49): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155399"
+ },
+ {
+  "ts": "2026-12-07T14:48:00.936984+00:00",
+  "message_id": null,
+  "titulo": "LINHA PROFESSIONNEL DA LOREAL",
+  "texto_original": "LINHA PROFESSIONNEL DA LOREAL\n\nL'Oréal Professionnel Máscara de Tratamento Pro Longer 500g\n\nde 287,90 por 219,00\nem até 9x sem juros\nhttps://link.amazon/B06EINam4",
+  "preco": 219.0,
+  "preco_de": 287.9,
+  "link_original": "https://www.amazon.com.br/dp/B09GSRYL62",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 23.9% (de R$287.90 por R$219.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46959"
+ },
+ {
+  "ts": "2026-12-07T14:48:21.541994+00:00",
+  "message_id": 1368,
+  "titulo": "CHUVA DE DESCONTO NA AMAZON",
+  "texto_original": "CHUVA DE DESCONTO NA AMAZON\n\n60% OFF em Peças Automotivas\nhttps://link.amazon/B03VWLBld\n\n60% OFF em Itens Selecionados\nhttps://link.amazon/B0hBWwqEp\n\n60% OFF em Construção\nhttps://link.amazon/B03Uj7zHc\n\n50% OFF em Itens Selecionados\nhttps://link.amazon/B05tDpIp5\n\nSó no App: 50% off em Beleza\nhttps://link.amazon/B06s2y0wb\n\nExclusivo Prime: 50% off em Entretenimento\nhttps://link.amazon/B0etbcEYS\n\nExclusivo Prime: 50% off em Moda\nhttps://link.amazon/B02TdU92b\n\nSó no App: 50% off em Itens infantis\nhttps://link.amazon/B02XT3ILK\n\nSó no App: 50% off em Lar\nhttps://link.amazon/B03UGCa1s\n\nExclusivo Prime: 50% off em Beleza\nhttps://link.amazon/B00zKjMAU\n\nExclusivo Prime: 50% off em Lar\nhttps://link.amazon/B013pfPr2\n\n⭐️Anúncio | Amazon \n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/promotion/psp/A2JPMYEMNGBESG",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51586"
  }
 ]
