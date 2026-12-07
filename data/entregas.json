@@ -528,5 +528,16 @@
   "postou_em": "2026-12-07T14:33:05.527498-03:00",
   "itens": 24,
   "obs": "1 postado (perfume adidas, amazon). ML sem meli.la; Amazon demais com preço vivo acima do post ou ilegível, ou sem foto limpa."
+ },
+ {
+  "slot": "15:00",
+  "topicos": [
+   "livros"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T14:48:48.758889-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 1
  }
 ]
