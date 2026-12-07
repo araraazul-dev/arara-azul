@@ -31404,5 +31404,104 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/lobaopromo/221491"
+ },
+ {
+  "ts": "2026-12-07T15:05:27.273769+00:00",
+  "message_id": 1383,
+  "titulo": "PRESENTE SHOPEE",
+  "texto_original": "PRESENTE SHOPEE\n\nResgate aqui:\n\nLoja na Shopee:\nhttps://s.shopee.com.br/7Kz8TWFEOd",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://shopee.com.br/m/12-12",
+  "marketplace": "shopee",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "marketplace (shopee.com.br)",
+   "sem comentario descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155411"
+ },
+ {
+  "ts": "2026-12-07T15:05:38.840569+00:00",
+  "message_id": null,
+  "titulo": "Relógio Smartwatch Bettdow FB051 Ai Esportivo Gps 1.28",
+  "texto_original": "Relógio Smartwatch Bettdow FB051 Ai Esportivo Gps 1.28\n\nDe R$ 199 Por R$ 115 no Pix 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/nJR55r",
+  "preco": 115.0,
+  "preco_de": 199.0,
+  "link_original": "https://www.amazon.com.br/dp/B0FW5JZM9P",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 42.2% (de R$199.00 por R$115.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/promonocontext/155412"
+ },
+ {
+  "ts": "2026-12-07T15:05:50.235401+00:00",
+  "message_id": 1384,
+  "titulo": "PRA VOCÊ QUE LAVA O QUINTAL E MOLHA O VIZINHO 🧹",
+  "texto_original": "PRA VOCÊ QUE LAVA O QUINTAL E MOLHA O VIZINHO 🧹\n\nMangueira Cristal Transparente 1/2\"x2,0mm com 50 metros Vonder\n\n💵 R$ 6\n\n👉 https://amzlink.to/az05p4QikRgqb",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B07RLRNZHP",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221493"
+ },
+ {
+  "ts": "2026-12-07T15:06:03.908612+00:00",
+  "message_id": null,
+  "titulo": "UM BOM ESPANTADOR DE PERNILONGO",
+  "texto_original": "UM BOM ESPANTADOR DE PERNILONGO\noefrta exclusiva no APP\n\nVentilador Cadence Fresh Mini 6 pás 30cm 110v\n- resgate o cupom de 40% no anuncio \n\nde 129,90 por 58,55 \nem até 3x sem juros\nhttps://link.amazon/B0csWpqhL",
+  "preco": 58.55,
+  "preco_de": 129.9,
+  "link_original": "https://www.amazon.com.br/Cadence-Ventilador-Fresh-Mini-VTR310/dp/B0D9MQGN5N",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 54.9% (de R$129.90 por R$58.55, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/pobres/46962"
+ },
+ {
+  "ts": "2026-12-07T15:06:17.616136+00:00",
+  "message_id": null,
+  "titulo": "Perfume Nautica Voyage EDT 100ml",
+  "texto_original": "Perfume Nautica Voyage EDT 100ml\n\nDe R$ 157 Por R$ 79 💵\n\nPrograme e Poupe (pode cancelar quando quiser) 📌\n\nLoja na Amazon:\nhttps://amazn.pro/r/fdA2sw",
+  "preco": 79.0,
+  "preco_de": 157.0,
+  "link_original": "https://www.amazon.com.br/dp/B01I54ITP0",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 49.7% (de R$157.00 por R$79.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/promonocontext/155413"
  }
 ]
