@@ -29435,5 +29435,45 @@
   "de_fonte": "cronico:zaffari",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221436"
+ },
+ {
+  "ts": "2026-12-07T13:53:16.627173+00:00",
+  "message_id": null,
+  "titulo": "VOCÊ LISINHO IGUAL TEU BOLSO",
+  "texto_original": "VOCÊ LISINHO IGUAL TEU BOLSO\n\n🪒 Maquininha 3 em 1 Kemei\n\n🔥 DE 99 | POR 58,10\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2FAXSo4\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 58.1,
+  "preco_de": 99.0,
+  "link_original": "https://www.mercadolivre.com.br/maquininha-3-em-1-kemei-km-1910-aparador-pelo-corpo-agua-resistente/p/MLB21835256",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 41.3% (de R$99.00 por R$58.10, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51573"
+ },
+ {
+  "ts": "2026-12-07T13:53:21.256599+00:00",
+  "message_id": null,
+  "titulo": "PARA OS GÓTICOS ONLINE",
+  "texto_original": "PARA OS GÓTICOS ONLINE\n\n📚 Carmilla: A Vampira de Karnstein + O Vampiro\n\n🔥 DE 49,90 | POR 24,16\n🔗 https://amzn.divulgador.link/6glUIfva",
+  "preco": 24.16,
+  "preco_de": 49.9,
+  "link_original": "https://www.amazon.com.br/dp/6555791047",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 51.6% (de R$49.90 por R$24.16, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140067"
  }
 ]
