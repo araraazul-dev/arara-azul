@@ -411,5 +411,18 @@
   "postou_em": "2026-12-07T10:03:37.238047-03:00",
   "itens": 0,
   "obs": "sem itens novos"
+ },
+ {
+  "slot": "10:30",
+  "topicos": [
+   "servicos",
+   "hobbies"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T10:32:50.953537-03:00",
+  "comecou_em": null,
+  "postou_em": "2026-12-07T10:32:50.953537-03:00",
+  "itens": 0,
+  "obs": "sem itens novos"
  }
 ]
