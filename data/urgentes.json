@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:08:06.378805+00:00",
-   "message_id": null,
-   "titulo": "TA AI TUA MOCHILA NOVA",
-   "texto_original": "TA AI TUA MOCHILA NOVA\n\n🎒 Mochila Reforçada E Impermeável\n\n🔥 DE 269 | POR 68,99 em até 3x\n🔗 https://meli.la/2NG7N9k",
-   "preco": 68.99,
-   "preco_de": 269.0,
-   "link_original": "https://www.mercadolivre.com.br/mochila-reforcada-jiesipote-para-viagem-com-compartimento-para-notebook-156-e-prova-dagua/p/MLB80245753",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/gatunopromos/139807",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T11:08:07.730143-03:00"
-  },
-  {
    "ts": "2026-12-06T14:08:07.539347+00:00",
    "message_id": null,
    "titulo": "CHOVEU E SEU CADERNO NÃO VIROU SOPA 🎒",
@@ -1014,6 +999,16 @@
    "link_original": "https://www.amazon.com.br/dp/B0HKNNHBGX",
    "marketplace": "amazon",
    "fonte": "https://t.me/promonocontext/155273"
+  },
+  {
+   "ts": "2026-12-07T13:20:31.498349+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "VOU PASSAR O DIA INTEIRO TOMANDO CAFÉ",
+   "preco": 32.37,
+   "preco_de": 91.6,
+   "link_original": "https://www.amazon.com.br/Garrafa-T%C3%A9rmica-Pl%C3%A1stico-Madeira-N%C3%B3rdica/dp/B09CBVVM44",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/pobres/46935"
   }
  ]
 }

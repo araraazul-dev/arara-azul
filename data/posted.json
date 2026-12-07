@@ -28158,5 +28158,85 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/promonocontext/155273"
+ },
+ {
+  "ts": "2026-12-07T13:20:26.949986+00:00",
+  "message_id": null,
+  "titulo": "MAIS SEGURANÇA PRA TU",
+  "texto_original": "MAIS SEGURANÇA PRA TU\n\n📹 Câmera Externa FHD IP66\n\n🔥 DE 99,67 | POR 69,00\n🔗 https://meli.la/1Etmg8B",
+  "preco": 69.0,
+  "preco_de": 99.67,
+  "link_original": "https://www.mercadolivre.com.br/camera-externa-tudo-forte-resolucao-full-hd-protecao-ip66/up/MLBU4679994634",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 30.8% (de R$99.67 por R$69.00, referencia: post)",
+   "preco na pagina abaixo do post (R$51.74): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140055"
+ },
+ {
+  "ts": "2026-12-07T13:20:31.499483+00:00",
+  "message_id": null,
+  "titulo": "VOU PASSAR O DIA INTEIRO TOMANDO CAFÉ",
+  "texto_original": "VOU PASSAR O DIA INTEIRO TOMANDO CAFÉ\noefrta exclusiva no APP\n\nWOLFF Garrafa Térmica 1L\n- resgate o cupom de 40% OFF do anúncio \n\nde 91,60 por 32,37 à vista\nhttps://link.amazon/B0dpwHb73",
+  "preco": 32.37,
+  "preco_de": 91.6,
+  "link_original": "https://www.amazon.com.br/Garrafa-T%C3%A9rmica-Pl%C3%A1stico-Madeira-N%C3%B3rdica/dp/B09CBVVM44",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "VENDEDOR: vendido pela Amazon (aprova instantaneo)",
+   "queda de 64.7% (de R$91.60 por R$32.37, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/pobres/46935"
+ },
+ {
+  "ts": "2026-12-07T13:20:38.773096+00:00",
+  "message_id": 1274,
+  "titulo": "IMAGEM EM 4K E AINDA TEM SOM NO PACOTE 🖥️",
+  "texto_original": "IMAGEM EM 4K E AINDA TEM SOM NO PACOTE 🖥️\n\nMonitor AOC 27\" 4K U27b3a IPS 106% NTSC 97% DCI-P3 com Speakers\n\n💵 R$ 920 em 10x sem juros\n\n👉 https://amzlink.to/az0eFN545IOKq",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Monitor-AOC-DCI-P3-Speakers-U27B3A/dp/B0FGDKYGFS",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "VENDEDOR: vendido pela Amazon (aprova instantaneo)",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221398"
+ },
+ {
+  "ts": "2026-12-07T13:20:40.309150+00:00",
+  "message_id": null,
+  "titulo": "GRANDÃO PRA CABER MUITA MARMITA",
+  "texto_original": "GRANDÃO PRA CABER MUITA MARMITA\n\n🤩 Micro-ondas Continental 34 Litros MC34B\n\n😵 De: R$ 827\n🤑 Por: R$ 449 Parcelado\n🎟️ CUPOM: OFERTATECHCASA\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1PtEu2h\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 449.0,
+  "preco_de": 827.0,
+  "link_original": "https://www.mercadolivre.com.br/micro-ondas-continental-branco-34-litros-com-funcao-descongelar-mc34b/p/MLB16000064",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 45.7% (de R$827.00 por R$449.00, referencia: post)",
+   "preco na pagina diverge do post (R$610.13 vs R$449.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51563"
  }
 ]
