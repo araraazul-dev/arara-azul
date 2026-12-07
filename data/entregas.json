@@ -593,5 +593,20 @@
   "postou_em": "2026-12-07T17:01:36.321710-03:00",
   "itens": 1,
   "obs": "3 posts Shopee (caixa termica, alto-falante jbl, tenda gazebo); item ML do digest nao postado"
+ },
+ {
+  "slot": "17:30",
+  "topicos": [
+   "esotericos",
+   "unhas",
+   "calcados",
+   "acessorios",
+   "moda"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T17:17:39.268611-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 40
  }
 ]
