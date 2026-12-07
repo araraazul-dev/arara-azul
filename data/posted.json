@@ -1,31 +1,5 @@
 [
  {
-  "ts": "2026-12-05T18:11:23.910791+00:00",
-  "message_id": null,
-  "titulo": "Tênis Nike Flex Experience Run",
-  "texto_original": "Tênis Nike Flex Experience Run\n\nDe R$ 349 por R$ 242 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1fb4mKf",
-  "preco": 242.0,
-  "preco_de": 349.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-nike-flex-experience-run-12-masculino/up/MLBU4090415310",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154740"
- },
- {
-  "ts": "2026-12-05T18:11:24.464322+00:00",
-  "message_id": null,
-  "titulo": "PÃO COM QUEIJO NUNCA FOI TÃO RESPEITADO 🥪",
-  "texto_original": "PÃO COM QUEIJO NUNCA FOI TÃO RESPEITADO 🥪\n\nGrill e Sanduicheira Philco Maxx Clean 1000W\n\n💵 De R$ 176 por R$ 99,90 (-43%)\n\n👉 https://meli.la/2sKmeWV",
-  "preco": 99.9,
-  "preco_de": 176.0,
-  "link_original": "https://www.mercadolivre.com.br/grill-e-sanduicheira-pgr21pi-maxx-clean-1000w-cinza-philco/p/MLB22852655",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/lobaopromo/220451"
- },
- {
   "ts": "2026-12-05T18:15:42.076997+00:00",
   "message_id": null,
   "titulo": "PREÇO DA TANGLE CAIU",
@@ -36808,5 +36782,45 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/gatunopromos/140186"
+ },
+ {
+  "ts": "2026-12-07T21:40:31.349562+00:00",
+  "message_id": null,
+  "titulo": "PRA O DURO PODER FOCAR NO PROJETINHO",
+  "texto_original": "PRA O DURO PODER FOCAR NO PROJETINHO\n\nBalança Medição Corporal por App Bluetooth Até 180Kg\n- loja oficial Cities To Go no Meli\n\nde 29,90 por 22,39 à vista\nhttps://meli.la/27cL5pP",
+  "preco": 22.39,
+  "preco_de": 72.62,
+  "link_original": "https://meli.la/27cL5pP",
+  "marketplace": "outro",
+  "veredito": "ok",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 69.2% (de R$72.62 por R$22.39, referencia: outros sites R$73-80)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base, mas queda real de 69.2% contra a referencia: aprovada"
+  ],
+  "de_fonte": "outros sites R$73-80",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/47030"
+ },
+ {
+  "ts": "2026-12-07T21:40:43.292979+00:00",
+  "message_id": null,
+  "titulo": "FORTE DE MÚSCULO E FRACO DE SAÚDE?",
+  "texto_original": "FORTE DE MÚSCULO E FRACO DE SAÚDE?\n\n💊 Vitamina B12 Growth Supplements - 120 Cápsulas\n\n🔥 DE 39,90 | POR 29,30\n🔗 https://meli.la/17opwih",
+  "preco": 29.3,
+  "preco_de": 48.36,
+  "link_original": "https://meli.la/17opwih",
+  "marketplace": "outro",
+  "veredito": "ok",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 39.4% (de R$48.36 por R$29.30, referencia: outros sites R$48-116)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base, mas queda real de 39.4% contra a referencia: aprovada"
+  ],
+  "de_fonte": "outros sites R$48-116",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/140187"
  }
 ]
