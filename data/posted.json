@@ -24202,5 +24202,25 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/140030"
+ },
+ {
+  "ts": "2026-12-07T11:51:52.721501+00:00",
+  "message_id": 935,
+  "titulo": "TOME STANLEY ",
+  "texto_original": "TOME STANLEY \n\n- oferta exclusiva no aplicativo\n- resgate o cupom de 15% no anuncio\n\nCopo Stanley Térmico 354ml\n65,14 à vista\nhttps://link.amazon/B0gsYG4RO\n\nGarrafa Térmica Aerolight Transit Stanley 591ml\n126,65 em até 6x sem juros\nhttps://link.amazon/B0gQ3d1Rt",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0G3RVSWLH",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "bazar",
+  "fonte": "https://t.me/pobres/46919"
  }
 ]
