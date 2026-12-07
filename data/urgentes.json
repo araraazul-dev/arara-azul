@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T15:02:03.618759+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PRESENTE DE AMIGO SECRETO QUE ELA VAI USAR 🎁",
-   "preco": 25.61,
-   "preco_de": 79.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-fran-chillicake-kit-by-franciny-ehlke/p/MLB61125463",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220801"
-  },
-  {
    "ts": "2026-12-06T15:02:06.050412+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "O PRECIN DOS GLOSS",
@@ -999,6 +989,16 @@
    "link_original": "https://www.amazon.com.br/dp/B074LSYFTJ",
    "marketplace": "amazon",
    "fonte": "https://t.me/pobres/46949"
+  },
+  {
+   "ts": "2026-12-07T14:16:57.031368+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Calvin Klein Jeans Couro Sash Logo Basico",
+   "preco": 321.0,
+   "preco_de": 900.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-calvin-klein-jeans-couro-sash-logo-basico-preto/up/MLBU4547525819",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155356"
   }
  ]
 }
