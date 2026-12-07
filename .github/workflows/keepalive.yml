@@ -18,6 +18,13 @@ jobs:
           code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 60 https://onsabots.onrender.com || true)
           echo "GET onsabots.onrender.com -> $code"
 
+      - uses: actions/checkout@v4
+      - name: Maestro (dispara workflows por horario)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 src/maestro.py
+
       - name: Agenda o proximo ciclo (auto-cadeia, sem depender de cron nem de agente)
         if: always()
         env:
