@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-07 06:49",
+ "gerado": "2026-12-07 12:39",
  "topico": "domesticos",
  "thread": 14,
- "erros": 0,
+ "erros": 2,
  "candidatos": [
   {
    "categoria": "organizador de cozinha",
@@ -70,6 +70,19 @@
    "turno": "tarde"
   },
   {
+   "categoria": "aspirador de po",
+   "produto": "Extratora e Higienizadora Portatil WAP SpotCleaner W3 1450W",
+   "de": 1204.06,
+   "por": 589.99,
+   "taxa": 51.0,
+   "loja": "LOI BRASIL",
+   "nota": "5",
+   "vendas": 1436,
+   "link_produto": "https://shopee.com.br/product/359168917/19497608994",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g6-mpdlazjzzaq5f5",
+   "turno": "noite"
+  },
+  {
    "categoria": "secador de cabelo",
    "produto": "GOKOCO Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional De Alta Velocidade Dupla voltagem 110V-240V",
    "de": 1010.87,
@@ -80,7 +93,7 @@
    "vendas": 2230,
    "link_produto": "https://shopee.com.br/product/1078551010/23694347564",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "cafeteira",
@@ -93,7 +106,7 @@
    "vendas": 370,
    "link_produto": "https://shopee.com.br/product/1062544851/22894856825",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82615-mkl5io6361hc21",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "air fryer",
@@ -106,19 +119,6 @@
    "vendas": 294,
    "link_produto": "https://shopee.com.br/product/1574084758/58205868634",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlfsz7i49ix363",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "ferro de passar",
-   "produto": "Ferro de Passar Roupa a Seco BLACK+DECKER VFA1110TM2 Preto 110V",
-   "de": 558.95,
-   "por": 106.2,
-   "taxa": 81.0,
-   "loja": "TNTinfoLoja",
-   "nota": "4.9",
-   "vendas": 1079,
-   "link_produto": "https://shopee.com.br/product/344381236/49912641892",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gh-mpsdxv2cwbv06a",
    "turno": "noite"
   },
   {
@@ -187,19 +187,6 @@
    "turno": "tarde"
   },
   {
-   "categoria": "secador de cabelo",
-   "produto": "Escova Secadora e Alisadora Rotativa Rotating Hyaluronic Conair Bivolt",
-   "de": 993.4,
-   "por": 615.91,
-   "taxa": 38.0,
-   "loja": "Polishop",
-   "nota": "4.9",
-   "vendas": 437,
-   "link_produto": "https://shopee.com.br/product/810071078/19999563103",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffi-m3gulrau6qn4cb",
-   "turno": "noite"
-  },
-  {
    "categoria": "jogo de panelas",
    "produto": "Jogo de Panelas 6 Peças Antiaderentes com Tampa de Vidro Temperada com 4 Utensílios de Cozinha",
    "de": 699.8,
@@ -210,7 +197,7 @@
    "vendas": 150,
    "link_produto": "https://shopee.com.br/product/325008325/50059450214",
    "imagem": "https://cf.shopee.com.br/file/br-11134201-820lv-mqygt8lrf7r9a0",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "jogo de panelas",
@@ -223,32 +210,6 @@
    "vendas": 399,
    "link_produto": "https://shopee.com.br/product/1404215442/50400782269",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821et-mgn7erjudrt983",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "ferro de passar",
-   "produto": "Gaabor 1200W Ferro de Passar Seco e Úmido Vertical Horizontal Roupa Casa Viagem HM-M03A",
-   "de": 496.88,
-   "por": 159.0,
-   "taxa": 68.0,
-   "loja": "DOMUS STORE_",
-   "nota": "4.9",
-   "vendas": 596,
-   "link_produto": "https://shopee.com.br/product/1541348350/58266008781",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mthjyew6d4w3ed",
-   "turno": "noite"
-  },
-  {
-   "categoria": "ferro de passar",
-   "produto": "Gaabor Ferro Vapor e Seco 1200W Base Cerâmica Antiaderente HM-M03A",
-   "de": 496.88,
-   "por": 159.0,
-   "taxa": 68.0,
-   "loja": "Vitatrading",
-   "nota": "4.9",
-   "vendas": 381,
-   "link_produto": "https://shopee.com.br/product/1782022476/58216026554",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mthlycemtfybd8",
    "turno": "manha"
   },
   {
@@ -318,6 +279,19 @@
   },
   {
    "categoria": "secador de cabelo",
+   "produto": "Escova Secadora e Alisadora Rotativa Rotating Hyaluronic Conair Bivolt",
+   "de": 999.86,
+   "por": 699.9,
+   "taxa": 30.0,
+   "loja": "Polishop",
+   "nota": "4.9",
+   "vendas": 437,
+   "link_produto": "https://shopee.com.br/product/810071078/19999563103",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffi-m3gulrau6qn4cb",
+   "turno": "manha"
+  },
+  {
+   "categoria": "secador de cabelo",
    "produto": "GOKOCO Secador de Cabelo de Alta Velocidade Secador de Cabelo Profissional 1500W Alta Velocida de 2Minutos Secagem Rápid",
    "de": 497.5,
    "por": 199.0,
@@ -327,7 +301,7 @@
    "vendas": 1231,
    "link_produto": "https://shopee.com.br/product/1078551010/23199035279",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msbapxbqlh52fe",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -340,7 +314,7 @@
    "vendas": 586,
    "link_produto": "https://shopee.com.br/product/1078551010/22692999950",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-msbapxbqmvpi08",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "aspirador de po",
@@ -353,7 +327,7 @@
    "vendas": 445,
    "link_produto": "https://shopee.com.br/product/1541348350/58264273644",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mr5cbswjnz0n87",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "chapinha",
@@ -366,7 +340,7 @@
    "vendas": 241,
    "link_produto": "https://shopee.com.br/product/1186779187/42554036349",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pf-moiddjg0obgj82",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "cafeteira",
@@ -379,7 +353,7 @@
    "vendas": 404,
    "link_produto": "https://shopee.com.br/product/811034337/58270563756",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mudieluk3eh2f8",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "panela antiaderente",
@@ -392,7 +366,7 @@
    "vendas": 402,
    "link_produto": "https://shopee.com.br/product/842996464/27842488742",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcki2ab4b2f96",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "batedeira",
@@ -405,7 +379,7 @@
    "vendas": 2014,
    "link_produto": "https://shopee.com.br/product/811879342/22296095229",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-muw81f9dw4ju4e",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -418,33 +392,7 @@
    "vendas": 326,
    "link_produto": "https://shopee.com.br/product/1186779187/22997647570",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwk-m1d2ehidujdhf5",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "chapinha",
-   "produto": "Prancha Profissional Chapinha Lizze Extreme 480ºF",
-   "de": 674.14,
-   "por": 424.71,
-   "taxa": 37.0,
-   "loja": "Beleza Renovada Oficial",
-   "nota": "4.9",
-   "vendas": 361,
-   "link_produto": "https://shopee.com.br/product/1186779187/21799200191",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg1-m49bxo3i5o9n93",
    "turno": "noite"
-  },
-  {
-   "categoria": "ventilador",
-   "produto": "Ventilador Torre Climatizador Ventisol Clit Abastece 3,6 Litros 5 em 1 Silencioso",
-   "de": 601.68,
-   "por": 354.99,
-   "taxa": 41.0,
-   "loja": "Melhor para Você",
-   "nota": "4.9",
-   "vendas": 2405,
-   "link_produto": "https://shopee.com.br/product/275158536/47053971674",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mivobz12jx1e76",
-   "turno": "manha"
   },
   {
    "categoria": "aspirador de po",
@@ -457,7 +405,7 @@
    "vendas": 571,
    "link_produto": "https://shopee.com.br/product/1059412251/20397809626",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy2-m0x8mifcbk0oc9",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "aspirador de po",
@@ -470,7 +418,7 @@
    "vendas": 1360,
    "link_produto": "https://shopee.com.br/product/564780452/42350102136",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffa-m9hpz2eslwa1e1",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -483,7 +431,7 @@
    "vendas": 338,
    "link_produto": "https://shopee.com.br/product/1186779187/21897631761",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822y1-moe6fix56ubw37",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "secador de cabelo",
@@ -496,7 +444,7 @@
    "vendas": 479,
    "link_produto": "https://shopee.com.br/product/811879342/22596095331",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mut6xdjbp2ixa3",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "secador de cabelo",
@@ -509,7 +457,7 @@
    "vendas": 1033,
    "link_produto": "https://shopee.com.br/product/1254184335/20199608460",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "chapinha",
@@ -522,6 +470,58 @@
    "vendas": 3947,
    "link_produto": "https://shopee.com.br/product/1254184335/22693731888",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
+   "turno": "noite"
+  },
+  {
+   "categoria": "chapinha",
+   "produto": "Prancha Profissional Chapinha Lizze Extreme 480ºF",
+   "de": 668.96,
+   "por": 454.89,
+   "taxa": 32.0,
+   "loja": "Beleza Renovada Oficial",
+   "nota": "4.9",
+   "vendas": 361,
+   "link_produto": "https://shopee.com.br/product/1186779187/21799200191",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg1-m49bxo3i5o9n93",
+   "turno": "manha"
+  },
+  {
+   "categoria": "processador de alimentos",
+   "produto": "Gaabor Triturador Processador Carne Legumes 2L 4 Lâminas Aço Tigela Vidro Multifuncional MG-15M02A",
+   "de": 402.13,
+   "por": 189.0,
+   "taxa": 53.0,
+   "loja": "DOMUS STORE_",
+   "nota": "5",
+   "vendas": 823,
+   "link_produto": "https://shopee.com.br/product/1541348350/20898185797",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mck2mbr8g64h4c",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "processador de alimentos",
+   "produto": "Gaabor Processador 2L 300W 4 Lâminas Triturador Carne Legumes Multislice Vidro 6mm MG-15M02A",
+   "de": 402.13,
+   "por": 189.0,
+   "taxa": 53.0,
+   "loja": "AVELLAR STORE_",
+   "nota": "5",
+   "vendas": 527,
+   "link_produto": "https://shopee.com.br/product/1542039589/22498712332",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meibk8t7al1d75",
+   "turno": "noite"
+  },
+  {
+   "categoria": "processador de alimentos",
+   "produto": "Gaabor Processador Multislice Capacidade 2L Recipiente de Vidro 4 Lâminas 300W MG-15M02A",
+   "de": 402.13,
+   "por": 189.0,
+   "taxa": 53.0,
+   "loja": "Kazza",
+   "nota": "5",
+   "vendas": 468,
+   "link_produto": "https://shopee.com.br/product/1574084758/23294226328",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra3r-mbnaxn4i20fb0a",
    "turno": "manha"
   }
  ]
