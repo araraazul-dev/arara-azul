@@ -90,13 +90,13 @@
   "ultima": "2026-12-07T16:18:58.721683+00:00"
  },
  "meli.la": {
-  "checagens": 80,
-  "com_queda": 71,
+  "checagens": 85,
+  "com_queda": 76,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
-  "reprovadas": 80,
-  "soma_queda_pct": 3237.2,
-  "ultima": "2026-12-07T17:47:52.976155+00:00"
+  "reprovadas": 85,
+  "soma_queda_pct": 3491.2,
+  "ultima": "2026-12-07T17:51:44.207932+00:00"
  },
  "mercadolivre.com": {
   "checagens": 1,
