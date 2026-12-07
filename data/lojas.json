@@ -27,13 +27,13 @@
   "ultima": "2026-12-07T18:12:48.611936+00:00"
  },
  "amzlink.to": {
-  "checagens": 22,
-  "com_queda": 15,
+  "checagens": 25,
+  "com_queda": 18,
   "oficial": 0,
   "primeira": "2026-12-07T16:38:13.876552+00:00",
-  "reprovadas": 22,
-  "soma_queda_pct": 708.3,
-  "ultima": "2026-12-07T18:16:39.035958+00:00"
+  "reprovadas": 25,
+  "soma_queda_pct": 862.3,
+  "ultima": "2026-12-07T18:30:26.468582+00:00"
  },
  "amzlinks.in": {
   "checagens": 3,
@@ -45,22 +45,22 @@
   "ultima": "2026-12-07T16:26:44.154891+00:00"
  },
  "amzn.divulgador.link": {
-  "checagens": 5,
-  "com_queda": 4,
+  "checagens": 6,
+  "com_queda": 5,
   "oficial": 0,
   "primeira": "2026-12-07T16:37:23.360753+00:00",
-  "reprovadas": 5,
-  "soma_queda_pct": 207.7,
-  "ultima": "2026-12-07T18:10:03.055606+00:00"
+  "reprovadas": 6,
+  "soma_queda_pct": 255.3,
+  "ultima": "2026-12-07T18:30:02.257375+00:00"
  },
  "link.amazon": {
-  "checagens": 13,
-  "com_queda": 13,
+  "checagens": 15,
+  "com_queda": 15,
   "oficial": 0,
   "primeira": "2026-12-07T16:35:39.792712+00:00",
-  "reprovadas": 13,
-  "soma_queda_pct": 677.6,
-  "ultima": "2026-12-07T18:04:25.572685+00:00"
+  "reprovadas": 15,
+  "soma_queda_pct": 803.0,
+  "ultima": "2026-12-07T18:27:36.978096+00:00"
  },
  "lobaodaspromocoes.com": {
   "checagens": 3,
@@ -81,22 +81,22 @@
   "ultima": "2026-12-07T16:27:41.905505+00:00"
  },
  "magazinevoce.com.br": {
-  "checagens": 18,
-  "com_queda": 5,
+  "checagens": 19,
+  "com_queda": 6,
   "oficial": 0,
   "primeira": "2026-12-06T11:06:34.793705+00:00",
   "reprovadas": 18,
-  "soma_queda_pct": 132.3,
-  "ultima": "2026-12-07T18:06:03.190745+00:00"
+  "soma_queda_pct": 148.5,
+  "ultima": "2026-12-07T18:29:30.900374+00:00"
  },
  "meli.la": {
-  "checagens": 121,
-  "com_queda": 104,
+  "checagens": 130,
+  "com_queda": 110,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
-  "reprovadas": 121,
-  "soma_queda_pct": 4841.9,
-  "ultima": "2026-12-07T18:20:38.730199+00:00"
+  "reprovadas": 130,
+  "soma_queda_pct": 5079.9,
+  "ultima": "2026-12-07T18:29:41.067082+00:00"
  },
  "mercadolivre.com": {
   "checagens": 3,
@@ -153,12 +153,12 @@
   "ultima": "2026-12-07T17:35:47.884695+00:00"
  },
  "shopee.com.br": {
-  "checagens": 79,
+  "checagens": 80,
   "com_queda": 1,
   "oficial": 0,
   "primeira": "2026-12-05T12:25:51.912438+00:00",
-  "reprovadas": 78,
+  "reprovadas": 79,
   "soma_queda_pct": 33.4,
-  "ultima": "2026-12-07T17:59:22.839690+00:00"
+  "ultima": "2026-12-07T18:25:42.697034+00:00"
  }
 }
