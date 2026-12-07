@@ -9,13 +9,13 @@
   "ultima": "2026-12-07T20:49:47.384014+00:00"
  },
  "amazn.pro": {
-  "checagens": 6,
+  "checagens": 7,
   "com_queda": 6,
   "oficial": 0,
   "primeira": "2026-12-07T17:04:15.774967+00:00",
-  "reprovadas": 1,
+  "reprovadas": 2,
   "soma_queda_pct": 293.1,
-  "ultima": "2026-12-07T21:57:34.774610+00:00"
+  "ultima": "2026-12-07T22:04:11.241904+00:00"
  },
  "amazon.com.br": {
   "checagens": 789,
@@ -27,13 +27,13 @@
   "ultima": "2026-12-07T21:35:40.426804+00:00"
  },
  "amzlink.to": {
-  "checagens": 44,
-  "com_queda": 31,
+  "checagens": 45,
+  "com_queda": 32,
   "oficial": 0,
   "primeira": "2026-12-07T16:38:13.876552+00:00",
   "reprovadas": 33,
-  "soma_queda_pct": 1449.0,
-  "ultima": "2026-12-07T21:58:32.565211+00:00"
+  "soma_queda_pct": 1494.2,
+  "ultima": "2026-12-07T22:04:02.907250+00:00"
  },
  "amzlinks.in": {
   "checagens": 3,
@@ -45,13 +45,13 @@
   "ultima": "2026-12-07T16:26:44.154891+00:00"
  },
  "amzn.divulgador.link": {
-  "checagens": 19,
-  "com_queda": 17,
+  "checagens": 21,
+  "com_queda": 19,
   "oficial": 0,
   "primeira": "2026-12-07T16:37:23.360753+00:00",
   "reprovadas": 7,
-  "soma_queda_pct": 945.6,
-  "ultima": "2026-12-07T21:58:21.479304+00:00"
+  "soma_queda_pct": 1032.5,
+  "ultima": "2026-12-07T22:04:21.166929+00:00"
  },
  "amzn.to": {
   "checagens": 1,
@@ -135,13 +135,13 @@
   "ultima": "2026-12-07T20:15:37.555561+00:00"
  },
  "meli.la": {
-  "checagens": 359,
-  "com_queda": 307,
+  "checagens": 363,
+  "com_queda": 309,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
-  "reprovadas": 227,
-  "soma_queda_pct": 14627.2,
-  "ultima": "2026-12-07T21:58:54.726190+00:00"
+  "reprovadas": 229,
+  "soma_queda_pct": 14765.7,
+  "ultima": "2026-12-07T22:04:11.242327+00:00"
  },
  "mercadolivre.com": {
   "checagens": 3,
@@ -198,12 +198,12 @@
   "ultima": "2026-12-07T21:22:56.256402+00:00"
  },
  "shopee.com.br": {
-  "checagens": 90,
+  "checagens": 91,
   "com_queda": 1,
   "oficial": 0,
   "primeira": "2026-12-05T12:25:51.912438+00:00",
-  "reprovadas": 89,
+  "reprovadas": 90,
   "soma_queda_pct": 33.4,
-  "ultima": "2026-12-07T21:58:44.202256+00:00"
+  "ultima": "2026-12-07T22:03:10.903216+00:00"
  }
 }

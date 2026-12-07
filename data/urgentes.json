@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-07T12:19:43.966348+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Stanley Copo Quencher Cream 1.18L",
-   "preco": 116.0,
-   "preco_de": 359.0,
-   "link_original": "https://www.amazon.com.br/dp/B0BTHPGVWZ",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/promonocontext/155174"
-  },
-  {
-   "ts": "2026-12-07T12:20:08.292170+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Montblanc Emblem EDT 100ml",
-   "preco": 207.0,
-   "preco_de": 549.0,
-   "link_original": "https://www.amazon.com.br/dp/B07NDYX5W4",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/promonocontext/155178"
-  },
-  {
    "ts": "2026-12-07T12:25:02.654730+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "Smart Tv Aoc 32 Led Hd 32s5155/78g Roku Wifi Hdmi Dolby",
@@ -999,6 +979,26 @@
    "link_original": "https://meli.la/2dHWCvD",
    "marketplace": "outro",
    "fonte": "https://t.me/ClubeKotas/51668"
+  },
+  {
+   "ts": "2026-12-07T22:03:29.454931+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "O BOB CONSTRUTOR COMEÇOU ASSIM",
+   "preco": 79.0,
+   "preco_de": 235.0,
+   "link_original": "https://meli.la/1jZ1zmK",
+   "marketplace": "outro",
+   "fonte": "https://t.me/ClubeKotas/51672"
+  },
+  {
+   "ts": "2026-12-07T22:03:39.189438+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TEM PRA ELAS TAMBÉM 💊",
+   "preco": 29.0,
+   "preco_de": 104.0,
+   "link_original": "https://meli.la/26FMmMX",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221795"
   }
  ]
 }
