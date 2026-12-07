@@ -315,5 +315,16 @@
   "postou_em": "2026-12-07T06:06:26.756285-03:00",
   "itens": 7,
   "obs": "1 postado (creatina growth, msg 630). 5 ML sem link dela (bloqueio) e 1 Amazon com preco divergente ficaram de fora."
+ },
+ {
+  "slot": "06:30",
+  "topicos": [
+   "mercado"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T06:17:14.362883-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 5
  }
 ]
