@@ -849,6 +849,80 @@ def eh_urgente(texto, por, de, desconto_min=60.0):
     return None
 
 
+# ------------------------------------------------- reprovados: log + resumo por slot
+REPROV_LOG = os.path.join(ROOT, "data", "reprovados_log.jsonl")
+REPROV_RESUMO = os.path.join(ROOT, "data", "reprovados_resumo.json")
+
+
+def _categoria_motivo(motivos):
+    t = " ".join(str(m) for m in motivos).lower()
+    if "loja fora da base" in t:
+        return "loja fora da base"
+    if "sem referencia" in t or "desconto nao calculado" in t:
+        return "sem de/por"
+    if "queda" in t or "acima da faixa" in t:
+        return "sem queda real"
+    if "link nao abre" in t:
+        return "link fora do ar"
+    if "roupa" in t:
+        return "roupa marca duvidosa"
+    if "vendedor" in t:
+        return "vendedor"
+    if "fora do perfil" in t or "sem link" in t:
+        return "fora do perfil"
+    return "outro"
+
+
+def registrar_reprovado(post, motivos, det):
+    if DRY_RUN:
+        return
+    linha = {"ts": datetime.now(timezone.utc).isoformat(),
+             "titulo": (post["text"].split("\n")[0][:120] if post.get("text") else ""),
+             "fonte": post.get("url"), "cat": _categoria_motivo(motivos),
+             "motivo": [str(m)[:120] for m in motivos][-2:]}
+    with open(REPROV_LOG, "a", encoding="utf-8") as f:
+        f.write(json.dumps(linha, ensure_ascii=False) + "\n")
+
+
+def _slot_brt(dt):
+    b = dt.timestamp() - 3 * 3600
+    from datetime import datetime as _d
+    x = _d.utcfromtimestamp(b)
+    return "%s %02d:%02d" % (x.strftime("%d/%m"), x.hour, 0 if x.minute < 30 else 30)
+
+
+def resumo_reprovados_por_slot():
+    """1 mensagem por slot de 30 min no adm: contagem por motivo (nunca 1 por item)."""
+    est = load_json(REPROV_RESUMO, {"slot": "", "cont": {}})
+    agora = _slot_brt(datetime.now(timezone.utc))
+    # acumula o que entrou no log desde o ultimo run
+    novo = {}
+    ate = est.get("lido_ate", 0)
+    try:
+        with open(REPROV_LOG, encoding="utf-8") as f:
+            f.seek(ate)
+            for ln in f:
+                try:
+                    c = json.loads(ln).get("cat", "outro")
+                except Exception:
+                    continue
+                novo[c] = novo.get(c, 0) + 1
+            est["lido_ate"] = f.tell()
+    except FileNotFoundError:
+        pass
+    for c, n in novo.items():
+        est["cont"][c] = est["cont"].get(c, 0) + n
+    if est.get("slot") and est["slot"] != agora and est["cont"]:
+        tot = sum(est["cont"].values())
+        linhas = ["reprovados %s: %d" % (est["slot"], tot)] + [
+            "%s: %d" % (c, n) for c, n in sorted(est["cont"].items(), key=lambda x: -x[1])]
+        send_telegram("\n".join(linhas), chat=ADM_CHAT)
+        est["cont"] = {}
+    est["slot"] = agora
+    with open(REPROV_RESUMO, "w", encoding="utf-8") as f:
+        json.dump(est, f, ensure_ascii=False, indent=1)
+
+
 def main():
     cfg = load_json(CONFIG_PATH, {})
     state = load_json(STATE_PATH, {"posts": {}, "sigs": {}, "bootstrap_done": False})
@@ -898,11 +972,10 @@ def main():
                 # regra dela (05/12): o que passa nao vai pro grupo dela, so
                 # reprovado sobe (uma linha); o aprovado so registra
                 # 67865093: ela quer ver o que nao foi postado e o motivo, inclusive sem referencia
-                ok, message_id = send_telegram(format_message(post, status, motivos, det))
-                if not ok:
-                    continue
+                # regra dela (07/12): reprovado NAO manda mensagem por item. Vai pro log
+                # no repo (data/reprovados_log.jsonl) e entra no resumo por slot.
+                registrar_reprovado(post, motivos, det)
                 sent += 1
-                time.sleep(1)
             urg = eh_urgente(post["text"], det.get("por"), det.get("de")) if status == "ok" else None
             if urg and not DRY_RUN:
                 lst = load_json(URGENTES_PATH, {"itens": []})
@@ -933,6 +1006,8 @@ def main():
                     "fonte": post["url"],
                 })
         print("novos posts avaliados: %d | enviados: %d" % (len(queue), sent))
+    if not DRY_RUN:
+        resumo_reprovados_por_slot()
 
     with open(POSTED_PATH, "w", encoding="utf-8") as f:
         json.dump(posted[-2000:], f, ensure_ascii=False, indent=1)
