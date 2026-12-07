@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:35:03.142302+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TEM QUE TER UM KIT DESSES PÔ",
-   "preco": 48.0,
-   "preco_de": 135.0,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-bits-parafusadeira-aco-50-pecas-magnetico-ponteira/up/MLBU3780620234",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139815"
-  },
-  {
    "ts": "2026-12-06T14:44:17.570262+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/kit-6-pares-meias-lupo-algodao-cano-medio-alto-original/up/MLBU1714154995",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51568"
+  },
+  {
+   "ts": "2026-12-07T13:39:26.185813+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Adidas Grand Court Alpha ",
+   "preco": 339.0,
+   "preco_de": 5399.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-grand-court-alpha-adidas/up/MLBU3934656668",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155295"
   }
  ]
 }
