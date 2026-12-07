@@ -1,5 +1,5 @@
 {
- "ultimo_id": 622,
+ "ultimo_id": 627,
  "avisados": {
   "385": [
    "caracteres fora do link em maiusculo"
@@ -176,6 +176,9 @@
   ],
   "588": [
    "titulo > 30 caracteres com ☆"
+  ],
+  "623": [
+   "foto borrada/baixa resolucao (nitidez 6, minimo 25)"
   ]
  },
  "corrigidos": {
@@ -196,5 +199,5 @@
    "jogo 6 copos de vidro"
   ]
  },
- "rodou_em": "2026-12-07T02:59:12+0000"
+ "rodou_em": "2026-12-07T03:02:03+0000"
 }
