@@ -161,7 +161,7 @@ def main():
                 cands.append({"produto": ref["nome"], "marca": ref["marca"], "preco_ref": ref["preco"], "fontes_ref": ref["fontes"],
                               "link_ref": ref["link"], "shopee_nome": c["productName"], "shopee_preco": cp, "desconto_pct": pct,
                               "extrema": pct >= EXTREMA_PCT, "shopee_loja": c.get("shopName"), "shopee_nota": c.get("ratingStar"),
-                              "link_afiliado": c.get("offerLink"), "imagem": c.get("imageUrl")})
+                              "link_produto": c.get("productLink"), "imagem": c.get("imageUrl")})
     SAIDA.write_text(json.dumps({"data": hoje, "tabelas": datas, "consultas": consultas, "candidatos": cands}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("marcas: %d, consultas: %d, candidatos: %d (extremas: %d), tabelas: %s" % (len(marcas), consultas, len(cands), sum(c["extrema"] for c in cands), datas))
     if "--sem-envio" not in sys.argv:
@@ -184,7 +184,7 @@ def enviar_lista(cands, nmarcas, aviso):
     for i, c in enumerate(ordem[:60], 1):
         refs = " / ".join("%s r$%.2f" % (l, p) for l, p in c["fontes_ref"].items())
         linha = "\n%d.%s %s\nshopee r$%.2f (%s) | ref %s (usada r$%.2f)\n%s" % (i, " EXTREMA" if c["extrema"] else "", html.escape(c["produto"]),
-            c["shopee_preco"], html.escape(str(c.get("shopee_loja") or "")), refs, c["preco_ref"], c.get("link_afiliado") or "")
+            c["shopee_preco"], html.escape(str(c.get("shopee_loja") or "")), refs, c["preco_ref"], c.get("link_produto") or "")
         if len(atual) + len(linha) > 3800: blocos.append(atual); atual = ""
         atual += linha
     blocos.append(atual)

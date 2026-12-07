@@ -41,11 +41,11 @@ def rodar(topico, cfg):
             de = round(por / (1 - taxa / 100.0), 2)
             if not E.limiar_ok(de, por) or por < 5: continue
             st["lim"] += 1
-            k = c.get("offerLink") or c["productName"]
+            k = c.get("productLink") or c["productName"]
             if k in vistos: continue
             vistos.add(k)
             cands.append({"categoria": kw, "produto": c["productName"], "de": de, "por": por, "taxa": taxa, "loja": c.get("shopName"),
-                          "nota": c.get("ratingStar"), "vendas": c.get("sales"), "link_afiliado": c.get("offerLink"), "imagem": c.get("imageUrl")})
+                          "nota": c.get("ratingStar"), "vendas": c.get("sales"), "link_produto": c.get("productLink"), "imagem": c.get("imageUrl")})
         print("busca %s: %s" % (kw, st)); time.sleep(4.0)
     cands.sort(key=lambda x: -(x["de"] - x["por"]) * min(1, float(x.get("vendas") or 0) / 50.0 + 0.2))
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d %H:%M")

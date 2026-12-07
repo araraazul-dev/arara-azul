@@ -1,0 +1,24 @@
+name: gerar_link_shopee
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "URLs de produto Shopee, uma por linha"
+        required: true
+concurrency: gerar_link_shopee
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 bots/pipeline/shortlink.py
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          URLS: ${{ github.event.inputs.urls }}
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add data/shortlinks.json; git commit -qm "shortlinks" || true
+          git pull -q --rebase -X theirs; git push

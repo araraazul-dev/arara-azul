@@ -73,7 +73,7 @@ def casa(ref_nome, ref_marca, cand_nome):
 
 def shopee(keyword, pagina=1, app=None, sec=None):
     import urllib.request
-    q = ('{productOfferV2(keyword:%s,limit:50,page:%d,sortType:2){nodes{productName price priceMin priceMax priceDiscountRate shopName shopType ratingStar sales offerLink productLink imageUrl}}}'
+    q = ('{productOfferV2(keyword:%s,limit:50,page:%d,sortType:2){nodes{productName price priceMin priceMax priceDiscountRate shopName shopType ratingStar sales productLink imageUrl}}}'
          % (json.dumps(keyword), pagina))
     p = json.dumps({"query": q}, separators=(",", ":")); ts = str(int(time.time()))
     sig = hashlib.sha256((app + ts + p + sec).encode()).hexdigest()
@@ -157,7 +157,7 @@ def main():
                 cp, c = melhor
                 cands.append({"loja_ref": loja, "produto": nome, "marca": marca, "preco_ref": preco, "link_ref": link,
                               "shopee_nome": c["productName"], "shopee_preco": cp, "shopee_loja": c.get("shopName"),
-                              "shopee_nota": c.get("ratingStar"), "link_afiliado": c.get("offerLink"), "imagem": c.get("imageUrl")})
+                              "shopee_nota": c.get("ratingStar"), "link_produto": c.get("productLink"), "imagem": c.get("imageUrl")})
         time.sleep(0.4)
     SAIDA.write_text(json.dumps({"data": hoje, "tabelas": datas, "consultas": consultas, "candidatos": cands}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("marcas consultadas: %d, consultas: %d, candidatos: %d, tabelas: %s" % (len(marcas), consultas, len(cands), datas))
@@ -177,7 +177,7 @@ def enviar_lista(cands, nmarcas, aviso):
     blocos, atual = [], cab
     for i, c in enumerate(ordem[:60], 1):
         linha = "\n%d. %s\nshopee r$%.2f (%s) | %s r$%.2f\n%s" % (i, html.escape(c["produto"]), c["shopee_preco"],
-            html.escape(str(c.get("shopee_loja") or "")), c["loja_ref"], c["preco_ref"], c.get("link_afiliado") or "")
+            html.escape(str(c.get("shopee_loja") or "")), c["loja_ref"], c["preco_ref"], c.get("link_produto") or "")
         if len(atual) + len(linha) > 3800: blocos.append(atual); atual = ""
         atual += linha
     blocos.append(atual)
