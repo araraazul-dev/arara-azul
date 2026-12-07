@@ -566,5 +566,31 @@
   "postou_em": "2026-12-07T16:00:20.869022-03:00",
   "itens": 0,
   "obs": "sem itens novos"
+ },
+ {
+  "slot": "16:30",
+  "topicos": [
+   "servicos",
+   "hobbies"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T16:48:13.833507-03:00",
+  "comecou_em": null,
+  "postou_em": "2026-12-07T16:48:13.833507-03:00",
+  "itens": 0,
+  "obs": "sem itens novos"
+ },
+ {
+  "slot": "17:00",
+  "topicos": [
+   "viagens",
+   "camping",
+   "carros"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T16:48:13.833507-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 1
  }
 ]

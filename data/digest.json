@@ -1,22 +1,24 @@
 {
- "gerado_em": "2026-12-07T15:18:22.477275-03:00",
- "slot": "15:30",
+ "gerado_em": "2026-12-07T16:48:13.833507-03:00",
+ "slot": "17:00",
  "topicos": [
-  "makes"
+  "viagens",
+  "camping",
+  "carros"
  ],
  "posts": [
   {
-   "ts": "2026-12-07T15:00:02.465780+00:00",
+   "ts": "2026-12-07T14:54:14.215829+00:00",
    "message_id": null,
-   "titulo": "QUANDO O MEL É BOM CE JA SABE 🍯",
-   "texto_original": "QUANDO O MEL É BOM CE JA SABE 🍯\n\nGloss Fran By Franciny Ehlke Liphoney Mel\n\n💵 De R$ 69 por R$ 16 (-77%)\n\n👉 https://meli.la/2Shymv5",
-   "preco": 16.0,
-   "preco_de": 69.0,
-   "link_original": "https://www.mercadolivre.com.br/gloss-fran-by-franciny-ehlke-liphoney-mel/up/MLBU2980829097",
+   "titulo": "DÊ UM TRATO NA CARROÇA",
+   "texto_original": "DÊ UM TRATO NA CARROÇA\n\nPulverizador Elétrico de Espuma 2L\n\nDe R$ 149\npor R$ 58\n\n⭐️Anúncio | ML\nhttps://meli.la/1fp8sQT\n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekotas.com.br/EntreNoClube",
+   "preco": 58.0,
+   "preco_de": 149.0,
+   "link_original": "https://www.mercadolivre.com.br/pulverizador-de-espuma-eletrico-2l-74v-usb-c-para-lavagem-e-limpeza-automotiva/p/MLB82389361",
    "marketplace": "ml",
    "veredito": "ok",
-   "topico": "makes",
-   "fonte": "https://t.me/lobaopromo/221489"
+   "topico": "carros",
+   "fonte": "https://t.me/ClubeKotas/51588"
   }
  ]
 }
