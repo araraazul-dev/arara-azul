@@ -2587,7 +2587,10 @@
   "promonocontext/155136": "2026-12-07T11:27:23.599423+00:00",
   "gatunopromos/140024": "2026-12-07T11:29:45.016349+00:00",
   "pobres/46916": "2026-12-07T11:29:45.016375+00:00",
-  "promonocontext/155137": "2026-12-07T11:29:45.016379+00:00"
+  "promonocontext/155137": "2026-12-07T11:29:45.016379+00:00",
+  "lobaopromo/221254": "2026-12-07T11:30:14.911587+00:00",
+  "lobaopromo/221255": "2026-12-07T11:30:14.911607+00:00",
+  "promonocontext/155138": "2026-12-07T11:30:14.911609+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4107,7 +4110,8 @@
   "mercadolivre.com.br|/social/agenciarice|359.91": "2026-12-07T11:27:27.329327+00:00",
   "amazon.com.br|/dp/B07H45XJ2D|16.90": "2026-12-07T11:29:47.822523+00:00",
   "mercadolivre.com.br|/social/ofcprominho|90.00": "2026-12-07T11:29:49.860875+00:00",
-  "amazon.com.br|/MOP6088-Flash-Limp-verde-altura/dp/B08HRBW8NF|71.87": "2026-12-07T11:29:51.340639+00:00"
+  "amazon.com.br|/MOP6088-Flash-Limp-verde-altura/dp/B08HRBW8NF|71.87": "2026-12-07T11:29:51.340639+00:00",
+  "amazon.com.br|/dp/B07H45XJ2D|16.00": "2026-12-07T11:30:19.279161+00:00"
  },
  "bootstrap_done": true
 }
