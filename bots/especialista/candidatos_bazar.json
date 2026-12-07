@@ -1,9 +1,27 @@
 {
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "tabelas": {
   "zaffari": "06/12/2026",
   "panvel": "2026-12-06"
  },
- "consultas": 193,
- "candidatos": []
+ "consultas": 561,
+ "candidatos": [
+  {
+   "produto": "Bule Térmico Exata Bege 61636/058 Tramontina 500ml",
+   "marca": "",
+   "preco_ref": 69.9,
+   "fontes_ref": {
+    "zaffari": 69.9
+   },
+   "link_ref": "https://www.zaffari.com.br/bule-termico-exata-bege-61636-058-tramontina-500ml-1137501/p",
+   "shopee_nome": "Jarra Bule Térmico Exata em Plástico Bege Com Ampola de Vidro 500ml (61636/058) - Tramontina",
+   "shopee_preco": 54.27,
+   "desconto_pct": 22.4,
+   "extrema": false,
+   "shopee_loja": "Ritec Ferramentas",
+   "shopee_nota": "5",
+   "link_produto": "https://shopee.com.br/product/674110767/45512464063",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824iu-mpmmzcn014b342"
+  }
+ ]
 }
