@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T15:16:25.141658+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "SÓ NO ESTILINHO",
-   "preco": 199.0,
-   "preco_de": 549.0,
-   "link_original": "https://www.amazon.com.br/dp/B0HBSQXJ8B",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/gatunopromos/139832"
-  },
-  {
-   "ts": "2026-12-06T15:25:24.738515+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PODE ATÉ TOMAR CHUVA",
-   "preco": 65.6,
-   "preco_de": 216.0,
-   "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139834"
-  },
-  {
    "ts": "2026-12-06T15:28:40.889565+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "CHUVA NENHUMA MOLHA SEU CADERNO NESSA 🎒",
@@ -999,6 +979,26 @@
    "link_original": "https://www.mercadolivre.com.br/gloss-fran-by-franciny-ehlke-liphoney-mel/up/MLBU2980829097",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221489"
+  },
+  {
+   "ts": "2026-12-07T15:01:24.918332+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "BARATO E BONITO",
+   "preco": 80.99,
+   "preco_de": 229.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-puma-solar-unissex/up/MLBU5979650720",
+   "marketplace": "ml",
+   "fonte": "https://t.me/gatunopromos/140084"
+  },
+  {
+   "ts": "2026-12-07T15:01:49.155870+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TÊNIS BONITO NÃO PRECISA DOER NO BOLSO 👟",
+   "preco": 80.99,
+   "preco_de": 229.0,
+   "link_original": "https://www.mercadolivre.com.br/tenis-freeday-grandir-unissex-branco-branco/up/MLBU5809536714",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221491"
   }
  ]
 }
