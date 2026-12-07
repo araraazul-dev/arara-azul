@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-06 23:50",
+ "gerado": "2026-12-07 09:36",
  "topico": "jardinagem",
  "thread": 35,
- "erros": 0,
+ "erros": 3,
  "candidatos": [
   {
    "categoria": "pulverizador",
@@ -64,7 +64,7 @@
    "taxa": 40.0,
    "loja": "DEFFER FERRAMENTAS",
    "nota": "4.9",
-   "vendas": 5570,
+   "vendas": 5640,
    "link_produto": "https://shopee.com.br/product/709990445/20705549413",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzgqwrjdffad33",
    "turno": "tarde"
@@ -90,7 +90,7 @@
    "taxa": 62.0,
    "loja": "Sombrisul Equipamentos",
    "nota": "4.9",
-   "vendas": 1375,
+   "vendas": 1504,
    "link_produto": "https://shopee.com.br/product/601021305/19899558340",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf4ehhcbo0lh32",
    "turno": "manha"
@@ -98,12 +98,12 @@
   {
    "categoria": "pulverizador",
    "produto": "Ducha Higiênica Válvula Dupla Conjunto De Pulverizador De Bidé De Parede Fosco Preto",
-   "de": 138.86,
-   "por": 49.99,
-   "taxa": 64.0,
+   "de": 139.36,
+   "por": 45.99,
+   "taxa": 67.0,
    "loja": "KGOLD Torneiras",
    "nota": "4.8",
-   "vendas": 370,
+   "vendas": 331,
    "link_produto": "https://shopee.com.br/product/1326653835/23698038544",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2tmgbyay39h57",
    "turno": "tarde"
@@ -116,23 +116,10 @@
    "taxa": 60.0,
    "loja": "Drogaria Nha Chica",
    "nota": "4.9",
-   "vendas": 400,
+   "vendas": 388,
    "link_produto": "https://shopee.com.br/product/608615567/50662517367",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mtgte451log0ac",
    "turno": "noite"
-  },
-  {
-   "categoria": "suporte para vasos",
-   "produto": "Kit Suporte Para Vasos de Plantas Decoração Jardim Casa Tripés 3 Tamanhos Alturas Diferentes Suporte Ferro",
-   "de": 99.63,
-   "por": 26.9,
-   "taxa": 73.0,
-   "loja": "Drogaria Nha Chica",
-   "nota": "4.8",
-   "vendas": 133,
-   "link_produto": "https://shopee.com.br/product/608615567/23494209617",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mt8gtr5p78jlbc",
-   "turno": "manha"
   },
   {
    "categoria": "tesoura de poda",
@@ -142,10 +129,10 @@
    "taxa": 65.0,
    "loja": "JOYFLASH",
    "nota": "5",
-   "vendas": 52,
+   "vendas": 54,
    "link_produto": "https://shopee.com.br/product/482939517/58268287353",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtngtp5gs076e0",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "vaso para plantas",
@@ -155,10 +142,10 @@
    "taxa": 70.0,
    "loja": "Drogaria Nha Chica",
    "nota": "4.9",
-   "vendas": 344,
+   "vendas": 355,
    "link_produto": "https://shopee.com.br/product/608615567/23498786063",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mt6nn56gfimc65",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "pulverizador",
@@ -168,10 +155,10 @@
    "taxa": 63.0,
    "loja": "TNT SPEEDMAX DISTRIBUIDORA",
    "nota": "4.8",
-   "vendas": 1073,
+   "vendas": 1114,
    "link_produto": "https://shopee.com.br/product/1064710210/23098130556",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvc33eku9fcz29",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "vaso para plantas",
@@ -181,10 +168,10 @@
    "taxa": 68.0,
    "loja": "Drogaria Nha Chica",
    "nota": "4.8",
-   "vendas": 1046,
+   "vendas": 1178,
    "link_produto": "https://shopee.com.br/product/608615567/54664560504",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mt8l12kps8owa6",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "vaso para plantas",
@@ -197,7 +184,7 @@
    "vendas": 388,
    "link_produto": "https://shopee.com.br/product/608615567/50613931805",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mtgte451spa83b",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "pulverizador",
@@ -207,10 +194,10 @@
    "taxa": 16.0,
    "loja": "TSSAPER",
    "nota": "4.9",
-   "vendas": 713,
+   "vendas": 661,
    "link_produto": "https://shopee.com.br/product/296114884/23595759808",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvee-lggp5gu7h1f815",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "pulverizador",
@@ -220,10 +207,10 @@
    "taxa": 26.0,
    "loja": "TNT FERRAMENTAS",
    "nota": "4.8",
-   "vendas": 906,
+   "vendas": 939,
    "link_produto": "https://shopee.com.br/product/308179417/46708139953",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mok3duqjd1j9bd",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "pulverizador",
@@ -233,10 +220,10 @@
    "taxa": 15.0,
    "loja": "TSSAPER",
    "nota": "4.9",
-   "vendas": 770,
+   "vendas": 768,
    "link_produto": "https://shopee.com.br/product/296114884/18497621255",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrho09a8mhwk72",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "pulverizador",
@@ -246,10 +233,10 @@
    "taxa": 21.0,
    "loja": "Comercial Eduar",
    "nota": "4.9",
-   "vendas": 535,
+   "vendas": 541,
    "link_produto": "https://shopee.com.br/product/283838689/14218798040",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-luuky3llc6ms9d",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "vaso para plantas",
@@ -259,23 +246,10 @@
    "taxa": 27.0,
    "loja": "Drogaria Nha Chica",
    "nota": "4.8",
-   "vendas": 518,
+   "vendas": 484,
    "link_produto": "https://shopee.com.br/product/608615567/23994441946",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mt6pknpjykn8f6",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "semente",
-   "produto": "Combo Semente Chia Girassol Linhaça Abobora e Gergelim - P&P",
-   "de": 89.48,
-   "por": 51.9,
-   "taxa": 42.0,
-   "loja": "P&P FIT",
-   "nota": "4.9",
-   "vendas": 387,
-   "link_produto": "https://shopee.com.br/product/394192376/22197516586",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6v-lvc6hbyuwwnx3d",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "vaso para plantas",
@@ -288,32 +262,19 @@
    "vendas": 1255,
    "link_produto": "https://shopee.com.br/product/608615567/42783993679",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mpl2xgi8sdmq92",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "tesoura de poda",
    "produto": "Tesoura Poda AUXOM Super Afiada - Jardinagem Profissional Tesoura de Poda",
-   "de": 54.97,
-   "por": 21.99,
-   "taxa": 60.0,
+   "de": 54.26,
+   "por": 18.99,
+   "taxa": 65.0,
    "loja": "AUXOM Oficial",
    "nota": "4.9",
-   "vendas": 53,
+   "vendas": 36,
    "link_produto": "https://shopee.com.br/product/1430737023/23298692600",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbq5uxa1somf3c",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "suporte para vasos",
-   "produto": "Escova De Vaso Sanitário para Com Suporte e Tampa - 38x11,5cm | Unitário 2 Unidades Linha Dual <OU>",
-   "de": 82.52,
-   "por": 51.99,
-   "taxa": 37.0,
-   "loja": "GP HOME",
-   "nota": "4.9",
-   "vendas": 492,
-   "link_produto": "https://shopee.com.br/product/1270189717/41374803798",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfy51ra57rif11",
    "turno": "noite"
   },
   {
@@ -323,37 +284,24 @@
    "por": 70.9,
    "taxa": 30.0,
    "loja": "Agiani Decor",
-   "nota": "4.8",
+   "nota": "4.9",
    "vendas": 870,
    "link_produto": "https://shopee.com.br/product/735707447/54404529869",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261e-mje9ml40uf442d",
    "turno": "manha"
   },
   {
-   "categoria": "tesoura de poda",
-   "produto": "AUXOM Tesoura Poda Galhos Lâmina SK5-Multiplicador de Força para Corte Preciso",
-   "de": 53.63,
-   "por": 21.99,
-   "taxa": 59.0,
-   "loja": "AUXOM Oficial",
-   "nota": "4.9",
-   "vendas": 36,
-   "link_produto": "https://shopee.com.br/product/1430737023/23798849889",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw9zlquaq70s4a",
-   "turno": "tarde"
-  },
-  {
    "categoria": "pulverizador",
    "produto": "Borrifador Spray Multiuso Limpeza Lavanderia 350ml (20cm), 500ml (24cm), 750ml (28cm) | 1, 2 ou 4 Un. - OU",
-   "de": 57.5,
-   "por": 29.9,
+   "de": 57.48,
+   "por": 29.89,
    "taxa": 48.0,
    "loja": "GP HOME",
    "nota": "5",
-   "vendas": 421,
+   "vendas": 397,
    "link_produto": "https://shopee.com.br/product/1270189717/41026038045",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi6gejpv8xwcd",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "semente",
@@ -363,10 +311,10 @@
    "taxa": 45.0,
    "loja": "Salon Line",
    "nota": "4.8",
-   "vendas": 1002,
+   "vendas": 1015,
    "link_produto": "https://shopee.com.br/product/616222685/18456366002",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-muxkv6ui1x4x18",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "semente",
@@ -379,7 +327,7 @@
    "vendas": 1233,
    "link_produto": "https://shopee.com.br/product/394192376/20755960836",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-6nvttiqqtuivbe",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "semente",
@@ -392,7 +340,7 @@
    "vendas": 607,
    "link_produto": "https://shopee.com.br/product/394192376/43326401549",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh1da59q4c1x56",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "pulverizador",
@@ -405,6 +353,19 @@
    "vendas": 1065,
    "link_produto": "https://shopee.com.br/product/445163047/52905088183",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zz-mjshqi8xrdvk21",
+   "turno": "noite"
+  },
+  {
+   "categoria": "tesoura de poda",
+   "produto": "AUXOM Tesoura Poda Galhos Lâmina SK5-Multiplicador de Força para Corte Preciso",
+   "de": 54.26,
+   "por": 18.99,
+   "taxa": 65.0,
+   "loja": "AUXOM Oficial",
+   "nota": "4.9",
+   "vendas": 22,
+   "link_produto": "https://shopee.com.br/product/1430737023/23798849889",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw9zlquaq70s4a",
    "turno": "manha"
   },
   {
@@ -415,48 +376,9 @@
    "taxa": 56.0,
    "loja": "CARPEI ACESSORIO LTDA",
    "nota": "4.9",
-   "vendas": 1052,
+   "vendas": 1122,
    "link_produto": "https://shopee.com.br/product/1177319319/23497903111",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1350pozweu6ff",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "regador",
-   "produto": "Baldinho De Praia Infantil Kit Completo Balde Regador Forminhas Castelinho",
-   "de": 59.85,
-   "por": 40.7,
-   "taxa": 32.0,
-   "loja": "Atacarejo Kids",
-   "nota": "4.9",
-   "vendas": 80,
-   "link_produto": "https://shopee.com.br/product/438068303/22593642696",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtkwm4g3qvb43c",
-   "turno": "noite"
-  },
-  {
-   "categoria": "regador",
-   "produto": "Regador de Plantas Decorativo Okla Pástico 1,5L Jardinagem",
-   "de": 42.68,
-   "por": 23.9,
-   "taxa": 44.0,
-   "loja": "Agiani Decor",
-   "nota": "4.8",
-   "vendas": 52,
-   "link_produto": "https://shopee.com.br/product/735707447/40476175986",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mt6n1omj5xjb8e",
-   "turno": "manha"
-  },
-  {
-   "categoria": "vaso para plantas",
-   "produto": "Kit Combo 3 Vasos Canelados com Pés Coluna + Bojo + Cachepot Decorativo para Plantas Jardim Sala",
-   "de": 79.75,
-   "por": 63.0,
-   "taxa": 21.0,
-   "loja": "Drogaria Nha Chica",
-   "nota": "4.8",
-   "vendas": 1649,
-   "link_produto": "https://shopee.com.br/product/608615567/51916004666",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mtjwt5w8i5fk11",
    "turno": "tarde"
   },
   {
@@ -466,8 +388,8 @@
    "por": 81.9,
    "taxa": 16.0,
    "loja": "Palácio das Ferramentas",
-   "nota": "4.8",
-   "vendas": 584,
+   "nota": "4.9",
+   "vendas": 575,
    "link_produto": "https://shopee.com.br/product/357239640/51808566343",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zwu-mmvpbhadj40651",
    "turno": "noite"
@@ -480,7 +402,7 @@
    "taxa": 35.0,
    "loja": "SELLNEEDS",
    "nota": "4.8",
-   "vendas": 1535,
+   "vendas": 1482,
    "link_produto": "https://shopee.com.br/product/408653169/19597686178",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mutlge8e0ao054",
    "turno": "manha"
@@ -506,7 +428,7 @@
    "taxa": 34.0,
    "loja": "LOJA MJ IMPORTS",
    "nota": "4.9",
-   "vendas": 666,
+   "vendas": 694,
    "link_produto": "https://shopee.com.br/product/421977782/22198556295",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rat1-ma203dsdpqosf8",
    "turno": "noite"
@@ -519,9 +441,87 @@
    "taxa": 26.0,
    "loja": "Drogaria Nha Chica",
    "nota": "4.8",
-   "vendas": 980,
+   "vendas": 1107,
    "link_produto": "https://shopee.com.br/product/608615567/47914580483",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mmt7iw6ymvpg9e",
+   "turno": "manha"
+  },
+  {
+   "categoria": "vaso para plantas",
+   "produto": "Vaso para decoração e plantas - polietileno diamante N1 COM PRATO COLETOR",
+   "de": 39.69,
+   "por": 26.99,
+   "taxa": 32.0,
+   "loja": "Drogaria Nha Chica",
+   "nota": "4.9",
+   "vendas": 428,
+   "link_produto": "https://shopee.com.br/product/608615567/23193828600",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mt59w2uuksnb62",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "vaso para plantas",
+   "produto": "Vaso Polietileno Para Plantas Jardim Sala Luxo escovado bojo pequeno Com Prato",
+   "de": 39.99,
+   "por": 27.99,
+   "taxa": 30.0,
+   "loja": "Drogaria Nha Chica",
+   "nota": "4.9",
+   "vendas": 568,
+   "link_produto": "https://shopee.com.br/product/608615567/22193848270",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mt59w2uuje2v51",
+   "turno": "noite"
+  },
+  {
+   "categoria": "tesoura de poda",
+   "produto": "Tesoura de Poda 8\" Famastil Jardim Cabo Emborrachado Profissional",
+   "de": 44.03,
+   "por": 33.9,
+   "taxa": 23.0,
+   "loja": "Sob Medida Webshop",
+   "nota": "4.9",
+   "vendas": 166,
+   "link_produto": "https://shopee.com.br/product/988566789/21198491594",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mr1t08l2cd8lad",
+   "turno": "manha"
+  },
+  {
+   "categoria": "vaso para plantas",
+   "produto": "Kit Combo 3 Vasos Canelados com Pés Coluna + Bojo + Cachepot Decorativo para Plantas Jardim Sala",
+   "de": 79.53,
+   "por": 69.99,
+   "taxa": 12.0,
+   "loja": "Drogaria Nha Chica",
+   "nota": "4.8",
+   "vendas": 1877,
+   "link_produto": "https://shopee.com.br/product/608615567/51916004666",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mtjwt5w8i5fk11",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "vaso para plantas",
+   "produto": "Kit Combo 3 Vasos Canelados com Pés Coluna+Bojo+Cachepot Decorativo para Plantas Jardim Sala",
+   "de": 79.53,
+   "por": 69.99,
+   "taxa": 12.0,
+   "loja": "Drogaria Nha Chica",
+   "nota": "4.9",
+   "vendas": 441,
+   "link_produto": "https://shopee.com.br/product/608615567/48316024820",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mti4kahk43r6ad",
+   "turno": "noite"
+  },
+  {
+   "categoria": "vaso para plantas",
+   "produto": "Pedra Branca Dolomita Para Decoração de Vaso Jardim Plantas",
+   "de": 17.87,
+   "por": 10.9,
+   "taxa": 39.0,
+   "loja": "Agiani Decor",
+   "nota": "4.9",
+   "vendas": 695,
+   "link_produto": "https://shopee.com.br/product/735707447/29533720181",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mu9e6m1ftkhv91",
    "turno": "manha"
   }
  ]
