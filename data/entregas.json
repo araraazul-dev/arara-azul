@@ -467,7 +467,7 @@
   "comecou_em": "2026-12-07T12:06:17.773891-03:00",
   "postou_em": "2026-12-07T12:06:17.773891-03:00",
   "itens": 40,
-  "obs": "24 amazon ja postados antes (posted.json), 16 ML sem meli.la; postados dos especialistas: 648 areia kadi"
+  "obs": "amazon: so 5 com preco vivo igual ao do canal (3 postados: 651 granado, 652 lola, 653 truss; cafe sem foto limpa, loreal titulo >30); demais Amazon com preco vivo diferente do canal; 16 ML sem meli.la; 648 areia kadi dos especialistas"
  },
  {
   "slot": "12:30",
@@ -476,8 +476,9 @@
   ],
   "rodada": 2,
   "acionou_em": "2026-12-07T12:17:45.353415-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 2
+  "comecou_em": "2026-12-07T12:24:33.361200-03:00",
+  "postou_em": "2026-12-07T12:24:33.361200-03:00",
+  "itens": 2,
+  "obs": "2 stanley amazon: preco vivo 158,71 e 180,56 contra 126 e 108,33 do canal (cupom), nao posta"
  }
 ]
