@@ -310,6 +310,13 @@ def outros_sites_faixa(nome):
     # Causa do "sem preco de comparacao" (07/12): ML devolve so casca JS (sem preco),
     # Magalu da 403 e o Buscape devolve 0 resultado quando a busca tem 6 termos. Agora
     # tenta consultas cada vez mais curtas no Buscape ate achar >=3 precos.
+    try:
+        import google_preco as _gp
+        fg = _gp.google_faixa(nome, q)
+        if fg:
+            return fg
+    except Exception:
+        pass
     toks = q.split()
     toks_core = [t for t in toks if not re.fullmatch(r"\d+|kit|conjunto|jogo|pecas?|pcs", t.lower())] or toks
     consultas = []

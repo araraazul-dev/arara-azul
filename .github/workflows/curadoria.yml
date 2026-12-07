@@ -21,6 +21,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Selenium (pesquisa de preco no Google)
+        run: pip install -q selenium
+
       - name: Espiao (le os canais e entrega ao curadoria)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_VARREDURA }}
