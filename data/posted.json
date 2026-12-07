@@ -23946,5 +23946,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/140026"
+ },
+ {
+  "ts": "2026-12-07T11:35:32.206506+00:00",
+  "message_id": null,
+  "titulo": "PRA QUEM NUNCA ACHA O SEU",
+  "texto_original": "PRA QUEM NUNCA ACHA O SEU\n\nAdaptador de corrente USB-C de 20W\n\nDe R$ 219 Por R$ 129 no Pix 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/GDV82z",
+  "preco": 129.0,
+  "preco_de": 219.0,
+  "link_original": "https://www.amazon.com.br/dp/B0CX5DHV4Q",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 41.1% (de R$219.00 por R$129.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155143"
  }
 ]
