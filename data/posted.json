@@ -23906,5 +23906,25 @@
   "de_fonte": "post",
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/gatunopromos/140025"
+ },
+ {
+  "ts": "2026-12-07T11:34:07.283389+00:00",
+  "message_id": null,
+  "titulo": "PRA QUEM É FÃ DE CAFÉ",
+  "texto_original": "PRA QUEM É FÃ DE CAFÉ\n\nCopo Térmico Inox Garrafa Café Com Display Digital Temperatura\n\nPor R$ 32 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1sh2rtg",
+  "preco": 32.0,
+  "preco_de": 69.9,
+  "link_original": "https://www.mercadolivre.com.br/copo-termico-inox-garrafa-cafe-com-display-digital-temperatura-para-quente-e-frio/p/MLB67534408",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 54.2% (de R$69.90 por R$32.00, referencia: cronico:zaffari)"
+  ],
+  "de_fonte": "cronico:zaffari",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/promonocontext/155140"
  }
 ]
