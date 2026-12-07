@@ -23586,5 +23586,45 @@
   "de_fonte": "outros sites R$94-140",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/140018"
+ },
+ {
+  "ts": "2026-12-07T11:16:15.445293+00:00",
+  "message_id": null,
+  "titulo": "Conjunto Yescasa Jardim 1 Sofá 2 Poltronas E Mesa",
+  "texto_original": "Conjunto Yescasa Jardim 1 Sofá 2 Poltronas E Mesa\n\nPor: R$ 557 💵\nAplique o cupom abaixo do valor 📌\n\nLoja Oficial Madeira Madeira no ML:\nhttps://meli.la/2gdjzQN",
+  "preco": 557.0,
+  "preco_de": 1687.48,
+  "link_original": "https://www.mercadolivre.com.br/conjunto-yescasa-jardim-1-sofa-2-poltronas-e-mesa/up/MLBU2837405163",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 67.0% (de R$1687.48 por R$557.00, referencia: outros sites R$1687-3762)",
+   "preco na pagina diverge do post (R$626.55 vs R$557.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "outros sites R$1687-3762",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155124"
+ },
+ {
+  "ts": "2026-12-07T11:16:17.791988+00:00",
+  "message_id": null,
+  "titulo": "ESSE É DE CONFIANÇA",
+  "texto_original": "ESSE É DE CONFIANÇA\n\nAparador de Pelos Philips OneBlade Intimate QP1924/10\n\nde 209,90 por 120,90\nem até 9x sem juros\nhttps://link.amazon/B06mGSajJ",
+  "preco": 120.9,
+  "preco_de": 209.9,
+  "link_original": "https://www.amazon.com.br/Aparador-Philips-OneBlade-QP1924-10/dp/B0FDBJZ8DF",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 42.4% (de R$209.90 por R$120.90, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46914"
  }
 ]

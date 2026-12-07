@@ -2555,7 +2555,9 @@
   "lobaopromo/221245": "2026-12-07T11:12:38.568390+00:00",
   "gatunopromos/140018": "2026-12-07T11:13:33.491565+00:00",
   "lobaopromo/221246": "2026-12-07T11:13:33.491576+00:00",
-  "pobres/46913": "2026-12-07T11:13:33.491579+00:00"
+  "pobres/46913": "2026-12-07T11:13:33.491579+00:00",
+  "pobres/46914": "2026-12-07T11:16:11.857482+00:00",
+  "promonocontext/155124": "2026-12-07T11:16:11.857494+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4061,7 +4063,9 @@
   "amazon.com.br|/dp/B01NCDUZXD|?": "2026-12-07T11:07:38.888671+00:00",
   "amazon.com.br|/Apple-iPhone-16e-128-GB/dp/B0DXR7GNWJ|3035.00": "2026-12-07T11:08:00.161762+00:00",
   "amazon.com.br|/Areia-Higi%C3%AAnica-Viva-Verde-Limpeza/dp/B07YP1K82Z|43.38": "2026-12-07T11:12:40.824853+00:00",
-  "amazon.com.br|/dp/B07DYHDXX8|50.33": "2026-12-07T11:13:37.629116+00:00"
+  "amazon.com.br|/dp/B07DYHDXX8|50.33": "2026-12-07T11:13:37.629116+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|557.00": "2026-12-07T11:16:15.444141+00:00",
+  "amazon.com.br|/Aparador-Philips-OneBlade-QP1924-10/dp/B0FDBJZ8DF|120.90": "2026-12-07T11:16:17.791964+00:00"
  },
  "bootstrap_done": true
 }

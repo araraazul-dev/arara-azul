@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T12:18:32.678030+00:00",
-   "message_id": null,
-   "titulo": "PRA VOCÊ QUE QUER COMER BEM SEM FRITURA 🍳",
-   "texto_original": "PRA VOCÊ QUE QUER COMER BEM SEM FRITURA 🍳\n\nFritadeira Air Fryer Dako 5L com Painel Digital 1700W\n\n💵 De R$ 599 por R$ 227 (-62%)\n\n👉 https://meli.la/1tjSSAb",
-   "preco": 227.0,
-   "preco_de": 599.0,
-   "link_original": "https://www.mercadolivre.com.br/air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente/p/MLB37950056",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "domesticos",
-   "fonte": "https://t.me/lobaopromo/220703",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T09:18:37.958276-03:00"
-  },
-  {
    "ts": "2026-12-06T12:22:54.462575+00:00",
    "message_id": null,
    "titulo": "70% OFF, CORREEE",
@@ -1129,6 +1114,16 @@
    "link_original": "https://www.mercadolivre.com.br/creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un/p/MLB19540092",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221197"
+  },
+  {
+   "ts": "2026-12-07T11:16:15.444477+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Conjunto Yescasa Jardim 1 Sofá 2 Poltronas E Mesa",
+   "preco": 557.0,
+   "preco_de": 1687.48,
+   "link_original": "https://www.mercadolivre.com.br/conjunto-yescasa-jardim-1-sofa-2-poltronas-e-mesa/up/MLBU2837405163",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155124"
   }
  ]
 }
