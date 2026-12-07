@@ -455,6 +455,7 @@ def verify(post, cfg):
     host = host_of(final_url)
     eh_amazon = "amazon" in host or "amzn" in host
 
+    nao_abriu = False
     if status != 200:
         if eh_amazon:
             # regra dela (05/12): a Amazon bloqueia robo; quando nao da pra
@@ -462,12 +463,14 @@ def verify(post, cfg):
             motivos.append("amazon nao abre pra robo (HTTP %s): posta mesmo assim, regra da operadora"
                            % (status or "sem resposta"))
             page = ""
-        elif status in (429, 503):
-            # regra 7 (05/12): sem duvida. Sem conseguir verificar a loja,
-            # a regra mais provavel e descartar.
-            return "reprovado", ["loja recusou a leitura automatica (HTTP %s): sem como verificar, descarta" % status], det
+        elif status in (404, 410):
+            return "reprovado", ["link nao abre (HTTP %s): anuncio saiu do ar" % status], det
         else:
-            return "reprovado", ["link nao abre (HTTP %s)" % (status or "sem resposta")], det
+            # regra dela (07/12): nao conseguir abrir o link NAO reprova; segue com os
+            # dados do post e das outras checagens (tabelas, historico, outros sites)
+            motivos.append("link nao abriu pra robo (HTTP %s): segue com os dados do post" % (status or "sem resposta"))
+            page = ""
+            nao_abriu = True
     else:
         motivos.append("link abre")
     kind = classify_host(host, cfg)
@@ -497,7 +500,7 @@ def verify(post, cfg):
         elif nivel == "fraco":
             motivos.append("vendedor fraco: %s" % "; ".join(evid))
             vendedor = "fraco"
-        elif eh_amazon:
+        elif eh_amazon or nao_abriu:
             motivos.append("amazon sem como conferir vendedor: posta mesmo assim, regra da operadora")
         else:
             # regra dela (05/12): anuncio sem comentarios pra validar = descarta
@@ -593,6 +596,8 @@ def verify(post, cfg):
     # regra 7 (05/12): sem "olho humano"/duvida. Decide AUTO-POST ou
     # REJEITADO pela regra mais provavel. Loja fora da base sem validacao
     # possivel ou desconto nao calculado = REJEITADO.
+    if vendedor == "duvida" and "magazinevoce" in host and not (pct is None or preco_ok is False):
+        vendedor = "ok"  # loja afiliada dela
     if vendedor == "duvida":
         return "reprovado", motivos + ["loja fora da base conhecida, sem validacao possivel: descarta"], det
     if pct is None or preco_ok is False:
