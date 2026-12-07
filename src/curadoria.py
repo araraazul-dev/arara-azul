@@ -46,6 +46,10 @@ DRY_RUN = os.environ.get("CURADORIA_DRY_RUN", "").strip() == "1" or not (BOT_TOK
 
 def fetch(url, method="GET", timeout=15, max_redirects=5):
     """Baixa uma URL seguindo redirects. Retorna (url_final, status, corpo_texto)."""
+    # regra dela (07/12, 74230382): NAO abrir/consultar o Mercado Livre em loop. Nenhum request
+    # automatico a mercadolivre/mercadolibre/meli.la; o item segue so com os dados do post.
+    if re.search(r"mercadoli(vre|bre)\.com|meli\.la", url or "", re.I):
+        return url, 0, ""
     current = url
     for _ in range(max_redirects + 1):
         req = urllib.request.Request(current, method=method,
