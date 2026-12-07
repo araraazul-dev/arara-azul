@@ -327,5 +327,16 @@
   "postou_em": "2026-12-07T06:23:13.862989-03:00",
   "itens": 5,
   "obs": "2 postados (nescau 631, hellmanns 632). Flormel e starbucks ja postados antes; tempero com preco ao vivo diferente do canal."
+ },
+ {
+  "slot": "07:00",
+  "topicos": [
+   "domesticos"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T06:46:41.296279-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 8
  }
 ]
