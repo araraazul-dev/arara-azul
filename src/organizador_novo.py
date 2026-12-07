@@ -11,7 +11,7 @@ Roda a cada 5 min no GitHub, sem Instinct. Faz so isto:
 O Instinct acorda por horario (wake T-15), le data/digest.json e grava
 comecou_em/postou_em em data/entregas.json."""
 import json, os, re, sys, urllib.request, urllib.parse
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -62,6 +62,21 @@ def chave_oferta(it):
     return base
 
 
+NAOPOST = ROOT / "data" / "naopost_log.jsonl"
+
+
+def naopost(slot, it, motivo):
+    """Grava o motivo de cada aprovado que NAO foi postado (regra dela, 07/12)."""
+    try:
+        with open(NAOPOST, "a", encoding="utf-8") as f:
+            f.write(json.dumps({"ts": datetime.now(timezone.utc).isoformat(), "slot": slot,
+                                "topico": it.get("topico"), "mkt": it.get("marketplace"),
+                                "titulo": (it.get("titulo") or "")[:100], "chave": chave_oferta(it),
+                                "motivo": motivo}, ensure_ascii=False) + "\n")
+    except Exception as e:
+        print("naopost falhou:", e)
+
+
 def main():
     cfg = O.load(CRON, {})
     tz = ZoneInfo(cfg.get("timezone", "America/Sao_Paulo"))
@@ -91,9 +106,16 @@ def main():
         for it in itens:
             k = chave_oferta(it)
             p = it.get("preco")
+            if k in melhor:
+                naopost(chave, it if (p is None or melhor[k].get("preco") is None or p >= melhor[k]["preco"]) else melhor[k], "duplicado no slot")
             if k not in melhor or (p is not None and (melhor[k].get("preco") is None or p < melhor[k]["preco"])):
                 melhor[k] = it
         est.setdefault("vistos", [])
+        for k, v in melhor.items():
+            if k in est["vistos"]:
+                naopost(chave, v, "duplicado: ja entregue em slot anterior")
+            elif (v.get("marketplace") or "") == "ml" or "meli.la" in str(v.get("link_original") or ""):
+                naopost(chave, v, "ml: sem meli.la dela e sem acesso ao ML")
         melhor = {k: v for k, v in melhor.items() if k not in est["vistos"]}
         est["vistos"].extend(melhor.keys())
         posts = sorted(melhor.values(), key=lambda x: (s["topicos"].index(x["topico"]), x.get("ts") or ""))

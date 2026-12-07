@@ -25,7 +25,7 @@ jobs:
       - name: Salva o estado
         run: |
           git config user.name "arara-azul bot"; git config user.email "bot@araraazul.dev"
-          git add data/digest.json data/entregas.json data/organizador_novo_estado.json
+          git add data/digest.json data/entregas.json data/organizador_novo_estado.json; [ -e data/naopost_log.jsonl ] && git add data/naopost_log.jsonl
           git diff --cached --quiet || (git commit -qm "organizador: entrega do slot [skip ci]" && git pull -q --rebase && git push -q)
       - name: Avisa o erro no adm promos
         if: failure()
