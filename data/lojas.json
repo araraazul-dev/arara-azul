@@ -18,13 +18,13 @@
   "ultima": "2026-12-07T21:29:05.814133+00:00"
  },
  "amazon.com.br": {
-  "checagens": 788,
+  "checagens": 789,
   "com_queda": 543,
   "oficial": 44,
   "primeira": "2026-12-05T10:45:54.528391+00:00",
   "reprovadas": 226,
   "soma_queda_pct": 22735.1,
-  "ultima": "2026-12-07T21:01:37.765823+00:00"
+  "ultima": "2026-12-07T21:35:40.426804+00:00"
  },
  "amzlink.to": {
   "checagens": 42,
@@ -52,6 +52,24 @@
   "reprovadas": 7,
   "soma_queda_pct": 800.6,
   "ultima": "2026-12-07T21:28:44.190438+00:00"
+ },
+ "beacons.ai": {
+  "checagens": 1,
+  "com_queda": 0,
+  "oficial": 0,
+  "primeira": "2026-12-07T21:35:19.796565+00:00",
+  "reprovadas": 1,
+  "soma_queda_pct": 0.0,
+  "ultima": "2026-12-07T21:35:19.796565+00:00"
+ },
+ "centauro.com.br": {
+  "checagens": 1,
+  "com_queda": 1,
+  "oficial": 0,
+  "primeira": "2026-12-07T21:35:53.129961+00:00",
+  "reprovadas": 0,
+  "soma_queda_pct": 51.6,
+  "ultima": "2026-12-07T21:35:53.129961+00:00"
  },
  "kabum.com.br": {
   "checagens": 1,
@@ -108,13 +126,13 @@
   "ultima": "2026-12-07T20:15:37.555561+00:00"
  },
  "meli.la": {
-  "checagens": 329,
-  "com_queda": 279,
+  "checagens": 335,
+  "com_queda": 285,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
   "reprovadas": 225,
-  "soma_queda_pct": 13091.2,
-  "ultima": "2026-12-07T21:30:09.678245+00:00"
+  "soma_queda_pct": 13434.3,
+  "ultima": "2026-12-07T21:35:39.784467+00:00"
  },
  "mercadolivre.com": {
   "checagens": 3,

@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-07T03:42:49.275037+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "FAXINA DE FINAL DE ANO TÁ AI",
-   "preco": 42.74,
-   "preco_de": 118.0,
-   "link_original": "https://www.amazon.com.br/dp/B0BQ4VYKS4",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/gatunopromos/139993"
-  },
-  {
    "ts": "2026-12-07T03:42:55.377052+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "CHEGA DE FICAR DE JOELHO PRA LIMPAR O CHÃO 🧹",
@@ -999,6 +989,16 @@
    "link_original": "https://meli.la/19cx3PH",
    "marketplace": "outro",
    "fonte": "https://t.me/promonocontext/155586"
+  },
+  {
+   "ts": "2026-12-07T21:35:00.221565+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRA DORMIR MAIS CONFORTÁVEL 🛏️",
+   "preco": 33.0,
+   "preco_de": 109.0,
+   "link_original": "https://meli.la/1YEwasa",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221777"
   }
  ]
 }
