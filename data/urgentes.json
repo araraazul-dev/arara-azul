@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T20:08:48.909798+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PRA VOCÊ QUE COMPRA FURADEIRA E ESQUECE A PAREDE 🔌",
-   "preco": 93.11,
-   "preco_de": 374.0,
-   "link_original": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-bateria-mondial-12v-fpf-06m/p/MLB33381743",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220954"
-  },
-  {
-   "ts": "2026-12-06T20:08:50.901356+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TEM QUE TOMAR CUIDADO PRA NÃO FURAR O QUE NÃO DEVE",
-   "preco": 93.0,
-   "preco_de": 374.0,
-   "link_original": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-bateria-mondial-12v-fpf-06m/p/MLB33381743",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/155005"
-  },
-  {
-   "ts": "2026-12-06T20:18:02.521442+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "BORA TREINAR COM ROUPA NOVA 🩳",
-   "preco": 27.61,
-   "preco_de": 78.9,
-   "link_original": "https://www.mercadolivre.com.br/bermuda-compressao-duplo-masculina-2-em-1-short-academia/up/MLBU3928771761",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220959"
-  },
-  {
    "ts": "2026-12-06T20:35:45.793622+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "Tênis Ous Brilha 2 Masculino",
@@ -999,6 +969,36 @@
    "link_original": "https://meli.la/15zK6L6",
    "marketplace": "outro",
    "fonte": "https://t.me/promonocontext/155545"
+  },
+  {
+   "ts": "2026-12-07T20:14:34.386424+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Chinelo Feminino Tamanco Ortopedica Confort Massageadora cores",
+   "preco": 29.0,
+   "preco_de": 80.0,
+   "link_original": "https://meli.la/2EFpQUh",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155551"
+  },
+  {
+   "ts": "2026-12-07T20:15:14.169720+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "CORRE QUE FICOU BARATO 🧴",
+   "preco": 67.56,
+   "preco_de": 169.0,
+   "link_original": "https://meli.la/1cDU1fE",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221730"
+  },
+  {
+   "ts": "2026-12-07T20:15:35.408086+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Smartwatch Samsung Galaxy Fit3",
+   "preco": 187.0,
+   "preco_de": 499.0,
+   "link_original": "https://amazn.pro/r/4NXJJx",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155554"
   }
  ]
 }

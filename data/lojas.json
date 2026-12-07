@@ -9,13 +9,13 @@
   "ultima": "2026-12-07T19:57:52.661509+00:00"
  },
  "amazn.pro": {
-  "checagens": 1,
-  "com_queda": 1,
+  "checagens": 2,
+  "com_queda": 2,
   "oficial": 0,
   "primeira": "2026-12-07T17:04:15.774967+00:00",
   "reprovadas": 1,
-  "soma_queda_pct": 23.7,
-  "ultima": "2026-12-07T17:04:15.774967+00:00"
+  "soma_queda_pct": 86.2,
+  "ultima": "2026-12-07T20:15:35.407685+00:00"
  },
  "amazon.com.br": {
   "checagens": 779,
@@ -27,13 +27,13 @@
   "ultima": "2026-12-07T19:56:48.949574+00:00"
  },
  "amzlink.to": {
-  "checagens": 30,
+  "checagens": 32,
   "com_queda": 23,
   "oficial": 0,
   "primeira": "2026-12-07T16:38:13.876552+00:00",
-  "reprovadas": 27,
+  "reprovadas": 29,
   "soma_queda_pct": 1113.2,
-  "ultima": "2026-12-07T20:08:09.146478+00:00"
+  "ultima": "2026-12-07T20:14:53.215345+00:00"
  },
  "amzlinks.in": {
   "checagens": 3,
@@ -45,13 +45,13 @@
   "ultima": "2026-12-07T16:26:44.154891+00:00"
  },
  "amzn.divulgador.link": {
-  "checagens": 10,
-  "com_queda": 9,
+  "checagens": 11,
+  "com_queda": 10,
   "oficial": 0,
   "primeira": "2026-12-07T16:37:23.360753+00:00",
   "reprovadas": 6,
-  "soma_queda_pct": 456.0,
-  "ultima": "2026-12-07T20:07:49.934922+00:00"
+  "soma_queda_pct": 503.1,
+  "ultima": "2026-12-07T20:14:53.215030+00:00"
  },
  "link.amazon": {
   "checagens": 20,
@@ -81,22 +81,22 @@
   "ultima": "2026-12-07T16:27:41.905505+00:00"
  },
  "magazinevoce.com.br": {
-  "checagens": 21,
+  "checagens": 22,
   "com_queda": 7,
   "oficial": 0,
   "primeira": "2026-12-06T11:06:34.793705+00:00",
-  "reprovadas": 19,
+  "reprovadas": 20,
   "soma_queda_pct": 166.1,
-  "ultima": "2026-12-07T20:08:43.637258+00:00"
+  "ultima": "2026-12-07T20:15:37.555561+00:00"
  },
  "meli.la": {
-  "checagens": 253,
-  "com_queda": 218,
+  "checagens": 265,
+  "com_queda": 228,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
-  "reprovadas": 208,
-  "soma_queda_pct": 10044.6,
-  "ultima": "2026-12-07T20:09:23.610384+00:00"
+  "reprovadas": 210,
+  "soma_queda_pct": 10551.3,
+  "ultima": "2026-12-07T20:16:00.110458+00:00"
  },
  "mercadolivre.com": {
   "checagens": 3,
