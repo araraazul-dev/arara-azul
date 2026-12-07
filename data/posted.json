@@ -24362,5 +24362,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/140033"
+ },
+ {
+  "ts": "2026-12-07T12:00:44.034163+00:00",
+  "message_id": null,
+  "titulo": "ESSE AÍ NO ESCRITÓRIO, HÁ?",
+  "texto_original": "ESSE AÍ NO ESCRITÓRIO, HÁ?\n\nFrigobar 93 Litros Inverter Bivolt Midea\n\nDe R$ 1.299 Por R$ 999 no Pix 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/JTHp3g",
+  "preco": 999.0,
+  "preco_de": 1299.0,
+  "link_original": "https://www.amazon.com.br/dp/B0FJJ3YY9B",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 23.1% (de R$1299.00 por R$999.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155165"
  }
 ]
