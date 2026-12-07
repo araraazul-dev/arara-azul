@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T15:28:40.889565+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "CHUVA NENHUMA MOLHA SEU CADERNO NESSA 🎒",
-   "preco": 65.6,
-   "preco_de": 216.0,
-   "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220815"
-  },
-  {
    "ts": "2026-12-06T15:29:48.606962+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "FONEZINHO BOM PRA OUVIR A BOA 🎧",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-freeday-grandir-unissex-branco-branco/up/MLBU5809536714",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221491"
+  },
+  {
+   "ts": "2026-12-07T15:22:17.160322+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "CAIU A SLIP DA MASH",
+   "preco": 95.0,
+   "preco_de": 251.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-6-cuecas-masculino-slip-mash-de-algodao-macio-original/up/MLBU3890761616",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51594"
   }
  ]
 }
