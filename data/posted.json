@@ -31563,5 +31563,42 @@
   "de_fonte": "post",
   "topico_sugerido": "cosmeticos",
   "fonte": "https://t.me/promonocontext/155414"
+ },
+ {
+  "ts": "2026-12-07T15:11:03.123874+00:00",
+  "message_id": null,
+  "titulo": "FRITAR OVO NO ÓLEO É COISA DO PASSADO",
+  "texto_original": "FRITAR OVO NO ÓLEO É COISA DO PASSADO\n\nFrigideira LYOR de Indução em Alumínio com Revestimento Cerâmico Granilite 20cm\n\nde 77,60 por 35,00 à vista\nhttps://link.amazon/B0ddeGlgS",
+  "preco": 35.0,
+  "preco_de": 77.6,
+  "link_original": "https://www.amazon.com.br/Frigideira-Alum%C3%ADnio-Revestimento-Cer%C3%A2mico-Granilite/dp/B0C7DLQYWS",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 54.9% (de R$77.60 por R$35.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46964"
+ },
+ {
+  "ts": "2026-12-07T15:11:30.723491+00:00",
+  "message_id": 1391,
+  "titulo": "OVO NÃO VAI MAIS GRUDAR NO SEU CAFÉ DA MANHÃ 🍳",
+  "texto_original": "OVO NÃO VAI MAIS GRUDAR NO SEU CAFÉ DA MANHÃ 🍳\n\nFrigideira LYOR de Indução em Alumínio\n\n💵 De R$ 77,60 por R$ 35,00 (-55%) à vista\n\n👉 https://amzlink.to/az0tCBvz6P5Wn",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://amzlink.to/az0tCBvz6P5Wn",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abre (HTTP sem resposta)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/lobaopromo/221496"
  }
 ]
