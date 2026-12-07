@@ -1,57 +1,5 @@
 [
  {
-  "ts": "2026-12-05T13:07:49.953056+00:00",
-  "message_id": 229,
-  "titulo": "Calça Alive Jeans Regular Stretch Azul",
-  "texto_original": "Calça Alive Jeans Regular Stretch Azul\n\nDe R$ 339 Por R$ 129 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/1e7di69",
-  "preco": 129.0,
-  "preco_de": 339.0,
-  "link_original": "https://www.mercadolivre.com.br/calca-alive-jeans-regular-stretch-azul/up/MLBU4642268572",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "moda",
-  "fonte": "https://t.me/promonocontext/154583"
- },
- {
-  "ts": "2026-12-05T13:07:52.061068+00:00",
-  "message_id": 230,
-  "titulo": "Tênis Coca Cola Plaza Preto",
-  "texto_original": "Tênis Coca Cola Plaza Preto\n\nDe R$ 209 Por R$ 87 💵\n\nLoja DS Skate no Mercado Livre:\nhttps://meli.la/2NvgZRR",
-  "preco": 87.0,
-  "preco_de": 209.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-coca-cola-plaza-town-unissex-preto/up/MLBU5326956621",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154584"
- },
- {
-  "ts": "2026-12-05T13:07:54.206108+00:00",
-  "message_id": 231,
-  "titulo": "Tênis Adidas Corrida Masculino",
-  "texto_original": "Tênis Adidas Corrida Masculino\n\nDe R$ 900 Por R$ 475 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/14UvHkU",
-  "preco": 475.0,
-  "preco_de": 900.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-adidas-corrida-caminhada-confortavel-leve/up/MLBU4327401824",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154585"
- },
- {
-  "ts": "2026-12-05T13:07:57.565706+00:00",
-  "message_id": 232,
-  "titulo": "DORMIR SOLTO E CONFORTÁVEL",
-  "texto_original": "DORMIR SOLTO E CONFORTÁVEL\n\nKit 5 Samba Canção\n\nDe R$ 79 Por R$ 55 (11,19 cada) 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2WiaVMJ",
-  "preco": 55.0,
-  "preco_de": 79.0,
-  "link_original": "https://www.mercadolivre.com.br/kit-4-cuecas-boxer-polo-wear-microfibra-poliamida-masculina/up/MLBU5949128167",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/promonocontext/154586"
- },
- {
   "ts": "2026-12-05T13:12:41.613445+00:00",
   "message_id": 242,
   "titulo": "Perfume Jean Paul Gaultier Le Male Elixir Parfum 75 ml",
@@ -34430,5 +34378,85 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221618"
+ },
+ {
+  "ts": "2026-12-07T17:47:09.458595+00:00",
+  "message_id": 2016,
+  "titulo": "NO PRECIN PRA TU LANÇAR TUAS MARATONAS",
+  "texto_original": "NO PRECIN PRA TU LANÇAR TUAS MARATONAS\n\n👟 Tênis Fila Racer Speedzone (6 cores)\n\n🔥 DE 599 | POR 288 no Pix\n🎟 CUPOM: LOOKDODIA\n\n🔗 https://meli.la/18Ah7Mb",
+  "preco": 288.0,
+  "preco_de": 599.0,
+  "link_original": "https://meli.la/18Ah7Mb",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 51.9% (de R$599.00 por R$288.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/gatunopromos/140126"
+ },
+ {
+  "ts": "2026-12-07T17:47:31.914185+00:00",
+  "message_id": 2018,
+  "titulo": "PRA VOCÊ QUE PROMETE CORRER TODA SEGUNDA 👟",
+  "texto_original": "PRA VOCÊ QUE PROMETE CORRER TODA SEGUNDA 👟\n\nTênis Fila Racer Speedzone (6 cores)\n\n💵 De R$ 599 por R$ 288 (-52%) no Pix\n🎟️ Resgate o cupom: LOOKDODIA\n\n↪️ Selecione Pix no pagamento\n\n👉 https://meli.la/2s5zSeW",
+  "preco": 288.0,
+  "preco_de": 599.0,
+  "link_original": "https://meli.la/2s5zSeW",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 51.9% (de R$599.00 por R$288.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/221619"
+ },
+ {
+  "ts": "2026-12-07T17:47:52.975482+00:00",
+  "message_id": 2021,
+  "titulo": "CANO MÉDIO DA LUPO",
+  "texto_original": "CANO MÉDIO DA LUPO\n\nKit com 10 Pares Meia Lupo Cano Médio Algodão\n\nDe R$ 179\npor R$ 68 no pix\n\n🎟️Use o Cupom: LOOKDODIA\n\n⭐️Anúncio | Vendido por Loja Oficial no ML\nhttps://meli.la/12ZkSuK\n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 68.0,
+  "preco_de": 179.22,
+  "link_original": "https://meli.la/12ZkSuK",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "roupa de marca famosa: lupo",
+   "queda de 62.1% (de R$179.22 por R$68.00, referencia: historico)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/ClubeKotas/51621"
+ },
+ {
+  "ts": "2026-12-07T17:48:04.589813+00:00",
+  "message_id": 2023,
+  "titulo": "ACORDAR DE MAL HUMOR NÃO COMBINA COM ESSE COLCHÃO 🛋️",
+  "texto_original": "ACORDAR DE MAL HUMOR NÃO COMBINA COM ESSE COLCHÃO 🛋️\n\nBox Baú Casal Colchão Núvia Airtech Superpocket Ortobom Cinza\n\n💵 R$ 1.069\n🎟️ Resgate o cupom: CANTONOVO\n\n👉 https://meli.la/2XUUc6C",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://meli.la/2XUUc6C",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221620"
  }
 ]
