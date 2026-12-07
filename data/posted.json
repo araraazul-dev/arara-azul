@@ -30529,5 +30529,45 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/pobres/46952"
+ },
+ {
+  "ts": "2026-12-07T14:26:44.048616+00:00",
+  "message_id": null,
+  "titulo": "PRA ALEGRIA DA FAMÍLIA NAS FÉRIAS",
+  "texto_original": "PRA ALEGRIA DA FAMÍLIA NAS FÉRIAS\n\n🌊 Mor - Piscina Inflável 4.600 Litros\n\n🔥 DE 489 | POR 232,33 em até 6x\n🔗 https://amzn.divulgador.link/8MOF3NS9",
+  "preco": 232.33,
+  "preco_de": 489.0,
+  "link_original": "https://www.amazon.com.br/dp/B076X7LQV7",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 52.5% (de R$489.00 por R$232.33, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140075"
+ },
+ {
+  "ts": "2026-12-07T14:26:45.923001+00:00",
+  "message_id": null,
+  "titulo": "LIMPA ESSE CHÃO SUJO",
+  "texto_original": "LIMPA ESSE CHÃO SUJO\n\n✅ Flash Limp Mop Spray com Dispenser de 400ml\n\n🔥 DE 90 | POR 56,89\n🔗 https://amzn.divulgador.link/OJmUSljI",
+  "preco": 56.89,
+  "preco_de": 90.0,
+  "link_original": "https://www.amazon.com.br/dp/B07CHRZX7X",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 36.8% (de R$90.00 por R$56.89, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/gatunopromos/140076"
  }
 ]
