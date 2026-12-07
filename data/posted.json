@@ -21659,5 +21659,65 @@
   "de_fonte": null,
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/lobaopromo/221104"
+ },
+ {
+  "ts": "2026-12-07T03:07:47.989153+00:00",
+  "message_id": 765,
+  "titulo": "TAMO JUNTO ATÉ NA HORA DE MONTAR 🧩",
+  "texto_original": "TAMO JUNTO ATÉ NA HORA DE MONTAR 🧩\n\nQuebra-Cabeça Hora do Blec Tamo Junto 30 Peças de Madeira Puzi (com\n\n💵 R$ 45\n\n👉 https://amzlink.to/az0by7GWHMRB4",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0FDX5QSZ6",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221112"
+ },
+ {
+  "ts": "2026-12-07T03:07:53.120424+00:00",
+  "message_id": 767,
+  "titulo": "DESLIGA A TV E CHAMA A FAMÍLIA PRA MESA 🎲",
+  "texto_original": "DESLIGA A TV E CHAMA A FAMÍLIA PRA MESA 🎲\n\nJogo Grow Pizzaria Maluca, 2 a 6 Jogadores, A partir de 6 anos\n\n💵 R$ 41\n\n👉 https://amzlink.to/az0Q5r29GIamA",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B077PLF6XV",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221113"
+ },
+ {
+  "ts": "2026-12-07T03:07:58.905526+00:00",
+  "message_id": null,
+  "titulo": "CUIDE DO SEU ROSTINHO",
+  "texto_original": "CUIDE DO SEU ROSTINHO\n\n🫧 Loção de Limpeza Cetaphil 59ml\n\n🔥 DE 38,90 | POR 26,45 no Pix\n🔗 https://amzn.divulgador.link/QqsGGkrJ",
+  "preco": 26.45,
+  "preco_de": 38.9,
+  "link_original": "https://www.amazon.com.br/Cetaphil-Lo%C3%A7%C3%A3o-Limpeza-59mL-Travel/dp/B0CKS325VB",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 32.0% (de R$38.90 por R$26.45, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139985"
  }
 ]
