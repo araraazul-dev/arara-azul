@@ -464,8 +464,9 @@
   ],
   "rodada": 2,
   "acionou_em": "2026-12-07T11:48:32.130250-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 40
+  "comecou_em": "2026-12-07T12:06:17.773891-03:00",
+  "postou_em": "2026-12-07T12:06:17.773891-03:00",
+  "itens": 40,
+  "obs": "24 amazon ja postados antes (posted.json), 16 ML sem meli.la; postados dos especialistas: 648 areia kadi"
  }
 ]
