@@ -30888,5 +30888,25 @@
   "de_fonte": "cronico:zaffari",
   "topico_sugerido": "general",
   "fonte": "https://t.me/pobres/46956"
+ },
+ {
+  "ts": "2026-12-07T14:42:51.639710+00:00",
+  "message_id": 1363,
+  "titulo": "VAI SER MINHA CONQUISTA EM BREVE ",
+  "texto_original": "VAI SER MINHA CONQUISTA EM BREVE \n\nKérastase Shampoo Gloss Absolu 250ml \n168,06 em até 8x sem juros\nhttps://link.amazon/B0icw68W9\n\nKérastase Shampoo Specifique Bain 250ml\n177,04 em até 8x sem juros\nhttps://link.amazon/B05bZ8UJc",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0DQTZ2PDD",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/46957"
  }
 ]
