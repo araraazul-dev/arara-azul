@@ -21041,5 +21041,45 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139978"
+ },
+ {
+  "ts": "2026-12-07T02:31:26.799549+00:00",
+  "message_id": null,
+  "titulo": "VINHOZINHO CHILENO",
+  "texto_original": "VINHOZINHO CHILENO\n\n🍷 Vinho Tinto Chileno Santa Loreto Varietal Carmenere 750ml\n\n🔥 POR 21,99 no Pix\n🔗 https://amzn.divulgador.link/BtDWfIQT",
+  "preco": 21.99,
+  "preco_de": 24.43,
+  "link_original": "https://www.amazon.com.br/Chileno-Santa-Loreto-Varietal-Carmenere/dp/B0D544DQ8W",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "VENDEDOR: vendido pela Amazon (aprova instantaneo)",
+   "queda de 10.0% (de R$24.43 por R$21.99, referencia: outros sites R$24-59)"
+  ],
+  "de_fonte": "outros sites R$24-59",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/139979"
+ },
+ {
+  "ts": "2026-12-07T02:31:31.673944+00:00",
+  "message_id": 696,
+  "titulo": "SEXTOU COM CARMENERE NO PRECINHO 🍷",
+  "texto_original": "SEXTOU COM CARMENERE NO PRECINHO 🍷\n\nVinho Tinto Chileno Santa Loreto Varietal Carmenere 750ml\n\n💵 R$ 21,99 no Pix\n\n👉 https://amzlink.to/az02U3Fw4osyX",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Chileno-Santa-Loreto-Varietal-Carmenere/dp/B0D544DQ8W",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "VENDEDOR: vendido pela Amazon (aprova instantaneo)",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221064"
  }
 ]
