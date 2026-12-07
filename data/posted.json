@@ -21994,5 +21994,45 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221140"
+ },
+ {
+  "ts": "2026-12-07T03:25:58.616171+00:00",
+  "message_id": 797,
+  "titulo": "ANALÓGICO COM DEFEITO DE FÁBRICA NÃO É MAIS DESCULPA 🎮",
+  "texto_original": "ANALÓGICO COM DEFEITO DE FÁBRICA NÃO É MAIS DESCULPA 🎮\n\nControle EasySMX X05 Pro Hall Effect (preto ou branco)\n\n💵 R$ 110\n🎟️ Resgate os cupons: 3FE31385GMSN + IFPNVSEZ\n\n↪️ Moedas no app\n\n👉 https://s.click.aliexpress.com/e/_c4Vf3Ihf",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.aliexpress.com/item/1005012856112994.html?aff_fcid=5ae1d3bb5323496da7fe7082f44ffb28-1796613954645-08356-_c4Vf3Ihf&aff_fsk=_c4Vf3Ihf&aff_platform=api-new-link-generate&sk=_c4Vf3Ihf&aff_trace_key=5ae1d3bb5323496da7fe7082f44ffb28-1796613954645-08356-_c4Vf3Ihf&terminal_id=f11cc4092b1a4c8d8489a984ff371c1e&afSmartRedirect=y",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "loja fora da base conhecida (aliexpress.com)",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221147"
+ },
+ {
+  "ts": "2026-12-07T03:25:59.835268+00:00",
+  "message_id": null,
+  "titulo": "ÓLEO DE ARGAN PRA SUA JUBA PARAR DE PEDIR SOCORRO 💈",
+  "texto_original": "ÓLEO DE ARGAN PRA SUA JUBA PARAR DE PEDIR SOCORRO 💈\n\nArgan Óleo Reparador 50ml Lola Cosmetics\n\n💵 De R$ 22 por R$ 11,64 (-47%) no Pix\n\n👉 https://amzlink.to/az05ZbGZpBmap",
+  "preco": 11.64,
+  "preco_de": 22.0,
+  "link_original": "https://www.amazon.com.br/dp/B07SBXMSGB",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 47.1% (de R$22.00 por R$11.64, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/221148"
  }
 ]
