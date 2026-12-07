@@ -1,5 +1,5 @@
 {
- "ultimo_id": 659,
+ "ultimo_id": 664,
  "avisados": {
   "385": [
    "caracteres fora do link em maiusculo"
@@ -182,6 +182,15 @@
   ],
   "659": [
    "foto borrada/baixa resolucao (nitidez 14, minimo 25)"
+  ],
+  "660": [
+   "nao consegui abrir a foto: 'result'"
+  ],
+  "661": [
+   "foto borrada/baixa resolucao (nitidez 5, minimo 25)"
+  ],
+  "664": [
+   "halo branco ao redor do recorte (87% do contorno)"
   ]
  },
  "corrigidos": {
@@ -202,5 +211,5 @@
    "jogo 6 copos de vidro"
   ]
  },
- "rodou_em": "2026-12-07T19:01:14+0000"
+ "rodou_em": "2026-12-07T19:04:34+0000"
 }
