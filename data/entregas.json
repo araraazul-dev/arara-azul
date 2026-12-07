@@ -492,5 +492,16 @@
   "postou_em": "2026-12-07T13:04:12.114434-03:00",
   "itens": 22,
   "obs": "2 postados (ferro gaabor 655, mop giratório flash limp 656). ML sem meli.la (12 itens); Amazon: só o mop passou preço ao vivo e foto limpa."
+ },
+ {
+  "slot": "13:30",
+  "topicos": [
+   "eletronicos"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T13:16:32.823042-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 23
  }
 ]

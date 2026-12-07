@@ -15,7 +15,8 @@
   "11:30": true,
   "12:00": true,
   "12:30": true,
-  "13:00": true
+  "13:00": true,
+  "13:30": true
  },
  "alertas": [
   "vazio-2026-12-07-08:00",
@@ -30,7 +31,7 @@
   "pets": "2026-12-07T11:48:32.130250-03:00",
   "bazar": "2026-12-07T12:17:45.353415-03:00",
   "domesticos": "2026-12-07T12:47:11.246982-03:00",
-  "eletronicos": "2026-12-07T07:15:57.570087-03:00",
+  "eletronicos": "2026-12-07T13:16:32.823042-03:00",
   "esportes": "2026-12-07T08:02:12.999928-03:00",
   "cosmeticos": "2026-12-07T08:31:30.538218-03:00",
   "livros": "2026-12-07T09:00:51.804446-03:00",
@@ -48,5 +49,30 @@
   "calcados": "2026-12-07T11:19:10.741087-03:00",
   "acessorios": "2026-12-07T11:19:10.741087-03:00",
   "moda": "2026-12-07T11:19:10.741087-03:00"
- }
+ },
+ "vistos": [
+  "A:B0HDG8H72C",
+  "A:B0DXR7GNWJ",
+  "A:B0HHNH9ZJP",
+  "MLB:67306384",
+  "https://www.mercadolivre.com.br/smart-tv-aoc-32-led-hd-32s515578g-roku-wifi-hdmi-dolby/up/MLBU3902332151",
+  "A:B0DGMBY82G",
+  "MLB:55027908",
+  "MLB:84721396",
+  "MLB:55044657",
+  "MLB:38223355",
+  "MLB:50200257",
+  "MLB:2082602099",
+  "MLB:66112501",
+  "https://www.mercadolivre.com.br/relogio-smartwatch-w11-pro-mini-42mm-amoled-gps-nfc-whatsapp/up/MLBU5308390148",
+  "A:B0FQHX64GT",
+  "MLB:28083229",
+  "MLB:75638608",
+  "A:B0H5F85BZC",
+  "A:B0FW5JZM9P",
+  "MLB:47183582",
+  "MLB:51868065",
+  "A:B075Y73SDV",
+  "MLB:64230396"
+ ]
 }
