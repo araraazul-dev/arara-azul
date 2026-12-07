@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:07:58.851540+00:00",
-   "message_id": null,
-   "titulo": "PRECINHO DOS SONHOS",
-   "texto_original": "PRECINHO DOS SONHOS\n\n📺 Smart Tv Aoc 32\" Roku Tv\n\n🔥 DE 2.054 | POR 792,39 no Pix\n🎟 CUPOM: PROMOTECH\n\n⭐️Anúncio | ML\n🔗 https://meli.la/25RFxXt\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
-   "preco": 792.39,
-   "preco_de": 2054.0,
-   "link_original": "https://www.mercadolivre.com.br/smart-tv-aoc-32-roku-32s515578g/p/MLB60728265",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/ClubeKotas/51499",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T11:08:07.730143-03:00"
-  },
-  {
    "ts": "2026-12-06T14:08:03.619649+00:00",
    "message_id": null,
    "titulo": "SEU TECLADO NOVO É AQUI COM O LOBÃO ⌨️",
@@ -1024,6 +1009,16 @@
    "link_original": "https://www.amazon.com.br/dp/B0D5RJ636Z?tag=ofcpromo-20",
    "marketplace": "amazon",
    "fonte": "https://t.me/promonocontext/155267"
+  },
+  {
+   "ts": "2026-12-07T13:16:05.723232+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "RARA CHANCE DE USAR LACOSTE ORIGINAL",
+   "preco": 294.59,
+   "preco_de": 799.0,
+   "link_original": "https://www.amazon.com.br/dp/B0CQ31ZMWQ",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/pobres/46934"
   }
  ]
 }
