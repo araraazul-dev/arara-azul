@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T20:35:45.793622+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Tênis Ous Brilha 2 Masculino",
-   "preco": 210.0,
-   "preco_de": 700.0,
-   "link_original": "https://www.mercadolivre.com.br/tenis-ous-imigrante-pro-skate-original/up/MLBU6022587008",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/155017"
-  },
-  {
-   "ts": "2026-12-06T20:49:22.764476+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "NO PRECINHO QUE ELA GOSTA 🧥",
-   "preco": 31.1,
-   "preco_de": 139.9,
-   "link_original": "https://www.mercadolivre.com.br/moletom-canguru-feminino-peluciado-soft-com-capuz-style-box/up/MLBU4164091853",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220972"
-  },
-  {
-   "ts": "2026-12-06T21:05:34.438246+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "CONFORTO NO SEU SONO TODA NOITE 🛏️",
-   "preco": 1039.0,
-   "preco_de": 2900.0,
-   "link_original": "https://www.mercadolivre.com.br/box-bau-casal-colchao-nuvia-airtech-superpocket-ortobom-cinza/p/MLB73437605",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220982"
-  },
-  {
    "ts": "2026-12-06T21:18:31.323163+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "Tênis Vizzano Feminino",
@@ -999,6 +969,36 @@
    "link_original": "https://amazn.pro/r/4NXJJx",
    "marketplace": "outro",
    "fonte": "https://t.me/promonocontext/155554"
+  },
+  {
+   "ts": "2026-12-07T20:21:03.521989+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Câmera De Ré Automotiva Hd Visão Noturna 12v",
+   "preco": 23.0,
+   "preco_de": 60.16,
+   "link_original": "https://meli.la/1F7DJap",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155559"
+  },
+  {
+   "ts": "2026-12-07T20:21:13.670815+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRA VC QUE NAO COMPRA CUECA DESDE 2019 🩲",
+   "preco": 143.0,
+   "preco_de": 459.0,
+   "link_original": "https://meli.la/1L2DQC9",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221735"
+  },
+  {
+   "ts": "2026-12-07T20:21:45.549630+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TENIS QUE PRESTA PRO SEU TREINO 👟",
+   "preco": 159.0,
+   "preco_de": 400.0,
+   "link_original": "https://meli.la/2k99ADd",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221737"
   }
  ]
 }
