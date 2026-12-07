@@ -23626,5 +23626,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/pobres/46914"
+ },
+ {
+  "ts": "2026-12-07T11:17:54.553364+00:00",
+  "message_id": null,
+  "titulo": "CHEGA DE CELULAR TRAVANDO NO MEIO DO TRAMPO 📱",
+  "texto_original": "CHEGA DE CELULAR TRAVANDO NO MEIO DO TRAMPO 📱\ne o chefe achando que é desculpa\n\nSmartphone Motorola Moto G37 5G\n\n💵 De R$ 999 por R$ 799 (-20%) no Pix\n\n👉 https://amzlink.to/az0jFROlRggUn",
+  "preco": 799.0,
+  "preco_de": 999.0,
+  "link_original": "https://www.amazon.com.br/Smartphone-Motorola-Moto-G37-5G/dp/B0HHNH9ZJP",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 20.0% (de R$999.00 por R$799.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221248"
  }
 ]
