@@ -3407,7 +3407,11 @@
   "pobres/46976": "2026-12-07T16:25:37.435868+00:00",
   "promonocontext/155445": "2026-12-07T16:25:37.435870+00:00",
   "gatunopromos/140104": "2026-12-07T16:27:59.799161+00:00",
-  "lobaopromo/221554": "2026-12-07T16:27:59.799174+00:00"
+  "lobaopromo/221554": "2026-12-07T16:27:59.799174+00:00",
+  "gatunopromos/140105": "2026-12-07T16:32:02.049145+00:00",
+  "lobaopromo/221555": "2026-12-07T16:32:02.049157+00:00",
+  "lobaopromo/221556": "2026-12-07T16:32:02.049160+00:00",
+  "pobres/46977": "2026-12-07T16:32:02.049162+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -5400,7 +5404,10 @@
   "amazon.com.br|/Phebo-Caixa-Sabonetes-Vinho-unidades/dp/B0F8KD3YGQ|31.33": "2026-12-07T16:26:20.398453+00:00",
   "amzlinks.in|/B08XpTUvU|?": "2026-12-07T16:26:44.154918+00:00",
   "amazon.com.br|/gp/product/B0F3K8RJ7R|19.42": "2026-12-07T16:27:16.009309+00:00",
-  "magazineluiza.com.br|/smartband-samsung-galaxy-fit3-prata/p/237270800/te/smba|?": "2026-12-07T16:27:41.905530+00:00"
+  "magazineluiza.com.br|/smartband-samsung-galaxy-fit3-prata/p/237270800/te/smba|?": "2026-12-07T16:27:41.905530+00:00",
+  "amazon.com.br|/gp/product/B0GH2BTS86|?": "2026-12-07T16:32:04.473793+00:00",
+  "mercadolivre.com.br|/social/gatuna|339.79": "2026-12-07T16:32:20.403643+00:00",
+  "amazon.com.br|/dp/B0D9KXXC1G|?": "2026-12-07T16:32:20.827491+00:00"
  },
  "bootstrap_done": true
 }
