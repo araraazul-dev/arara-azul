@@ -3040,7 +3040,18 @@
   "promonocontext/155310": "2026-12-07T13:47:48.920951+00:00",
   "ClubeKotas/51569": "2026-12-07T13:48:30.518782+00:00",
   "promonocontext/155311": "2026-12-07T13:48:50.552992+00:00",
-  "promonocontext/155312": "2026-12-07T13:48:50.553003+00:00"
+  "promonocontext/155312": "2026-12-07T13:48:50.553003+00:00",
+  "ClubeKotas/51570": "2026-12-07T13:52:34.312999+00:00",
+  "ClubeKotas/51571": "2026-12-07T13:52:34.313013+00:00",
+  "ClubeKotas/51572": "2026-12-07T13:52:34.313016+00:00",
+  "gatunopromos/140066": "2026-12-07T13:52:34.313018+00:00",
+  "lobaopromo/221435": "2026-12-07T13:52:34.313024+00:00",
+  "lobaopromo/221436": "2026-12-07T13:52:34.313028+00:00",
+  "pobres/46942": "2026-12-07T13:52:34.313030+00:00",
+  "promonocontext/155313": "2026-12-07T13:52:34.313032+00:00",
+  "promonocontext/155314": "2026-12-07T13:52:34.313034+00:00",
+  "promonocontext/155315": "2026-12-07T13:52:34.313035+00:00",
+  "promonocontext/155316": "2026-12-07T13:52:34.313037+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4834,7 +4845,14 @@
   "magazinevoce.com.br|/magazinetododiapromoseco|?": "2026-12-07T13:48:13.360882+00:00",
   "mercadolivre.com.br|/social/ofcprominho|52.00": "2026-12-07T13:48:17.087337+00:00",
   "mercadolivre.com.br|/social/clubekotas|81.22": "2026-12-07T13:48:33.361432+00:00",
-  "amazon.com.br|/dp/B08XMB1XFJ|54.00": "2026-12-07T13:48:55.465234+00:00"
+  "amazon.com.br|/dp/B08XMB1XFJ|54.00": "2026-12-07T13:48:55.465234+00:00",
+  "mercadolivre.com.br|/social/clubekotas|80.00": "2026-12-07T13:52:36.434285+00:00",
+  "mercadolivre.com.br|/social/gatuna|58.10": "2026-12-07T13:52:40.214220+00:00",
+  "mercadolivre.com.br|/social/clubekotas|32.00": "2026-12-07T13:52:42.715753+00:00",
+  "mercadolivre.com.br|/social/agenciarice|58.10": "2026-12-07T13:52:43.644871+00:00",
+  "mercadolivre.com.br|/social/clubekotas|1025.14": "2026-12-07T13:52:45.953773+00:00",
+  "amazon.com.br|/dp/B01ERTTV5O|64.00": "2026-12-07T13:52:46.847837+00:00",
+  "mercadolivre.com.br|/social/agenciarice|386.31": "2026-12-07T13:52:47.884336+00:00"
  },
  "bootstrap_done": true
 }
