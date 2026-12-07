@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T22:16:20.322755+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "SEU VIZINHO VAI CONHECER SEU GOSTO MUSICAL 🔊",
-   "preco": 755.0,
-   "preco_de": 2027.0,
-   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-philco-extreme-bluetooth-v54-300w-pbx01/p/MLB53878745",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/221006"
-  },
-  {
    "ts": "2026-12-06T22:25:02.149003+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "O SOM QUE FAZ O VIZINHO QUERER SE MUDAR",
@@ -999,6 +989,16 @@
    "link_original": "https://meli.la/2odUTMC",
    "marketplace": "outro",
    "fonte": "https://t.me/ClubeKotas/51654"
+  },
+  {
+   "ts": "2026-12-07T21:11:51.914285+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "BAIXOU MAIS AS CUECA DA LUPO",
+   "preco": 110.0,
+   "preco_de": 300.0,
+   "link_original": "https://meli.la/1pp4H6H",
+   "marketplace": "outro",
+   "fonte": "https://t.me/ClubeKotas/51658"
   }
  ]
 }
