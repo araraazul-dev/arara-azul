@@ -31660,5 +31660,45 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221498"
+ },
+ {
+  "ts": "2026-12-07T15:16:47.246153+00:00",
+  "message_id": null,
+  "titulo": "NESSE N TEM ERRO",
+  "texto_original": "NESSE N TEM ERRO\n\nPerfume Árabe Maison Alhambra Salvo EDP 100ml\n\nde 263,25 por 169,06 no Pix\nhttps://link.amazon/B060AslLd",
+  "preco": 169.06,
+  "preco_de": 263.25,
+  "link_original": "https://www.amazon.com.br/Maison-Alhambra-salvo/dp/B09CPTN2K4",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 35.8% (de R$263.25 por R$169.06, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/pobres/46965"
+ },
+ {
+  "ts": "2026-12-07T15:17:25.839704+00:00",
+  "message_id": null,
+  "titulo": "BORRIFA E DEIXA TODO MUNDO PERGUNTANDO QUE CHEIRO É ESSE 🧴",
+  "texto_original": "BORRIFA E DEIXA TODO MUNDO PERGUNTANDO QUE CHEIRO É ESSE 🧴\n\nBody Splash Natura Ilía 200ml\n\n💵 De R$ 92 por R$ 51,09 (-44%)\n\n👉 https://meli.la/2itgrtE",
+  "preco": 51.09,
+  "preco_de": 92.0,
+  "link_original": "https://www.mercadolivre.com.br/body-splash-ilia-tradicional-natura-colonia-200ml-volume-da-unidade-200-ml/p/MLB41630037",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 44.5% (de R$92.00 por R$51.09, referencia: post)",
+   "preco na pagina confere com o post (R$51.30)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/lobaopromo/221500"
  }
 ]
