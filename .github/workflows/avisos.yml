@@ -1,0 +1,16 @@
+name: avisos
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "5 3 * * *"   # 00h05 BRT: sorteia os horarios do dia
+permissions:
+  contents: write
+jobs:
+  sorteio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 src/avisos.py
+      - run: |
+          git config user.name "arara-azul bot"; git config user.email bot@araraazul.dev
+          git add data/avisos.json; git diff --cached --quiet || (git commit -qm "avisos: sorteio do dia" && git pull -q --rebase -X theirs && git push -q)
