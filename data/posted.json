@@ -31503,5 +31503,65 @@
   "de_fonte": "post",
   "topico_sugerido": "cosmeticos",
   "fonte": "https://t.me/promonocontext/155413"
+ },
+ {
+  "ts": "2026-12-07T15:07:43.126428+00:00",
+  "message_id": null,
+  "titulo": "NA FARMACIA TÁ MAIS CARO",
+  "texto_original": "NA FARMACIA TÁ MAIS CARO\n\n✅ Lenços Umedecidos Pampers Aroma de Aloe Vera 192 Unidades\n\n🔥 DE 46 | POR 26,69 (0,13 cada lenço)\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/sBbWTuAj",
+  "preco": 26.69,
+  "preco_de": 46.0,
+  "link_original": "https://www.amazon.com.br/dp/B082L13YPQ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 42.0% (de R$46.00 por R$26.69, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140085"
+ },
+ {
+  "ts": "2026-12-07T15:07:53.748821+00:00",
+  "message_id": null,
+  "titulo": "ATÉ O DURO PODE TER UM GARMIM",
+  "texto_original": "ATÉ O DURO PODE TER UM GARMIM\n\nBettdow SmartWatch IP67 GPS AI integrada FB051\n\nde 169,00 por 115,25 no pix\nou 121,30 em até 7x sem juros\nhttps://link.amazon/B08eybZRe",
+  "preco": 115.25,
+  "preco_de": 169.0,
+  "link_original": "https://www.amazon.com.br/dp/B0FW5JZM9P",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 31.8% (de R$169.00 por R$115.25, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/pobres/46963"
+ },
+ {
+  "ts": "2026-12-07T15:08:13.612903+00:00",
+  "message_id": null,
+  "titulo": "INSPIRADO NO DIOR SAUVAGE",
+  "texto_original": "INSPIRADO NO DIOR SAUVAGE\nvendido/entregue pela amazon\n\nPerfume Árabe Maison Alhambra Salvo EDP 100ml\n\nDe R$ 277 Por R$ 169 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/WTF6q7",
+  "preco": 169.0,
+  "preco_de": 277.0,
+  "link_original": "https://www.amazon.com.br/dp/B09CPTN2K4",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 39.0% (de R$277.00 por R$169.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/promonocontext/155414"
  }
 ]
