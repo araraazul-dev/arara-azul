@@ -49,6 +49,8 @@ def rodar(topico, cfg):
         print("busca %s: %s" % (kw, st)); time.sleep(4.0)
     cands.sort(key=lambda x: -(x["de"] - x["por"]) * min(1, float(x.get("vendas") or 0) / 50.0 + 0.2))
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d %H:%M")
+    # lista grande: divide entre os 3 turnos (manha 06-12h, tarde 12-18h, noite 18-24h BRT), melhores espalhados
+    for i, c in enumerate(cands[:40]): c["turno"] = ("manha", "tarde", "noite")[i % 3]
     out = E.ROOT / "bots/especialista" / ("candidatos_topico_%s.json" % topico)
     out.write_text(json.dumps({"gerado": hoje, "topico": topico, "thread": cfg["thread"], "erros": erros, "candidatos": cands[:40]}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("topico %s: %d buscas, %d candidatos, %d erros" % (topico, len(cfg["kw"]), len(cands), erros))
