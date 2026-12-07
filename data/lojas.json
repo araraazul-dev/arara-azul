@@ -8,23 +8,32 @@
   "soma_queda_pct": 41.2,
   "ultima": "2026-12-07T13:25:14.927709+00:00"
  },
- "amazon.com.br": {
-  "checagens": 766,
-  "com_queda": 523,
-  "oficial": 44,
-  "primeira": "2026-12-05T10:45:54.528391+00:00",
-  "reprovadas": 226,
-  "soma_queda_pct": 21894.0,
-  "ultima": "2026-12-07T16:35:26.000777+00:00"
- },
- "amzlink.to": {
+ "amazn.pro": {
   "checagens": 1,
   "com_queda": 1,
   "oficial": 0,
-  "primeira": "2026-12-07T16:38:13.876552+00:00",
+  "primeira": "2026-12-07T17:04:15.774967+00:00",
   "reprovadas": 1,
-  "soma_queda_pct": 43.7,
-  "ultima": "2026-12-07T16:38:13.876552+00:00"
+  "soma_queda_pct": 23.7,
+  "ultima": "2026-12-07T17:04:15.774967+00:00"
+ },
+ "amazon.com.br": {
+  "checagens": 768,
+  "com_queda": 525,
+  "oficial": 44,
+  "primeira": "2026-12-05T10:45:54.528391+00:00",
+  "reprovadas": 226,
+  "soma_queda_pct": 21992.1,
+  "ultima": "2026-12-07T17:06:08.457785+00:00"
+ },
+ "amzlink.to": {
+  "checagens": 3,
+  "com_queda": 3,
+  "oficial": 0,
+  "primeira": "2026-12-07T16:38:13.876552+00:00",
+  "reprovadas": 3,
+  "soma_queda_pct": 141.8,
+  "ultima": "2026-12-07T17:07:11.539208+00:00"
  },
  "amzlinks.in": {
   "checagens": 3,
@@ -81,13 +90,13 @@
   "ultima": "2026-12-07T16:18:58.721683+00:00"
  },
  "meli.la": {
-  "checagens": 23,
-  "com_queda": 20,
+  "checagens": 33,
+  "com_queda": 29,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
-  "reprovadas": 23,
-  "soma_queda_pct": 828.2,
-  "ultima": "2026-12-07T16:56:10.204752+00:00"
+  "reprovadas": 33,
+  "soma_queda_pct": 1309.3,
+  "ultima": "2026-12-07T17:05:38.529198+00:00"
  },
  "mercadolivre.com.br": {
   "checagens": 2202,
@@ -99,13 +108,13 @@
   "ultima": "2026-12-07T16:32:20.403613+00:00"
  },
  "minhaloja.natura.com": {
-  "checagens": 1,
-  "com_queda": 1,
+  "checagens": 2,
+  "com_queda": 2,
   "oficial": 0,
   "primeira": "2026-12-06T18:48:49.674910+00:00",
-  "reprovadas": 1,
-  "soma_queda_pct": 47.3,
-  "ultima": "2026-12-06T18:48:49.674910+00:00"
+  "reprovadas": 2,
+  "soma_queda_pct": 104.8,
+  "ultima": "2026-12-07T17:01:27.274286+00:00"
  },
  "netshoes.com.br": {
   "checagens": 1,
