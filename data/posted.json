@@ -24522,5 +24522,45 @@
   "de_fonte": "post",
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/lobaopromo/221275"
+ },
+ {
+  "ts": "2026-12-07T12:07:00.035109+00:00",
+  "message_id": null,
+  "titulo": "MENOR VALOR POSTADO",
+  "texto_original": "MENOR VALOR POSTADO\noferta exclusiva do APP\n\nPerfume Giorgio Armani Stronger with You EDT 50ml\n- resgate o cupom de 40% OFF do anúncio CURTENATAL\n\nde 549,00 por 203,99 \nem até 6x sem juros\nhttps://link.amazon/B0if8N3wq",
+  "preco": 203.99,
+  "preco_de": 549.0,
+  "link_original": "https://www.amazon.com.br/dp/B0719S9TPB",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 62.8% (de R$549.00 por R$203.99, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/pobres/46921"
+ },
+ {
+  "ts": "2026-12-07T12:07:01.426625+00:00",
+  "message_id": null,
+  "titulo": "PRECINHO PRA VOCÊ BATER A META DE PROTEINA",
+  "texto_original": "PRECINHO PRA VOCÊ BATER A META DE PROTEINA\n\nWhey Isolate Espartanos Sports Protein Fusion 1.8kg (3 sabores)\n\nDe R$ 125 por R$ 94 no Pix\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2WHVEyn\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 94.0,
+  "preco_de": 125.0,
+  "link_original": "https://www.mercadolivre.com.br/proteina-espartanos-sports-protein-fusion-whey-isolate-sabor-chocolate-x-18kg/p/MLB18906209",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 24.8% (de R$125.00 por R$94.00, referencia: post)",
+   "preco na pagina confere com o post (R$94.41)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/ClubeKotas/51541"
  }
 ]

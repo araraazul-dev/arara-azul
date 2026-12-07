@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T12:53:14.179174+00:00",
-   "message_id": null,
-   "titulo": "Deo Colônia Natura Hoje Masculino 100ml",
-   "texto_original": "Deo Colônia Natura Hoje Masculino 100ml\n\nDe R$ 169 por R$ 62 em 3x 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1bCE1Pi",
-   "preco": 62.0,
-   "preco_de": 169.0,
-   "link_original": "https://www.mercadolivre.com.br/deo-colonia-natura-hoje-masculino-100ml/p/MLB19380821",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/promonocontext/154855",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T09:53:15.650943-03:00"
-  },
-  {
    "ts": "2026-12-06T13:07:02.471404+00:00",
    "message_id": null,
    "titulo": "Kit 2 Varas de Pesca Telescópica 1,70m Fibra Vidro Acessórios",
@@ -1109,6 +1094,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-puma-bmw-masculino-motorsport-casual-original/up/MLBU6104793056",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155168"
+  },
+  {
+   "ts": "2026-12-07T12:07:00.033875+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "MENOR VALOR POSTADO",
+   "preco": 203.99,
+   "preco_de": 549.0,
+   "link_original": "https://www.amazon.com.br/dp/B0719S9TPB",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/pobres/46921"
   }
  ]
 }
