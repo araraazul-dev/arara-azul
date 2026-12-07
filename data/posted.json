@@ -20862,5 +20862,25 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/lobaopromo/221054"
+ },
+ {
+  "ts": "2026-12-07T01:40:36.858029+00:00",
+  "message_id": null,
+  "titulo": "HMM DILIÇA",
+  "texto_original": "HMM DILIÇA\n\n🍫 Brigadeiro de Colher Flormel Zero Açúcar 200g\n\n🔥 DE 27,90 | POR 14,14 no Pix\n🔗 https://amzn.divulgador.link/lzZdWOl6",
+  "preco": 14.14,
+  "preco_de": 27.9,
+  "link_original": "https://www.amazon.com.br/Brigadeiro-Colher-Flormel-200-gramas/dp/B0B6LG6C73",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 49.3% (de R$27.90 por R$14.14, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139970"
  }
 ]
