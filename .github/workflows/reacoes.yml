@@ -1,0 +1,22 @@
+name: reacoes
+on:
+  workflow_dispatch:
+    inputs:
+      periodo: {description: "manha|tarde|noite", required: false}
+  schedule:
+    - cron: "0 15 * * *"   # 12h BRT: manha
+    - cron: "0 21 * * *"   # 18h BRT: tarde
+    - cron: "59 2 * * *"   # 23:59 BRT: noite
+permissions:
+  contents: write
+jobs:
+  maior:
+    runs-on: ubuntu-latest
+    env:
+      ONSINHA_BOT_TOKEN: ${{ secrets.ONSINHA_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 src/reacoes.py maior ${{ github.event.inputs.periodo }}
+      - run: |
+          git config user.name "arara-azul bot"; git config user.email bot@araraazul.dev
+          git add data/reacoes_estado.json; git diff --cached --quiet || (git commit -qm "reacoes: estado" && git pull -q --rebase -X theirs && git push -q)
