@@ -385,5 +385,16 @@
   "postou_em": "2026-12-07T09:00:51.804446-03:00",
   "itens": 0,
   "obs": "sem itens novos"
+ },
+ {
+  "slot": "09:30",
+  "topicos": [
+   "makes"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T09:17:37.745855-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 2
  }
 ]
