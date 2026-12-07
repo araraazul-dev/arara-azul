@@ -2504,7 +2504,12 @@
   "gatunopromos/140012": "2026-12-07T10:53:07.026170+00:00",
   "lobaopromo/221208": "2026-12-07T10:53:07.026186+00:00",
   "lobaopromo/221209": "2026-12-07T10:53:07.026189+00:00",
-  "pobres/46907": "2026-12-07T10:53:07.026191+00:00"
+  "pobres/46907": "2026-12-07T10:53:07.026191+00:00",
+  "gatunopromos/140013": "2026-12-07T10:57:47.794422+00:00",
+  "lobaopromo/221210": "2026-12-07T10:57:47.794441+00:00",
+  "lobaopromo/221211": "2026-12-07T10:57:47.794444+00:00",
+  "pobres/46908": "2026-12-07T10:57:47.794446+00:00",
+  "urubupromo/44914": "2026-12-07T10:57:47.794448+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -3974,7 +3979,10 @@
   "amazon.com.br|/dp/B07GBQH128|17.98": "2026-12-07T10:53:10.087730+00:00",
   "amazon.com.br|/NIVEA-Refrescante-Demaquila-Profundamente-Purifica/dp/B07GBQH128|17.98": "2026-12-07T10:53:11.893033+00:00",
   "amzlinks.in|/B04JvzIs8|?": "2026-12-07T10:53:27.404154+00:00",
-  "amazon.com.br|/Mop-Giratorio-Flash-Limp-Cinza/dp/B07NQ9PFKN|39.59": "2026-12-07T10:53:32.254219+00:00"
+  "amazon.com.br|/Mop-Giratorio-Flash-Limp-Cinza/dp/B07NQ9PFKN|39.59": "2026-12-07T10:53:32.254219+00:00",
+  "mercadolivre.com.br|/social/pobredasofertas|36.54": "2026-12-07T10:57:51.873320+00:00",
+  "mercadolivre.com.br|/social/urubupromo|36.54": "2026-12-07T10:57:56.230924+00:00",
+  "amazon.com.br|/dp/B0HDG8H72C|976.80": "2026-12-07T10:57:58.390111+00:00"
  },
  "bootstrap_done": true
 }
