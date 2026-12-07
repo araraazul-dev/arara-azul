@@ -3,6 +3,19 @@
 """Revisor de FOTO e TITULO (modulo separado do revisor de produto). Sem IA.
 Uso: revisor_foto_titulo.py FOTO 'LEGENDA_HTML'   -> imprime OK ou REPROVADO + motivos (exit 0/3)"""
 import re, sys
+
+# prompts de imagem/titulo versionados no repo (lidos a cada execucao; ver prompts/*.md)
+def carregar_prompts():
+    import os
+    base = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "prompts")
+    out = {}
+    for n in ("imagem", "titulo"):
+        try:
+            out[n] = open(os.path.join(base, n + ".md"), encoding="utf-8").read()
+        except OSError:
+            out[n] = ""
+    return out
+PROMPTS = carregar_prompts()
 import numpy as np
 from PIL import Image
 from scipy import ndimage
