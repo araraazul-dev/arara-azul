@@ -32711,5 +32711,65 @@
   "de_fonte": "post",
   "topico_sugerido": "cosmeticos",
   "fonte": "https://t.me/promonocontext/155438"
+ },
+ {
+  "ts": "2026-12-07T16:01:27.048530+00:00",
+  "message_id": null,
+  "titulo": "Deo Colônia Kaiak O2 Natura 100ml",
+  "texto_original": "Deo Colônia Kaiak O2 Natura 100ml\n\nDe R$189 | Por R$83 💵\nCupom: MELI0R 📌\n\nhttps://meli.la/1fT4KDA",
+  "preco": 83.0,
+  "preco_de": 189.0,
+  "link_original": "https://www.mercadolivre.com.br/deo-colonia-kaiak-o2-natura-masculino-100-ml/p/MLB27801725",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 56.1% (de R$189.00 por R$83.00, referencia: post)",
+   "preco na pagina diverge do post (R$104.82 vs R$83.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/promonocontext/155441"
+ },
+ {
+  "ts": "2026-12-07T16:02:02.059311+00:00",
+  "message_id": 1440,
+  "titulo": "ESCOLHA SEU CAMPEÃO 🫵",
+  "texto_original": "ESCOLHA SEU CAMPEÃO 🫵\n\n02 un. Lâminas de Reposição Philips OneBlade\n- selecione Programe e Poupe (cancele quando quiser)\n\nOriginal: R$80,10 em até 7x\nhttps://link.amazon/B0dylPVNe\n\nSkinProtect: R$88,96 em até 7x \nhttps://link.amazon/B074OXmGt",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/Reposi%C3%A7%C3%A3o-Originais-OneBlade-Inoxid%C3%A1vel-Contornar/dp/B00T5AVD0C",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46973"
+ },
+ {
+  "ts": "2026-12-07T16:02:19.996368+00:00",
+  "message_id": null,
+  "titulo": "CUIDADO ABSURDO COM ESSA PELE AI",
+  "texto_original": "CUIDADO ABSURDO COM ESSA PELE AI\n\n🧴 Óleo de Limpeza Facial Hidratante Para Pele Seca e Atópica CeraVe 236ml\n\n🔥 DE 120 | POR 79,78 no Pix\n🔗 https://meli.la/1npVR7t",
+  "preco": 79.78,
+  "preco_de": 120.0,
+  "link_original": "https://www.mercadolivre.com.br/oleo-de-limpeza-facial-hidratante-para-pele-seca-e-atopica-cerave-236ml/p/MLB29449988",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 33.5% (de R$120.00 por R$79.78, referencia: post)",
+   "preco na pagina confere com o post (R$79.78)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/140097"
  }
 ]

@@ -3364,7 +3364,13 @@
   "promonocontext/155437": "2026-12-07T15:55:45.623561+00:00",
   "promonocontext/155438": "2026-12-07T15:55:45.623562+00:00",
   "promonocontext/155439": "2026-12-07T15:57:20.606911+00:00",
-  "promonocontext/155440": "2026-12-07T15:57:20.606930+00:00"
+  "promonocontext/155440": "2026-12-07T15:57:20.606930+00:00",
+  "ClubeKotas/51607": "2026-12-07T16:01:11.449806+00:00",
+  "gatunopromos/140097": "2026-12-07T16:01:11.449816+00:00",
+  "lobaopromo/221534": "2026-12-07T16:01:11.449819+00:00",
+  "pobres/46973": "2026-12-07T16:01:11.449821+00:00",
+  "promonocontext/155441": "2026-12-07T16:01:11.449823+00:00",
+  "promonocontext/155442": "2026-12-07T16:01:11.449824+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -5332,7 +5338,10 @@
   "mercadolivre.com.br|/social/gatuna|62.99": "2026-12-07T15:52:37.494076+00:00",
   "mercadolivre.com.br|/social/agenciarice|62.99": "2026-12-07T15:56:02.393779+00:00",
   "amazon.com.br|/dp/B0C2ZNDWK6|63.00": "2026-12-07T15:56:29.217982+00:00",
-  "amazon.com.br|/dp/B0F67HS3N7|219.00": "2026-12-07T15:56:50.634613+00:00"
+  "amazon.com.br|/dp/B0F67HS3N7|219.00": "2026-12-07T15:56:50.634613+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|83.00": "2026-12-07T16:01:27.048501+00:00",
+  "amazon.com.br|/Reposi%C3%A7%C3%A3o-Originais-OneBlade-Inoxid%C3%A1vel-Contornar/dp/B00T5AVD0C|?": "2026-12-07T16:01:51.570025+00:00",
+  "mercadolivre.com.br|/social/gatuna|79.78": "2026-12-07T16:02:19.996338+00:00"
  },
  "bootstrap_done": true
 }
