@@ -9,22 +9,22 @@
   "ultima": "2026-12-07T13:25:14.927709+00:00"
  },
  "amazon.com.br": {
-  "checagens": 753,
-  "com_queda": 514,
+  "checagens": 757,
+  "com_queda": 518,
   "oficial": 43,
   "primeira": "2026-12-05T10:45:54.528391+00:00",
   "reprovadas": 226,
-  "soma_queda_pct": 21441.2,
-  "ultima": "2026-12-07T16:20:15.818436+00:00"
+  "soma_queda_pct": 21634.9,
+  "ultima": "2026-12-07T16:27:25.536974+00:00"
  },
  "amzlinks.in": {
-  "checagens": 2,
+  "checagens": 3,
   "com_queda": 1,
   "oficial": 0,
   "primeira": "2026-12-07T16:19:58.201564+00:00",
-  "reprovadas": 2,
+  "reprovadas": 3,
   "soma_queda_pct": 45.1,
-  "ultima": "2026-12-07T16:20:43.294775+00:00"
+  "ultima": "2026-12-07T16:26:44.154891+00:00"
  },
  "lobaodaspromocoes.com": {
   "checagens": 3,
@@ -34,6 +34,15 @@
   "reprovadas": 2,
   "soma_queda_pct": 0.0,
   "ultima": "2026-12-06T21:01:13.540204+00:00"
+ },
+ "magazineluiza.com.br": {
+  "checagens": 1,
+  "com_queda": 0,
+  "oficial": 0,
+  "primeira": "2026-12-07T16:27:41.905505+00:00",
+  "reprovadas": 0,
+  "soma_queda_pct": 0.0,
+  "ultima": "2026-12-07T16:27:41.905505+00:00"
  },
  "magazinevoce.com.br": {
   "checagens": 17,
@@ -45,13 +54,13 @@
   "ultima": "2026-12-07T16:18:58.721683+00:00"
  },
  "mercadolivre.com.br": {
-  "checagens": 2197,
-  "com_queda": 1765,
-  "oficial": 2196,
+  "checagens": 2201,
+  "com_queda": 1767,
+  "oficial": 2200,
   "primeira": "2026-12-05T10:46:00.435330+00:00",
-  "reprovadas": 386,
-  "soma_queda_pct": 83429.4,
-  "ultima": "2026-12-07T16:21:19.395969+00:00"
+  "reprovadas": 388,
+  "soma_queda_pct": 83508.0,
+  "ultima": "2026-12-07T16:27:41.450996+00:00"
  },
  "minhaloja.natura.com": {
   "checagens": 1,

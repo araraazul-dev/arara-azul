@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T16:43:50.315564+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "BORA TROCAR AS PANELAS VELHAS 🥘",
-   "preco": 195.93,
-   "preco_de": 569.9,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-panelas-de-ceramica-8-pecas-inducao-antiaderente/up/MLBU4755301843",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220857"
-  },
-  {
    "ts": "2026-12-06T16:48:11.065527+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "TU NÃO SE RENDE PRO ALONGAMENTO ",
@@ -999,6 +989,16 @@
    "link_original": "https://www.amazon.com.br/dp/B075Y73SDV?social_share=cm_sw_r_apan_dp_JRCXPQDB9ETG5JTTHFWH&th=1&psc=1&linkCode=sl2&tag=pob-tele-20&linkId=7e9e903c7632d06f2d0166fc37fe2ff0&ref_=as_li_ss_tl&ascsubtag=srctok-2fb5827f73b3a171&btn_type=ss&btn_ref=srctok-2fb5827f73b3a171",
    "marketplace": "amazon",
    "fonte": "https://t.me/pobres/46974"
+  },
+  {
+   "ts": "2026-12-07T16:26:20.398842+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "CADÊ OS AMANTES DE PHEBO?",
+   "preco": 31.33,
+   "preco_de": 359.9,
+   "link_original": "https://www.amazon.com.br/Phebo-Caixa-Sabonetes-Vinho-unidades/dp/B0F8KD3YGQ",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/gatunopromos/140102"
   }
  ]
 }
