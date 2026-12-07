@@ -2420,7 +2420,13 @@
   "lobaopromo/221158": "2026-12-07T03:42:42.453158+00:00",
   "lobaopromo/221159": "2026-12-07T03:42:42.453160+00:00",
   "lobaopromo/221160": "2026-12-07T03:43:39.845646+00:00",
-  "lobaopromo/221161": "2026-12-07T03:43:39.845658+00:00"
+  "lobaopromo/221161": "2026-12-07T03:43:39.845658+00:00",
+  "gatunopromos/139994": "2026-12-07T03:47:19.242385+00:00",
+  "lobaopromo/221162": "2026-12-07T03:47:19.242399+00:00",
+  "lobaopromo/221163": "2026-12-07T03:47:19.242402+00:00",
+  "lobaopromo/221164": "2026-12-07T03:47:19.242403+00:00",
+  "lobaopromo/221165": "2026-12-07T03:47:19.242404+00:00",
+  "lobaopromo/221166": "2026-12-07T03:47:19.242406+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -3854,7 +3860,9 @@
   "amazon.com.br|/dp/B0BQ4VYKS4|42.74": "2026-12-07T03:42:49.274447+00:00",
   "mercadolivre.com.br|/social/agenciarice|398.00": "2026-12-07T03:42:52.045528+00:00",
   "amazon.com.br|/Simplo-Esfreg%C3%A3o-Limpeza-Pr%C3%A1tica-Eficiente/dp/B0BQ4VYKS4|42.74": "2026-12-07T03:42:55.376615+00:00",
-  "amazon.com.br|/dp/B085FPTKZ9|?": "2026-12-07T03:43:40.949606+00:00"
+  "amazon.com.br|/dp/B085FPTKZ9|?": "2026-12-07T03:43:40.949606+00:00",
+  "mercadolivre.com.br|/social/agenciarice|66.00": "2026-12-07T03:47:24.635720+00:00",
+  "aliexpress.com|/item/1005003383151372.html|?": "2026-12-07T03:47:26.066070+00:00"
  },
  "bootstrap_done": true
 }

@@ -22173,5 +22173,45 @@
   "de_fonte": null,
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/lobaopromo/221160"
+ },
+ {
+  "ts": "2026-12-07T03:47:24.635751+00:00",
+  "message_id": null,
+  "titulo": "DESPOJADO E ELEGANTE 🩳",
+  "texto_original": "DESPOJADO E ELEGANTE 🩳\n\nKit 3 Shorts Feminino Social Moda 2026,alfaiataria Com Zíper\n\n💵 De R$ 130 por R$ 66 (-49%)\n\n👉 https://meli.la/1L6kdbv",
+  "preco": 66.0,
+  "preco_de": 130.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-3-shorts-feminino-social-moda-2026alfaiataria-com-ziper/up/MLBU5813171524",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 49.2% (de R$130.00 por R$66.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/lobaopromo/221163"
+ },
+ {
+  "ts": "2026-12-07T03:47:28.975407+00:00",
+  "message_id": 804,
+  "titulo": "SEU WI-FI NÃO É O PROBLEMA, É O CABO 🌐",
+  "texto_original": "SEU WI-FI NÃO É O PROBLEMA, É O CABO 🌐\n\nCabo de rede Ethernet RJ45 Cat 8 Flat 40Gbps 5 metros\n\n💵 R$ 62\n🎟️ Resgate os cupons: IFP5YI3V + Moedas no app\n\n👉 https://s.click.aliexpress.com/e/_c3adI8NR",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.aliexpress.com/item/1005003383151372.html?aff_fcid=9901862924ba4f769ddecde0c484f696-1796615245490-09517-_c3adI8NR&aff_fsk=_c3adI8NR&aff_platform=api-new-link-generate&sk=_c3adI8NR&aff_trace_key=9901862924ba4f769ddecde0c484f696-1796615245490-09517-_c3adI8NR&terminal_id=4cd5cbd330924288bd1de9943dedb39f&afSmartRedirect=y",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "loja fora da base conhecida (aliexpress.com)",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221164"
  }
 ]
