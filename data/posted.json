@@ -28975,5 +28975,85 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/lobaopromo/221422"
+ },
+ {
+  "ts": "2026-12-07T13:43:19.055949+00:00",
+  "message_id": null,
+  "titulo": "CHÃO LIMPO SEM VOCÊ LEVANTAR DO SOFÁ 🧹",
+  "texto_original": "CHÃO LIMPO SEM VOCÊ LEVANTAR DO SOFÁ 🧹\n\nRobô Aspirador de Pó V50 Varre Aspira e Passa Pano Mapeamento Avançado\n\n💵 De R$ 2.499,90 por R$ 1.025,14 (-59%) no Pix\n🎟️ Resgate o cupom: OFERTATECHCASA\n\n👉 https://meli.la/21cusUv",
+  "preco": 1025.14,
+  "preco_de": 2499.9,
+  "link_original": "https://www.mercadolivre.com.br/robo-aspirador-de-po-v50-10000pa-varre-aspira-e-passa-pano-mapeamento-avancado-velds/p/MLB74423603",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 59.0% (de R$2499.90 por R$1025.14, referencia: post)",
+   "preco na pagina diverge do post (R$1139.05 vs R$1025.14): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/lobaopromo/221424"
+ },
+ {
+  "ts": "2026-12-07T13:43:20.493820+00:00",
+  "message_id": null,
+  "titulo": "NO PRECINHO PRA ELAS 👟",
+  "texto_original": "NO PRECINHO PRA ELAS 👟\n\nTênis Feminino Academia Corrida Caminhada Treino Olimp Sport\n\n💵 De R$ 298,90 por R$ 80,91 (-73%) em 12x\n🎟️ Cupom: LOOKDODIA\n\n👉 https://meli.la/2LtXXJj",
+  "preco": 80.91,
+  "preco_de": 298.9,
+  "link_original": "https://www.mercadolivre.com.br/tenis-olympikus-vibe-feminino/up/MLBU5873875340",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 72.9% (de R$298.90 por R$80.91, referencia: post)",
+   "preco na pagina diverge do post (R$94.90 vs R$80.91): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/221425"
+ },
+ {
+  "ts": "2026-12-07T13:43:23.367930+00:00",
+  "message_id": null,
+  "titulo": "AGORA TU COMPRA A TUA",
+  "texto_original": "AGORA TU COMPRA A TUA\n\n🧊 Stanley Copo Quencher 1,18L\n\n🔥 DE 359,00 | POR 108,33 em 6x\n🎟 CUPOM: SEUNATAL\n\n🔗 https://amzn.divulgador.link/u6TMBlvJ",
+  "preco": 108.33,
+  "preco_de": 359.0,
+  "link_original": "https://www.amazon.com.br/dp/B0BTHPGVWZ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 69.8% (de R$359.00 por R$108.33, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "bazar",
+  "fonte": "https://t.me/gatunopromos/140063"
+ },
+ {
+  "ts": "2026-12-07T13:43:32.543799+00:00",
+  "message_id": 1294,
+  "titulo": "DEVOLVE O POTE DA SUA MÃE 🍲",
+  "texto_original": "DEVOLVE O POTE DA SUA MÃE 🍲\ne leva o seu\n\nJogo de Potes de Vidro Brinox\n\n💵 R$ 39\n🎟️ Resgate o cupom: CUPOMDIAPOTES\n\n👉 https://www.magazinevoce.com.br/magazinetododiapromoseco/botdoafiliado/p/241884400/in/waco",
+  "preco": 54.0,
+  "preco_de": 54.95,
+  "link_original": "https://www.magazinevoce.com.br/magazinetododiapromoseco/jogo-de-potes-de-vidro-brinox-com-tampa-redondo-500ml-e-1l-ekko-4-pecas/p/241884400/ud/poud/",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (magazinevoce.com.br)",
+   "queda de 1.7% (de R$54.95 por R$54.00, referencia: outros sites R$55-92)",
+   "preco na pagina confere com o post (R$54.00)",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "outros sites R$55-92",
+  "topico_sugerido": "bazar",
+  "fonte": "https://t.me/lobaopromo/221429"
  }
 ]

@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:44:17.570262+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W",
-   "preco": 1126.0,
-   "preco_de": 2999.0,
-   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/MLB38650498",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/154914"
-  },
-  {
-   "ts": "2026-12-06T14:44:18.858865+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TEUS JANTARES COM MAIS ACONCHEGO",
-   "preco": 194.9,
-   "preco_de": 499.9,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714",
-   "marketplace": "ml",
-   "fonte": "https://t.me/ClubeKotas/51510"
-  },
-  {
    "ts": "2026-12-06T14:49:32.146043+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "OS VIZINHOS LÁ, CHORANDO",
@@ -999,6 +979,26 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-grand-court-alpha-adidas/up/MLBU3934656668",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155295"
+  },
+  {
+   "ts": "2026-12-07T13:43:20.493156+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "NO PRECINHO PRA ELAS 👟",
+   "preco": 80.91,
+   "preco_de": 298.9,
+   "link_original": "https://www.mercadolivre.com.br/tenis-olympikus-vibe-feminino/up/MLBU5873875340",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221425"
+  },
+  {
+   "ts": "2026-12-07T13:43:23.367032+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "AGORA TU COMPRA A TUA",
+   "preco": 108.33,
+   "preco_de": 359.0,
+   "link_original": "https://www.amazon.com.br/dp/B0BTHPGVWZ",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/gatunopromos/140063"
   }
  ]
 }
