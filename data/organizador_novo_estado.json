@@ -17,7 +17,8 @@
   "12:30": true,
   "13:00": true,
   "13:30": true,
-  "14:00": true
+  "14:00": true,
+  "14:30": true
  },
  "alertas": [
   "vazio-2026-12-07-08:00",
@@ -35,7 +36,7 @@
   "domesticos": "2026-12-07T12:47:11.246982-03:00",
   "eletronicos": "2026-12-07T13:16:32.823042-03:00",
   "esportes": "2026-12-07T14:02:30.993153-03:00",
-  "cosmeticos": "2026-12-07T08:31:30.538218-03:00",
+  "cosmeticos": "2026-12-07T14:15:19.056864-03:00",
   "livros": "2026-12-07T09:00:51.804446-03:00",
   "makes": "2026-12-07T09:17:37.745855-03:00",
   "tabacaria": "2026-12-07T10:03:37.238047-03:00",
@@ -75,6 +76,30 @@
   "MLB:47183582",
   "MLB:51868065",
   "A:B075Y73SDV",
-  "MLB:64230396"
+  "MLB:64230396",
+  "A:B0719S9TPB",
+  "A:B0BWG8JLYP",
+  "A:B07DRD4R2T",
+  "A:B003JSEG4Q",
+  "https://www.mercadolivre.com.br/perfume-masculino-midnight-blue-alta-fixacao-fero-blue-100ml/up/MLBU3493866002",
+  "A:B0CQ31ZMWQ",
+  "A:B0B18W8269",
+  "A:B0D5RJ636Z",
+  "https://www.mercadolivre.com.br/perfume-club-de-nuit-intense-armaf-edt-105ml-com-nf-original/up/MLBU4024742670",
+  "MLB:9789892",
+  "MLB:24219609",
+  "A:B000P22TIY",
+  "https://www.mercadolivre.com.br/kit-presente-natura-essencial-intenso-deo-parfum-100ml-caixa-de-presente/up/MLBU6045908743",
+  "https://www.mercadolivre.com.br/perfume-feminino-giorgio-armani-emporio-power-of-you-eau-de-parfum-90-ml/up/MLBU4130491441",
+  "MLB:66715465",
+  "A:B01I54ITP0",
+  "A:B09CPTN2K4",
+  "MLB:41630037",
+  "MLB:46220624",
+  "MLB:3822617",
+  "MLB:80176290",
+  "A:B0F67HS3N7",
+  "MLB:27801725",
+  "MLB:6139419"
  ]
 }

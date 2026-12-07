@@ -516,5 +516,16 @@
   "postou_em": "2026-12-07T14:02:30.993153-03:00",
   "itens": 0,
   "obs": "sem itens novos"
+ },
+ {
+  "slot": "14:30",
+  "topicos": [
+   "cosmeticos"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T14:15:19.056864-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 24
  }
 ]
