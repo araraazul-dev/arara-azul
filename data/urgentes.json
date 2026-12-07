@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T13:54:53.128098+00:00",
-   "message_id": null,
-   "titulo": "SEU NOT NUM CASA BEM BOA",
-   "texto_original": "SEU NOT NUM CASA BEM BOA\n\nMochila Viagem Executiva\n\nDe R$ 216 por R$ 65 em 3x\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1mEXFua\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
-   "preco": 65.0,
-   "preco_de": 216.0,
-   "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/ClubeKotas/51494",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T10:54:53.799603-03:00"
-  },
-  {
-   "ts": "2026-12-06T13:59:44.532206+00:00",
-   "message_id": null,
-   "titulo": "KIT EMERGENCIAL DO HOMEM",
-   "texto_original": "KIT EMERGENCIAL DO HOMEM\n\nJogo De Bits Parafusadeira Aço 50 Peças\n\nDe R$ 135 por R$ 31\nUse o Cupom: MAISOFERTA 🎟️ + resgate o cupom de R$ 2 OFF\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2qJ44ZY\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
-   "preco": 31.0,
-   "preco_de": 135.0,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-bits-parafusadeira-aco-50-pecas-magnetico-ponteira/up/MLBU3780620234",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/ClubeKotas/51497",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T10:59:45.704937-03:00"
-  },
-  {
    "ts": "2026-12-06T14:03:38.534729+00:00",
    "message_id": null,
    "titulo": "O JOGO Q OS ADULTOS SÃO VICIADOS",
@@ -1049,6 +1019,26 @@
    "link_original": "https://www.amazon.com.br/dp/B0H9NZD4QZ",
    "marketplace": "amazon",
    "fonte": "https://t.me/promonocontext/155225"
+  },
+  {
+   "ts": "2026-12-07T12:57:28.409309+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
+   "preco": 328.0,
+   "preco_de": 849.0,
+   "link_original": "https://www.mercadolivre.com.br/monitor-gamer-aoc-serie-b30-215-full-hd-gaming-120hz-1ms-22b30hm23-cor-preto/p/MLB50200257",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155244"
+  },
+  {
+   "ts": "2026-12-07T12:57:39.856992+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "SUA EX VAI CURTIR CONFIA 🧴",
+   "preco": 59.0,
+   "preco_de": 239.0,
+   "link_original": "https://www.mercadolivre.com.br/perfume-masculino-midnight-blue-alta-fixacao-fero-blue-100ml/up/MLBU3493866002",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221374"
   }
  ]
 }

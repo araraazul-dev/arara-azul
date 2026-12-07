@@ -2872,7 +2872,18 @@
   "promonocontext/155239": "2026-12-07T12:55:43.754677+00:00",
   "promonocontext/155240": "2026-12-07T12:55:43.754678+00:00",
   "promonocontext/155241": "2026-12-07T12:55:43.754678+00:00",
-  "promonocontext/155242": "2026-12-07T12:55:43.754679+00:00"
+  "promonocontext/155242": "2026-12-07T12:55:43.754679+00:00",
+  "gatunopromos/140050": "2026-12-07T12:57:21.071692+00:00",
+  "lobaopromo/221374": "2026-12-07T12:57:21.071703+00:00",
+  "lobaopromo/221375": "2026-12-07T12:57:21.071706+00:00",
+  "lobaopromo/221376": "2026-12-07T12:57:21.071708+00:00",
+  "lobaopromo/221377": "2026-12-07T12:57:21.071710+00:00",
+  "promonocontext/155243": "2026-12-07T12:57:21.071711+00:00",
+  "promonocontext/155244": "2026-12-07T12:57:21.071712+00:00",
+  "promonocontext/155245": "2026-12-07T12:57:21.071714+00:00",
+  "promonocontext/155246": "2026-12-07T12:57:21.071715+00:00",
+  "promonocontext/155247": "2026-12-07T12:57:21.071716+00:00",
+  "promonocontext/155248": "2026-12-07T12:57:21.071717+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4565,7 +4576,13 @@
   "amzlinks.in|/B022LM58J|?": "2026-12-07T12:56:47.449423+00:00",
   "amazon.com.br|/dp/B0FVMKVFBW|?": "2026-12-07T12:56:52.496984+00:00",
   "amazon.com.br|/dp/B07DHSCLPR|?": "2026-12-07T12:56:54.856075+00:00",
-  "amazon.com.br|/dp/B07WZS7NLT|?": "2026-12-07T12:56:57.403904+00:00"
+  "amazon.com.br|/dp/B07WZS7NLT|?": "2026-12-07T12:56:57.403904+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|476.00": "2026-12-07T12:57:25.369088+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|328.00": "2026-12-07T12:57:28.408969+00:00",
+  "mercadolivre.com.br|/social/gatuna|6049.00": "2026-12-07T12:57:30.843013+00:00",
+  "mercadolivre.com.br|/social/agenciarice|59.00": "2026-12-07T12:57:39.856602+00:00",
+  "amazon.com.br|/dp/B0FXD54332|?": "2026-12-07T12:57:45.990724+00:00",
+  "amazon.com.br|/dp/B0HD2DR2YP|22.00": "2026-12-07T12:58:00.368174+00:00"
  },
  "bootstrap_done": true
 }
