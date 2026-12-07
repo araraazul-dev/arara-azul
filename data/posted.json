@@ -21120,5 +21120,165 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139982"
+ },
+ {
+  "ts": "2026-12-07T03:01:46.169174+00:00",
+  "message_id": null,
+  "titulo": "VAMO DIMINUIR ESSE PACE",
+  "texto_original": "VAMO DIMINUIR ESSE PACE\n\n👟 Tênis De Corrida New Balance Fuelcell Rebel V5\n\n🔥 DE 1.099,90 | POR 689,90\n🔗 https://meli.la/1DQ51jh",
+  "preco": 689.9,
+  "preco_de": 1099.9,
+  "link_original": "https://www.mercadolivre.com.br/tenis-new-balance-supercomp-elite-v6-maratona-nyc/up/MLBU6052687032",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 37.3% (de R$1099.90 por R$689.90, referencia: post)",
+   "preco na pagina diverge do post (R$2186.00 vs R$689.90): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/gatunopromos/139984"
+ },
+ {
+  "ts": "2026-12-07T03:01:48.117562+00:00",
+  "message_id": null,
+  "titulo": "DESCONTO QUE FAZ ATÉ SEDENTÁRIO CORRER 👟",
+  "texto_original": "DESCONTO QUE FAZ ATÉ SEDENTÁRIO CORRER 👟\n\nTênis de Corrida New Balance Fuelcell Rebel V5\n\n💵 De R$ 1.099,90 por R$ 689,90 (-37%)\n\n👉 https://meli.la/1LkgRaT",
+  "preco": 689.9,
+  "preco_de": 1099.9,
+  "link_original": "https://www.mercadolivre.com.br/tenis-new-balance-supercomp-elite-v6-maratona-nyc/up/MLBU6052687032",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 37.3% (de R$1099.90 por R$689.90, referencia: post)",
+   "preco na pagina diverge do post (R$2186.00 vs R$689.90): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/221069"
+ },
+ {
+  "ts": "2026-12-07T03:01:50.195397+00:00",
+  "message_id": null,
+  "titulo": "É O CUPOM QUE FALTAVA PRA FECHAR A COMPRA",
+  "texto_original": "É O CUPOM QUE FALTAVA PRA FECHAR A COMPRA\n\n🎟 Cupom Mercado Livre: 20% OFF acima de R$ 119 (limite de R$ 40)\n- Resgate o cupom: MELIEA\n\n- Válido em produtos selecionados na Lista (clique em \"mostrar mais\")\n\nhttps://mercadolivre.com/sec/2iV9F6h",
+  "preco": 20.8,
+  "preco_de": 23.92,
+  "link_original": "https://www.mercadolivre.com.br/relogio-casio-masculino-g-shock-digital-preto-dw-5600bb-1dr/up/MLBU1431955641",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 13.0% (de R$23.92 por R$20.80, referencia: outros sites R$24-70)",
+   "preco na pagina confere com o post (R$20.80)"
+  ],
+  "de_fonte": "outros sites R$24-70",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221070"
+ },
+ {
+  "ts": "2026-12-07T03:01:53.565850+00:00",
+  "message_id": 698,
+  "titulo": "CHEGA DE USAR FACA COMO CHAVE DE FENDA 🔧",
+  "texto_original": "CHEGA DE USAR FACA COMO CHAVE DE FENDA 🔧\n\nTramontina Kit de Ferramentas 5 Peças (1 Lanterna\n\n💵 R$ 17\n\n👉 https://amzlink.to/az066Hf7GCzL3",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B076M8X3NX",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221071"
+ },
+ {
+  "ts": "2026-12-07T03:01:56.663358+00:00",
+  "message_id": 699,
+  "titulo": "BERMUDA DE LUTADOR PRA VOCÊ SE SENTIR O CARA 🩳",
+  "texto_original": "BERMUDA DE LUTADOR PRA VOCÊ SE SENTIR O CARA 🩳\n\nShorts Bermuda Venum\n\n💵 R$ 73\n\n👉 https://amzlink.to/az0Ww3DetBCZ0",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0FFPPKQLF",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "roupa de marca desconhecida ou duvidosa (so Shein ou marca famosa)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/lobaopromo/221072"
+ },
+ {
+  "ts": "2026-12-07T03:01:59.323927+00:00",
+  "message_id": 702,
+  "titulo": "PRA VOCÊ QUE VIVE PEDINDO A LANTERNA DO VIZINHO 🔧",
+  "texto_original": "PRA VOCÊ QUE VIVE PEDINDO A LANTERNA DO VIZINHO 🔧\n\nKit de Ferramentas Tramontina 3 Peças (Trena\n\n💵 R$ 17\n\n👉 https://amzlink.to/az0wEfHkWfYJe",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B076MGY5H7",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221073"
+ },
+ {
+  "ts": "2026-12-07T03:02:02.255527+00:00",
+  "message_id": 704,
+  "titulo": "PRA VOCÊ QUE FALA QUE VAI FURAR A PAREDE AMANHÃ 🔧",
+  "texto_original": "PRA VOCÊ QUE FALA QUE VAI FURAR A PAREDE AMANHÃ 🔧\n\nTramontina 43141519 Jogo de Brocas para Aço 19 Peças\n\n💵 R$ 60\n\n👉 https://amzlink.to/az01F8wMT8Hhi",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B076MGD655",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221074"
+ },
+ {
+  "ts": "2026-12-07T03:02:05.029291+00:00",
+  "message_id": 706,
+  "titulo": "A LUNA VAI VIAJAR E VOCÊ NEM PRECISA DE PASSAPORTE 📚",
+  "texto_original": "A LUNA VAI VIAJAR E VOCÊ NEM PRECISA DE PASSAPORTE 📚\n\nO Show da Luna Atlas: Viajando pelo Mundo\n\n💵 R$ 5\n\n👉 https://amzlink.to/az0QC061bNkxA",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/8538091190",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221075"
  }
 ]
