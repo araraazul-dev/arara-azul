@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T22:15:08.766781+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "JÁ DEIXA NO JEITO, QUE UMA HORA TU USA",
-   "preco": 127.0,
-   "preco_de": 319.0,
-   "link_original": "https://www.mercadolivre.com.br/furadeira-parafusadeira-de-impacto-48v-brushless-10mm/up/MLBU5069561553",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139935"
-  },
-  {
    "ts": "2026-12-06T22:16:20.322755+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "SEU VIZINHO VAI CONHECER SEU GOSTO MUSICAL 🔊",
@@ -999,6 +989,16 @@
    "link_original": "https://amzn.divulgador.link/eYGmVoBG",
    "marketplace": "outro",
    "fonte": "https://t.me/gatunopromos/140175"
+  },
+  {
+   "ts": "2026-12-07T21:01:19.276740+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "APOSENTE O FONE COM FIO",
+   "preco": 65.0,
+   "preco_de": 196.0,
+   "link_original": "https://meli.la/2odUTMC",
+   "marketplace": "outro",
+   "fonte": "https://t.me/ClubeKotas/51654"
   }
  ]
 }

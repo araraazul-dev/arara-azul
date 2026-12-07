@@ -18,13 +18,13 @@
   "ultima": "2026-12-07T20:55:40.244071+00:00"
  },
  "amazon.com.br": {
-  "checagens": 783,
-  "com_queda": 539,
+  "checagens": 788,
+  "com_queda": 543,
   "oficial": 44,
   "primeira": "2026-12-05T10:45:54.528391+00:00",
   "reprovadas": 226,
-  "soma_queda_pct": 22550.5,
-  "ultima": "2026-12-07T20:27:33.258336+00:00"
+  "soma_queda_pct": 22735.1,
+  "ultima": "2026-12-07T21:01:37.765823+00:00"
  },
  "amzlink.to": {
   "checagens": 37,
@@ -90,13 +90,13 @@
   "ultima": "2026-12-07T20:15:37.555561+00:00"
  },
  "meli.la": {
-  "checagens": 304,
-  "com_queda": 260,
+  "checagens": 305,
+  "com_queda": 261,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
   "reprovadas": 217,
-  "soma_queda_pct": 12163.8,
-  "ultima": "2026-12-07T20:56:13.774452+00:00"
+  "soma_queda_pct": 12230.6,
+  "ultima": "2026-12-07T21:01:19.276318+00:00"
  },
  "mercadolivre.com": {
   "checagens": 3,

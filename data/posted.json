@@ -1,57 +1,5 @@
 [
  {
-  "ts": "2026-12-05T17:14:28.407291+00:00",
-  "message_id": null,
-  "titulo": "PAÇOQUINHA QUE AJUDA A BATER A MACRO 💪",
-  "texto_original": "PAÇOQUINHA QUE AJUDA A BATER A MACRO 💪\n\nWhey Protein Concentrado + Mu em pó sabor Paçoquinha 900g\n\n💵 De R$ 279 por R$ 158,59 (-43%)\n🎟️ Resgate o cupom: CUIDADOESSENCIAL\n\n👉 https://meli.la/2BV9vTo",
-  "preco": 158.59,
-  "preco_de": 279.0,
-  "link_original": "https://www.mercadolivre.com.br/whey-protein-concentrado-mu-em-po-sabor-pacoquinha-x-900g/p/MLB61058173",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "farmacia",
-  "fonte": "https://t.me/lobaopromo/220420"
- },
- {
-  "ts": "2026-12-05T17:14:29.181050+00:00",
-  "message_id": null,
-  "titulo": "Tênis Olimp Feminino",
-  "texto_original": "Tênis Olimp Feminino\n\nDe R$ 295 Por R$ 82 💵\nUse o Cupom: MODA 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2ByUJa6",
-  "preco": 82.0,
-  "preco_de": 295.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-feminino-academia-treino-e-caminhada-relogio-digital/up/MLBU5910450747",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154717"
- },
- {
-  "ts": "2026-12-05T17:14:31.012245+00:00",
-  "message_id": null,
-  "titulo": "Whey Protein Concentrado +Mu em pó sabor Paçoquinha x 900g",
-  "texto_original": "Whey Protein Concentrado +Mu em pó sabor Paçoquinha x 900g\n\nDe R$ 279 Por R$ 158 💵\nUse o Cupom: CUIDADOESSENCIAL 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1EKATwn",
-  "preco": 158.0,
-  "preco_de": 279.0,
-  "link_original": "https://www.mercadolivre.com.br/whey-protein-concentrado-mu-em-po-sabor-pacoquinha-x-900g/p/MLB61058173",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "farmacia",
-  "fonte": "https://t.me/promonocontext/154718"
- },
- {
-  "ts": "2026-12-05T17:14:31.896337+00:00",
-  "message_id": null,
-  "titulo": "Whey Protein Concentrado 1kg Soldiers Nutrition",
-  "texto_original": "Whey Protein Concentrado 1kg Soldiers Nutrition\n\nDe R$ 199 Por R$ 115 💵\nUse o Cupom: CUIDADOESSENCIAL 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/2mRn5uY",
-  "preco": 115.0,
-  "preco_de": 199.0,
-  "link_original": "https://www.mercadolivre.com.br/proteina-soldiers-nutrition-suplementacao-whey-protein-em-po-sabor-chocolate-x-1kg/p/MLB18953097",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "farmacia",
-  "fonte": "https://t.me/promonocontext/154719"
- },
- {
   "ts": "2026-12-05T17:14:32.597909+00:00",
   "message_id": null,
   "titulo": "Tênis Hoka Rincon 4 Feminino",
@@ -36436,5 +36384,85 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221759"
+ },
+ {
+  "ts": "2026-12-07T21:00:57.096895+00:00",
+  "message_id": null,
+  "titulo": "BOR LAVAR ESSAS ROUPINHA",
+  "texto_original": "BOR LAVAR ESSAS ROUPINHA\n\n🫧 Brilhante Limpeza Total Lava Roupas Líquido 3L\n\n🔥 DE 39 | POR 23\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/UIkjtrTc",
+  "preco": 23.0,
+  "preco_de": 39.0,
+  "link_original": "https://www.amazon.com.br/Detergente-L%C3%ADquido-Brancas-Coloridas-Brilhante/dp/B07DTN9W36",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 41.0% (de R$39.00 por R$23.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140176"
+ },
+ {
+  "ts": "2026-12-07T21:01:19.277958+00:00",
+  "message_id": null,
+  "titulo": "APOSENTE O FONE COM FIO",
+  "texto_original": "APOSENTE O FONE COM FIO\n\nFone de Ouvido Basike Bluetooth 5.3\n\nDe R$ 119\npor R$ 65\n\n⭐️Anúncio | Loja Oficial Basike no ML\nhttps://meli.la/2odUTMC\n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekot",
+  "preco": 65.0,
+  "preco_de": 196.0,
+  "link_original": "https://meli.la/2odUTMC",
+  "marketplace": "outro",
+  "veredito": "ok",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 66.8% (de R$196.00 por R$65.00, referencia: historico)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base, mas queda real de 66.8% contra a referencia: aprovada"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/ClubeKotas/51654"
+ },
+ {
+  "ts": "2026-12-07T21:01:29.621854+00:00",
+  "message_id": null,
+  "titulo": "CHICLETÃO PRA QUEM NÃO PARA DE MASTIGAR",
+  "texto_original": "CHICLETÃO PRA QUEM NÃO PARA DE MASTIGAR\n\n🍬 Chiclete Trident Max Hortelã Fresca Sem Açúcar - Caixa com 14 unidades\n\n🔥 DE 59,58 | POR 29,03 no Pix (2,07 cada)\n🔗 https://amzn.divulgador.link/Fr8iNyOf",
+  "preco": 29.03,
+  "preco_de": 59.58,
+  "link_original": "https://www.amazon.com.br/gp/product/B0BG9C156Z",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 51.3% (de R$59.58 por R$29.03, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/140177"
+ },
+ {
+  "ts": "2026-12-07T21:01:29.893973+00:00",
+  "message_id": null,
+  "titulo": "PRA QUEM TEM VIZINHO SURDO 🔊",
+  "texto_original": "PRA QUEM TEM VIZINHO SURDO 🔊\n\nI2go Caixa De Som Bluetooth Essential Sound Go 10W RMS Resistente à\n\n💵 R$ 79\n\n👉 https://amzlink.to/az0a99BC6OQoQ",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B085YDLGFR",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "sem referencia de preco: aprovado sem 'de' (nao reprova); postar so com de real"
+  ],
+  "de_fonte": "sem_referencia",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221761"
  }
 ]
