@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06 22:20",
+ "gerado": "2026-12-07 10:36",
  "topico": "carros",
  "thread": 19,
  "erros": 0,
@@ -25,7 +25,7 @@
    "taxa": 62.0,
    "loja": "Autok Distribuidora",
    "nota": "5",
-   "vendas": 97,
+   "vendas": 91,
    "link_produto": "https://shopee.com.br/product/1931263082/58268229060",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mszmqy04p3wnec",
    "turno": "tarde"
@@ -33,12 +33,12 @@
   {
    "categoria": "compressor de ar portatil",
    "produto": "JMJN Compressor de Ar Portátil 150PSI Digital 12000mAh LCD Recarregável para Carro Moto Bike",
-   "de": 662.24,
-   "por": 192.05,
+   "de": 668.93,
+   "por": 193.99,
    "taxa": 71.0,
    "loja": "JMJN Loja Oficial",
    "nota": "4.9",
-   "vendas": 462,
+   "vendas": 451,
    "link_produto": "https://shopee.com.br/product/1430000636/58255777072",
    "imagem": "https://cf.shopee.com.br/file/br-11134201-820m6-ml8vhyvot24k82",
    "turno": "noite"
@@ -51,7 +51,7 @@
    "taxa": 60.0,
    "loja": "Autok Distribuidora",
    "nota": "4.9",
-   "vendas": 93,
+   "vendas": 88,
    "link_produto": "https://shopee.com.br/product/1931263082/58268236358",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mszobqijzcauf8",
    "turno": "manha"
@@ -64,7 +64,7 @@
    "taxa": 85.0,
    "loja": " KODI",
    "nota": "4.9",
-   "vendas": 1113,
+   "vendas": 1112,
    "link_produto": "https://shopee.com.br/product/1386771889/58206133051",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mtnngqcvzeo165",
    "turno": "tarde"
@@ -72,9 +72,9 @@
   {
    "categoria": "aspirador automotivo",
    "produto": "AUXOM Auxiliar de Partida 12V 10 em 1 8000mAh 2000A Inflador de Pneus Aspirador Automotivo 160 PSI Digital Portátil",
-   "de": 863.34,
-   "por": 353.97,
-   "taxa": 59.0,
+   "de": 867.5,
+   "por": 347.0,
+   "taxa": 60.0,
    "loja": "AUXOM Oficial",
    "nota": "5",
    "vendas": 29,
@@ -85,12 +85,12 @@
   {
    "categoria": "camera de re",
    "produto": "2 DIN Kit Câmera de Ré + Multimídia MP5 7\" Bluetooth Espelhamento USB SD Aux Universal Carro",
-   "de": 594.57,
-   "por": 219.99,
-   "taxa": 63.0,
+   "de": 608.31,
+   "por": 218.99,
+   "taxa": 64.0,
    "loja": "CARPEI ACESSORIO LTDA",
    "nota": "4.8",
-   "vendas": 104,
+   "vendas": 126,
    "link_produto": "https://shopee.com.br/product/1177319319/23094899962",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mm34agc8gkjrff",
    "turno": "manha"
@@ -116,7 +116,7 @@
    "taxa": 43.0,
    "loja": "Auto Equip",
    "nota": "4.8",
-   "vendas": 77,
+   "vendas": 80,
    "link_produto": "https://shopee.com.br/product/402093902/44370061174",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-meu1n5n5cq2u08",
    "turno": "noite"
@@ -124,12 +124,12 @@
   {
    "categoria": "som automotivo",
    "produto": "Central Multimídia Automotiva 7” Touch Screen Bluetooth Espelhamento Android",
-   "de": 512.77,
-   "por": 199.98,
-   "taxa": 61.0,
+   "de": 524.26,
+   "por": 199.22,
+   "taxa": 62.0,
    "loja": "Belin Life ",
-   "nota": "4.5",
-   "vendas": 181,
+   "nota": "4.6",
+   "vendas": 197,
    "link_produto": "https://shopee.com.br/product/1232299933/53559769396",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mnocwcuzjpqc1b",
    "turno": "manha"
@@ -148,6 +148,19 @@
    "turno": "tarde"
   },
   {
+   "categoria": "som automotivo",
+   "produto": "Módulo Amplificador Taramps TS800 800W Rms 4 Canais 2 Ohms",
+   "de": 566.92,
+   "por": 277.79,
+   "taxa": 51.0,
+   "loja": "Ezee Shop",
+   "nota": "4.9",
+   "vendas": 2365,
+   "link_produto": "https://shopee.com.br/product/1101226660/20598090516",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7c9k914k30sb6",
+   "turno": "noite"
+  },
+  {
    "categoria": "compressor de ar portatil",
    "produto": "Compressor de Ar Portátil 4 em 1 Sem Fio + Auxiliar de Partida + Power Bank + Lanterna LED Carro Moto",
    "de": 458.95,
@@ -158,7 +171,7 @@
    "vendas": 3437,
    "link_produto": "https://shopee.com.br/product/1177319319/58257139840",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mlz1bgcccop350",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "camera de re",
@@ -171,7 +184,7 @@
    "vendas": 56,
    "link_produto": "https://shopee.com.br/product/402093902/55462318523",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gz-mpjo8h2i1x58ee",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "camera de re",
@@ -184,7 +197,7 @@
    "vendas": 43,
    "link_produto": "https://shopee.com.br/product/402093902/29891121363",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824ji-me8s2wcr9lhc4d",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "som automotivo",
@@ -197,20 +210,20 @@
    "vendas": 281,
    "link_produto": "https://shopee.com.br/product/359168917/25144699088",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m94hd9bq9kaq1f",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
-   "categoria": "som automotivo",
-   "produto": "Alto Falante Bravox Kit Facil 6 + Triaxial Quadriaxial 6x9 Cor Preto",
-   "de": 468.75,
-   "por": 225.0,
-   "taxa": 52.0,
-   "loja": "AMORIM ACESSORIO LTDA",
+   "categoria": "compressor de ar portatil",
+   "produto": "Compressor de Ar Worker 1.5HP 20L 8Bar – 127V ou 220V | Portátil e Potente",
+   "de": 999.87,
+   "por": 759.9,
+   "taxa": 24.0,
+   "loja": "Bavaria Ferramentas",
    "nota": "4.9",
-   "vendas": 294,
-   "link_produto": "https://shopee.com.br/product/1537166216/23798550348",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maby3599de2h2b",
-   "turno": "manha"
+   "vendas": 103,
+   "link_produto": "https://shopee.com.br/product/544043331/58251428211",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mq5873098zr77b",
+   "turno": "tarde"
   },
   {
    "categoria": "som automotivo",
@@ -223,7 +236,7 @@
    "vendas": 226,
    "link_produto": "https://shopee.com.br/product/359168917/27085278800",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m94hd9bqm7eq4e",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "compressor de ar portatil",
@@ -236,19 +249,6 @@
    "vendas": 260,
    "link_produto": "https://shopee.com.br/product/1177319319/58257162307",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mss20dg0ntaf2c",
-   "turno": "noite"
-  },
-  {
-   "categoria": "som automotivo",
-   "produto": "Módulo Amplificador Taramps TS800 800W Rms 4 Canais 2 Ohms",
-   "de": 570.33,
-   "por": 347.9,
-   "taxa": 39.0,
-   "loja": "Ezee Shop",
-   "nota": "4.9",
-   "vendas": 2357,
-   "link_produto": "https://shopee.com.br/product/1101226660/20598090516",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7c9k914k30sb6",
    "turno": "manha"
   },
   {
@@ -259,7 +259,7 @@
    "taxa": 56.0,
    "loja": "Shop Prático",
    "nota": "4.9",
-   "vendas": 913,
+   "vendas": 865,
    "link_produto": "https://shopee.com.br/product/411081274/22495820402",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mau1dor9622h4c",
    "turno": "tarde"
@@ -298,7 +298,7 @@
    "taxa": 27.0,
    "loja": "Auto Equip",
    "nota": "4.9",
-   "vendas": 67,
+   "vendas": 65,
    "link_produto": "https://shopee.com.br/product/402093902/41415374732",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824jc-mdxqw0q0ekn846",
    "turno": "tarde"
@@ -317,6 +317,19 @@
    "turno": "noite"
   },
   {
+   "categoria": "camera de re",
+   "produto": "Central Multimídia 9 Polegadas Mp5 Carplay Android Auto Sem fio Aplicativos + Câmera de Ré",
+   "de": 561.24,
+   "por": 370.42,
+   "taxa": 34.0,
+   "loja": "Auto Equip",
+   "nota": "4.8",
+   "vendas": 126,
+   "link_produto": "https://shopee.com.br/product/402093902/57154357826",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zz-mj8qelmhlmv529",
+   "turno": "manha"
+  },
+  {
    "categoria": "som automotivo",
    "produto": "Par Alto Falante 6 Pol JBL 6TRMS80 Triaxial Multisystem 160W Rms 4 Ohms",
    "de": 433.79,
@@ -324,10 +337,10 @@
    "taxa": 43.0,
    "loja": "Ezee Shop",
    "nota": "4.9",
-   "vendas": 524,
+   "vendas": 539,
    "link_produto": "https://shopee.com.br/product/1101226660/22598227785",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mvbxjmwda4u987",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "som automotivo",
@@ -340,20 +353,20 @@
    "vendas": 1029,
    "link_produto": "https://shopee.com.br/product/411060907/19848960746",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-22090-nrzyhc3mzthv58",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
-   "categoria": "compressor de ar portatil",
-   "produto": "Compressor de Ar Worker 1.5HP 20L 8Bar – 127V ou 220V | Portátil e Potente",
-   "de": 999.88,
-   "por": 829.9,
-   "taxa": 17.0,
-   "loja": "Bavaria Ferramentas",
+   "categoria": "som automotivo",
+   "produto": "Módulo Automotivo Stetsom EX3000 3000W RMS Som Automotivo Digital 1, 2 ou 4 Ohms",
+   "de": 696.04,
+   "por": 528.99,
+   "taxa": 24.0,
+   "loja": "Danjasom",
    "nota": "4.9",
-   "vendas": 94,
-   "link_produto": "https://shopee.com.br/product/544043331/58251428211",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mq5873098zr77b",
-   "turno": "noite"
+   "vendas": 611,
+   "link_produto": "https://shopee.com.br/product/901722804/58254910071",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkibdjq95zi8ec",
+   "turno": "manha"
   },
   {
    "categoria": "som automotivo",
@@ -366,19 +379,6 @@
    "vendas": 617,
    "link_produto": "https://shopee.com.br/product/411060907/9132602971",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lk15emhwmmx679",
-   "turno": "manha"
-  },
-  {
-   "categoria": "som automotivo",
-   "produto": "Módulo Automotivo Stetsom EX3000 3000W RMS Som Automotivo Digital 1, 2 ou 4 Ohms",
-   "de": 702.55,
-   "por": 547.99,
-   "taxa": 22.0,
-   "loja": "Danjasom",
-   "nota": "4.9",
-   "vendas": 565,
-   "link_produto": "https://shopee.com.br/product/901722804/58254910071",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkibdjq95zi8ec",
    "turno": "tarde"
   },
   {
@@ -395,6 +395,32 @@
    "turno": "noite"
   },
   {
+   "categoria": "camera de re",
+   "produto": "Multimídia 9 Polegadas Gol Saveiro Voyage G7 2016 à 2024 Carplay Android Auto Sem Fio Bluetooth + Câmera de Ré + Moldura",
+   "de": 696.63,
+   "por": 543.37,
+   "taxa": 22.0,
+   "loja": "Auto Equip",
+   "nota": "4.7",
+   "vendas": 42,
+   "link_produto": "https://shopee.com.br/product/402093902/43015338919",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j3-mdxdzxa7k74274",
+   "turno": "manha"
+  },
+  {
+   "categoria": "som automotivo",
+   "produto": "Par De Alto-falantes 6x9 Triaxial 200w 4 Ohms Leson Automotivo",
+   "de": 251.34,
+   "por": 103.05,
+   "taxa": 59.0,
+   "loja": "OESTESOM",
+   "nota": "4.8",
+   "vendas": 643,
+   "link_produto": "https://shopee.com.br/product/328179142/16467483235",
+   "imagem": "https://cf.shopee.com.br/file/1f92d124fd6b0318a0f3ed80e46c668b",
+   "turno": "tarde"
+  },
+  {
    "categoria": "som automotivo",
    "produto": "Aparelho De Som Automotivo Rádio De Carro Bluetooth Dupla USB Pendrive SD Rádio Aux In Mp3 Player Visor Led 9W",
    "de": 199.93,
@@ -402,9 +428,22 @@
    "taxa": 73.0,
    "loja": "CARPEI ACESSORIO LTDA",
    "nota": "4.8",
-   "vendas": 506,
+   "vendas": 563,
    "link_produto": "https://shopee.com.br/product/1177319319/22397430915",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-ml7r9ijjg6iu46",
+   "turno": "noite"
+  },
+  {
+   "categoria": "camera de re",
+   "produto": "Central Multimidia Auto CarPlay Android Auto 7\" Polegadas USB Espelhamento Apps Entrada Câmera Ré",
+   "de": 369.95,
+   "por": 229.37,
+   "taxa": 38.0,
+   "loja": "Auto Equip",
+   "nota": "4.8",
+   "vendas": 130,
+   "link_produto": "https://shopee.com.br/product/402093902/22697904126",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzm53c6qupt83",
    "turno": "manha"
   },
   {
@@ -415,7 +454,7 @@
    "taxa": 35.0,
    "loja": "Auto Equip",
    "nota": "4.9",
-   "vendas": 130,
+   "vendas": 127,
    "link_produto": "https://shopee.com.br/product/402093902/23299521915",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mplbbbr5ph4z26",
    "turno": "tarde"
@@ -434,30 +473,17 @@
    "turno": "noite"
   },
   {
-   "categoria": "compressor de ar portatil",
-   "produto": "Auxiliador de Partida 4 em 1 com Compressor de Ar Portátil Digital, Lanterna LED e Power Bank",
-   "de": 298.23,
-   "por": 169.99,
-   "taxa": 43.0,
-   "loja": "CARPEI ACESSORIO LTDA",
-   "nota": "4.9",
-   "vendas": 237,
-   "link_produto": "https://shopee.com.br/product/1177319319/58270684246",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mudxm25ur4zm3c",
-   "turno": "manha"
-  },
-  {
    "categoria": "som automotivo",
-   "produto": "Par De Alto-falantes 6x9 Triaxial 200w 4 Ohms Leson Automotivo",
-   "de": 251.0,
-   "por": 122.99,
-   "taxa": 51.0,
-   "loja": "OESTESOM",
-   "nota": "4.8",
-   "vendas": 643,
-   "link_produto": "https://shopee.com.br/product/328179142/16467483235",
-   "imagem": "https://cf.shopee.com.br/file/1f92d124fd6b0318a0f3ed80e46c668b",
-   "turno": "tarde"
+   "produto": "Modulo Amplificador Taramps Ts400x4 400w Rms 2 Ohms 4 Canais",
+   "de": 298.98,
+   "por": 170.42,
+   "taxa": 43.0,
+   "loja": "LOI BRASIL",
+   "nota": "4.9",
+   "vendas": 585,
+   "link_produto": "https://shopee.com.br/product/359168917/10788205925",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxray2pcdt9y48",
+   "turno": "manha"
   },
   {
    "categoria": "som automotivo",
@@ -467,10 +493,10 @@
    "taxa": 49.0,
    "loja": "Best Online",
    "nota": "4.9",
-   "vendas": 847,
+   "vendas": 861,
    "link_produto": "https://shopee.com.br/product/411060907/22197335185",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mlw2qbc5qolgdc",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "compressor de ar portatil",
@@ -483,7 +509,7 @@
    "vendas": 408,
    "link_produto": "https://shopee.com.br/product/1386771889/19599546816",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mvpgc9u0sf7l2f",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "som automotivo",
@@ -493,35 +519,9 @@
    "taxa": 28.0,
    "loja": "Ezee Shop",
    "nota": "4.9",
-   "vendas": 195,
+   "vendas": 174,
    "link_produto": "https://shopee.com.br/product/1101226660/23798178293",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5sl5930wpqoa6",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "som automotivo",
-   "produto": "Módulo Amplificador Taramps TS400 400W Rms 4 Canais 2 Ohms",
-   "de": 305.44,
-   "por": 189.37,
-   "taxa": 38.0,
-   "loja": "Ezee Shop",
-   "nota": "4.9",
-   "vendas": 360,
-   "link_produto": "https://shopee.com.br/product/1101226660/22793822656",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-ms0bnd0rkbut35",
-   "turno": "noite"
-  },
-  {
-   "categoria": "som automotivo",
-   "produto": "Kit Som Automotivo Bluetooth Auto Falante Leson 6 + 6x9 340w",
-   "de": 325.34,
-   "por": 211.47,
-   "taxa": 35.0,
-   "loja": "OESTESOM",
-   "nota": "4.8",
-   "vendas": 180,
-   "link_produto": "https://shopee.com.br/product/328179142/13878971396",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lripjxbyhxyc43",
    "turno": "manha"
   }
  ]
