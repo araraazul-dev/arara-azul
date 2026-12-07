@@ -29952,5 +29952,85 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221449"
+ },
+ {
+  "ts": "2026-12-07T14:07:43.130146+00:00",
+  "message_id": null,
+  "titulo": "N PRECISO FALAR MUITO SOBRE TRUSS",
+  "texto_original": "N PRECISO FALAR MUITO SOBRE TRUSS\n\nTruss Shampoo La Moda Equilibrium 300ml\n\nde 69,99 por 43,89 à vista\nhttps://link.amazon/B00jHWtAY",
+  "preco": 43.89,
+  "preco_de": 69.99,
+  "link_original": "https://www.amazon.com.br/dp/B08XNRS4G3",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 37.3% (de R$69.99 por R$43.89, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/46948"
+ },
+ {
+  "ts": "2026-12-07T14:07:50.772973+00:00",
+  "message_id": 1326,
+  "titulo": "CORRE QUE ESSE PREÇO NÃO DURA ⌚",
+  "texto_original": "CORRE QUE ESSE PREÇO NÃO DURA ⌚\n\nSmartwatch Samsung Galaxy Watch8 40mm Grafite 32GB Bluetooth\n\n💵 R$ 779\n🎟️ Resgate o cupom: NATALINA12\n🎟️ Cupom disponível no app\n\n👉 https://www.magazinevoce.com.br/magazinetododiapromoseco/smartwatch-samsung-galaxy-watch8-40mm-grafite-32gb-bluetooth/p/240351900/te/gaw8",
+  "preco": 899.1,
+  "preco_de": 1249.0,
+  "link_original": "https://www.magazinevoce.com.br/magazinetododiapromoseco/smartwatch-samsung-galaxy-watch8-40mm-grafite-32gb-bluetooth/p/240351900/te/gaw8/",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (magazinevoce.com.br)",
+   "queda de 28.0% (de R$1249.00 por R$899.10, referencia: outros sites R$1249-2193)",
+   "preco na pagina confere com o post (R$899.10)",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "outros sites R$1249-2193",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221451"
+ },
+ {
+  "ts": "2026-12-07T14:07:53.639955+00:00",
+  "message_id": null,
+  "titulo": "TOMA ÁGUAAA",
+  "texto_original": "TOMA ÁGUAAA\n\n💧 Garrafa Térmica Kouda 660ml Ladakh\n\n🔥 DE 190,00 | POR 77,88 em 4x\n🎟 CUPOM: SEUNATAL\n\n🔗 https://amzn.divulgador.link/1JY5WHKV",
+  "preco": 77.88,
+  "preco_de": 190.0,
+  "link_original": "https://www.amazon.com.br/Garrafa-T%C3%A9rmica-Kouda-660ml-Ladakh/dp/B0DD7XMLQD",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 59.0% (de R$190.00 por R$77.88, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/140070"
+ },
+ {
+  "ts": "2026-12-07T14:08:04.279755+00:00",
+  "message_id": 1328,
+  "titulo": "TELA IPS PRA VOCÊ VER O INIMIGO ANTES DELE TE VER 🖥️",
+  "texto_original": "TELA IPS PRA VOCÊ VER O INIMIGO ANTES DELE TE VER 🖥️\n\nMonitor Gamer LG UltraGear 27G411B-B 27\" FHD 144Hz Painel IPS 1ms\n\n💵 R$ 545 no APP\n🎟️ Resgate o cupom: NATALINA12\n\n👉 https://www.magazinevoce.com.br/magazinetododiapromoseco/monitor-gamer-lg-27g411b-b-awzm-27-full-hd-preto-ultragear-bivolt/p/242717500/in/mogm",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.magazinevoce.com.br/magazinetododiapromoseco/monitor-gamer-lg-27g411b-b-awzm-27-full-hd-preto-ultragear-bivolt/p/242717500/in/mogm/",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "loja fora da base conhecida (magazinevoce.com.br)",
+   "desconto nao calculado: preco R$629.10 nao esta abaixo de nenhuma referencia (outros sites R$629-1100, sem 'de' no post/anuncio/tabelas/historico)",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221454"
  }
 ]
