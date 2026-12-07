@@ -2562,7 +2562,14 @@
   "promonocontext/155125": "2026-12-07T11:16:55.216349+00:00",
   "lobaopromo/221248": "2026-12-07T11:17:52.492617+00:00",
   "gatunopromos/140019": "2026-12-07T11:18:17.902159+00:00",
-  "promonocontext/155126": "2026-12-07T11:18:17.902171+00:00"
+  "promonocontext/155126": "2026-12-07T11:18:17.902171+00:00",
+  "gatunopromos/140020": "2026-12-07T11:20:41.787193+00:00",
+  "lobaopromo/221249": "2026-12-07T11:20:41.787206+00:00",
+  "promonocontext/155127": "2026-12-07T11:20:41.787208+00:00",
+  "promonocontext/155128": "2026-12-07T11:20:41.787209+00:00",
+  "promonocontext/155129": "2026-12-07T11:20:41.787211+00:00",
+  "urubupromo/44915": "2026-12-07T11:20:41.787212+00:00",
+  "urubupromo/44916": "2026-12-07T11:20:41.787213+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4071,7 +4078,9 @@
   "amazon.com.br|/dp/B07DYHDXX8|50.33": "2026-12-07T11:13:37.629116+00:00",
   "mercadolivre.com.br|/social/ofcprominho|557.00": "2026-12-07T11:16:15.444141+00:00",
   "amazon.com.br|/Aparador-Philips-OneBlade-QP1924-10/dp/B0FDBJZ8DF|120.90": "2026-12-07T11:16:17.791964+00:00",
-  "amazon.com.br|/Smartphone-Motorola-Moto-G37-5G/dp/B0HHNH9ZJP|799.00": "2026-12-07T11:17:54.553329+00:00"
+  "amazon.com.br|/Smartphone-Motorola-Moto-G37-5G/dp/B0HHNH9ZJP|799.00": "2026-12-07T11:17:54.553329+00:00",
+  "amazon.com.br|/dp/B0HHNH9ZJP|799.00": "2026-12-07T11:20:49.826478+00:00",
+  "amazon.com.br|/dp/B0G3RVSWLH|65.00": "2026-12-07T11:20:51.751746+00:00"
  },
  "bootstrap_done": true
 }
