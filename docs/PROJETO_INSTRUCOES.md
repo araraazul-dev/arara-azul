@@ -1,6 +1,6 @@
 # Projeto de promoções: instruções do projeto (documentador)
 
-Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a partir do que a Maitê pede. Última revisão: 07/12/2026 02h BRT.
+Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a partir do que a Maitê pede. Última revisão: 07/12/2026 03h BRT.
 
 ## Parte 1: grupos e validade (já roda)
 - Checa os grupos de promoção, a validade das promoções e reposta quando preciso.
@@ -45,3 +45,10 @@ Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a p
 ## Regras gerais
 - Grátis: nenhuma API paga. Todo link postado é afiliado dela. Sem de/por real, não posta.
 - Não repostar; correção de foto só por edição.
+
+## Atualizações 07/12 03h BRT
+- Recaps de lista (semanal, quinzenal, mensal) pausados: ela mesma monta a lista de mercado depois. Recaps de manhã, tarde, noite e dia seguem.
+- Tabela Zaffari/Panvel: mantém como estava, vale a mais recente, 1x por semana.
+- Reações e todos os bots devem rodar no GitHub dela (nada em script local). Regra ❤️‍🔥: 30% de desconto até R$50, 50% acima. 🔥 em desconto >70% e no maior desconto do período.
+- Nunca antecipar o horário de postagem (nada de "fingir que postou na hora").
+- Especialistas devem usar o histórico de compras dela (Shopee e Mercado Livre) como base de gosto, sem custo e sem repostar. Falta o export dos pedidos.
