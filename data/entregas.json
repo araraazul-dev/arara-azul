@@ -610,5 +610,18 @@
   "postou_em": "2026-12-07T17:30:45.094754-03:00",
   "itens": 40,
   "obs": "5 posts (sapato vizzano, relogio curren, organizador relogios, difusor glade, aromatizador via aroma). 40 itens do digest: ML/meli.la sem acesso; nao postados: kappa/essencia via aroma/carrinho (duplicados), bota beira rio e tenis vizzano e difusor coala (foto colagem), relogios opk/curren (sombra); moda sem item com foto limpa (modelos)."
+ },
+ {
+  "slot": "18:00",
+  "topicos": [
+   "mercado",
+   "farmacia",
+   "pets"
+  ],
+  "rodada": 3,
+  "acionou_em": "2026-12-07T17:47:05.297674-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 20
  }
 ]

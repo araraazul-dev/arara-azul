@@ -24,7 +24,8 @@
   "16:00": true,
   "16:30": true,
   "17:00": true,
-  "17:30": true
+  "17:30": true,
+  "18:00": true
  },
  "alertas": [
   "vazio-2026-12-07-08:00",
@@ -37,9 +38,9 @@
   "vazio-2026-12-07-16:30"
  ],
  "cursor": {
-  "mercado": "2026-12-07T11:48:32.130250-03:00",
-  "farmacia": "2026-12-07T11:48:32.130250-03:00",
-  "pets": "2026-12-07T11:48:32.130250-03:00",
+  "mercado": "2026-12-07T17:47:05.297674-03:00",
+  "farmacia": "2026-12-07T17:47:05.297674-03:00",
+  "pets": "2026-12-07T17:47:05.297674-03:00",
   "bazar": "2026-12-07T12:17:45.353415-03:00",
   "domesticos": "2026-12-07T12:47:11.246982-03:00",
   "eletronicos": "2026-12-07T13:16:32.823042-03:00",
@@ -151,6 +152,26 @@
   "https://meli.la/1ND5MzB",
   "https://meli.la/2EFpQUh",
   "https://meli.la/2Nhh7ct",
-  "https://meli.la/1wXdWos"
+  "https://meli.la/1wXdWos",
+  "A:B09CFXT6ZQ",
+  "A:B0FLZPJYYR",
+  "MLB:23501697",
+  "A:B074LTNQBP",
+  "MLB:29449988",
+  "A:B0F8KD3YGQ",
+  "A:B0F3K8RJ7R",
+  "A:B07DHSCLPR",
+  "A:B0DP82WCWS",
+  "A:B0HFY8X9JD",
+  "https://meli.la/1kexQDr",
+  "https://meli.la/1jcqqYy",
+  "https://amzn.divulgador.link/a0ulDza7",
+  "https://amzlink.to/az08LGzQ6JV0x",
+  "https://meli.la/2JoxpHX",
+  "https://meli.la/2Zm9E3w",
+  "https://meli.la/2K1eJpQ",
+  "https://amzn.divulgador.link/bu7XDbo6",
+  "https://amzlink.to/az0qVvnk2x3H7",
+  "A:B0B6LG6C73"
  ]
 }
