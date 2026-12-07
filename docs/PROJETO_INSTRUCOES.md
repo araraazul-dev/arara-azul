@@ -62,3 +62,13 @@ Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a p
 - Sem falsear preço/desconto, sem gasto. Link sempre o dela (Shopee gerar_link_shopee, Amazon tag, ML meli.la, Shein onelink).
 - Candidato descartado por foto: reprocessar com Google Imagens (maior resolução). Sem preço de comparação: checar Google (src/google_preco.py).
 - Registrar por slot: quantos saíram e o que bloqueou o resto (foto limpa, ML sem meli.la, Shein sem onelink).
+
+## Filtro, dedupe e limites de acesso (07/12, via Maitê)
+- Dedupe por ID de produto (ASIN, MLB, ID Shopee) em todos os canais/tópicos e entre os slots do dia, além de oferta (de/por) e título. Trava com ledger gravada ANTES do envio.
+- Revisor/curadoria reprova SÓ quando comprovadamente não é promoção de verdade. Falta de referência, falha de consulta ou link que não abre NÃO reprova (só 404/410). Item sem referência fica aprovado sem "de"; só posta com "de" real (post do grupo > anúncio > Google > histórico), nunca inventa preço.
+- O nome do produto para buscar referência vem da linha do produto, não da chamada em maiúsculas.
+- Mercado Livre: nenhum acesso automático (navegador, páginas, preço). ML só com links meli.la dela já prontos.
+- Amazon: acesso no máximo 1 lote a cada 30 min; para em throttling/captcha/bloqueio.
+- AliExpress: loja conhecida (ela é afiliada). Links s.click.aliexpress.com gerados pelo gerador do portal de afiliados dela (portals.aliexpress.com, Link Generator), por navegador em nuvem.
+
+Ultima revisao: 07/12 14:03 BRT
