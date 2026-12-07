@@ -31147,5 +31147,62 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/pobres/46960"
+ },
+ {
+  "ts": "2026-12-07T14:52:56.235493+00:00",
+  "message_id": null,
+  "titulo": "DEPOIS VC NÃO VAI QUERER OUTRA VIDA",
+  "texto_original": "DEPOIS VC NÃO VAI QUERER OUTRA VIDA\n\n☕️ Moedor de Café Elétrico Oster Inox 150W 127V\n\n🔥 DE 259 | POR 130,41 no Pix\n🔗 https://amzn.divulgador.link/bWlJ0QDv",
+  "preco": 130.41,
+  "preco_de": 259.0,
+  "link_original": "https://www.amazon.com.br/dp/B0FLZPJYYR",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 49.6% (de R$259.00 por R$130.41, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/140081"
+ },
+ {
+  "ts": "2026-12-07T14:54:00.741283+00:00",
+  "message_id": 1378,
+  "titulo": "PODE DEIXAR Q CUIDO DAS SUAS MADEIXAS",
+  "texto_original": "PODE DEIXAR Q CUIDO DAS SUAS MADEIXAS\n\nSérum Elseve Collagen Lifter Leave-in 100ml\n\nde 55,09 por 29,90 à vista\nhttps://link.amazon/B0fboX6b2",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://amzlinks.in/B0fboX6b2",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abre (HTTP sem resposta)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/46961"
+ },
+ {
+  "ts": "2026-12-07T14:54:14.215829+00:00",
+  "message_id": null,
+  "titulo": "DÊ UM TRATO NA CARROÇA",
+  "texto_original": "DÊ UM TRATO NA CARROÇA\n\nPulverizador Elétrico de Espuma 2L\n\nDe R$ 149\npor R$ 58\n\n⭐️Anúncio | ML\nhttps://meli.la/1fp8sQT\n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 58.0,
+  "preco_de": 149.0,
+  "link_original": "https://www.mercadolivre.com.br/pulverizador-de-espuma-eletrico-2l-74v-usb-c-para-lavagem-e-limpeza-automotiva/p/MLB82389361",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 61.1% (de R$149.00 por R$58.00, referencia: post)",
+   "preco na pagina abaixo do post (R$34.11): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "carros",
+  "fonte": "https://t.me/ClubeKotas/51588"
  }
 ]
