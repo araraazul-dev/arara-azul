@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T22:02:07.093760+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TROCA ESSA MEIA TODA FURADA AI ",
-   "preco": 44.84,
-   "preco_de": 199.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-12-pares-meias-lupo-soquete-invisivel-algodao-masculina/up/MLBU4225562119",
-   "marketplace": "ml",
-   "fonte": "https://t.me/pobres/46896"
-  },
-  {
-   "ts": "2026-12-06T22:02:08.260713+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "ACABOU O SORTEIO DE MEIA NA GAVETA 🧦",
-   "preco": 44.84,
-   "preco_de": 199.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-12-pares-meias-lupo-soquete-invisivel-algodao-masculina/up/MLBU4225562119",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/221002"
-  },
-  {
    "ts": "2026-12-06T22:15:08.766781+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "JÁ DEIXA NO JEITO, QUE UMA HORA TU USA",
@@ -999,6 +979,26 @@
    "link_original": "https://meli.la/24f13Pg",
    "marketplace": "outro",
    "fonte": "https://t.me/promonocontext/155568"
+  },
+  {
+   "ts": "2026-12-07T20:55:52.463490+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Óculos de Sol Escuro Unissex Tendência",
+   "preco": 56.0,
+   "preco_de": 585.9,
+   "link_original": "https://meli.la/1U2TBw5",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155573"
+  },
+  {
+   "ts": "2026-12-07T20:56:01.687960+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "SALVA VIDAS",
+   "preco": 29.99,
+   "preco_de": 77.9,
+   "link_original": "https://amzn.divulgador.link/eYGmVoBG",
+   "marketplace": "outro",
+   "fonte": "https://t.me/gatunopromos/140175"
   }
  ]
 }
