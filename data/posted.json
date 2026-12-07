@@ -30192,5 +30192,45 @@
   "de_fonte": null,
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/promonocontext/155349"
+ },
+ {
+  "ts": "2026-12-07T14:16:12.548815+00:00",
+  "message_id": null,
+  "titulo": "SE SEU FOGÃO FALASSE ME AGRADECERIA",
+  "texto_original": "SE SEU FOGÃO FALASSE ME AGRADECERIA\n\nCif Cremoso Limpeza Milagrosa 450ml Original\n\nde 26,40 por 12,59 no pix\nhttps://link.amazon/B0bQm8ShJ",
+  "preco": 12.59,
+  "preco_de": 26.4,
+  "link_original": "https://www.amazon.com.br/gp/product/B07DTNB6SY",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 52.3% (de R$26.40 por R$12.59, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46950"
+ },
+ {
+  "ts": "2026-12-07T14:16:22.847725+00:00",
+  "message_id": null,
+  "titulo": "OITO PORTAS PRA ORGANIZAR ROUPA DE CASAL SEM BRIGAR POR ESPAÇO",
+  "texto_original": "OITO PORTAS PRA ORGANIZAR ROUPA DE CASAL SEM BRIGAR POR ESPAÇO\n\nGuarda-roupa Casal Móveis Lopas Easy Slim 8 Portas Com Espelho E Gavetas\n\nDe: R$1.732 | Por: R$1.089 💵\nUse o cupom: R$ 140 OFF 📌\n\nmercado livre\nhttps://meli.la/2Mswz51",
+  "preco": 1089.0,
+  "preco_de": 1732.0,
+  "link_original": "https://www.mercadolivre.com.br/guarda-roupa-casal-moveis-lopas-easy-slim-8-portas-com-espelho-e-gavetas/p/MLB37802797",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 37.1% (de R$1732.00 por R$1089.00, referencia: post)",
+   "preco na pagina abaixo do post (R$998.91): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155353"
  }
 ]

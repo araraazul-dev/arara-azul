@@ -3128,7 +3128,15 @@
   "pobres/46949": "2026-12-07T14:12:18.397455+00:00",
   "promonocontext/155348": "2026-12-07T14:12:18.397456+00:00",
   "lobaopromo/221462": "2026-12-07T14:13:13.643931+00:00",
-  "promonocontext/155349": "2026-12-07T14:13:13.643949+00:00"
+  "promonocontext/155349": "2026-12-07T14:13:13.643949+00:00",
+  "gatunopromos/140072": "2026-12-07T14:16:07.128276+00:00",
+  "lobaopromo/221463": "2026-12-07T14:16:07.128286+00:00",
+  "pobres/46950": "2026-12-07T14:16:07.128289+00:00",
+  "promonocontext/155350": "2026-12-07T14:16:07.128291+00:00",
+  "promonocontext/155351": "2026-12-07T14:16:07.128293+00:00",
+  "promonocontext/155352": "2026-12-07T14:16:07.128294+00:00",
+  "promonocontext/155353": "2026-12-07T14:16:07.128296+00:00",
+  "promonocontext/155354": "2026-12-07T14:16:07.128297+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4968,7 +4976,9 @@
   "magazinevoce.com.br|/magazinetododiapromoseco/smart-tv-49-philco-uhd-4k-dled-roku-p49cra/p/fjehf3b33|?": "2026-12-07T14:12:27.058111+00:00",
   "amazon.com.br|/dp/B074LSYFTJ|18.41": "2026-12-07T14:12:30.666412+00:00",
   "amazon.com.br|/dp/B0FK1NBZ4P|?": "2026-12-07T14:12:31.245975+00:00",
-  "amazon.com.br|/dp/B0DHJ8QXLB|48.00": "2026-12-07T14:13:18.919759+00:00"
+  "amazon.com.br|/dp/B0DHJ8QXLB|48.00": "2026-12-07T14:13:18.919759+00:00",
+  "amazon.com.br|/gp/product/B07DTNB6SY|12.59": "2026-12-07T14:16:12.548790+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|1089.00": "2026-12-07T14:16:22.847694+00:00"
  },
  "bootstrap_done": true
 }
