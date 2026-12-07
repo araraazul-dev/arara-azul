@@ -29895,5 +29895,62 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221445"
+ },
+ {
+  "ts": "2026-12-07T14:06:43.575694+00:00",
+  "message_id": null,
+  "titulo": "Tênis Nike Ebernon Low Premium",
+  "texto_original": "Tênis Nike Ebernon Low Premium\n\nDe R$499 Por R$285💵\nUse o Cupom LOOKDODIA📌\n\nLink\nhttps://meli.la/1L9dWkW",
+  "preco": 285.0,
+  "preco_de": 617.4,
+  "link_original": "https://www.mercadolivre.com.br/tenis-nike-ebernon-low-premium-masculino/up/MLBU4033294297",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 53.8% (de R$617.40 por R$285.00, referencia: outros sites R$617-1262)",
+   "preco na pagina diverge do post (R$389.49 vs R$285.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "outros sites R$617-1262",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155334"
+ },
+ {
+  "ts": "2026-12-07T14:06:54.372700+00:00",
+  "message_id": 1321,
+  "titulo": "ESSE AQUI EU PEGAVA AGORA",
+  "texto_original": "ESSE AQUI EU PEGAVA AGORA\n\n🎟 Cupom Magalu: 12% OFF em compras até R$ 2000\n- Resgate o cupom: NATALINA12\n\n- Válido no app da Magalu\n\nhttps://www.magazinevoce.com.br/magazinetododiapromoseco/headset-gamer-sem-fio-redragon-zeus-pro-7-1-driver-53mm-bluetooth-preto-h510-pro/p/fgaggg4d6g/ea/achd",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.magazinevoce.com.br/magazinetododiapromoseco/headset-gamer-sem-fio-redragon-zeus-pro-7-1-driver-53mm-bluetooth-preto-h510-pro/p/fgaggg4d6g/ea/achd/",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abre (HTTP 404)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221447"
+ },
+ {
+  "ts": "2026-12-07T14:06:57.715332+00:00",
+  "message_id": null,
+  "titulo": "E TEM MAIS KIT DE CUECAS COM CUPOM 🩲",
+  "texto_original": "E TEM MAIS KIT DE CUECAS COM CUPOM 🩲\n\nKit 10 Cuecas Boxer Box Dorbe Microfibra Qualidade Masculina\n\n💵 De R$ 159,50 por R$ 124,01 (-22%) no pix ou R$134,01 em outros meios\n🎟️ Cupom: LOOKDODIA\n\n👉 https://meli.la/2eB6kAV",
+  "preco": 124.01,
+  "preco_de": 159.5,
+  "link_original": "https://www.mercadolivre.com.br/social/agenciarice",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 22.3% (de R$159.50 por R$124.01, referencia: post)",
+   "preco na pagina diverge do post (R$148.41 vs R$124.01): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221449"
  }
 ]
