@@ -50,6 +50,15 @@ def alerta(msg, est, chave):
 def chave_oferta(it):
     base = it.get("link_original") or O.norm(it.get("titulo") or "")
     base = re.sub(r"[?#].*$", "", str(base))
+    m = re.search(r"/dp/([A-Z0-9]{10})|/gp/product/([A-Z0-9]{10})", base)
+    if m:
+        return "A:" + (m.group(1) or m.group(2))
+    m = re.search(r"MLB-?(\d{6,})", base)
+    if m:
+        return "MLB:" + m.group(1)
+    m = re.search(r"i\.(\d+\.\d+)", base)
+    if m:
+        return "SP:" + m.group(1)
     return base
 
 
@@ -61,7 +70,7 @@ def main():
     hoje = agora.date().isoformat()
     est = O.load(ESTADO, {})
     if est.get("data") != hoje:
-        est = {"data": hoje, "feitos": {}, "alertas": [], "cursor": est.get("cursor", {})}
+        est = {"data": hoje, "feitos": {}, "alertas": [], "vistos": [], "cursor": est.get("cursor", {})}
     est.setdefault("alertas", []); est.setdefault("cursor", {})
     entregas = O.load(ENTREGAS, [])
     topicos_validos = set(O.load(ROOT / "config.json", {}).get("topics", {}).keys())
@@ -84,6 +93,9 @@ def main():
             p = it.get("preco")
             if k not in melhor or (p is not None and (melhor[k].get("preco") is None or p < melhor[k]["preco"])):
                 melhor[k] = it
+        est.setdefault("vistos", [])
+        melhor = {k: v for k, v in melhor.items() if k not in est["vistos"]}
+        est["vistos"].extend(melhor.keys())
         posts = sorted(melhor.values(), key=lambda x: (s["topicos"].index(x["topico"]), x.get("ts") or ""))
         if not posts and agora < t_slot:
             # sem itens ainda: nao fecha o slot antes da hora, tenta de novo no proximo ciclo
