@@ -665,7 +665,12 @@ def verify(post, cfg):
     if vendedor == "duvida" and "magazinevoce" in host and not (pct is None or preco_ok is False):
         vendedor = "ok"  # loja afiliada dela
     if vendedor == "duvida":
-        return "reprovado", motivos + ["loja fora da base conhecida, sem validacao possivel: descarta"], det
+        # regra dela (07/12): reprova so quando comprovadamente nao e promocao. Loja fora da
+        # base com queda real calculada contra referencia segue aprovada (registro da causa).
+        if pct is not None and preco_ok is not False and pct >= 10:
+            motivos.append("loja fora da base, mas queda real de %.1f%% contra a referencia: aprovada" % pct)
+        else:
+            return "reprovado", motivos + ["loja fora da base conhecida e sem queda real comprovada: descarta"], det
     if pct is None or preco_ok is False:
         # regra dela (07/12, 74156051): reprova so quando comprovadamente nao e promocao.
         # Falta de referencia nao reprova: segue aprovado SEM "de" (de_fonte=sem_referencia);
