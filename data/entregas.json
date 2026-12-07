@@ -301,5 +301,18 @@
   "comecou_em": null,
   "postou_em": null,
   "itens": 23
+ },
+ {
+  "slot": "06:00",
+  "topicos": [
+   "bazar",
+   "farmacia",
+   "pets"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T05:47:56.525431-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 7
  }
 ]
