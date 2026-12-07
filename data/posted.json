@@ -30432,5 +30432,102 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/promonocontext/155367"
+ },
+ {
+  "ts": "2026-12-07T14:25:39.920986+00:00",
+  "message_id": null,
+  "titulo": "Tênis New Balance Bb80 Original Urbano Lifestyle Cores",
+  "texto_original": "Tênis New Balance Bb80 Original Urbano Lifestyle Cores\n\nDe R$449  Por R$264💵\nUse o Cupom LOOKDODIA📌\n\nLink\nhttps://meli.la/1dfhhCM",
+  "preco": 264.0,
+  "preco_de": 449.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-new-balance-bb80-masculino-casual-urbano-lifestyle/up/MLBU610678126",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 41.2% (de R$449.00 por R$264.00, referencia: post)",
+   "preco na pagina diverge do post (R$295.41 vs R$264.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155368"
+ },
+ {
+  "ts": "2026-12-07T14:25:45.133226+00:00",
+  "message_id": null,
+  "titulo": "MAIS CONFORTO PRA VOCE 🩳",
+  "texto_original": "MAIS CONFORTO PRA VOCE 🩳\n\nKit 4 Shorts 2 Em 1 Duplo Dryfit\n\n💵 De R$ 142 por R$ 79 (-44%)\n🎟️ Cupom: LOOKDODIA\n\n👉 https://meli.la/2t1WRAr",
+  "preco": 79.0,
+  "preco_de": 142.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-tactel-com-elastano-academia-treino/up/MLBU3421266607",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 44.4% (de R$142.00 por R$79.00, referencia: post)",
+   "preco na pagina diverge do post (R$88.34 vs R$79.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/lobaopromo/221466"
+ },
+ {
+  "ts": "2026-12-07T14:25:53.160250+00:00",
+  "message_id": null,
+  "titulo": "BOM PRA DIAS QUENTES",
+  "texto_original": "BOM PRA DIAS QUENTES\n\nPerfume Nautica Voyage EDT 100ml\n\nde 199,00 por 89,90 à vista\nhttps://link.amazon/B0jhkcIvs",
+  "preco": 89.9,
+  "preco_de": 199.0,
+  "link_original": "https://www.amazon.com.br/NAUTICA-VOYAGE-EDT-100ML-V2/dp/B000P22TIY",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 54.8% (de R$199.00 por R$89.90, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/pobres/46951"
+ },
+ {
+  "ts": "2026-12-07T14:25:57.637987+00:00",
+  "message_id": null,
+  "titulo": "Mala de Bordo Rígida Sweet Studio 360°",
+  "texto_original": "Mala de Bordo Rígida Sweet Studio 360°\n\nDe: R$ 347 Por: R$ 148 no Pix 💵\nUse o Cupom: LOOKDODIA 📌\n\nLoja Oficial no ML:\nhttps://meli.la/1H2dZcm",
+  "preco": 148.0,
+  "preco_de": 347.0,
+  "link_original": "https://www.mercadolivre.com.br/mala-de-bordo-rigida-sweet-studio-em-abs-com-rodas-360-para-viagem-preto-2075/p/MLB61060284",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 57.3% (de R$347.00 por R$148.00, referencia: post)",
+   "preco na pagina diverge do post (R$164.81 vs R$148.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155372"
+ },
+ {
+  "ts": "2026-12-07T14:26:17.052113+00:00",
+  "message_id": 1351,
+  "titulo": "TE AJUDA A N FICAR CUTUCANDO AS ESPINHAS",
+  "texto_original": "TE AJUDA A N FICAR CUTUCANDO AS ESPINHAS\n\nOcéane Adesivos Secativos Star\n\nde 44,90 por 23,90 à vista\nhttps://link.amazon/B0cgtG4cD",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://amzlinks.in/B0cgtG4cD",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abre (HTTP sem resposta)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46952"
  }
 ]
