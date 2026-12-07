@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:03:38.534729+00:00",
-   "message_id": null,
-   "titulo": "O JOGO Q OS ADULTOS SÃO VICIADOS",
-   "texto_original": "O JOGO Q OS ADULTOS SÃO VICIADOS\n\nJogo De Jantar E Chá 20 Peças Unni Brisa Oxford\n- vendido pela loja Oficial do Meli\n\nde 499,90 por 194,90\nem até 5x sem juros\nhttps://meli.la/27jmWth",
-   "preco": 194.9,
-   "preco_de": 499.9,
-   "link_original": "https://www.mercadolivre.com.br/jogo-de-jantar-e-cha-20-pecas-unni-brisa-oxford-aw20-5903/p/MLB33795714",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/pobres/46879",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T11:03:43.018476-03:00"
-  },
-  {
    "ts": "2026-12-06T14:04:04.160667+00:00",
    "message_id": null,
    "titulo": "BOTA UMA DESSA NO SEU QUARTO ",
@@ -1039,6 +1024,16 @@
    "link_original": "https://www.mercadolivre.com.br/perfume-masculino-midnight-blue-alta-fixacao-fero-blue-100ml/up/MLBU3493866002",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221374"
+  },
+  {
+   "ts": "2026-12-07T13:01:30.077680+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Masculino Break Start Adidas",
+   "preco": 232.0,
+   "preco_de": 889.48,
+   "link_original": "https://www.mercadolivre.com.br/tenis-masculino-break-start-adidas/up/MLBU3950197206",
+   "marketplace": "ml",
+   "fonte": "https://t.me/promonocontext/155250"
   }
  ]
 }
