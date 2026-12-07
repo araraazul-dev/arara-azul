@@ -22592,5 +22592,22 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/lobaopromo/221197"
+ },
+ {
+  "ts": "2026-12-07T10:22:41.458082+00:00",
+  "message_id": 847,
+  "titulo": "🚨 NOVO CUPOM APP MAGALU 🚨",
+  "texto_original": "🚨 NOVO CUPOM APP MAGALU 🚨\n\n➡️ 15% OFF em compras até R$700\n🎟 cupom: NATAL15\n\n🔗 https://magalu.divulgador.link/WdBMin8Z",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://magazinevoce.com.br/gatuna/",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abre (HTTP sem resposta)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140005"
  }
 ]
