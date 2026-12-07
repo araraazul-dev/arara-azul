@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-07 06:19",
+ "gerado": "2026-12-07 12:07",
  "topico": "pets",
  "thread": 17,
- "erros": 0,
+ "erros": 4,
  "candidatos": [
   {
    "categoria": "racao para gato",
@@ -54,45 +54,6 @@
    "vendas": 689,
    "link_produto": "https://shopee.com.br/product/442964228/22392157748",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0knrwoe0w475",
-   "turno": "manha"
-  },
-  {
-   "categoria": "racao para cachorro",
-   "produto": "Ração Magnus Todo Dia Adulto Raça Pequena 15 kg",
-   "de": 185.35,
-   "por": 68.58,
-   "taxa": 63.0,
-   "loja": "PORTAL PET AGRO LTDA ME",
-   "nota": "4.9",
-   "vendas": 265,
-   "link_produto": "https://shopee.com.br/product/464043565/23820180033",
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-23010-vnqeblpvjsmvdc",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "petisco para cachorro",
-   "produto": "Kit 2 Petisco Para Gatos ChuChups Cream Pote Sortido com 24 Tubos",
-   "de": 225.24,
-   "por": 112.62,
-   "taxa": 50.0,
-   "loja": "mypetone",
-   "nota": "4.9",
-   "vendas": 224,
-   "link_produto": "https://shopee.com.br/product/290073877/41324335720",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ar-mfv4o9hzx3pr4c",
-   "turno": "noite"
-  },
-  {
-   "categoria": "racao para gato",
-   "produto": "Ração Quatree Gourmet Gatos 10,1Kg",
-   "de": 209.07,
-   "por": 114.99,
-   "taxa": 45.0,
-   "loja": "mypetone",
-   "nota": "4.9",
-   "vendas": 3257,
-   "link_produto": "https://shopee.com.br/product/290073877/22298591472",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratw-mao7j6757dvnee",
    "turno": "manha"
   },
   {
@@ -175,6 +136,19 @@
   },
   {
    "categoria": "racao para cachorro",
+   "produto": "Ração Magnus Todo Dia Adulto Raça Pequena 15 kg",
+   "de": 186.42,
+   "por": 109.99,
+   "taxa": 41.0,
+   "loja": "PORTAL PET AGRO LTDA ME",
+   "nota": "4.9",
+   "vendas": 265,
+   "link_produto": "https://shopee.com.br/product/464043565/23820180033",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-23010-vnqeblpvjsmvdc",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "racao para cachorro",
    "produto": "Ração pra Cães Adultos Special sabor Frango e Carne 15kg Golden",
    "de": 195.3,
    "por": 124.99,
@@ -184,20 +158,20 @@
    "vendas": 1788,
    "link_produto": "https://shopee.com.br/product/1248266601/18398355263",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259k-mg5l2f32aex893",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "racao para gato",
-   "produto": "Ração Quatree Life 10.1Kg Ração Quatree Gatos Adultos Salmão e Arroz Ração Quatree Gatos 10Kg",
-   "de": 196.82,
-   "por": 129.9,
-   "taxa": 34.0,
-   "loja": "Marcinho PET",
+   "produto": "Ração Quatree Gourmet Gatos 10,1Kg",
+   "de": 219.07,
+   "por": 148.97,
+   "taxa": 32.0,
+   "loja": "mypetone",
    "nota": "4.9",
-   "vendas": 589,
-   "link_produto": "https://shopee.com.br/product/1194006916/22593058408",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd72-lvt04eugw3tpbe",
-   "turno": "noite"
+   "vendas": 3257,
+   "link_produto": "https://shopee.com.br/product/290073877/22298591472",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratw-mao7j6757dvnee",
+   "turno": "manha"
   },
   {
    "categoria": "racao para cachorro",
@@ -210,19 +184,6 @@
    "vendas": 367,
    "link_produto": "https://shopee.com.br/product/1009890604/23194864251",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zo-ml6bew40s1sfb1",
-   "turno": "manha"
-  },
-  {
-   "categoria": "racao para cachorro",
-   "produto": "Ração Golden Formula Cães Mini Bits Adultos 10kg Frango & Arroz",
-   "de": 184.93,
-   "por": 123.9,
-   "taxa": 33.0,
-   "loja": "LeluPets",
-   "nota": "4.9",
-   "vendas": 283,
-   "link_produto": "https://shopee.com.br/product/293152127/20927919275",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyl6odpfdp9h96",
    "turno": "tarde"
   },
   {
@@ -278,19 +239,6 @@
    "turno": "noite"
   },
   {
-   "categoria": "petisco para cachorro",
-   "produto": "Premier Vitta Natural 15kg Cães Adultos Porte Pequeno Carne",
-   "de": 175.22,
-   "por": 126.16,
-   "taxa": 28.0,
-   "loja": "mypetone",
-   "nota": "4.9",
-   "vendas": 113,
-   "link_produto": "https://shopee.com.br/product/290073877/54406745711",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mlfbh8fcs8w632",
-   "turno": "manha"
-  },
-  {
    "categoria": "racao para gato",
    "produto": "Ração Gran Plus Choice Frango Carne Gatos Adultos 10,1kg",
    "de": 168.87,
@@ -301,7 +249,7 @@
    "vendas": 348,
    "link_produto": "https://shopee.com.br/product/293152127/23993189785",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpmlvjcedgqp17",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "cama pet",
@@ -314,7 +262,7 @@
    "vendas": 1782,
    "link_produto": "https://shopee.com.br/product/290073877/22694420249",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mermfwmoidc342",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "cama pet",
@@ -327,7 +275,7 @@
    "vendas": 1308,
    "link_produto": "https://shopee.com.br/product/293152127/23097899234",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyx-m0w2wg7zdcxc62",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "racao para cachorro",
@@ -340,7 +288,7 @@
    "vendas": 1107,
    "link_produto": "https://shopee.com.br/product/398944029/13746319989",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mqlzlrycnj0gf0",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "racao para cachorro",
@@ -353,7 +301,7 @@
    "vendas": 248,
    "link_produto": "https://shopee.com.br/product/464043565/17492293269",
    "imagem": "https://cf.shopee.com.br/file/br-11134201-23010-atp1x3j4jsmvc9",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "cama pet",
@@ -366,7 +314,7 @@
    "vendas": 1156,
    "link_produto": "https://shopee.com.br/product/450664666/19098264765",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcm5momkwshe16",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "racao para gato",
@@ -379,7 +327,7 @@
    "vendas": 20275,
    "link_produto": "https://shopee.com.br/product/293152127/45054396139",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqce0aqfsikhfd",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "racao para cachorro",
@@ -392,7 +340,7 @@
    "vendas": 1724,
    "link_produto": "https://shopee.com.br/product/293152127/57404370857",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ms2v0d0gl9mu9c",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "racao para gato",
@@ -405,6 +353,19 @@
    "vendas": 493,
    "link_produto": "https://shopee.com.br/product/290073877/49469749208",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mumh6rb553wh4a",
+   "turno": "noite"
+  },
+  {
+   "categoria": "racao para gato",
+   "produto": "Ração Quatree Life 10.1Kg Ração Quatree Gatos Adultos Salmão e Arroz Ração Quatree Gatos 10Kg",
+   "de": 197.41,
+   "por": 159.9,
+   "taxa": 19.0,
+   "loja": "Marcinho PET",
+   "nota": "4.9",
+   "vendas": 589,
+   "link_produto": "https://shopee.com.br/product/1194006916/22593058408",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd72-lvt04eugw3tpbe",
    "turno": "manha"
   },
   {
@@ -460,19 +421,6 @@
    "turno": "tarde"
   },
   {
-   "categoria": "coleira",
-   "produto": "04 Coleira Cães Antipulgas E Carrapatos Dugs 56cm World",
-   "de": 80.0,
-   "por": 44.8,
-   "taxa": 44.0,
-   "loja": "MANADA ANIMAL",
-   "nota": "4.9",
-   "vendas": 566,
-   "link_produto": "https://shopee.com.br/product/450664666/19599185435",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rblz-lqdecwanzb5me0",
-   "turno": "noite"
-  },
-  {
    "categoria": "racao para cachorro",
    "produto": "Ração Magnus Todo Dia Cães Adultos Carne 15kg",
    "de": 124.99,
@@ -483,7 +431,7 @@
    "vendas": 1464,
    "link_produto": "https://shopee.com.br/product/398944029/14604313620",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m67cbhbc6hmaf0",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "racao para cachorro",
@@ -496,7 +444,7 @@
    "vendas": 360,
    "link_produto": "https://shopee.com.br/product/1248266601/22899050359",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mg5jztkdrd3g2a",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "racao para cachorro",
@@ -509,7 +457,7 @@
    "vendas": 567,
    "link_produto": "https://shopee.com.br/product/398944029/28729347835",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6e-m79pwydoeqp80d",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "racao para gato",
@@ -522,6 +470,58 @@
    "vendas": 1460,
    "link_produto": "https://shopee.com.br/product/398944029/22202389512",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1plzu4dymmgae",
+   "turno": "noite"
+  },
+  {
+   "categoria": "racao para gato",
+   "produto": "Ração Golden Para Gatos Adultos Sabor Frango 10,1kg",
+   "de": 168.55,
+   "por": 139.9,
+   "taxa": 17.0,
+   "loja": "Popular Pet",
+   "nota": "5",
+   "vendas": 1746,
+   "link_produto": "https://shopee.com.br/product/398944029/12746344833",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mrlxqq5kmmmc2d",
+   "turno": "manha"
+  },
+  {
+   "categoria": "racao para gato",
+   "produto": "Caixa 18un Ração Úmida Granplus Sache Gato Trato Urinário Frango 85g",
+   "de": 71.97,
+   "por": 43.9,
+   "taxa": 39.0,
+   "loja": "Popular Pet",
+   "nota": "5",
+   "vendas": 598,
+   "link_produto": "https://shopee.com.br/product/398944029/18947452690",
+   "imagem": "https://cf.shopee.com.br/file/fc22509af54408245862ebb98ba58433",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "racao para gato",
+   "produto": "Kit 15 unid Sachê Friskies Alimento Úmido Gatos Carne Frango Atum Peixe Branco Cordeiro Salmão Peru",
+   "de": 57.5,
+   "por": 29.9,
+   "taxa": 48.0,
+   "loja": "Marcinho PET",
+   "nota": "5",
+   "vendas": 5443,
+   "link_produto": "https://shopee.com.br/product/1194006916/22893283679",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mut4i4hfcjczb9",
+   "turno": "noite"
+  },
+  {
+   "categoria": "caixa de transporte pet",
+   "produto": "Caixa de transporte Transportadora Pet do 1 ao 5 Cachorro e Gato",
+   "de": 47.23,
+   "por": 22.2,
+   "taxa": 53.0,
+   "loja": "Pet Charm",
+   "nota": "4.7",
+   "vendas": 617,
+   "link_produto": "https://shopee.com.br/product/908280603/46005963779",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mstqcixcpjpg90",
    "turno": "manha"
   }
  ]
