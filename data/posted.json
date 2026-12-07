@@ -33509,5 +33509,25 @@
   "de_fonte": "outros sites R$86-96",
   "topico_sugerido": "general",
   "fonte": "https://t.me/promonocontext/155448"
+ },
+ {
+  "ts": "2026-12-07T16:42:02.241761+00:00",
+  "message_id": 1521,
+  "titulo": "PEITA DA CALVIN KLEIN POR MENOS DE 100 CONTO",
+  "texto_original": "PEITA DA CALVIN KLEIN POR MENOS DE 100 CONTO\n\nCamiseta Calvin Klein \n- loja oficial Mercado Livre\n- use o cupom LOOKDODIA\n- várias cores disponíveis\n\nde 159,00 por 97,12 no pix\nhttps://meli.la/2PY4BDG",
+  "preco": 97.12,
+  "preco_de": 159.9,
+  "link_original": "https://meli.la/2PY4BDG",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "roupa de marca famosa: calvin klein",
+   "queda de 39.3% (de R$159.90 por R$97.12, referencia: historico)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "historico",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/pobres/46981"
  }
 ]
