@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07 12:39",
+ "gerado": "2026-12-07 18:41",
  "topico": "domesticos",
  "thread": 14,
  "erros": 2,
@@ -12,7 +12,7 @@
    "taxa": 68.0,
    "loja": "Inova Moveis",
    "nota": "4.7",
-   "vendas": 1433,
+   "vendas": 1439,
    "link_produto": "https://shopee.com.br/product/333773458/48868456456",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mtppv2b0s83l4f",
    "turno": "manha"
@@ -25,7 +25,7 @@
    "taxa": 59.0,
    "loja": "Lizze",
    "nota": "5",
-   "vendas": 430,
+   "vendas": 434,
    "link_produto": "https://shopee.com.br/product/1254184335/22693732007",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcck-m6hdlogg8cyi0d",
    "turno": "tarde"
@@ -38,7 +38,7 @@
    "taxa": 57.0,
    "loja": "Lizze",
    "nota": "5",
-   "vendas": 647,
+   "vendas": 650,
    "link_produto": "https://shopee.com.br/product/1254184335/20699713322",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m90nz72wrard61",
    "turno": "noite"
@@ -51,7 +51,7 @@
    "taxa": 55.0,
    "loja": "GOKOCO Offical Shop.BR",
    "nota": "4.9",
-   "vendas": 1767,
+   "vendas": 1777,
    "link_produto": "https://shopee.com.br/product/1078551010/23598844177",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msbaticu1ix02e",
    "turno": "manha"
@@ -64,7 +64,7 @@
    "taxa": 47.0,
    "loja": "Mimorada Store",
    "nota": "4.9",
-   "vendas": 412,
+   "vendas": 411,
    "link_produto": "https://shopee.com.br/product/842996464/20999187990",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcge6chp30vm41",
    "turno": "tarde"
@@ -77,7 +77,7 @@
    "taxa": 51.0,
    "loja": "LOI BRASIL",
    "nota": "5",
-   "vendas": 1436,
+   "vendas": 1456,
    "link_produto": "https://shopee.com.br/product/359168917/19497608994",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g6-mpdlazjzzaq5f5",
    "turno": "noite"
@@ -90,7 +90,7 @@
    "taxa": 54.0,
    "loja": "GOKOCO Offical Shop.BR",
    "nota": "4.9",
-   "vendas": 2230,
+   "vendas": 2211,
    "link_produto": "https://shopee.com.br/product/1078551010/23694347564",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
    "turno": "manha"
@@ -98,12 +98,12 @@
   {
    "categoria": "cafeteira",
    "produto": "Cafeteira Espresso Automática Dolce Latte 20 bar Mondial Preto/Inox - CCL-01",
-   "de": 1544.12,
-   "por": 1050.0,
+   "de": 1543.99,
+   "por": 1049.91,
    "taxa": 32.0,
    "loja": "Mercado Fácil",
    "nota": "5",
-   "vendas": 370,
+   "vendas": 366,
    "link_produto": "https://shopee.com.br/product/1062544851/22894856825",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82615-mkl5io6361hc21",
    "turno": "tarde"
@@ -116,10 +116,23 @@
    "taxa": 67.0,
    "loja": "Kazza",
    "nota": "4.9",
-   "vendas": 294,
+   "vendas": 285,
    "link_produto": "https://shopee.com.br/product/1574084758/58205868634",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlfsz7i49ix363",
    "turno": "noite"
+  },
+  {
+   "categoria": "ferro de passar",
+   "produto": "Ferro de Passar Roupa a Seco BLACK+DECKER VFA1110TM2 Preto 110V",
+   "de": 558.95,
+   "por": 106.2,
+   "taxa": 81.0,
+   "loja": "TNTinfoLoja",
+   "nota": "4.9",
+   "vendas": 1111,
+   "link_produto": "https://shopee.com.br/product/344381236/49912641892",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gh-mpsdxv2cwbv06a",
+   "turno": "manha"
   },
   {
    "categoria": "chapinha",
@@ -129,10 +142,10 @@
    "taxa": 52.0,
    "loja": "Beleza Renovada Oficial",
    "nota": "5",
-   "vendas": 626,
+   "vendas": 638,
    "link_produto": "https://shopee.com.br/product/1186779187/23892560159",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822y9-moe6md6c39q892",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -142,10 +155,10 @@
    "taxa": 53.0,
    "loja": "Philco Oficial",
    "nota": "4.9",
-   "vendas": 1463,
+   "vendas": 1498,
    "link_produto": "https://shopee.com.br/product/811034337/58261060170",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxvxel1qfwicd",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "secador de cabelo",
@@ -155,10 +168,10 @@
    "taxa": 70.0,
    "loja": "Bettdow",
    "nota": "4.9",
-   "vendas": 515,
+   "vendas": 522,
    "link_produto": "https://shopee.com.br/product/1114645438/18999256423",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1gr7rbgb9ec1",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "aspirador de po",
@@ -168,10 +181,10 @@
    "taxa": 41.0,
    "loja": "IDALI LIFE",
    "nota": "4.9",
-   "vendas": 1640,
+   "vendas": 1647,
    "link_produto": "https://shopee.com.br/product/1175743084/23197569048",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwh-lxr9gcah5u3jd7",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "liquidificador",
@@ -181,10 +194,10 @@
    "taxa": 75.0,
    "loja": "BUMPER MAGAZINE",
    "nota": "4.9",
-   "vendas": 892,
+   "vendas": 863,
    "link_produto": "https://shopee.com.br/product/342086228/53312814680",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msa71dbnloue12",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "jogo de panelas",
@@ -194,10 +207,10 @@
    "taxa": 50.0,
    "loja": "Na Web Group De Marcas",
    "nota": "4.9",
-   "vendas": 150,
+   "vendas": 144,
    "link_produto": "https://shopee.com.br/product/325008325/50059450214",
    "imagem": "https://cf.shopee.com.br/file/br-11134201-820lv-mqygt8lrf7r9a0",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "jogo de panelas",
@@ -207,9 +220,35 @@
    "taxa": 49.0,
    "loja": "ATOZ DISTRIBUIDORA",
    "nota": "4.9",
-   "vendas": 399,
+   "vendas": 410,
    "link_produto": "https://shopee.com.br/product/1404215442/50400782269",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821et-mgn7erjudrt983",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ferro de passar",
+   "produto": "Gaabor 1200W Ferro de Passar Seco e Úmido Vertical Horizontal Roupa Casa Viagem HM-M03A",
+   "de": 496.88,
+   "por": 159.0,
+   "taxa": 68.0,
+   "loja": "DOMUS STORE_",
+   "nota": "4.9",
+   "vendas": 585,
+   "link_produto": "https://shopee.com.br/product/1541348350/58266008781",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mthjyew6d4w3ed",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ferro de passar",
+   "produto": "Gaabor Ferro Vapor e Seco 1200W Base Cerâmica Antiaderente HM-M03A",
+   "de": 496.88,
+   "por": 159.0,
+   "taxa": 68.0,
+   "loja": "Vitatrading",
+   "nota": "4.9",
+   "vendas": 386,
+   "link_produto": "https://shopee.com.br/product/1782022476/58216026554",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mthlycemtfybd8",
    "turno": "manha"
   },
   {
@@ -220,7 +259,7 @@
    "taxa": 56.0,
    "loja": "Pratitudo Essencial",
    "nota": "4.8",
-   "vendas": 485,
+   "vendas": 504,
    "link_produto": "https://shopee.com.br/product/332059670/54507963246",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrsz6v5v5fd2b9",
    "turno": "tarde"
@@ -233,7 +272,7 @@
    "taxa": 77.0,
    "loja": "MAIMEITE Oficial",
    "nota": "4.8",
-   "vendas": 387,
+   "vendas": 372,
    "link_produto": "https://shopee.com.br/product/1720990350/58204349628",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-muydj5bs7fup8b",
    "turno": "noite"
@@ -246,7 +285,7 @@
    "taxa": 77.0,
    "loja": "MAIMEITE Oficial",
    "nota": "4.8",
-   "vendas": 328,
+   "vendas": 317,
    "link_produto": "https://shopee.com.br/product/1720990350/58254687759",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msfgivuanz7oc3",
    "turno": "manha"
@@ -259,7 +298,7 @@
    "taxa": 46.0,
    "loja": " Domus",
    "nota": "4.9",
-   "vendas": 779,
+   "vendas": 789,
    "link_produto": "https://shopee.com.br/product/445163047/23197588768",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdn9hljmkb7d68",
    "turno": "tarde"
@@ -272,7 +311,7 @@
    "taxa": 46.0,
    "loja": "ATOZ DISTRIBUIDORA",
    "nota": "4.9",
-   "vendas": 1817,
+   "vendas": 1834,
    "link_produto": "https://shopee.com.br/product/1404215442/47550807236",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
    "turno": "noite"
@@ -298,7 +337,7 @@
    "taxa": 60.0,
    "loja": "GOKOCO Offical Shop.BR",
    "nota": "4.9",
-   "vendas": 1231,
+   "vendas": 1214,
    "link_produto": "https://shopee.com.br/product/1078551010/23199035279",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msbapxbqlh52fe",
    "turno": "tarde"
@@ -311,7 +350,7 @@
    "taxa": 60.0,
    "loja": "GOKOCO Offical Shop.BR",
    "nota": "4.9",
-   "vendas": 586,
+   "vendas": 587,
    "link_produto": "https://shopee.com.br/product/1078551010/22692999950",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-msbapxbqmvpi08",
    "turno": "noite"
@@ -324,10 +363,23 @@
    "taxa": 58.0,
    "loja": "DOMUS STORE_",
    "nota": "4.9",
-   "vendas": 445,
+   "vendas": 425,
    "link_produto": "https://shopee.com.br/product/1541348350/58264273644",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mr5cbswjnz0n87",
    "turno": "manha"
+  },
+  {
+   "categoria": "batedeira",
+   "produto": "Batedeira Planetária Britânia BBP760P Power Plus Preta 700W",
+   "de": 504.42,
+   "por": 216.9,
+   "taxa": 57.0,
+   "loja": "Britânia Oficial",
+   "nota": "4.9",
+   "vendas": 2164,
+   "link_produto": "https://shopee.com.br/product/811879342/22296095229",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-muw81f9dw4ju4e",
+   "turno": "tarde"
   },
   {
    "categoria": "chapinha",
@@ -337,10 +389,10 @@
    "taxa": 43.0,
    "loja": "Beleza Renovada Oficial",
    "nota": "5",
-   "vendas": 241,
+   "vendas": 239,
    "link_produto": "https://shopee.com.br/product/1186779187/42554036349",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pf-moiddjg0obgj82",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "cafeteira",
@@ -350,10 +402,10 @@
    "taxa": 36.0,
    "loja": "Philco Oficial",
    "nota": "4.9",
-   "vendas": 404,
+   "vendas": 428,
    "link_produto": "https://shopee.com.br/product/811034337/58270563756",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mudieluk3eh2f8",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "panela antiaderente",
@@ -363,22 +415,9 @@
    "taxa": 54.0,
    "loja": "Mimorada Store",
    "nota": "4.9",
-   "vendas": 402,
+   "vendas": 397,
    "link_produto": "https://shopee.com.br/product/842996464/27842488742",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcki2ab4b2f96",
-   "turno": "manha"
-  },
-  {
-   "categoria": "batedeira",
-   "produto": "Batedeira Planetária Britânia BBP760P Power Plus Preta 700W",
-   "de": 499.79,
-   "por": 239.9,
-   "taxa": 52.0,
-   "loja": "Britânia Oficial",
-   "nota": "4.9",
-   "vendas": 2014,
-   "link_produto": "https://shopee.com.br/product/811879342/22296095229",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-muw81f9dw4ju4e",
    "turno": "tarde"
   },
   {
@@ -395,6 +434,19 @@
    "turno": "noite"
   },
   {
+   "categoria": "ventilador",
+   "produto": "Ventilador Torre Climatizador Ventisol Clit Abastece 3,6 Litros 5 em 1 Silencioso",
+   "de": 601.68,
+   "por": 354.99,
+   "taxa": 41.0,
+   "loja": "Melhor para Você",
+   "nota": "4.9",
+   "vendas": 2453,
+   "link_produto": "https://shopee.com.br/product/275158536/47053971674",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mivobz12jx1e76",
+   "turno": "manha"
+  },
+  {
    "categoria": "aspirador de po",
    "produto": "Aspirador de Pó e Água Wap GTW 10 1400W 10 Litros Amarelo/Preto 220V FW005706",
    "de": 501.92,
@@ -402,10 +454,10 @@
    "taxa": 48.0,
    "loja": "Webcontinental ES",
    "nota": "4.9",
-   "vendas": 571,
+   "vendas": 565,
    "link_produto": "https://shopee.com.br/product/1059412251/20397809626",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy2-m0x8mifcbk0oc9",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "aspirador de po",
@@ -415,10 +467,10 @@
    "taxa": 51.0,
    "loja": "123 Comprou!",
    "nota": "4.9",
-   "vendas": 1360,
+   "vendas": 1422,
    "link_produto": "https://shopee.com.br/product/564780452/42350102136",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffa-m9hpz2eslwa1e1",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "secador de cabelo",
@@ -428,10 +480,10 @@
    "taxa": 38.0,
    "loja": "Beleza Renovada Oficial",
    "nota": "4.9",
-   "vendas": 338,
+   "vendas": 331,
    "link_produto": "https://shopee.com.br/product/1186779187/21897631761",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822y1-moe6fix56ubw37",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "secador de cabelo",
@@ -441,10 +493,10 @@
    "taxa": 66.0,
    "loja": "Britânia Oficial",
    "nota": "4.9",
-   "vendas": 479,
+   "vendas": 482,
    "link_produto": "https://shopee.com.br/product/811879342/22596095331",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mut6xdjbp2ixa3",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "secador de cabelo",
@@ -454,10 +506,10 @@
    "taxa": 36.0,
    "loja": "Lizze",
    "nota": "5",
-   "vendas": 1033,
+   "vendas": 1035,
    "link_produto": "https://shopee.com.br/product/1254184335/20199608460",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "chapinha",
@@ -467,61 +519,9 @@
    "taxa": 36.0,
    "loja": "Lizze",
    "nota": "5",
-   "vendas": 3947,
+   "vendas": 4001,
    "link_produto": "https://shopee.com.br/product/1254184335/22693731888",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
-   "turno": "noite"
-  },
-  {
-   "categoria": "chapinha",
-   "produto": "Prancha Profissional Chapinha Lizze Extreme 480ºF",
-   "de": 668.96,
-   "por": 454.89,
-   "taxa": 32.0,
-   "loja": "Beleza Renovada Oficial",
-   "nota": "4.9",
-   "vendas": 361,
-   "link_produto": "https://shopee.com.br/product/1186779187/21799200191",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg1-m49bxo3i5o9n93",
-   "turno": "manha"
-  },
-  {
-   "categoria": "processador de alimentos",
-   "produto": "Gaabor Triturador Processador Carne Legumes 2L 4 Lâminas Aço Tigela Vidro Multifuncional MG-15M02A",
-   "de": 402.13,
-   "por": 189.0,
-   "taxa": 53.0,
-   "loja": "DOMUS STORE_",
-   "nota": "5",
-   "vendas": 823,
-   "link_produto": "https://shopee.com.br/product/1541348350/20898185797",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mck2mbr8g64h4c",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "processador de alimentos",
-   "produto": "Gaabor Processador 2L 300W 4 Lâminas Triturador Carne Legumes Multislice Vidro 6mm MG-15M02A",
-   "de": 402.13,
-   "por": 189.0,
-   "taxa": 53.0,
-   "loja": "AVELLAR STORE_",
-   "nota": "5",
-   "vendas": 527,
-   "link_produto": "https://shopee.com.br/product/1542039589/22498712332",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meibk8t7al1d75",
-   "turno": "noite"
-  },
-  {
-   "categoria": "processador de alimentos",
-   "produto": "Gaabor Processador Multislice Capacidade 2L Recipiente de Vidro 4 Lâminas 300W MG-15M02A",
-   "de": 402.13,
-   "por": 189.0,
-   "taxa": 53.0,
-   "loja": "Kazza",
-   "nota": "5",
-   "vendas": 468,
-   "link_produto": "https://shopee.com.br/product/1574084758/23294226328",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra3r-mbnaxn4i20fb0a",
    "turno": "manha"
   }
  ]
