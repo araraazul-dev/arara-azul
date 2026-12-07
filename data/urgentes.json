@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:34:36.586056+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PRA MEDIR SUA PRESSÃO ",
-   "preco": 36.0,
-   "preco_de": 96.81,
-   "link_original": "https://www.mercadolivre.com.br/medidor-de-pressao-digital-uso-profissional-automatico-residencial-pressao-de-braco-bracadeira-pulso-manguito-ajustavel-memoria-leitura-portatil-pares/p/MLB65272812",
-   "marketplace": "ml",
-   "fonte": "https://t.me/ClubeKotas/51504"
-  },
-  {
    "ts": "2026-12-06T14:34:48.768559+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "AQUELE SIMPLÃO QUE ENTREGA PERFOMANCE 👟",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/MLB75625924",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221415"
+  },
+  {
+   "ts": "2026-12-07T13:34:48.545482+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "VAI BEBER ÁGUA",
+   "preco": 75.49,
+   "preco_de": 225.0,
+   "link_original": "https://www.amazon.com.br/dp/B0F6VXQYQ9",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/pobres/46940"
   }
  ]
 }

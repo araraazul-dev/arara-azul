@@ -28695,5 +28695,45 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/lobaopromo/221416"
+ },
+ {
+  "ts": "2026-12-07T13:34:48.546302+00:00",
+  "message_id": null,
+  "titulo": "VAI BEBER ÁGUA",
+  "texto_original": "VAI BEBER ÁGUA\noferta exclusiva do APP\n\nGarrafa Térmica Kouda Vik 1200ml\n- resgate o cupom SEUNATAL de 40% OFF no anúncio\n\nde 225,00 por 75,49 à vista\nhttps://link.amazon/B0bKmNP2r",
+  "preco": 75.49,
+  "preco_de": 225.0,
+  "link_original": "https://www.amazon.com.br/dp/B0F6VXQYQ9",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 66.4% (de R$225.00 por R$75.49, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/pobres/46940"
+ },
+ {
+  "ts": "2026-12-07T13:34:52.020268+00:00",
+  "message_id": 1290,
+  "titulo": "🚨 45% OFF EM ITENS SELECIONADOS NA AMAZON",
+  "texto_original": "🚨 45% OFF EM ITENS SELECIONADOS NA AMAZON\n\n➡️ A promoção será aplicada na finalização do pedido\n\nLista de produtos\n👉 https://amzn.divulgador.link/y5yRNxCc",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/promotion/psp/A3G2FPBONQR0U8?tag=gatuna.tel-20",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "nao consegui reler o preco na pagina da loja",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140059"
  }
 ]
