@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-07T12:05:32.712327+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Tênis Puma Bmw Motorsport Masculino",
-   "preco": 105.0,
-   "preco_de": 447.67,
-   "link_original": "https://www.mercadolivre.com.br/tenis-puma-bmw-masculino-motorsport-casual-original/up/MLBU6104793056",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/155168"
-  },
-  {
-   "ts": "2026-12-07T12:07:00.033875+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "MENOR VALOR POSTADO",
-   "preco": 203.99,
-   "preco_de": 549.0,
-   "link_original": "https://www.amazon.com.br/dp/B0719S9TPB",
-   "marketplace": "amazon",
-   "fonte": "https://t.me/pobres/46921"
-  },
-  {
    "ts": "2026-12-07T12:09:57.158501+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "PRA TE AJUDAR NAS METAS",
@@ -999,6 +979,26 @@
    "link_original": "https://meli.la/1ny7u5V",
    "marketplace": "outro",
    "fonte": "https://t.me/lobaopromo/221785"
+  },
+  {
+   "ts": "2026-12-07T21:51:55.567004+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "QUASE 1KG DA MELHORRR",
+   "preco": 15.29,
+   "preco_de": 799.0,
+   "link_original": "https://amzn.divulgador.link/FIwMQyqZ",
+   "marketplace": "outro",
+   "fonte": "https://t.me/gatunopromos/140189"
+  },
+  {
+   "ts": "2026-12-07T21:52:17.829059+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "NATAL COM A VERMELHA E ANO NOVO COM A BRANCA",
+   "preco": 216.0,
+   "preco_de": 649.0,
+   "link_original": "https://meli.la/1Zntgnj",
+   "marketplace": "outro",
+   "fonte": "https://t.me/ClubeKotas/51661"
   }
  ]
 }
