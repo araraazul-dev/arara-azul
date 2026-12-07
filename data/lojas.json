@@ -27,13 +27,13 @@
   "ultima": "2026-12-07T19:56:48.949574+00:00"
  },
  "amzlink.to": {
-  "checagens": 29,
-  "com_queda": 22,
+  "checagens": 30,
+  "com_queda": 23,
   "oficial": 0,
   "primeira": "2026-12-07T16:38:13.876552+00:00",
   "reprovadas": 27,
-  "soma_queda_pct": 1066.8,
-  "ultima": "2026-12-07T20:01:57.081897+00:00"
+  "soma_queda_pct": 1113.2,
+  "ultima": "2026-12-07T20:08:09.146478+00:00"
  },
  "amzlinks.in": {
   "checagens": 3,
@@ -45,13 +45,13 @@
   "ultima": "2026-12-07T16:26:44.154891+00:00"
  },
  "amzn.divulgador.link": {
-  "checagens": 9,
-  "com_queda": 8,
+  "checagens": 10,
+  "com_queda": 9,
   "oficial": 0,
   "primeira": "2026-12-07T16:37:23.360753+00:00",
   "reprovadas": 6,
-  "soma_queda_pct": 409.6,
-  "ultima": "2026-12-07T20:02:17.907985+00:00"
+  "soma_queda_pct": 456.0,
+  "ultima": "2026-12-07T20:07:49.934922+00:00"
  },
  "link.amazon": {
   "checagens": 20,
@@ -81,22 +81,22 @@
   "ultima": "2026-12-07T16:27:41.905505+00:00"
  },
  "magazinevoce.com.br": {
-  "checagens": 20,
+  "checagens": 21,
   "com_queda": 7,
   "oficial": 0,
   "primeira": "2026-12-06T11:06:34.793705+00:00",
-  "reprovadas": 18,
+  "reprovadas": 19,
   "soma_queda_pct": 166.1,
-  "ultima": "2026-12-07T18:44:52.118243+00:00"
+  "ultima": "2026-12-07T20:08:43.637258+00:00"
  },
  "meli.la": {
-  "checagens": 245,
-  "com_queda": 211,
+  "checagens": 253,
+  "com_queda": 218,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
-  "reprovadas": 207,
-  "soma_queda_pct": 9639.9,
-  "ultima": "2026-12-07T20:02:48.794182+00:00"
+  "reprovadas": 208,
+  "soma_queda_pct": 10044.6,
+  "ultima": "2026-12-07T20:09:23.610384+00:00"
  },
  "mercadolivre.com": {
   "checagens": 3,
@@ -144,13 +144,13 @@
   "ultima": "2026-12-07T19:08:57.153547+00:00"
  },
  "nike.com.br": {
-  "checagens": 3,
-  "com_queda": 3,
+  "checagens": 5,
+  "com_queda": 5,
   "oficial": 0,
   "primeira": "2026-12-07T16:55:22.979969+00:00",
   "reprovadas": 3,
-  "soma_queda_pct": 154.7,
-  "ultima": "2026-12-07T18:57:39.244530+00:00"
+  "soma_queda_pct": 259.6,
+  "ultima": "2026-12-07T20:08:54.310102+00:00"
  },
  "shopee.com.br": {
   "checagens": 82,

@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T20:04:25.831133+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "A CxB QUE TODO MUNDO DEVERIA TER EM CASA",
-   "preco": 89.91,
-   "preco_de": 259.0,
-   "link_original": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-a-bateria-21v-38-bivolt-1400-rpm-com-acessorios-e-maleta-tb-21pzw-the-black-tools/p/MLB60012839",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139910"
-  },
-  {
-   "ts": "2026-12-06T20:04:27.525178+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PRA VOCÊ QUE FALA QUE VAI PENDURAR O QUADRO 🔌",
-   "preco": 89.91,
-   "preco_de": 259.0,
-   "link_original": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-a-bateria-21v-38-bivolt-1400-rpm-com-acessorios-e-maleta-tb-21pzw-the-black-tools/p/MLB60012839",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220952"
-  },
-  {
-   "ts": "2026-12-06T20:04:51.820881+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "SÓ CUIDADO PRA NÃO FURAR O CANO DO VIZINHO",
-   "preco": 93.11,
-   "preco_de": 374.0,
-   "link_original": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-bateria-mondial-12v-fpf-06m/p/MLB33381743",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139911"
-  },
-  {
    "ts": "2026-12-06T20:08:48.909798+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "PRA VOCÊ QUE COMPRA FURADEIRA E ESQUECE A PAREDE 🔌",
@@ -999,6 +969,36 @@
    "link_original": "https://meli.la/1jhPG2B",
    "marketplace": "outro",
    "fonte": "https://t.me/promonocontext/155543"
+  },
+  {
+   "ts": "2026-12-07T20:07:20.765802+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "KITZÃO DE QUALIDADE PRA TU DAR ROLE",
+   "preco": 196.39,
+   "preco_de": 649.0,
+   "link_original": "https://meli.la/2Dyo6oP",
+   "marketplace": "outro",
+   "fonte": "https://t.me/gatunopromos/140161"
+  },
+  {
+   "ts": "2026-12-07T20:07:30.003673+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TOMMY NÃO TEM ERRO NESSE PRECINHO 👕",
+   "preco": 196.39,
+   "preco_de": 649.0,
+   "link_original": "https://meli.la/1mAg6D1",
+   "marketplace": "outro",
+   "fonte": "https://t.me/lobaopromo/221722"
+  },
+  {
+   "ts": "2026-12-07T20:07:38.751223+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tênis Fila Speed Lite",
+   "preco": 159.0,
+   "preco_de": 399.0,
+   "link_original": "https://meli.la/15zK6L6",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155545"
   }
  ]
 }
