@@ -504,5 +504,17 @@
   "postou_em": "2026-12-07T13:30:19.202262-03:00",
   "itens": 23,
   "obs": "1 postado (iphone apple 658, amazon, preço vivo 3.035 confere, foto packshot limpa). ML (13 itens) sem meli.la; Amazon: Moto G37 sem foto confirmada do modelo, smartwatch bettdow preço vivo ~100 vs 115, TVs sem ASIN/foto, iPhone 16 Plus/17 Pro sem foto verificada a tempo."
+ },
+ {
+  "slot": "14:00",
+  "topicos": [
+   "esportes"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T14:02:30.993153-03:00",
+  "comecou_em": null,
+  "postou_em": "2026-12-07T14:02:30.993153-03:00",
+  "itens": 0,
+  "obs": "sem itens novos"
  }
 ]
