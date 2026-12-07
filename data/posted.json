@@ -20981,5 +20981,25 @@
   "de_fonte": null,
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/gatunopromos/139973"
+ },
+ {
+  "ts": "2026-12-07T02:11:07.340954+00:00",
+  "message_id": null,
+  "titulo": "DAR UM UP NAQUELE ARROZ",
+  "texto_original": "DAR UM UP NAQUELE ARROZ\n\n🧅 Tempero de Cebola em Pó BR Spices 45g\n\n🔥 DE 20 | POR 12,59\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/9exoAdyh",
+  "preco": 12.59,
+  "preco_de": 20.0,
+  "link_original": "https://www.amazon.com.br/Tempero-Cebola-p%C3%B3-45g-Spices/dp/B0BJGXLH2T",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 37.1% (de R$20.00 por R$12.59, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139975"
  }
 ]
