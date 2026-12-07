@@ -3184,7 +3184,20 @@
   "promonocontext/155380": "2026-12-07T14:30:47.941682+00:00",
   "promonocontext/155381": "2026-12-07T14:30:47.941683+00:00",
   "promonocontext/155382": "2026-12-07T14:30:47.941684+00:00",
-  "promonocontext/155383": "2026-12-07T14:31:58.043292+00:00"
+  "promonocontext/155383": "2026-12-07T14:31:58.043292+00:00",
+  "ClubeKotas/51582": "2026-12-07T14:35:47.273658+00:00",
+  "ClubeKotas/51583": "2026-12-07T14:35:47.273673+00:00",
+  "gatunopromos/140078": "2026-12-07T14:35:47.273676+00:00",
+  "lobaopromo/221474": "2026-12-07T14:35:47.273677+00:00",
+  "lobaopromo/221475": "2026-12-07T14:35:47.273680+00:00",
+  "lobaopromo/221476": "2026-12-07T14:35:47.273681+00:00",
+  "pobres/46955": "2026-12-07T14:35:47.273682+00:00",
+  "promonocontext/155384": "2026-12-07T14:35:47.273683+00:00",
+  "promonocontext/155385": "2026-12-07T14:35:47.273684+00:00",
+  "promonocontext/155386": "2026-12-07T14:35:47.273685+00:00",
+  "promonocontext/155387": "2026-12-07T14:35:47.273686+00:00",
+  "promonocontext/155388": "2026-12-07T14:35:47.273688+00:00",
+  "promonocontext/155389": "2026-12-07T14:35:47.273689+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -5051,7 +5064,11 @@
   "mercadolivre.com.br|/social/ofcprominho|262.00": "2026-12-07T14:31:10.919907+00:00",
   "mercadolivre.com.br|/social/agenciarice|88.32": "2026-12-07T14:31:13.443494+00:00",
   "amazon.com.br|/dp/B076X7LQV7|232.00": "2026-12-07T14:31:18.133635+00:00",
-  "amazon.com.br|/dp/B07CHRZX7X|56.00": "2026-12-07T14:32:19.308483+00:00"
+  "amazon.com.br|/dp/B07CHRZX7X|56.00": "2026-12-07T14:32:19.308483+00:00",
+  "amazon.com.br|/dp/B0FFBSTLYF|80.00": "2026-12-07T14:36:33.554197+00:00",
+  "amazon.com.br|/Professionnel-Absolut-Shampoo-Prote%C3%ADna-danificados/dp/B0DDDT7VGQ|49.99": "2026-12-07T14:36:42.744893+00:00",
+  "shopee.com.br|/KIT-Finalizadores-Elseve-Loreal-Paris-Col%C3%A1geno-%C3%93leo-Extraordin%C3%A1r|?": "2026-12-07T14:36:55.810844+00:00",
+  "mercadolivre.com.br|/social/agenciarice|166.39": "2026-12-07T14:37:47.452342+00:00"
  },
  "bootstrap_done": true
 }
