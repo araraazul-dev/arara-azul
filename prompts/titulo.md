@@ -11,3 +11,12 @@ Padrao 67314228, 3 linhas, tudo minusculo.
 8. Dedupe por mesma oferta. Repost so com preco >=1% menor ou cupom novo.
 9. Livros religiosos/cristaos nunca. Calcado so de marca conhecida.
 10. Reacao: ❤️‍🔥 se 30% off ate R$50 ou 50% off acima de R$50; 🔥 acima de 70%. Abaixo de R$10 nenhuma.
+
+## Acrescimos da revisao das conversas (05 a 07/12)
+- Titulo sempre conferido contra o anuncio/pagina do produto (nome do produto da pagina, nao marca de outro: "whey max titanium", nao "dr peanut"; "caneta staedtler", nao "tinta"). Antes de postar, o revisor de titulo compara post x pagina e corrige.
+- Titulo fora do padrao nao passa: o revisor de foto+titulo (src/revisor_foto_titulo.py) reprova ou corrige.
+- Tres linhas coladas como o post 354. Sem marca de loja no titulo alem da marca do produto.
+- Tamanho/potencia/peso so nas excecoes (eletro: potencia; racao, creatina, whey: peso).
+- Produto de cabelo = domesticos (14); rexona e desodorante = farmacia (15). Topico segue a taxonomia dela (docs/taxonomia.md).
+- Tampa/topo inteiros na foto e titulo certo sao itens do mesmo checklist (shampoo john frieda).
+- "Desconto nao calculado"/"sem preco de comparacao" nunca vai pro grupo; no maximo log no adm. Preco de comparacao: pesquisa no Google (previa de preco) como fonte principal, mais Buscape/anuncio/historico como reforco.
