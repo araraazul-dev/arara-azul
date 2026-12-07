@@ -29055,5 +29055,45 @@
   "de_fonte": "outros sites R$55-92",
   "topico_sugerido": "bazar",
   "fonte": "https://t.me/lobaopromo/221429"
+ },
+ {
+  "ts": "2026-12-07T13:44:09.799785+00:00",
+  "message_id": null,
+  "titulo": "PRA PRESENTEAR ALGUÉM",
+  "texto_original": "PRA PRESENTEAR ALGUÉM\n\nPanettone Kopenhagen 690g\n\nDe R$ 125 Por R$ 97 💵\n\nLoja na Amazon:\nhttps://amazn.pro/r/y9Pdma",
+  "preco": 97.0,
+  "preco_de": 125.0,
+  "link_original": "https://www.amazon.com.br/dp/B0H7TCHRQJ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 22.4% (de R$125.00 por R$97.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155300"
+ },
+ {
+  "ts": "2026-12-07T13:44:14.565586+00:00",
+  "message_id": 1297,
+  "titulo": "🥈SEU CABELO VAI TE AGRADECER",
+  "texto_original": "🥈SEU CABELO VAI TE AGRADECER\n\nKit L'Oréal Paris Elseve Bond Repair (Pré-Shampoo + Shampoo + Condicionador)\n\n🎟 Cupom: MELIELSEVE\npor 81,22 à vista\nhttps://meli.la/2ms3Xtx",
+  "preco": 81.22,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/tratamento-pre-shampoo-reparacao-molecular-reconstroi-ligacoes-devolve-forca-com-acido-citrico-cabelos-danificados-elseve-bond-repair-loreal-paris-200ml/p/MLB48980735",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$81.22 nao esta abaixo de nenhuma referencia (outros sites R$66-150, sem 'de' no post/anuncio/tabelas/historico)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/urubupromo/44932"
  }
 ]
