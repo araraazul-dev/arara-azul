@@ -3214,7 +3214,11 @@
   "promonocontext/155394": "2026-12-07T14:42:13.668304+00:00",
   "lobaopromo/221481": "2026-12-07T14:43:37.259048+00:00",
   "promonocontext/155395": "2026-12-07T14:43:37.259061+00:00",
-  "promonocontext/155396": "2026-12-07T14:43:37.259064+00:00"
+  "promonocontext/155396": "2026-12-07T14:43:37.259064+00:00",
+  "lobaopromo/221482": "2026-12-07T14:45:03.555809+00:00",
+  "lobaopromo/221483": "2026-12-07T14:45:03.555820+00:00",
+  "pobres/46958": "2026-12-07T14:45:03.555824+00:00",
+  "promonocontext/155397": "2026-12-07T14:45:03.555826+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -5090,7 +5094,11 @@
   "mercadolivre.com.br|/social/agenciarice|133.19": "2026-12-07T14:39:56.074934+00:00",
   "mercadolivre.com.br|/social/ofcprominho|128.00": "2026-12-07T14:40:08.767955+00:00",
   "mercadolivre.com.br|/social/pobredasofertas|347.68": "2026-12-07T14:40:30.278445+00:00",
-  "amazon.com.br|/dp/B0DQTZ2PDD|?": "2026-12-07T14:42:43.268632+00:00"
+  "amazon.com.br|/dp/B0DQTZ2PDD|?": "2026-12-07T14:42:43.268632+00:00",
+  "mercadolivre.com.br|/social/pobredasofertas|119.90": "2026-12-07T14:45:21.112343+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|579.00": "2026-12-07T14:45:35.183845+00:00",
+  "mercadolivre.com.br|/social/agenciarice|119.90": "2026-12-07T14:45:46.586270+00:00",
+  "shopee.com.br|/Creme-Hidratante-Facial-Antirugas-Diurno-FPS-20-Melhora-a-Firmeza-L%27Or%C3%A9a|?": "2026-12-07T14:45:47.342371+00:00"
  },
  "bootstrap_done": true
 }

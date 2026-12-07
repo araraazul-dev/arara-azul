@@ -30908,5 +30908,84 @@
   "de_fonte": null,
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/pobres/46957"
+ },
+ {
+  "ts": "2026-12-07T14:45:21.112375+00:00",
+  "message_id": null,
+  "titulo": "SEU CABELO MERECE UM CUIDADO 💅🏻",
+  "texto_original": "SEU CABELO MERECE UM CUIDADO 💅🏻\n\n2 un. Revlon Professional Leave-In Uniq One 150ml\n\nde 218,00 por 119,90 à vista\nhttps://meli.la/2S1hiaP",
+  "preco": 119.9,
+  "preco_de": 218.0,
+  "link_original": "https://www.mercadolivre.com.br/pack-x2-unidades-unique-one-revlon-professional-tudo-em-um/p/MLB35908614",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 45.0% (de R$218.00 por R$119.90, referencia: post)",
+   "preco na pagina abaixo do post (R$55.68): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46958"
+ },
+ {
+  "ts": "2026-12-07T14:45:35.183869+00:00",
+  "message_id": null,
+  "titulo": "Perfume Emporio Armani Power of You EDP 90ml Feminino",
+  "texto_original": "Perfume Emporio Armani Power of You EDP 90ml Feminino\n\nDe R$ 989 por R$ 579 em 10x 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1oN8udo",
+  "preco": 579.0,
+  "preco_de": 989.0,
+  "link_original": "https://www.mercadolivre.com.br/perfume-feminino-giorgio-armani-emporio-power-of-you-eau-de-parfum-90-ml/up/MLBU4130491441",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 41.5% (de R$989.00 por R$579.00, referencia: post)",
+   "preco na pagina abaixo do post (R$133.11): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/promonocontext/155397"
+ },
+ {
+  "ts": "2026-12-07T14:45:46.586296+00:00",
+  "message_id": null,
+  "titulo": "PRA VOCÊ QUE ACORDA COM CABELO DE VASSOURA 💈",
+  "texto_original": "PRA VOCÊ QUE ACORDA COM CABELO DE VASSOURA 💈\n\nRevlon Professional Leave-In Uniq One 150ml — 2 unidades\n\n💵 De R$ 218 por R$ 119,90 (-45%) à vista\n\n👉 https://meli.la/1MfUrL6",
+  "preco": 119.9,
+  "preco_de": 218.0,
+  "link_original": "https://www.mercadolivre.com.br/pack-x2-unidades-unique-one-revlon-professional-tudo-em-um/p/MLB35908614",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 45.0% (de R$218.00 por R$119.90, referencia: post)",
+   "preco na pagina abaixo do post (R$55.68): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221482"
+ },
+ {
+  "ts": "2026-12-07T14:46:01.380682+00:00",
+  "message_id": 1367,
+  "titulo": "RUGA NÃO PEDE LICENÇA PRA APARECER 🧴",
+  "texto_original": "RUGA NÃO PEDE LICENÇA PRA APARECER 🧴\n\nL'Oréal Paris Revitalift Hialurônico 49g Antirugas Diurno FPS 20\n\n💵 De R$ 74,90 por R$ 44,90 (-40%)\n\n👉 https://s.shopee.com.br/BVxvF8SFU",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://shopee.com.br/Creme-Hidratante-Facial-Antirugas-Diurno-FPS-20-Melhora-a-Firmeza-L%27Or%C3%A9al-Paris-Revitalift-Hialur%C3%B4nico-49g-i.1855095856.58212624057",
+  "marketplace": "shopee",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "marketplace (shopee.com.br)",
+   "sem comentario descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221483"
  }
 ]
