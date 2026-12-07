@@ -2898,7 +2898,18 @@
   "promonocontext/155254": "2026-12-07T13:02:23.109081+00:00",
   "promonocontext/155255": "2026-12-07T13:02:50.294750+00:00",
   "promonocontext/155256": "2026-12-07T13:02:50.294763+00:00",
-  "ClubeKotas/51560": "2026-12-07T13:03:15.881489+00:00"
+  "ClubeKotas/51560": "2026-12-07T13:03:15.881489+00:00",
+  "ClubeKotas/51561": "2026-12-07T13:05:59.878950+00:00",
+  "gatunopromos/140051": "2026-12-07T13:05:59.878965+00:00",
+  "lobaopromo/221381": "2026-12-07T13:05:59.878968+00:00",
+  "lobaopromo/221382": "2026-12-07T13:05:59.878971+00:00",
+  "lobaopromo/221383": "2026-12-07T13:05:59.878973+00:00",
+  "lobaopromo/221384": "2026-12-07T13:05:59.878975+00:00",
+  "pobres/46932": "2026-12-07T13:05:59.878976+00:00",
+  "promonocontext/155257": "2026-12-07T13:05:59.878978+00:00",
+  "promonocontext/155258": "2026-12-07T13:05:59.878979+00:00",
+  "promonocontext/155259": "2026-12-07T13:05:59.878980+00:00",
+  "promonocontext/155260": "2026-12-07T13:05:59.878982+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4608,7 +4619,15 @@
   "mercadolivre.com.br|/social/clubekotas|106.00": "2026-12-07T13:01:44.340466+00:00",
   "mercadolivre.com.br|/social/clubekotas|6049.00": "2026-12-07T13:02:24.817422+00:00",
   "amazon.com.br|/dp/B0CQ31ZMWQ|294.00": "2026-12-07T13:02:29.693765+00:00",
-  "mercadolivre.com.br|/social/clubekotas|149.00": "2026-12-07T13:02:30.845292+00:00"
+  "mercadolivre.com.br|/social/clubekotas|149.00": "2026-12-07T13:02:30.845292+00:00",
+  "mercadolivre.com.br|/social/gatuna|341.51": "2026-12-07T13:06:03.644509+00:00",
+  "amazon.com.br|/dp/B0FMDH96W2|?": "2026-12-07T13:06:04.278828+00:00",
+  "mercadolivre.com.br|/social/agenciarice|341.51": "2026-12-07T13:06:10.440084+00:00",
+  "mercadolivre.com.br|/social/clubekotas|341.51": "2026-12-07T13:06:12.411114+00:00",
+  "amzlinks.in|/B01l98jsL|?": "2026-12-07T13:06:33.940824+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|342.00": "2026-12-07T13:06:39.064300+00:00",
+  "amazon.com.br|/dp/B0B18W8269|238.80": "2026-12-07T13:06:40.859922+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|247.00": "2026-12-07T13:06:42.882928+00:00"
  },
  "bootstrap_done": true
 }
