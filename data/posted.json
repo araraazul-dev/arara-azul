@@ -23706,5 +23706,65 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/promonocontext/155130"
+ },
+ {
+  "ts": "2026-12-07T11:25:20.207883+00:00",
+  "message_id": null,
+  "titulo": "PRA TURMA DA CORRIDA",
+  "texto_original": "PRA TURMA DA CORRIDA\n\n🧦 Meia De Compressão Corrida Ciclismo Esportiva\n\n🔥 DE 43 | POR 27,99\n🔗 https://meli.la/1N99DqH",
+  "preco": 27.99,
+  "preco_de": 43.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-2-meias-compressao-joelho-34-circulacao-muscular-coxa/up/MLBU4117423449",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 34.9% (de R$43.00 por R$27.99, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/gatunopromos/140022"
+ },
+ {
+  "ts": "2026-12-07T11:25:21.820609+00:00",
+  "message_id": null,
+  "titulo": "PERNA CANSADA NÃO ENTRA NESSA CORRIDA 🏃",
+  "texto_original": "PERNA CANSADA NÃO ENTRA NESSA CORRIDA 🏃\n\nMeia de Compressão Corrida Ciclismo Esportiva\n\n💵 De R$ 43 por R$ 27,99 (-35%)\n\n👉 https://meli.la/26fe5dS",
+  "preco": 27.99,
+  "preco_de": 43.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-2-meias-compressao-joelho-34-circulacao-muscular-coxa/up/MLBU4117423449",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "roupa de loja de reputacao (oficial)",
+   "queda de 34.9% (de R$43.00 por R$27.99, referencia: post)",
+   "preco na pagina diverge do post (R$36.11 vs R$27.99): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "moda",
+  "fonte": "https://t.me/lobaopromo/221251"
+ },
+ {
+  "ts": "2026-12-07T11:25:25.102122+00:00",
+  "message_id": null,
+  "titulo": "POTÃO DA LOLA ",
+  "texto_original": "POTÃO DA LOLA \n\nLola Cosmetics Morte Súbita Máscara Hidratante 950g\n- oferta regional (verifique se está disponível pra você)\n\nde 99,00 por 45,98 à vista\nhttps://link.amazon/B0dQe0omG",
+  "preco": 45.98,
+  "preco_de": 99.0,
+  "link_original": "https://www.amazon.com.br/M%C3%A1scara-Capilar-Morte-S%C3%BAbita-Anos/dp/B0H6GJ48BP",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 53.6% (de R$99.00 por R$45.98, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/46915"
  }
 ]
