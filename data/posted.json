@@ -31067,5 +31067,85 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/ClubeKotas/51586"
+ },
+ {
+  "ts": "2026-12-07T14:50:55.341207+00:00",
+  "message_id": 1377,
+  "titulo": "Tênis Adidas Duramo Rc2",
+  "texto_original": "Tênis Adidas Duramo Rc2\n\nDe: R$ 304| Por: R$ 306💵\nCupom: LOOKDODIA📌\n\nhttps://meli.la/2FrxdEu",
+  "preco": 306.0,
+  "preco_de": 304.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-adidas-duramo-rc2-marinho/up/MLBU4017040050",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$306.00 nao esta abaixo de nenhuma referencia (outros sites R$90-270, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina confere com o post (R$299.32)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155401"
+ },
+ {
+  "ts": "2026-12-07T14:51:05.172144+00:00",
+  "message_id": null,
+  "titulo": "Kit com 16 Cargas para Aparelho de Barbear Gillette Mach3 Sensitive",
+  "texto_original": "Kit com 16 Cargas para Aparelho de Barbear Gillette Mach3 Sensitive\n\nDe R$ 130 Por R$ 87 💵\nSelecione a opção de compra: Programe e Poupe (pode cancelar quando quiser) 📌\n\nLoja na Amazon:\nhttps://amazn.pro/r/53qt4C",
+  "preco": 87.0,
+  "preco_de": 130.0,
+  "link_original": "https://www.amazon.com.br/dp/B07GMCX5S4",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 33.1% (de R$130.00 por R$87.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155402"
+ },
+ {
+  "ts": "2026-12-07T14:51:17.460547+00:00",
+  "message_id": null,
+  "titulo": "Tênis New Balance 603 Unissex Clássico Original Cores",
+  "texto_original": "Tênis New Balance 603 Unissex Clássico Original Cores\n\nDe R$937 Por R$576💵\nUse o Cupom LOOKDODIA📌\n\nLink\nhttps://meli.la/1TeApbA",
+  "preco": 576.0,
+  "preco_de": 937.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-new-balance-603-1396373-cinza-claro-unissex/up/MLBU5319999887",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 38.5% (de R$937.00 por R$576.00, referencia: post)",
+   "preco na pagina confere com o post (R$593.91)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155403"
+ },
+ {
+  "ts": "2026-12-07T14:51:53.762105+00:00",
+  "message_id": null,
+  "titulo": "AJUDANDO NOSSAS MENINAS MULHERES ",
+  "texto_original": "AJUDANDO NOSSAS MENINAS MULHERES \n\n32 un. Sempre Livre Absorvente Externo Adapt Suave com Abas\n- selecione Programe e Poupe (cancele quando quiser)\n- oferta regional (verifique se está disponível pra você)\n\nde 18,89 por 10,01 à vista\nhttps://link.amazon/B0eNbwdSW",
+  "preco": 10.01,
+  "preco_de": 18.89,
+  "link_original": "https://www.amazon.com.br/Absorvente-Externo-Sempre-Livre-unidades/dp/B09CFXT6ZQ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 47.0% (de R$18.89 por R$10.01, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/46960"
  }
 ]
