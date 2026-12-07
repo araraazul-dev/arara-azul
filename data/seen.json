@@ -2645,7 +2645,12 @@
   "lobaopromo/221267": "2026-12-07T12:00:38.017156+00:00",
   "promonocontext/155165": "2026-12-07T12:00:38.017166+00:00",
   "promonocontext/155166": "2026-12-07T12:00:38.017168+00:00",
-  "urubupromo/44918": "2026-12-07T12:01:00.833352+00:00"
+  "urubupromo/44918": "2026-12-07T12:01:00.833352+00:00",
+  "gatunopromos/140034": "2026-12-07T12:01:21.445753+00:00",
+  "lobaopromo/221268": "2026-12-07T12:01:21.445769+00:00",
+  "lobaopromo/221269": "2026-12-07T12:01:21.445772+00:00",
+  "lobaopromo/221270": "2026-12-07T12:01:21.445775+00:00",
+  "lobaopromo/221271": "2026-12-07T12:01:21.445777+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4191,7 +4196,9 @@
   "amazon.com.br|/Calibrador-Compressor-Port%C3%A1til-Lanterna-Bicicleta/dp/B0FP9FF295|56.89": "2026-12-07T11:56:46.521067+00:00",
   "amazon.com.br|/dp/B0G3YGYW4Z|29.00": "2026-12-07T11:57:32.369570+00:00",
   "amazon.com.br|/Frigobar-Litros-Inverter-Bivolt-Midea/dp/B0FJJ3YY9B|999.00": "2026-12-07T11:57:50.017432+00:00",
-  "amazon.com.br|/dp/B0FJJ3YY9B|999.00": "2026-12-07T12:00:44.034135+00:00"
+  "amazon.com.br|/dp/B0FJJ3YY9B|999.00": "2026-12-07T12:00:44.034135+00:00",
+  "amazon.com.br|/dp/8537641820|?": "2026-12-07T12:01:24.745179+00:00",
+  "amazon.com.br|/dp/B0D25PY7WY|?": "2026-12-07T12:01:28.353046+00:00"
  },
  "bootstrap_done": true
 }
