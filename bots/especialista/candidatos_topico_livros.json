@@ -1,22 +1,9 @@
 {
- "gerado": "2026-12-06 21:47",
+ "gerado": "2026-12-07 08:34",
  "topico": "livros",
  "thread": 28,
  "erros": 1,
  "candidatos": [
-  {
-   "categoria": "livro",
-   "produto": "Penteadeira Camarim Jolie com Espelho LED Com Gaveta Prateleira Organizar Maquiagem Studio Quarto",
-   "de": 698.25,
-   "por": 439.9,
-   "taxa": 37.0,
-   "loja": "Max Do Brasil",
-   "nota": "4.7",
-   "vendas": 1241,
-   "link_produto": "https://shopee.com.br/product/402598512/40672682670",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcvymd6z66cce",
-   "turno": "manha"
-  },
   {
    "categoria": "box de livros",
    "produto": "Coleção Jane Austen - Box com 2 Livros - Edição de Luxo",
@@ -25,23 +12,10 @@
    "taxa": 71.0,
    "loja": "Online Editora",
    "nota": "4.9",
-   "vendas": 292,
+   "vendas": 313,
    "link_produto": "https://shopee.com.br/product/482840775/55262616506",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mr0dgkizpkp155",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "livro",
-   "produto": "Escrivaninha Com Gaveta Computador Prateleira Quarto Home Office",
-   "de": 196.21,
-   "por": 76.52,
-   "taxa": 61.0,
-   "loja": "Móveis Bonatto",
-   "nota": "4.8",
-   "vendas": 2251,
-   "link_produto": "https://shopee.com.br/product/1242718651/22293073613",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mibkwv7fjw1td0",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "manga",
@@ -54,7 +28,7 @@
    "vendas": 2475,
    "link_produto": "https://shopee.com.br/product/935093146/58210657340",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mo7zrh0zcwshf3",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "box de livros",
@@ -67,7 +41,7 @@
    "vendas": 132,
    "link_produto": "https://shopee.com.br/product/458071934/11232238295",
    "imagem": "https://cf.shopee.com.br/file/656bfc54b75f502e027f978bfbb227ea",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "box de livros",
@@ -80,7 +54,7 @@
    "vendas": 673,
    "link_produto": "https://shopee.com.br/product/482840775/48612636407",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mr0dbe73z4eeef",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "box de livros",
@@ -90,10 +64,10 @@
    "taxa": 20.0,
    "loja": "Intrínseca",
    "nota": "5",
-   "vendas": 93,
+   "vendas": 83,
    "link_produto": "https://shopee.com.br/product/1208017249/42418564711",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mezwsvr92z9j48",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "box de livros",
@@ -106,7 +80,7 @@
    "vendas": 253,
    "link_produto": "https://shopee.com.br/product/482840775/20397660253",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdw-ltay44clw47zf7",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "box de livros",
@@ -119,7 +93,20 @@
    "vendas": 84,
    "link_produto": "https://shopee.com.br/product/482840775/22692689760",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbnd-lpb6rfknz659a7",
-   "turno": "noite"
+   "turno": "manha"
+  },
+  {
+   "categoria": "box de livros",
+   "produto": "Biblioteca Nietzsche - Box com 4 Livros",
+   "de": 118.59,
+   "por": 58.11,
+   "taxa": 51.0,
+   "loja": "Online Editora",
+   "nota": "4.9",
+   "vendas": 340,
+   "link_produto": "https://shopee.com.br/product/482840775/20597517184",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rblc-locuydybwaqk9e",
+   "turno": "tarde"
   },
   {
    "categoria": "box de livros",
@@ -129,10 +116,10 @@
    "taxa": 51.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 81,
+   "vendas": 93,
    "link_produto": "https://shopee.com.br/product/482840775/18999243934",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m65sl199d1o2ee",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "box de livros",
@@ -142,9 +129,22 @@
    "taxa": 50.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 182,
+   "vendas": 189,
    "link_produto": "https://shopee.com.br/product/482840775/18997409473",
    "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98q-lm7lpzmjesdzb2",
+   "turno": "manha"
+  },
+  {
+   "categoria": "box de livros",
+   "produto": "Biblioteca Mundo Animal - Box com 3 Livros",
+   "de": 89.81,
+   "por": 32.33,
+   "taxa": 64.0,
+   "loja": "Online Editora",
+   "nota": "5",
+   "vendas": 275,
+   "link_produto": "https://shopee.com.br/product/482840775/22197385696",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt0zjg5g71a31a",
    "turno": "tarde"
   },
   {
@@ -155,20 +155,20 @@
    "taxa": 56.0,
    "loja": "Louis-br",
    "nota": "4.9",
-   "vendas": 297,
+   "vendas": 260,
    "link_produto": "https://shopee.com.br/product/1223513979/58217325202",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a6-mw9l629u82dm01",
    "turno": "noite"
   },
   {
-   "categoria": "livro",
+   "categoria": "box de livros",
    "produto": "Biblioteca Desenvolvimento Pessoal: O Poder da Mente - Box com 3 Livros",
    "de": 89.72,
    "por": 34.99,
    "taxa": 61.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 1445,
+   "vendas": 1405,
    "link_produto": "https://shopee.com.br/product/482840775/41076800519",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8226a-mhjd83p9lb0hf8",
    "turno": "manha"
@@ -181,36 +181,23 @@
    "taxa": 40.0,
    "loja": "Balloon Kids",
    "nota": "4.9",
-   "vendas": 3116,
+   "vendas": 3303,
    "link_produto": "https://shopee.com.br/product/436773535/55267635379",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mvovb11yv4sj94",
    "turno": "tarde"
   },
   {
-   "categoria": "livro",
+   "categoria": "box de livros",
    "produto": "Coleção Primeira Biblioteca Volume 01 - Box com 10 Livrinhos",
    "de": 100.81,
    "por": 48.39,
    "taxa": 52.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 2718,
+   "vendas": 2630,
    "link_produto": "https://shopee.com.br/product/482840775/22993705778",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rccq-m68eag264wcg7a",
    "turno": "noite"
-  },
-  {
-   "categoria": "box de livros",
-   "produto": "Coleção Minhas Primeiras 101 Palavras - Box com 3 Livrinhos",
-   "de": 88.67,
-   "por": 37.24,
-   "taxa": 58.0,
-   "loja": "Online Editora",
-   "nota": "5",
-   "vendas": 650,
-   "link_produto": "https://shopee.com.br/product/482840775/18899193293",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcby-lqtbhw7dtn9424",
-   "turno": "manha"
   },
   {
    "categoria": "box de livros",
@@ -223,7 +210,7 @@
    "vendas": 1392,
    "link_produto": "https://shopee.com.br/product/482840775/23197638654",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-lxlb96tbb2w0d2",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "box de livros",
@@ -233,10 +220,10 @@
    "taxa": 50.0,
    "loja": "Online Editora",
    "nota": "4.9",
-   "vendas": 480,
+   "vendas": 483,
    "link_produto": "https://shopee.com.br/product/482840775/57915066324",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bc-mr8qr5bhplvrb8",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "box de livros",
@@ -246,10 +233,10 @@
    "taxa": 47.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 94,
+   "vendas": 102,
    "link_produto": "https://shopee.com.br/product/482840775/43562487074",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyh-mdc2vldkibeof3",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "livro de colorir",
@@ -259,22 +246,35 @@
    "taxa": 77.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 453,
+   "vendas": 490,
    "link_produto": "https://shopee.com.br/product/482840775/42256312366",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra25-mbh5m882j6h94d",
+   "turno": "manha"
+  },
+  {
+   "categoria": "box de livros",
+   "produto": "Box - Turma da Mônica Coleção Minha Primeira Biblioteca",
+   "de": 90.08,
+   "por": 45.04,
+   "taxa": 50.0,
+   "loja": "Online Editora",
+   "nota": "5",
+   "vendas": 223,
+   "link_produto": "https://shopee.com.br/product/482840775/18898039188",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rblx-m5ym96cmup1qf1",
    "turno": "tarde"
   },
   {
-   "categoria": "livro infantil",
-   "produto": "Kit 2 Livros Desenhos e Atividades Para Meninas Livro De Pintura Desenhos Para Colorir Rosa",
-   "de": 69.61,
-   "por": 25.06,
-   "taxa": 64.0,
-   "loja": "Editora Yumi",
+   "categoria": "box de livros",
+   "produto": "Coleção Minhas Primeiras 101 Palavras - Box com 3 Livrinhos",
+   "de": 90.0,
+   "por": 45.9,
+   "taxa": 49.0,
+   "loja": "Online Editora",
    "nota": "5",
-   "vendas": 788,
-   "link_produto": "https://shopee.com.br/product/313968882/20399549464",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9xmd8lis5d20",
+   "vendas": 650,
+   "link_produto": "https://shopee.com.br/product/482840775/18899193293",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcby-lqtbhw7dtn9424",
    "turno": "noite"
   },
   {
@@ -298,23 +298,10 @@
    "taxa": 44.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 690,
+   "vendas": 730,
    "link_produto": "https://shopee.com.br/product/482840775/21999382034",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxy-lzrsh515lzkye2",
    "turno": "tarde"
-  },
-  {
-   "categoria": "livro infantil",
-   "produto": "Bíblia Do Bebê Bíblia dos Pequeninos Livro Infantil Bíblia Da Criança Menino Menina Colecionável Almofadado",
-   "de": 59.5,
-   "por": 24.99,
-   "taxa": 58.0,
-   "loja": "Editora Yumi",
-   "nota": "5",
-   "vendas": 602,
-   "link_produto": "https://shopee.com.br/product/313968882/19199560740",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf4f8cru2y9w90",
-   "turno": "noite"
   },
   {
    "categoria": "box de livros",
@@ -324,10 +311,10 @@
    "taxa": 38.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 176,
+   "vendas": 180,
    "link_produto": "https://shopee.com.br/product/482840775/22892131173",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk0-lkjqgrd3cs6gbc",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "box de livros",
@@ -340,7 +327,7 @@
    "vendas": 152,
    "link_produto": "https://shopee.com.br/product/482840775/22391096185",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve2-lg5gd7otq9na34",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "manga",
@@ -350,10 +337,10 @@
    "taxa": 50.0,
    "loja": "Hering_Oficial",
    "nota": "4.9",
-   "vendas": 1756,
+   "vendas": 1753,
    "link_produto": "https://shopee.com.br/product/1024179833/58270029815",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mu27ec87a6tj3f",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "box de livros",
@@ -363,23 +350,10 @@
    "taxa": 33.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 164,
+   "vendas": 165,
    "link_produto": "https://shopee.com.br/product/482840775/19197739105",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-lyqsqn2j6scnb7",
-   "turno": "manha"
-  },
-  {
-   "categoria": "livro infantil",
-   "produto": "Livro Infantil Pinte Com Água Animais da Fazenda | Acompanha Pincel Para Crianças - Capa Dura Espiral",
-   "de": 49.98,
-   "por": 20.99,
-   "taxa": 58.0,
-   "loja": "Editora Yumi",
-   "nota": "4.9",
-   "vendas": 682,
-   "link_produto": "https://shopee.com.br/product/313968882/42457344108",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mvpn8aqbun7k02",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "box de livros",
@@ -389,10 +363,10 @@
    "taxa": 21.0,
    "loja": "LUMAI STORE",
    "nota": "5",
-   "vendas": 152,
+   "vendas": 150,
    "link_produto": "https://shopee.com.br/product/304278646/21654837771",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljvezawonxjeff",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "box de livros",
@@ -405,58 +379,6 @@
    "vendas": 341,
    "link_produto": "https://shopee.com.br/product/482840775/22292690073",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmz-lpb6rafli0b203",
-   "turno": "manha"
-  },
-  {
-   "categoria": "livro infantil",
-   "produto": "Agua book / Aquabook com Pincel Para Colorir Com Agua Livro Infantil Fazenda Fazendinha Animais",
-   "de": 38.66,
-   "por": 14.69,
-   "taxa": 62.0,
-   "loja": "Editora Yumi",
-   "nota": "4.9",
-   "vendas": 955,
-   "link_produto": "https://shopee.com.br/product/313968882/22197613491",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf4f8cn1gpvof4",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "livro",
-   "produto": "Mulheres com Deus - 365 Dias de Fé - Devocional",
-   "de": 40.24,
-   "por": 16.9,
-   "taxa": 58.0,
-   "loja": "Online Editora",
-   "nota": "5",
-   "vendas": 17443,
-   "link_produto": "https://shopee.com.br/product/482840775/41158748466",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxz-mc9mb2wz7xjld0",
-   "turno": "noite"
-  },
-  {
-   "categoria": "livro",
-   "produto": "365 Dias Amor com Deus - Devocional",
-   "de": 39.52,
-   "por": 16.6,
-   "taxa": 58.0,
-   "loja": "Online Editora",
-   "nota": "5",
-   "vendas": 2441,
-   "link_produto": "https://shopee.com.br/product/482840775/20399499717",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1ztnbj51scxa7",
-   "turno": "manha"
-  },
-  {
-   "categoria": "livro",
-   "produto": "365 Hábitos Simples e Poderosos",
-   "de": 40.29,
-   "por": 19.34,
-   "taxa": 52.0,
-   "loja": "Online Editora",
-   "nota": "5",
-   "vendas": 4502,
-   "link_produto": "https://shopee.com.br/product/482840775/20697921308",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw1-m16074d6ryce26",
    "turno": "tarde"
   },
   {
@@ -467,7 +389,7 @@
    "taxa": 67.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 1028,
+   "vendas": 1059,
    "link_produto": "https://shopee.com.br/product/482840775/45900836714",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821cy-mgnztheoosul4e",
    "turno": "noite"
@@ -480,10 +402,36 @@
    "taxa": 67.0,
    "loja": "Online Editora",
    "nota": "5",
-   "vendas": 327,
+   "vendas": 341,
    "link_produto": "https://shopee.com.br/product/482840775/41261898217",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwa-md4u0mhi7mjq80",
    "turno": "manha"
+  },
+  {
+   "categoria": "livro infantil",
+   "produto": "Livro Infantil Pinte Com Água Animais da Fazenda | Acompanha Pincel Para Crianças - Capa Dura Espiral",
+   "de": 49.98,
+   "por": 29.99,
+   "taxa": 40.0,
+   "loja": "Editora Yumi",
+   "nota": "4.9",
+   "vendas": 702,
+   "link_produto": "https://shopee.com.br/product/313968882/42457344108",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mvpn8aqbun7k02",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "livro infantil",
+   "produto": "Livro Infantil Devocional Tempo com Deus - Diário Infantil Devocional + Caneta Mágica",
+   "de": 49.98,
+   "por": 29.99,
+   "taxa": 40.0,
+   "loja": "Editora Yumi",
+   "nota": "5",
+   "vendas": 609,
+   "link_produto": "https://shopee.com.br/product/313968882/23093523260",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mpr5e9ojdiwyf5",
+   "turno": "noite"
   },
   {
    "categoria": "livro infantil",
@@ -496,32 +444,84 @@
    "vendas": 633,
    "link_produto": "https://shopee.com.br/product/458071934/22493053791",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5j-lvkg3enjvvss64",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "livro infantil",
-   "produto": "Livro Infantil Devocional Tempo com Deus - Diário Infantil Devocional + Caneta Mágica",
-   "de": 49.67,
-   "por": 29.8,
-   "taxa": 40.0,
-   "loja": "Editora Yumi",
-   "nota": "5",
-   "vendas": 606,
-   "link_produto": "https://shopee.com.br/product/313968882/23093523260",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mpr5e9ojdiwyf5",
-   "turno": "noite"
-  },
-  {
-   "categoria": "livro",
    "produto": "Bíblia para Jovens em Quadrinhos Histórias Bíblicas Antigo e Novo Testamento",
    "de": 39.96,
    "por": 21.58,
    "taxa": 46.0,
    "loja": "Editora Yumi",
    "nota": "4.9",
-   "vendas": 3949,
+   "vendas": 4554,
    "link_produto": "https://shopee.com.br/product/313968882/49506514106",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mvyqcf0yc7pdb7",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "livro infantil",
+   "produto": "Livro Sensorial Bebê | Toque E Sinta O Mundo da Fazenda Animais de Estimação Texturas Para Crianças",
+   "de": 40.33,
+   "por": 22.99,
+   "taxa": 43.0,
+   "loja": "Editora Yumi",
+   "nota": "4.8",
+   "vendas": 1311,
+   "link_produto": "https://shopee.com.br/product/313968882/46806113236",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mttub4grcc8z8b",
+   "turno": "noite"
+  },
+  {
+   "categoria": "livro de colorir",
+   "produto": "Patrulha Canina - Livro Fofo - Cute e Comfy Kids",
+   "de": 30.0,
+   "por": 12.9,
+   "taxa": 57.0,
+   "loja": "Online Editora",
+   "nota": "5",
+   "vendas": 899,
+   "link_produto": "https://shopee.com.br/product/482840775/25497578362",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257t-mg51k1xfadxmcd",
+   "turno": "manha"
+  },
+  {
+   "categoria": "livro de colorir",
+   "produto": "Hello Kitty - Livro Fofo - Cute e Comfy Kids",
+   "de": 30.0,
+   "por": 12.9,
+   "taxa": 57.0,
+   "loja": "Online Editora",
+   "nota": "5",
+   "vendas": 596,
+   "link_produto": "https://shopee.com.br/product/482840775/40275502950",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mg51kan4pi4t5b",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "livro de colorir",
+   "produto": "Colorindo com Deus Pai Livro Fofo - Cute & Comfy Kids",
+   "de": 30.0,
+   "por": 12.9,
+   "taxa": 57.0,
+   "loja": "Online Editora",
+   "nota": "5",
+   "vendas": 460,
+   "link_produto": "https://shopee.com.br/product/482840775/49100568338",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821e8-mggp8tcxdoun3f",
+   "turno": "noite"
+  },
+  {
+   "categoria": "livro de colorir",
+   "produto": "Coleção Agua book / Aquabook com Pincel Para Colorir Com Agua Livro Infantil",
+   "de": 39.64,
+   "por": 22.99,
+   "taxa": 42.0,
+   "loja": "Editora Yumi",
+   "nota": "4.9",
+   "vendas": 303,
+   "link_produto": "https://shopee.com.br/product/313968882/18699300615",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfeozopd6fb9ce",
    "turno": "manha"
   }
  ]
