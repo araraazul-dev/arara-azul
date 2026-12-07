@@ -438,5 +438,20 @@
   "postou_em": "2026-12-07T11:04:44.070315-03:00",
   "itens": 1,
   "obs": "amazon compressor sem foto limpa (so infograficos/modelo), nao postado; 1 shopee camping postado (642)"
+ },
+ {
+  "slot": "11:30",
+  "topicos": [
+   "esotericos",
+   "unhas",
+   "calcados",
+   "acessorios",
+   "moda"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T11:19:10.741087-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 35
  }
 ]
