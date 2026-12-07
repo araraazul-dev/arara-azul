@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-06 22:51",
+ "gerado": "2026-12-07 10:06",
  "topico": "hobbies",
  "thread": 26,
- "erros": 1,
+ "erros": 2,
  "candidatos": [
   {
    "categoria": "violao",
@@ -12,7 +12,7 @@
    "taxa": 69.0,
    "loja": "ANTUVI",
    "nota": "4.8",
-   "vendas": 228,
+   "vendas": 240,
    "link_produto": "https://shopee.com.br/product/1531248173/23699324505",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mp7dvismy87756",
    "turno": "manha"
@@ -38,7 +38,7 @@
    "taxa": 54.0,
    "loja": "JOYFLASH",
    "nota": "4.9",
-   "vendas": 164,
+   "vendas": 163,
    "link_produto": "https://shopee.com.br/product/482939517/58264840851",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mqzu4irh5hc44d",
    "turno": "noite"
@@ -64,7 +64,7 @@
    "taxa": 56.0,
    "loja": "QBuen",
    "nota": "4.9",
-   "vendas": 411,
+   "vendas": 427,
    "link_produto": "https://shopee.com.br/product/1611271950/58200621231",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mqln5chz05qa7a",
    "turno": "tarde"
@@ -85,8 +85,8 @@
   {
    "categoria": "violao",
    "produto": "Violão Musical Queen's Adulto Cordas Nylon e Aço Acústico Para Iniciantes",
-   "de": 386.39,
-   "por": 227.97,
+   "de": 387.25,
+   "por": 228.48,
    "taxa": 41.0,
    "loja": "Linha Evolux Oficial",
    "nota": "4.9",
@@ -109,16 +109,16 @@
    "turno": "tarde"
   },
   {
-   "categoria": "quebra cabeca",
-   "produto": "QUEBRA CABEÇA SANTA CEIA 2000 PEÇAS GGB BRINQUEDO PUZZLE RELIGIÃO DEUS OBRA DE ARTE APÓSTOLOS JESUS",
-   "de": 99.98,
-   "por": 49.99,
-   "taxa": 50.0,
-   "loja": "Canal 40",
+   "categoria": "violao",
+   "produto": "Violão Acústico 38\" Sonn 6 cordas em Nylon SNG-38C-NT- bk com Tensor e Tarraxas Cromadas para iniciantes",
+   "de": 300.27,
+   "por": 219.2,
+   "taxa": 27.0,
+   "loja": "sonn_live",
    "nota": "4.9",
-   "vendas": 353,
-   "link_produto": "https://shopee.com.br/product/464326997/22593964657",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfh0-m9cc8kkchg9d1c",
+   "vendas": 166,
+   "link_produto": "https://shopee.com.br/product/1418840072/56416936278",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mumd4g5j9n2971",
    "turno": "noite"
   },
   {
@@ -142,23 +142,10 @@
    "taxa": 25.0,
    "loja": "Bolinha Mágica",
    "nota": "4.9",
-   "vendas": 179,
+   "vendas": 172,
    "link_produto": "https://shopee.com.br/product/1045133925/22792443235",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mrm3la7fecxw19",
    "turno": "tarde"
-  },
-  {
-   "categoria": "kit de pintura",
-   "produto": "Kit 2 Livros Desenhos e Atividades Para Meninas Livro De Pintura Desenhos Para Colorir Rosa",
-   "de": 69.61,
-   "por": 25.06,
-   "taxa": 64.0,
-   "loja": "Editora Yumi",
-   "nota": "5",
-   "vendas": 788,
-   "link_produto": "https://shopee.com.br/product/313968882/20399549464",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9xmd8lis5d20",
-   "turno": "noite"
   },
   {
    "categoria": "jogo de tabuleiro",
@@ -168,10 +155,10 @@
    "taxa": 41.0,
    "loja": "Pbq Oficial",
    "nota": "4.9",
-   "vendas": 749,
+   "vendas": 816,
    "link_produto": "https://shopee.com.br/product/1537682554/51767226106",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-msmthczloefa73",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "violao",
@@ -181,23 +168,10 @@
    "taxa": 46.0,
    "loja": "HGZ Music Store",
    "nota": "4.9",
-   "vendas": 330,
+   "vendas": 367,
    "link_produto": "https://shopee.com.br/product/340675874/3012666138",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m289swur2keudd",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "quebra cabeca",
-   "produto": "Brinquedo Encaixe Frutas Transporte Animais Madeira Quebra Cabeça Educativo Pedagógico Com Pinos MDF",
-   "de": 49.81,
-   "por": 26.9,
-   "taxa": 46.0,
-   "loja": "DUDUSHOP OFICIAL",
-   "nota": "4.9",
-   "vendas": 381,
-   "link_produto": "https://shopee.com.br/product/436723291/22023775219",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mt40wxs4dblyd1",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "kit de pintura",
@@ -207,23 +181,23 @@
    "taxa": 24.0,
    "loja": "Titanium do Brasil",
    "nota": "4.9",
-   "vendas": 476,
+   "vendas": 464,
    "link_produto": "https://shopee.com.br/product/1226987671/22698244560",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mrrrerkyylmsc0",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
-   "categoria": "quebra cabeca",
-   "produto": "Kit Quebra-Cabeças de Madeira Infantil Sortidos Animais Formas e Personagens Coloridos Educativo",
-   "de": 34.99,
-   "por": 24.49,
-   "taxa": 30.0,
-   "loja": "DUDUSHOP OFICIAL",
-   "nota": "4.7",
-   "vendas": 1094,
-   "link_produto": "https://shopee.com.br/product/436723291/40063005505",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mt5baf0iimf845",
-   "turno": "tarde"
+   "categoria": "caderno de desenho",
+   "produto": "Kit Com 02 Caderno De Desenho Universitário Conto De Fada 80 Folhas  - Jandaia",
+   "de": 45.38,
+   "por": 24.96,
+   "taxa": 45.0,
+   "loja": "SPK Papelaria ",
+   "nota": "5",
+   "vendas": 220,
+   "link_produto": "https://shopee.com.br/product/721033344/22697919986",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ag-mspmsvuxl8n4e5",
+   "turno": "noite"
   },
   {
    "categoria": "massinha de modelar",
@@ -236,7 +210,7 @@
    "vendas": 269,
    "link_produto": "https://shopee.com.br/product/1045133925/43671640956",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mrzxpv7is4jpeb",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "jogo de tabuleiro",
@@ -246,10 +220,10 @@
    "taxa": 17.0,
    "loja": "Bolinha Mágica",
    "nota": "4.9",
-   "vendas": 596,
+   "vendas": 618,
    "link_produto": "https://shopee.com.br/product/1045133925/47201357646",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mudget7ssy69e4",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "jogo de tabuleiro",
@@ -259,10 +233,10 @@
    "taxa": 17.0,
    "loja": "Bolinha Mágica",
    "nota": "4.9",
-   "vendas": 762,
+   "vendas": 782,
    "link_produto": "https://shopee.com.br/product/1045133925/41826392123",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ms2nz5pnzs3o77",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "jogo de tabuleiro",
@@ -272,10 +246,23 @@
    "taxa": 17.0,
    "loja": "Bolinha Mágica",
    "nota": "4.8",
-   "vendas": 661,
+   "vendas": 709,
    "link_produto": "https://shopee.com.br/product/1045133925/23898644505",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mudd5eq6aha8e1",
-   "turno": "noite"
+   "turno": "manha"
+  },
+  {
+   "categoria": "caderno de desenho",
+   "produto": "Kit 2 Cadernos De Desenho Universitário Turma Do Duda 80 Folhas - Jandaia",
+   "de": 30.07,
+   "por": 24.96,
+   "taxa": 17.0,
+   "loja": "SPK Papelaria ",
+   "nota": "5",
+   "vendas": 259,
+   "link_produto": "https://shopee.com.br/product/721033344/22598753379",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bc-mtfcj22k8uf621",
+   "turno": "tarde"
   },
   {
    "categoria": "massinha de modelar",
@@ -285,23 +272,10 @@
    "taxa": 17.0,
    "loja": "Bolinha Mágica",
    "nota": "4.8",
-   "vendas": 550,
+   "vendas": 525,
    "link_produto": "https://shopee.com.br/product/1045133925/20298002786",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mubxqgsimu4jb9",
-   "turno": "manha"
-  },
-  {
-   "categoria": "quebra cabeca",
-   "produto": "Livro Quebra-cabeça - O Nascimento de Jesus",
-   "de": 11.97,
-   "por": 7.9,
-   "taxa": 34.0,
-   "loja": "Lucas dos Livros",
-   "nota": "4.9",
-   "vendas": 191,
-   "link_produto": "https://shopee.com.br/product/373289765/23198106242",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfge-m4fyi0d0a4rm5d",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "massinha de modelar",
@@ -311,10 +285,10 @@
    "taxa": 17.0,
    "loja": "Bolinha Mágica",
    "nota": "4.7",
-   "vendas": 538,
+   "vendas": 526,
    "link_produto": "https://shopee.com.br/product/1045133925/20699580639",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mvgbvag8k64j74",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "violao",
@@ -327,7 +301,7 @@
    "vendas": 684,
    "link_produto": "https://shopee.com.br/product/442397041/8960478834",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4j75howpkxh89",
-   "turno": "manha"
+   "turno": "tarde"
   }
  ]
 }
