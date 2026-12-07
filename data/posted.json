@@ -23566,5 +23566,25 @@
   "de_fonte": "post",
   "topico_sugerido": "pets",
   "fonte": "https://t.me/lobaopromo/221245"
+ },
+ {
+  "ts": "2026-12-07T11:13:37.629147+00:00",
+  "message_id": null,
+  "titulo": "OMASSO PRA VOCÊ",
+  "texto_original": "OMASSO PRA VOCÊ\n\n🫧 Omo Sabão Líquido Lavagem Perfeita 5L\n\n🔥 DE 67 | POR 50,33\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/XPgnRpUj",
+  "preco": 50.33,
+  "preco_de": 93.99,
+  "link_original": "https://www.amazon.com.br/Omo-Sab%C3%A3o-L%C3%ADquido-OMO-Multia%C3%A7%C3%A3o/dp/B07DYHDXX8",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 46.5% (de R$93.99 por R$50.33, referencia: outros sites R$94-140)"
+  ],
+  "de_fonte": "outros sites R$94-140",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/gatunopromos/140018"
  }
 ]
