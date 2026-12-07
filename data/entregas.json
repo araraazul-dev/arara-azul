@@ -623,5 +623,16 @@
   "comecou_em": null,
   "postou_em": null,
   "itens": 20
+ },
+ {
+  "slot": "18:30",
+  "topicos": [
+   "bazar"
+  ],
+  "rodada": 3,
+  "acionou_em": "2026-12-07T18:16:28.116470-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 4
  }
 ]
