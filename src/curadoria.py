@@ -246,6 +246,23 @@ def classify_host(host, cfg):
     return "unknown"
 
 
+def _linha_produto(texto):
+    """Os posts dos canais comecam com uma CHAMADA em maiusculas ("PRA VOCE QUE...");
+    o nome do produto e a linha seguinte. Bug de 07/12: a chamada virava a busca de preco
+    (outros sites/Google) e o 'de' nunca era achado."""
+    linhas = [l.strip() for l in texto.split("\n") if l.strip()]
+    def lixo(l):
+        return bool(re.match(r"^(https?://|[\U0001F4B5\U0001F39F\U0001F517\U0001F449\U0001F525\u2705\U0001F6D2])", l)) or re.match(r"^(de|por|cupom)\b", l, re.I)
+    cand = [l for l in linhas if not lixo(l)]
+    if not cand:
+        return linhas[0] if linhas else ""
+    letras = [c for c in cand[0] if c.isalpha()]
+    chamada = bool(letras) and sum(c.isupper() for c in letras) / len(letras) > 0.6
+    if chamada and len(cand) > 1:
+        return cand[1]
+    return cand[0]
+
+
 def nome_produto(post, page):
     """Nome identificavel do produto (regra dela, 05/12: nunca titulo vago).
     Prefere o og:title da pagina da loja; senao limpa a primeira linha do post."""
@@ -259,7 +276,7 @@ def nome_produto(post, page):
                           "", nome, flags=re.I).strip()
             if len(nome) >= 8:
                 return nome[:80]
-    primeira = post["text"].split("\n")[0] if post["text"] else ""
+    primeira = _linha_produto(post["text"]) if post["text"] else ""
     primeira = re.sub(r"[#@]\S+", "", primeira)
     primeira = re.sub(r"[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F]", "", primeira)
     primeira = re.sub(r"\s+", " ", primeira).strip(" -–—|")
