@@ -33469,5 +33469,45 @@
   "de_fonte": "post",
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/lobaopromo/221560"
+ },
+ {
+  "ts": "2026-12-07T16:40:32.284659+00:00",
+  "message_id": 1512,
+  "titulo": "Tênis Under Armour Charged Endless",
+  "texto_original": "Tênis Under Armour Charged Endless\n\nDe R$589 | Por R$236 💵\nCupom: LOOKDODIA 📌\n\nhttps://meli.la/1twDfJV",
+  "preco": 236.0,
+  "preco_de": 589.0,
+  "link_original": "https://meli.la/1twDfJV",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 59.9% (de R$589.00 por R$236.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155447"
+ },
+ {
+  "ts": "2026-12-07T16:40:58.678220+00:00",
+  "message_id": 1516,
+  "titulo": "Soprador de Ar Turbo 130000 RPM Recarregável USB-C 3 Velocidades",
+  "texto_original": "Soprador de Ar Turbo 130000 RPM Recarregável USB-C 3 Velocidades\n\nPor R$ 29 no Pix 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/14sB81h",
+  "preco": 29.0,
+  "preco_de": 86.21,
+  "link_original": "https://meli.la/14sB81h",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 66.4% (de R$86.21 por R$29.00, referencia: outros sites R$86-96)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "outros sites R$86-96",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155448"
  }
 ]
