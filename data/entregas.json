@@ -373,5 +373,17 @@
   "postou_em": "2026-12-07T08:31:30.538218-03:00",
   "itens": 0,
   "obs": "sem itens novos"
+ },
+ {
+  "slot": "09:00",
+  "topicos": [
+   "livros"
+  ],
+  "rodada": 1,
+  "acionou_em": "2026-12-07T09:00:51.804446-03:00",
+  "comecou_em": null,
+  "postou_em": "2026-12-07T09:00:51.804446-03:00",
+  "itens": 0,
+  "obs": "sem itens novos"
  }
 ]
