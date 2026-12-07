@@ -27938,5 +27938,45 @@
   "de_fonte": "post",
   "topico_sugerido": "eletronicos",
   "fonte": "https://t.me/lobaopromo/221388"
+ },
+ {
+  "ts": "2026-12-07T13:12:00.541612+00:00",
+  "message_id": 1254,
+  "titulo": "VISITA CHEGANDO E A CASA JÁ TÁ CHEIROSA 🧴",
+  "texto_original": "VISITA CHEGANDO E A CASA JÁ TÁ CHEIROSA 🧴\n\nDifusor Bom Ar Elétrico Lavanda & Gerânio 2 Refis\n\n💵 R$ 14 no app\n🎟️ Resgate o cupom no anúncio\n\n👉 https://amzlink.to/az09efpYiHFJH",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0DHYHVPRR?tag=leuzxn-20&th=1&ascsubtag=srctok-4ad0536721c77b51&btn_type=pt&btn_ref=srctok-4ad0536721c77b51",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "nao consegui reler o preco na pagina da loja",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221389"
+ },
+ {
+  "ts": "2026-12-07T13:12:01.778929+00:00",
+  "message_id": null,
+  "titulo": "Perfume Adidas Vibes Chill Zone EDP 100ml",
+  "texto_original": "Perfume Adidas Vibes Chill Zone EDP 100ml\n\nDe R$ 189 Por R$ 56 💵\n\nPRA CHEGAR NO VALOR:\n- oferta exclusiva no APP\n- selecione: programe e poupe\n- use o cupom: CURTENATAL 📌\n- desconto na finalização\n\nLoja na Amazon:\nhttps://amazn.pro/r/7PxHN8",
+  "preco": 56.0,
+  "preco_de": 189.0,
+  "link_original": "https://www.amazon.com.br/dp/B0D5RJ636Z?tag=ofcpromo-20",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 70.4% (de R$189.00 por R$56.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/promonocontext/155267"
  }
 ]

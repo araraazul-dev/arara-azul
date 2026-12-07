@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:04:06.178367+00:00",
-   "message_id": null,
-   "titulo": "TV NOVA NO QUARTO E ZERO DESCULPA PRA LEVANTAR 🖥️",
-   "texto_original": "TV NOVA NO QUARTO E ZERO DESCULPA PRA LEVANTAR 🖥️\n\nSmart TV 32\" AOC Roku TV\n\n💵 De R$ 2.054 por R$ 792,39 (-61%) no Pix\n🎟️ Resgate o cupom: PROMOTECH\n\n↪️ Selecione Pix no pagamento\n\n👉 https://meli.la/2ezx1EG",
-   "preco": 792.39,
-   "preco_de": 2054.0,
-   "link_original": "https://www.mercadolivre.com.br/smart-tv-aoc-32-roku-32s515578g/p/MLB60728265",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/lobaopromo/220767",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T11:04:08.418640-03:00"
-  },
-  {
    "ts": "2026-12-06T14:07:58.851540+00:00",
    "message_id": null,
    "titulo": "PRECINHO DOS SONHOS",
@@ -1029,6 +1014,16 @@
    "link_original": "https://www.amazon.com.br/LACOSTE-L1212-BLANC-EDT-175ML/dp/B0CQ31ZMWQ",
    "marketplace": "amazon",
    "fonte": "https://t.me/promonocontext/155254"
+  },
+  {
+   "ts": "2026-12-07T13:12:01.778152+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Perfume Adidas Vibes Chill Zone EDP 100ml",
+   "preco": 56.0,
+   "preco_de": 189.0,
+   "link_original": "https://www.amazon.com.br/dp/B0D5RJ636Z?tag=ofcpromo-20",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/promonocontext/155267"
   }
  ]
 }
