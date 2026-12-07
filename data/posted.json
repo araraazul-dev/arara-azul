@@ -20902,5 +20902,25 @@
   "de_fonte": "outros sites R$65-90",
   "topico_sugerido": "moda",
   "fonte": "https://t.me/promonocontext/155111"
+ },
+ {
+  "ts": "2026-12-07T01:45:01.944033+00:00",
+  "message_id": null,
+  "titulo": "O MELHOR CAFÉZIN GELADO",
+  "texto_original": "O MELHOR CAFÉZIN GELADO\n\n☕️ Café Starbucks Frappuccino Mocha 280ml\n\n🔥 DE 10,99 | POR 8,63 (Mínimo: 3 un.)\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/CwNsrlmp",
+  "preco": 8.63,
+  "preco_de": 10.99,
+  "link_original": "https://www.amazon.com.br/Caf%C3%A9-STARBUCKS-Frappuccino-Mocha-280ml/dp/B0CR4SWQXY",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 21.5% (de R$10.99 por R$8.63, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/139971"
  }
 ]
