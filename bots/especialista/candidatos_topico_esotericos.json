@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-06 23:22",
+ "gerado": "2026-12-07 11:11",
  "topico": "esotericos",
  "thread": 25,
- "erros": 0,
+ "erros": 1,
  "candidatos": [
   {
    "categoria": "pedra natural",
@@ -12,7 +12,7 @@
    "taxa": 47.0,
    "loja": "MEGA SHOP LMV",
    "nota": "4.9",
-   "vendas": 465,
+   "vendas": 476,
    "link_produto": "https://shopee.com.br/product/939334135/58210427700",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mujgrrzhsqv5a3",
    "turno": "manha"
@@ -20,12 +20,12 @@
   {
    "categoria": "pedra natural",
    "produto": "Revestimento Textura Granffino Pedras Naturais Revestimento Impermeável Paredes 20Kg - Hydronorth",
-   "de": 356.81,
-   "por": 221.22,
-   "taxa": 38.0,
+   "de": 359.41,
+   "por": 219.24,
+   "taxa": 39.0,
    "loja": "AMJ Locações",
    "nota": "4.9",
-   "vendas": 526,
+   "vendas": 536,
    "link_produto": "https://shopee.com.br/product/800925303/23098510867",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mojofyocjz0jbb",
    "turno": "tarde"
@@ -38,7 +38,7 @@
    "taxa": 47.0,
    "loja": "OLEVS Relógios Loja oficial",
    "nota": "5",
-   "vendas": 20,
+   "vendas": 21,
    "link_produto": "https://shopee.com.br/product/1432237183/56664741692",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mr1aigceuxonb7",
    "turno": "noite"
@@ -46,12 +46,12 @@
   {
    "categoria": "difusor de aromas",
    "produto": "Difusor Varetas Ambiente Com Refil Presente Perfumado Notavel Aroma",
-   "de": 133.83,
-   "por": 62.9,
+   "de": 133.81,
+   "por": 62.89,
    "taxa": 53.0,
    "loja": "Notável Aroma",
    "nota": "4.8",
-   "vendas": 270,
+   "vendas": 263,
    "link_produto": "https://shopee.com.br/product/1207367861/18498123481",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mefv2ftnltkx66",
    "turno": "manha"
@@ -64,7 +64,7 @@
    "taxa": 39.0,
    "loja": "Outlet dos Espelhos",
    "nota": "4.7",
-   "vendas": 764,
+   "vendas": 738,
    "link_produto": "https://shopee.com.br/product/408999524/50605399306",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjznw5fbmpz416",
    "turno": "tarde"
@@ -72,28 +72,15 @@
   {
    "categoria": "difusor de aromas",
    "produto": "Difusor Varetas Ambiente Aromatizador Presente Perfumado Notavel Aroma",
-   "de": 46.82,
-   "por": 30.9,
+   "de": 46.8,
+   "por": 30.89,
    "taxa": 34.0,
    "loja": "Notável Aroma",
    "nota": "4.8",
-   "vendas": 463,
+   "vendas": 461,
    "link_produto": "https://shopee.com.br/product/1207367861/23797451955",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mv36x6ch70n67d",
    "turno": "noite"
-  },
-  {
-   "categoria": "sal grosso",
-   "produto": "Sal Rosa do Himalaia Grosso 1Kg - P&P",
-   "de": 24.94,
-   "por": 11.97,
-   "taxa": 52.0,
-   "loja": "P&P FIT",
-   "nota": "4.9",
-   "vendas": 72,
-   "link_produto": "https://shopee.com.br/product/394192376/23096045207",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qveo-li3kibqpsphi99",
-   "turno": "manha"
   },
   {
    "categoria": "difusor de aromas",
@@ -103,10 +90,10 @@
    "taxa": 40.0,
    "loja": "MUNDO DA LELE",
    "nota": "4.9",
-   "vendas": 2569,
+   "vendas": 2612,
    "link_produto": "https://shopee.com.br/product/290598330/43564225281",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mmvsbpmdybk19d",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "difusor de aromas",
@@ -116,10 +103,10 @@
    "taxa": 36.0,
    "loja": "MUNDO DA LELE",
    "nota": "4.9",
-   "vendas": 720,
+   "vendas": 678,
    "link_produto": "https://shopee.com.br/product/290598330/51957715425",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260i-mm9ais4tmej39b",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "difusor de aromas",
@@ -129,10 +116,10 @@
    "taxa": 36.0,
    "loja": "Via Aroma",
    "nota": "4.9",
-   "vendas": 488,
+   "vendas": 494,
    "link_produto": "https://shopee.com.br/product/545693995/22892640371",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gq-me655xx1454y9c",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "difusor de aromas",
@@ -142,10 +129,10 @@
    "taxa": 10.0,
    "loja": "Via Aroma",
    "nota": "4.9",
-   "vendas": 690,
+   "vendas": 712,
    "link_produto": "https://shopee.com.br/product/545693995/19798867446",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk0-lkr39fzhvwldd3",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "cristal de quartzo",
@@ -155,10 +142,10 @@
    "taxa": 30.0,
    "loja": "Lovito Loja Oficial",
    "nota": "4.9",
-   "vendas": 23,
+   "vendas": 21,
    "link_produto": "https://shopee.com.br/product/426378412/28044326194",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821fd-mglr3uthmmfi43",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "difusor de aromas",
@@ -168,10 +155,10 @@
    "taxa": 21.0,
    "loja": "SC Johnson by Sages",
    "nota": "4.9",
-   "vendas": 724,
+   "vendas": 783,
    "link_produto": "https://shopee.com.br/product/819102498/40280888780",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822z7-mo8odovfqo7743",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "difusor de aromas",
@@ -184,20 +171,7 @@
    "vendas": 345,
    "link_produto": "https://shopee.com.br/product/545693995/16560938903",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwa-lzqonoj4jrcc7c",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "sal grosso",
-   "produto": "Sal Rosa do Himalaia (Fino ou Grosso) Original 1Kg - P&P",
-   "de": 24.94,
-   "por": 11.97,
-   "taxa": 52.0,
-   "loja": "P&P FIT",
-   "nota": "4.8",
-   "vendas": 8,
-   "link_produto": "https://shopee.com.br/product/394192376/23691405660",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvdr-lhkxlgfclx767d",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "difusor de aromas",
@@ -207,10 +181,10 @@
    "taxa": 24.0,
    "loja": "Via Aroma",
    "nota": "4.9",
-   "vendas": 7574,
+   "vendas": 7463,
    "link_produto": "https://shopee.com.br/product/545693995/19533966887",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zw4-mmrt1fvxfqbq80",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "difusor de aromas",
@@ -220,22 +194,9 @@
    "taxa": 15.0,
    "loja": "Braslimpo",
    "nota": "4.9",
-   "vendas": 168,
+   "vendas": 162,
    "link_produto": "https://shopee.com.br/product/946161700/41922320808",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824im-mf8j4dxvlvygfa",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "sal grosso",
-   "produto": "Pote Porta Sal Grosso 1,1 L Despensa Cozinha Plasútil",
-   "de": 19.89,
-   "por": 17.9,
-   "taxa": 10.0,
-   "loja": "LOJA PLASÚTIL",
-   "nota": "4.9",
-   "vendas": 32,
-   "link_produto": "https://shopee.com.br/product/648928964/58208571281",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zto-mmvz1owo56gw79",
    "turno": "noite"
   }
  ]
