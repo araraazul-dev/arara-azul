@@ -20485,5 +20485,25 @@
   "de_fonte": "post",
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/gatunopromos/139959"
+ },
+ {
+  "ts": "2026-12-07T00:26:49.060768+00:00",
+  "message_id": null,
+  "titulo": "Kit Eudora Roxo Lovers (3 Produtos)",
+  "texto_original": "Kit Eudora Roxo Lovers (3 Produtos)\n\nDe R$ 179 por R$ 107 no Pix 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1dWikNm",
+  "preco": 107.0,
+  "preco_de": 179.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-eudora-roxo-lovers-3-produtos/up/MLBU3836796373",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 40.2% (de R$179.00 por R$107.00, referencia: post)",
+   "preco na pagina diverge do post (R$113.52 vs R$107.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/promonocontext/155100"
  }
 ]
