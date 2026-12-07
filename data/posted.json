@@ -33349,5 +33349,45 @@
   "de_fonte": null,
   "topico_sugerido": "moda",
   "fonte": "https://t.me/lobaopromo/221557"
+ },
+ {
+  "ts": "2026-12-07T16:35:26.001634+00:00",
+  "message_id": null,
+  "titulo": "🔥 40% OFF em Brinquedos na Amazon",
+  "texto_original": "🔥 40% OFF em Brinquedos na Amazon\n\n🎟️Desconto na finalização. \n\nVeja a lista: https://link.amazon/B00SSzwNM\n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/promotion/psp/A23WQ29T945NJT?ascsubtag=srctok-16430f1290f1db97&btn_type=ss&btn_ref=srctok-22ea7d70eb09f4f0&linkCode=sl2&tag=clubekotasbr-20&linkId=546201bf4b33fdbf8324f0374b06d29b&ref_=as_li_ss_tl",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "nao consegui reler o preco na pagina da loja",
+   "sem referencia de preco: aprovado sem 'de' (nao reprova); postar so com de real"
+  ],
+  "de_fonte": "sem_referencia",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51615"
+ },
+ {
+  "ts": "2026-12-07T16:35:51.091884+00:00",
+  "message_id": 1499,
+  "titulo": "CUMBUCAS DA ELECTROLUX",
+  "texto_original": "CUMBUCAS DA ELECTROLUX\n\nConjunto com 03 Bowls Tigelas de Inox c/ Tampa Electrolux\n\nDe R$ 159,90\npor R$ 63 em 8x\n\n🎟️Resgate o cupom na página do produto (próximo ao preço), desconto na finalização. \n\n⭐️Anúncio | Amazon \nhttps://link.amazon/B03FGzKWF\n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 63.0,
+  "preco_de": 159.9,
+  "link_original": "https://link.amazon/B03FGzKWF",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (link.amazon)",
+   "queda de 60.6% (de R$159.90 por R$63.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51616"
  }
 ]
