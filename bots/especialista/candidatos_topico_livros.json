@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07 08:34",
+ "gerado": "2026-12-07 14:35",
  "topico": "livros",
  "thread": 28,
  "erros": 1,
@@ -266,19 +266,6 @@
   },
   {
    "categoria": "box de livros",
-   "produto": "Coleção Minhas Primeiras 101 Palavras - Box com 3 Livrinhos",
-   "de": 90.0,
-   "por": 45.9,
-   "taxa": 49.0,
-   "loja": "Online Editora",
-   "nota": "5",
-   "vendas": 650,
-   "link_produto": "https://shopee.com.br/product/482840775/18899193293",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcby-lqtbhw7dtn9424",
-   "turno": "noite"
-  },
-  {
-   "categoria": "box de livros",
    "produto": "Biblioteca Oi, Meu Bebê - Box com 3 Livrinhos",
    "de": 88.89,
    "por": 48.0,
@@ -288,7 +275,7 @@
    "vendas": 147,
    "link_produto": "https://shopee.com.br/product/482840775/27783060674",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7req5-m8gbpe2zx4n45a",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "box de livros",
@@ -301,7 +288,7 @@
    "vendas": 730,
    "link_produto": "https://shopee.com.br/product/482840775/21999382034",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxy-lzrsh515lzkye2",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "box de livros",
@@ -314,7 +301,7 @@
    "vendas": 180,
    "link_produto": "https://shopee.com.br/product/482840775/22892131173",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk0-lkjqgrd3cs6gbc",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "box de livros",
@@ -327,7 +314,7 @@
    "vendas": 152,
    "link_produto": "https://shopee.com.br/product/482840775/22391096185",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve2-lg5gd7otq9na34",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "manga",
@@ -340,7 +327,7 @@
    "vendas": 1753,
    "link_produto": "https://shopee.com.br/product/1024179833/58270029815",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mu27ec87a6tj3f",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "box de livros",
@@ -353,7 +340,7 @@
    "vendas": 165,
    "link_produto": "https://shopee.com.br/product/482840775/19197739105",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-lyqsqn2j6scnb7",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "box de livros",
@@ -366,7 +353,7 @@
    "vendas": 150,
    "link_produto": "https://shopee.com.br/product/304278646/21654837771",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljvezawonxjeff",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "box de livros",
@@ -379,7 +366,7 @@
    "vendas": 341,
    "link_produto": "https://shopee.com.br/product/482840775/22292690073",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmz-lpb6rafli0b203",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "livro de colorir",
@@ -392,7 +379,7 @@
    "vendas": 1059,
    "link_produto": "https://shopee.com.br/product/482840775/45900836714",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821cy-mgnztheoosul4e",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "livro de colorir",
@@ -405,7 +392,7 @@
    "vendas": 341,
    "link_produto": "https://shopee.com.br/product/482840775/41261898217",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwa-md4u0mhi7mjq80",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "livro infantil",
@@ -418,7 +405,7 @@
    "vendas": 702,
    "link_produto": "https://shopee.com.br/product/313968882/42457344108",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mvpn8aqbun7k02",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "livro infantil",
@@ -431,7 +418,7 @@
    "vendas": 609,
    "link_produto": "https://shopee.com.br/product/313968882/23093523260",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mpr5e9ojdiwyf5",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "livro infantil",
@@ -444,7 +431,7 @@
    "vendas": 633,
    "link_produto": "https://shopee.com.br/product/458071934/22493053791",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5j-lvkg3enjvvss64",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "livro infantil",
@@ -457,7 +444,7 @@
    "vendas": 4554,
    "link_produto": "https://shopee.com.br/product/313968882/49506514106",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mvyqcf0yc7pdb7",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "livro infantil",
@@ -470,7 +457,7 @@
    "vendas": 1311,
    "link_produto": "https://shopee.com.br/product/313968882/46806113236",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mttub4grcc8z8b",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "livro de colorir",
@@ -483,7 +470,7 @@
    "vendas": 899,
    "link_produto": "https://shopee.com.br/product/482840775/25497578362",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257t-mg51k1xfadxmcd",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "livro de colorir",
@@ -496,7 +483,7 @@
    "vendas": 596,
    "link_produto": "https://shopee.com.br/product/482840775/40275502950",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mg51kan4pi4t5b",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "livro de colorir",
@@ -509,7 +496,7 @@
    "vendas": 460,
    "link_produto": "https://shopee.com.br/product/482840775/49100568338",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821e8-mggp8tcxdoun3f",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "livro de colorir",
@@ -522,6 +509,19 @@
    "vendas": 303,
    "link_produto": "https://shopee.com.br/product/313968882/18699300615",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfeozopd6fb9ce",
+   "turno": "noite"
+  },
+  {
+   "categoria": "livro de colorir",
+   "produto": "Do dia para a noite | Bobbie Goods | Livro De colorir Oficial",
+   "de": 32.98,
+   "por": 16.49,
+   "taxa": 50.0,
+   "loja": "Livraria Cordeiro",
+   "nota": "4.9",
+   "vendas": 1286,
+   "link_produto": "https://shopee.com.br/product/217167158/25294588996",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zve-mmlsgh8wnfup13",
    "turno": "manha"
   }
  ]
