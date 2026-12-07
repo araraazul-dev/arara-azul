@@ -1,122 +1,5 @@
 [
  {
-  "ts": "2026-12-05T13:01:34.571569+00:00",
-  "message_id": 198,
-  "titulo": "CHEIRO DE GENTE RICA NO PARCELADINHO 🧴",
-  "texto_original": "CHEIRO DE GENTE RICA NO PARCELADINHO 🧴\n\nDesodorante Colônia Clash 100ml O Boticário\n\n💵 De R$ 154,95 por R$ 116 (-25%) em 4x\n🎟️ Resgate o cupom: MELIXV\n\n👉 https://meli.la/1eCiCV5",
-  "preco": null,
-  "preco_de": null,
-  "link_original": "https://meli.la/1eCiCV5",
-  "marketplace": "outro",
-  "veredito": "reprovado",
-  "topico_sugerido": "cosmeticos",
-  "fonte": "https://t.me/lobaopromo/220287"
- },
- {
-  "ts": "2026-12-05T13:01:37.225515+00:00",
-  "message_id": 199,
-  "titulo": "PARA AQUELA CORRIDA ",
-  "texto_original": "PARA AQUELA CORRIDA \n\nTênis Adidas Response 2\n\nDe R$499 Por R$341💵\nUse o Cupom MELIXV📌\n\nhttps://meli.la/2whdzjh",
-  "preco": 341.0,
-  "preco_de": 499.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-runfalcon-6-adidas/up/MLBU3951631203",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154572"
- },
- {
-  "ts": "2026-12-05T13:01:39.650181+00:00",
-  "message_id": 200,
-  "titulo": "GALAXY S25 FE, TOP DE LINHA NA SUA MÃO",
-  "texto_original": "GALAXY S25 FE, TOP DE LINHA NA SUA MÃO\n\nCelular Samsung Galaxy S25 Fe 5g, 128gb, 8gb Ram, Câmera Tripla De 50+12+8, Tela Grande De 6.7 Jetblack\n\nDe: R$4.499 | Por: R$2.699 pix 💵\n\nmercado livre\nhttps://meli.la/26rh567",
-  "preco": 2699.0,
-  "preco_de": 4499.0,
-  "link_original": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-fe-5g-128gb-8gb-ram-camera-tripla-de-50128-tela-grande-de-67-jetblack/p/MLB61692896",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "eletronicos",
-  "fonte": "https://t.me/promonocontext/154573"
- },
- {
-  "ts": "2026-12-05T13:01:42.091311+00:00",
-  "message_id": 201,
-  "titulo": "Tênis Fila Academia",
-  "texto_original": "Tênis Fila Academia\n\nDe R$ 333 Por R$ 100 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1cgJyH5",
-  "preco": 100.0,
-  "preco_de": 333.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-fila-academia-corrida-caminhada-macio-treino-leve/up/MLBU5922511246",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154574"
- },
- {
-  "ts": "2026-12-05T13:01:44.538848+00:00",
-  "message_id": 202,
-  "titulo": "TOMA, SEU SOFÁ NOVO",
-  "texto_original": "TOMA, SEU SOFÁ NOVO\n\nPoltrona Puff Sofá Inflável Aveludado Portátil\n\nDe: R$108 | Por: R$56 💵\n\nmercado livre\nhttps://meli.la/1WbPkHm",
-  "preco": 56.0,
-  "preco_de": 108.0,
-  "link_original": "https://www.mercadolivre.com.br/poltrona-puff-sofa-inflavel-aveludado-portatil/up/MLBU5046460051",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/promonocontext/154575"
- },
- {
-  "ts": "2026-12-05T13:07:09.437461+00:00",
-  "message_id": 217,
-  "titulo": "RELÓGIO DE QUEM NÃO CHEGA ATRASADA ⌚",
-  "texto_original": "RELÓGIO DE QUEM NÃO CHEGA ATRASADA ⌚\n\nRelógio Feminino Invicta Angel 21384 Quartzo 34mm\n\n💵 R$ 245\n\n👉 https://amzlink.to/az0ahb9ydeH78",
-  "preco": null,
-  "preco_de": null,
-  "link_original": "https://www.amazon.com.br/Rel%C3%B3gio-feminino-Invicta-Angel-quartzo/dp/B0D2YN64QS",
-  "marketplace": "amazon",
-  "veredito": "duvida",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/lobaopromo/220288"
- },
- {
-  "ts": "2026-12-05T13:07:11.703967+00:00",
-  "message_id": 218,
-  "titulo": "Tênis Asics Revelation",
-  "texto_original": "Tênis Asics Revelation\n\nDe R$ 500 Por R$ 100 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/1UkKkVA",
-  "preco": 100.0,
-  "preco_de": 500.0,
-  "link_original": "https://www.mercadolivre.com.br/tenis-freeday-skate-jab-preto-ouro-pto-model-jhony-melhado/up/MLBU5832629725",
-  "marketplace": "ml",
-  "veredito": "ok",
-  "topico_sugerido": "calcados",
-  "fonte": "https://t.me/promonocontext/154577"
- },
- {
-  "ts": "2026-12-05T13:07:13.842936+00:00",
-  "message_id": 219,
-  "titulo": "GIGANTE",
-  "texto_original": "GIGANTE\n\n✅ Geladeira Panasonic 467l Inverter Frost Free\n\n🔥 POR 4.309 no Pix\n🎟 CUPOM: LARCONECTADO\n\n🔗 https://meli.la/1pdN3mH",
-  "preco": 4309.0,
-  "preco_de": null,
-  "link_original": "https://www.mercadolivre.com.br/geladeira-panasonic-bb65-467l-inverter-frost-free/up/MLBU4472148984",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/gatunopromos/139535"
- },
- {
-  "ts": "2026-12-05T13:07:30.997208+00:00",
-  "message_id": 220,
-  "titulo": "TESTE SUA VELOCIDADE",
-  "texto_original": "TESTE SUA VELOCIDADE\n\nEsteira Eletrônica Dream Fitness Concept 2.5i\n\nDe: R$ 2.599\nPor: R$ 2.099 em até 12x sem juros\n\n⭐️Anúncio | Amazon\nhttps://link.amazon/B0bqsXiFi\n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekotas.com.br/EntreNoClube",
-  "preco": null,
-  "preco_de": null,
-  "link_original": "https://amzlinks.in/B0bqsXiFi",
-  "marketplace": "outro",
-  "veredito": "reprovado",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/ClubeKotas/51434"
- },
- {
   "ts": "2026-12-05T13:07:33.257996+00:00",
   "message_id": 221,
   "titulo": "CHEGA DE COLOCAR A CERVEJA NO ISOPOR 🧊",
@@ -34318,5 +34201,185 @@
   "de_fonte": "post",
   "topico_sugerido": "calcados",
   "fonte": "https://t.me/lobaopromo/221603"
+ },
+ {
+  "ts": "2026-12-07T17:40:07.188363+00:00",
+  "message_id": 1973,
+  "titulo": "70 CONTO NA POLO DA HERING",
+  "texto_original": "70 CONTO NA POLO DA HERING\n\nCamisa Gola Polo Básica Hering\n\nDe R$ 109\npor R$ 69\n\n⭐️Anúncio | Vendido por Loja Oficial no ML\nhttps://meli.la/21k46gj\n\n🔗 Encaminhe pra um amigo participar do grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 69.0,
+  "preco_de": 109.0,
+  "link_original": "https://meli.la/21k46gj",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 36.7% (de R$109.00 por R$69.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51620"
+ },
+ {
+  "ts": "2026-12-07T17:40:20.210259+00:00",
+  "message_id": null,
+  "titulo": "CHEGA DE DESCULPAS PRA N FAZER O SKINCARE",
+  "texto_original": "CHEGA DE DESCULPAS PRA N FAZER O SKINCARE\n\nGarnier Hidratante Facial Toque Seco 85g\n\nde 39,90 por 23,96 à vista\nhttps://link.amazon/B04KeXnOz",
+  "preco": 23.96,
+  "preco_de": 39.9,
+  "link_original": "https://www.amazon.com.br/Garnier-Uniform-Hidratante-Facial-Antimanchas/dp/B0DP82WCWS",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 39.9% (de R$39.90 por R$23.96, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/47000"
+ },
+ {
+  "ts": "2026-12-07T17:40:55.808878+00:00",
+  "message_id": 1977,
+  "titulo": "CHEIRO DO LILY ",
+  "texto_original": "CHEIRO DO LILY \n\nKit Presente Lily O Boticário PERF 30 Ml+ACET 250G\n\nPor: R$ 237 À vista 💵\nUse o cupom: PELEILUMINADA \n\nLoja Oficial no ML:\nhttps://meli.la/1vazEMG",
+  "preco": 237.0,
+  "preco_de": 237.0,
+  "link_original": "https://meli.la/1vazEMG",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "desconto nao calculado: preco R$237.00 nao esta abaixo de nenhuma referencia (outros sites R$79-149, sem 'de' no post/anuncio/tabelas/historico)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/promonocontext/155472"
+ },
+ {
+  "ts": "2026-12-07T17:41:19.250244+00:00",
+  "message_id": 1979,
+  "titulo": "PERFEITO PRA PRESENTEAR",
+  "texto_original": "PERFEITO PRA PRESENTEAR\n\n🧴 Kit Ekos Castanha: Hidratante, Óleo e Creme de Mãos\n\n🔥 DE 194,60 | POR 110,41 em 4x\n🎟 CUPOM: DESCONTO OU NATAL OU PRESENTE\n\n🔗 https://natura.divulgador.link/ADj7QYax\n\n⚠️ Descontos e cupons aplicáveis somente pelo link acima",
+  "preco": 110.41,
+  "preco_de": 194.6,
+  "link_original": "https://www.minhaloja.natura.com/p/presente-ekos-castanha-hidratante-oleo-e-creme-maos/NATBRA-264651?position=37&listTitle=category+page+list+showcase+-+corpo+e+banho+hidratante&consultoria=mateusvieiratorres1996&marca=natura",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (minhaloja.natura.com)",
+   "queda de 43.3% (de R$194.60 por R$110.41, referencia: post)",
+   "preco na pagina diverge do post (R$129.90 vs R$110.41): posta com o preco do canal, causa registrada",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/gatunopromos/140123"
+ },
+ {
+  "ts": "2026-12-07T17:41:30.243981+00:00",
+  "message_id": null,
+  "titulo": "MADEIXAS SEM FRIZZ E BRILHANTES",
+  "texto_original": "MADEIXAS SEM FRIZZ E BRILHANTES\n\nCombo Eudora Siàge Nutri Acid.complex Shampoo 250ml + Condicionador 200ml + Óleo em Creme 30ml\n\nde 81,99 por 57,95 no pix\nhttps://link.amazon/B05kTTlyu",
+  "preco": 57.95,
+  "preco_de": 81.99,
+  "link_original": "https://www.amazon.com.br/Eudora-Si%C3%A0ge-Promopack-Acid-Complex-Condicionador/dp/B0HFY8X9JD?linkCode=sl2&tag=pob-tele-20&linkId=6beed56b6fb73ac367e61ba0ddcb245b&ref_=as_li_ss_tl&ascsubtag=srctok-6ad678fb64a468a8&btn_type=ss&btn_ref=srctok-6ad678fb64a468a8",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 29.3% (de R$81.99 por R$57.95, referencia: post)",
+   "nao consegui reler o preco na pagina da loja"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/pobres/47002"
+ },
+ {
+  "ts": "2026-12-07T17:41:56.204717+00:00",
+  "message_id": 1983,
+  "titulo": "FRIZZ NÃO TEM VEZ COM ESSE TRIO 🧴",
+  "texto_original": "FRIZZ NÃO TEM VEZ COM ESSE TRIO 🧴\n\nCombo Eudora Siàge Nutri Acid.complex Shampoo 250ml\n\n💵 De R$ 81,99 por R$ 57,95 (-29%) no Pix\n\n👉 https://amzlink.to/az0iSNE8xnPkQ",
+  "preco": 57.95,
+  "preco_de": 81.99,
+  "link_original": "https://amzlink.to/az0iSNE8xnPkQ",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (amzlink.to)",
+   "queda de 29.3% (de R$81.99 por R$57.95, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/221611"
+ },
+ {
+  "ts": "2026-12-07T17:42:19.241763+00:00",
+  "message_id": 1985,
+  "titulo": "ARRUMA SEU CANTINHO 🗄️",
+  "texto_original": "ARRUMA SEU CANTINHO 🗄️\n\nEstante Multiuso 5 Prateleiras Organizador\n\n💵 De R$ 129 por R$ 59 (-54%)\n\n👉 https://meli.la/1cDQd2j",
+  "preco": 59.0,
+  "preco_de": 129.0,
+  "link_original": "https://meli.la/1cDQd2j",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 54.3% (de R$129.00 por R$59.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/lobaopromo/221612"
+ },
+ {
+  "ts": "2026-12-07T17:42:29.764988+00:00",
+  "message_id": null,
+  "titulo": "PRA SE ARRUMAR NAO TEM MELHOR",
+  "texto_original": "PRA SE ARRUMAR NAO TEM MELHOR\n\n🛋️ Penteadeira Ditália 7 Gavetas  \n💵 De R$959 por R$537 com saldo no Mercado Pago\n\nResgate o cupom automático no link: https://mercadolivre.com/sec/2iV9F6h\n\nhttps://meli.la/2CpKYVe",
+  "preco": 537.0,
+  "preco_de": 959.0,
+  "link_original": "https://mercadolivre.com/sec/2iV9F6h",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 44.0% (de R$959.00 por R$537.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221613"
+ },
+ {
+  "ts": "2026-12-07T17:42:50.708104+00:00",
+  "message_id": 1988,
+  "titulo": "CANCELA O RUÍDO E O CHEFE QUE FALA DEMAIS 🎧",
+  "texto_original": "CANCELA O RUÍDO E O CHEFE QUE FALA DEMAIS 🎧\n\nFone de Ouvido Basike TWS Bluetooth 5.4\n\n💵 De R$ 196 por R$ 98 (-50%)\n\n👉 https://meli.la/14eunQ6",
+  "preco": 98.0,
+  "preco_de": 196.0,
+  "link_original": "https://meli.la/14eunQ6",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 50.0% (de R$196.00 por R$98.00, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221614"
  }
 ]
