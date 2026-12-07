@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T16:17:17.812591+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TUDO SEM FURO",
-   "preco": 59.0,
-   "preco_de": 179.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-10-pares-meia-invisivel-soquete-algodao-confortavel-mash/up/MLBU2371594816",
-   "marketplace": "ml",
-   "fonte": "https://t.me/ClubeKotas/51535"
-  },
-  {
    "ts": "2026-12-06T16:30:25.683331+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "EU SÓ BEBO ÁGUA SE FOR NUM DESSE",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/kit-6-pares-meias-lupo-algodao-cano-medio-alto-original/up/MLBU1714154995",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221526"
+  },
+  {
+   "ts": "2026-12-07T15:50:28.453391+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "AS CUMBUCA ETERNA BEM PARCELADINHA",
+   "preco": 63.39,
+   "preco_de": 159.9,
+   "link_original": "https://www.amazon.com.br/gp/product/B0C2ZNDWK6",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/pobres/46972"
   }
  ]
 }
