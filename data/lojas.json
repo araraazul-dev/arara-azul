@@ -90,13 +90,13 @@
   "ultima": "2026-12-07T16:18:58.721683+00:00"
  },
  "meli.la": {
-  "checagens": 90,
-  "com_queda": 80,
+  "checagens": 91,
+  "com_queda": 81,
   "oficial": 0,
   "primeira": "2026-12-07T16:33:12.324689+00:00",
-  "reprovadas": 90,
-  "soma_queda_pct": 3736.5,
-  "ultima": "2026-12-07T17:56:51.986008+00:00"
+  "reprovadas": 91,
+  "soma_queda_pct": 3792.8,
+  "ultima": "2026-12-07T17:59:36.610427+00:00"
  },
  "mercadolivre.com": {
   "checagens": 1,
@@ -153,12 +153,12 @@
   "ultima": "2026-12-07T17:35:47.884695+00:00"
  },
  "shopee.com.br": {
-  "checagens": 77,
+  "checagens": 79,
   "com_queda": 1,
   "oficial": 0,
   "primeira": "2026-12-05T12:25:51.912438+00:00",
-  "reprovadas": 76,
+  "reprovadas": 78,
   "soma_queda_pct": 33.4,
-  "ultima": "2026-12-07T17:56:42.274729+00:00"
+  "ultima": "2026-12-07T17:59:22.839690+00:00"
  }
 }

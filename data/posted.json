@@ -1,18 +1,5 @@
 [
  {
-  "ts": "2026-12-05T13:13:08.053855+00:00",
-  "message_id": 254,
-  "titulo": "🥉 CAMA NOVA PRO SEU URUBUZINHO",
-  "texto_original": "🥉 CAMA NOVA PRO SEU URUBUZINHO\n\nBerço Moisés Sleep 3 Em 1 Co-bed Mosquiteiro KaBaby\n\n🎟 Cupom: MUNDOINFANTIL\npor 369,99 à vista\nhttps://meli.la/1J3NFHC",
-  "preco": 369.99,
-  "preco_de": null,
-  "link_original": "https://www.mercadolivre.com.br/berco-moises-sleep-3-em-1-co-bed-com-cinta-e-moquiteiro-cinza-kababy/p/MLB42639818",
-  "marketplace": "ml",
-  "veredito": "duvida",
-  "topico_sugerido": "general",
-  "fonte": "https://t.me/urubupromo/44824"
- },
- {
   "ts": "2026-12-05T13:13:09.999673+00:00",
   "message_id": 255,
   "titulo": "DÁ UMA CADEIRA PRA SUA MINA IRMÃO",
@@ -34534,5 +34521,25 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/pobres/47003"
+ },
+ {
+  "ts": "2026-12-07T17:59:48.336821+00:00",
+  "message_id": 2063,
+  "titulo": "PROJETOR PRA FAZER SEU CINEMINHA EM CASA 📽️",
+  "texto_original": "PROJETOR PRA FAZER SEU CINEMINHA EM CASA 📽️\n\nProjetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth\n\n💵 De R$ 349,90 por R$ 152,91 (-56%) no pix ou R$179,90 em outros meios\n\n👉 https://meli.la/2DJuEXp",
+  "preco": 152.91,
+  "preco_de": 349.9,
+  "link_original": "https://meli.la/2DJuEXp",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "loja fora da base conhecida (meli.la)",
+   "queda de 56.3% (de R$349.90 por R$152.91, referencia: post)",
+   "nao consegui reler o preco na pagina da loja",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221627"
  }
 ]
