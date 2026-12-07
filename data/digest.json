@@ -1,22 +1,22 @@
 {
- "gerado_em": "2026-12-07T14:48:48.758889-03:00",
- "slot": "15:00",
+ "gerado_em": "2026-12-07T15:18:22.477275-03:00",
+ "slot": "15:30",
  "topicos": [
-  "livros"
+  "makes"
  ],
  "posts": [
   {
-   "ts": "2026-12-07T12:31:16.364180+00:00",
+   "ts": "2026-12-07T15:00:02.465780+00:00",
    "message_id": null,
-   "titulo": "CADÊ OS LEITORES DO GRUPO?",
-   "texto_original": "CADÊ OS LEITORES DO GRUPO?\n\nLivro Mindset Capa Mole\n\nDe R$ 69 por R$ 26\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2GgEuvC\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
-   "preco": 26.0,
+   "titulo": "QUANDO O MEL É BOM CE JA SABE 🍯",
+   "texto_original": "QUANDO O MEL É BOM CE JA SABE 🍯\n\nGloss Fran By Franciny Ehlke Liphoney Mel\n\n💵 De R$ 69 por R$ 16 (-77%)\n\n👉 https://meli.la/2Shymv5",
+   "preco": 16.0,
    "preco_de": 69.0,
-   "link_original": "https://www.mercadolivre.com.br/mindset-dweck-carol-s-objetiva-capa-mole/p/MLB19400652",
+   "link_original": "https://www.mercadolivre.com.br/gloss-fran-by-franciny-ehlke-liphoney-mel/up/MLBU2980829097",
    "marketplace": "ml",
    "veredito": "ok",
-   "topico": "livros",
-   "fonte": "https://t.me/ClubeKotas/51550"
+   "topico": "makes",
+   "fonte": "https://t.me/lobaopromo/221489"
   }
  ]
 }

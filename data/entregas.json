@@ -540,5 +540,16 @@
   "postou_em": "2026-12-07T14:58:44.450476-03:00",
   "itens": 1,
   "obs": "0 posts: unico item (Mindset) era ML sem acesso/meli.la"
+ },
+ {
+  "slot": "15:30",
+  "topicos": [
+   "makes"
+  ],
+  "rodada": 2,
+  "acionou_em": "2026-12-07T15:18:22.477275-03:00",
+  "comecou_em": null,
+  "postou_em": null,
+  "itens": 1
  }
 ]
