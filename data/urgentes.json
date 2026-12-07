@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T15:29:48.606962+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "FONEZINHO BOM PRA OUVIR A BOA 🎧",
-   "preco": 105.0,
-   "preco_de": 300.0,
-   "link_original": "https://www.mercadolivre.com.br/fone-de-ouvido-monster-open-ear-bluetooth-60-com-cancelamento-de-ruido-e-tws/p/MLB54070519",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220819"
-  },
-  {
-   "ts": "2026-12-06T15:34:03.289177+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "MEIA PRA SEMANA TODA 🧦",
-   "preco": 21.0,
-   "preco_de": 59.76,
-   "link_original": "https://www.mercadolivre.com.br/kit-6-pares-meia-esportiva-cano-medio-branca-treino-corrida/up/MLBU5994661905",
-   "marketplace": "ml",
-   "fonte": "https://t.me/lobaopromo/220823"
-  },
-  {
    "ts": "2026-12-06T15:46:12.565494+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "O POBRE CUIDA DA SUA SAÚDE",
@@ -999,6 +979,26 @@
    "link_original": "https://www.mercadolivre.com.br/kit-6-cuecas-masculino-slip-mash-de-algodao-macio-original/up/MLBU3890761616",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51594"
+  },
+  {
+   "ts": "2026-12-07T15:29:51.957618+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "PRAS LOBAS DA ACADEMIA 👚",
+   "preco": 37.2,
+   "preco_de": 171.28,
+   "link_original": "https://www.mercadolivre.com.br/kit-3-regata-academia-feminina-vestleg-tapa-bumbum-fitness/up/MLBU3850964410",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221506"
+  },
+  {
+   "ts": "2026-12-07T15:30:16.754203+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "TA DAAAADA A BOLSA PRO NOTEBOOK",
+   "preco": 38.0,
+   "preco_de": 99.0,
+   "link_original": "https://www.amazon.com.br/dp/B075Y73SDV",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/ClubeKotas/51600"
   }
  ]
 }
