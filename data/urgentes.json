@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:49:32.146043+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "OS VIZINHOS LÁ, CHORANDO",
-   "preco": 1126.0,
-   "preco_de": 2999.0,
-   "link_original": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/MLB38650498",
-   "marketplace": "ml",
-   "fonte": "https://t.me/ClubeKotas/51517"
-  },
-  {
-   "ts": "2026-12-06T14:53:20.338683+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TEM QUE TA DE OLHO NA PRESSÃO LEK",
-   "preco": 36.79,
-   "preco_de": 96.81,
-   "link_original": "https://www.mercadolivre.com.br/medidor-de-pressao-digital-uso-profissional-automatico-residencial-pressao-de-braco-bracadeira-pulso-manguito-ajustavel-memoria-leitura-portatil-pares/p/MLB65272812",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139824"
-  },
-  {
    "ts": "2026-12-06T14:53:21.364721+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "BRINQUEDO DE HOMEM",
@@ -999,6 +979,26 @@
    "link_original": "https://www.amazon.com.br/dp/B0BTHPGVWZ",
    "marketplace": "amazon",
    "fonte": "https://t.me/gatunopromos/140063"
+  },
+  {
+   "ts": "2026-12-07T13:57:15.113418+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "KIT NAS CAMISETAS TOP DE LINHA",
+   "preco": 170.0,
+   "preco_de": 499.0,
+   "link_original": "https://www.mercadolivre.com.br/kit-2-camisetas-aramis-basic-lisa/up/MLBU5896782207",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51575"
+  },
+  {
+   "ts": "2026-12-07T13:57:24.616169+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "UMA PÓLO BONITA E DE QUALIDADE",
+   "preco": 116.0,
+   "preco_de": 299.0,
+   "link_original": "https://www.mercadolivre.com.br/polo-masculina-reserva-regular-new-basic/up/MLBU3926957879",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51577"
   }
  ]
 }
