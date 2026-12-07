@@ -1,47 +1,21 @@
 {
- "gerado": "2026-12-07 11:11",
+ "gerado": "2026-12-07 17:15",
  "topico": "unhas",
  "thread": 22,
- "erros": 3,
+ "erros": 5,
  "candidatos": [
   {
-   "categoria": "esmalte",
-   "produto": "Esmalte Direto na Ferrugem 3,6L Brasilux – Alta Proteção | Máxima Aderência | Várias Cores",
-   "de": 197.14,
-   "por": 143.91,
-   "taxa": 27.0,
-   "loja": "Nossa Loja Tintas e Ferragens",
+   "categoria": "alicate de cuticula",
+   "produto": "Kit Alicate para Cutícula Mundial Classic 522C – com 5 Unidades",
+   "de": 165.08,
+   "por": 104.0,
+   "taxa": 37.0,
+   "loja": "Perfumaria Sumirê",
    "nota": "4.9",
-   "vendas": 1039,
-   "link_produto": "https://shopee.com.br/product/1425275679/23698224207",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mpdu8t0slwjp51",
+   "vendas": 717,
+   "link_produto": "https://shopee.com.br/product/1010974641/58216968351",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msa09cn7npjb10",
    "turno": "manha"
-  },
-  {
-   "categoria": "esmalte",
-   "produto": "Carrinho Auxiliar Suporte De Esmalte Estéticos Com Rodinhas Branco apoio suporte ideal inovador",
-   "de": 109.51,
-   "por": 75.56,
-   "taxa": 31.0,
-   "loja": "STORE AJL",
-   "nota": "4.8",
-   "vendas": 870,
-   "link_produto": "https://shopee.com.br/product/676690142/11286668990",
-   "imagem": "https://cf.shopee.com.br/file/1aa5caa6eba25981983598d86fbd6b19",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "lixa de unha",
-   "produto": "Removedor De Cutículas E Lixa Eletrônica Portátil Lixadeira Unha Elétrica Profissional",
-   "de": 39.16,
-   "por": 14.88,
-   "taxa": 62.0,
-   "loja": "ANA 1108  Loja Oficial",
-   "nota": "4.7",
-   "vendas": 2880,
-   "link_produto": "https://shopee.com.br/product/418205294/23697565475",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvt2e8sm1r1o8c",
-   "turno": "noite"
   }
  ]
 }
