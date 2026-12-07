@@ -20802,5 +20802,65 @@
   "de_fonte": "post",
   "topico_sugerido": "farmacia",
   "fonte": "https://t.me/gatunopromos/139969"
+ },
+ {
+  "ts": "2026-12-07T01:31:47.307838+00:00",
+  "message_id": null,
+  "titulo": "JA BEBI UNS 2 PACK DESSE",
+  "texto_original": "JA BEBI UNS 2 PACK DESSE\n\nPack de 6 un. Monster Ultra Zero 473ml\n- selecione Programe e Poupe (cancele quando quiser)\n\nde 62,94 por 48,55 à vista\nhttps://link.amazon/B0hVz5mSc",
+  "preco": 48.55,
+  "preco_de": 62.94,
+  "link_original": "https://www.amazon.com.br/Pack-Monster-Ultra-473ml-unidades/dp/B0CQD3CQHY",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 22.9% (de R$62.94 por R$48.55, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/pobres/46902"
+ },
+ {
+  "ts": "2026-12-07T01:31:49.366163+00:00",
+  "message_id": null,
+  "titulo": "PROTEÇÃO PRAS ESFERAS DO DRAGÃO 🩲",
+  "texto_original": "PROTEÇÃO PRAS ESFERAS DO DRAGÃO 🩲\n\nKit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra\n\n💵 De R$ 300 por R$ 122 (-59%)\n\n👉 https://meli.la/2Df4VJU",
+  "preco": 122.0,
+  "preco_de": 300.0,
+  "link_original": "https://www.mercadolivre.com.br/kit-4-cuecas-boxer-polo-wear-microfibra-poliamida-masculina/up/MLBU5949128167",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 59.3% (de R$300.00 por R$122.00, referencia: post)",
+   "preco na pagina confere com o post (R$122.54)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221052"
+ },
+ {
+  "ts": "2026-12-07T01:31:55.432367+00:00",
+  "message_id": null,
+  "titulo": "PELE SECA NÃO É ESTILO 🧴",
+  "texto_original": "PELE SECA NÃO É ESTILO 🧴\n\nGel Hidratante Facial Pele Plena Kokeshi para Tipo de Pele\n\n💵 De R$ 50 por R$ 19,63 (-61%)\n\n👉 https://meli.la/33wnysg",
+  "preco": 19.63,
+  "preco_de": 50.0,
+  "link_original": "https://www.mercadolivre.com.br/creme-gel-hidratante-facial-pele-plena-kokeshi-para-tipo-de-pele-com-rosa-mosqueta-e-oleo-de-girassol-ozonizado/p/MLB28957736",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 60.7% (de R$50.00 por R$19.63, referencia: post)",
+   "preco na pagina diverge do post (R$26.91 vs R$19.63): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/lobaopromo/221054"
  }
 ]
