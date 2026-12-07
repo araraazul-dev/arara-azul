@@ -23526,5 +23526,25 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221238"
+ },
+ {
+  "ts": "2026-12-07T11:08:00.161793+00:00",
+  "message_id": null,
+  "titulo": "PRA QUEM QUER IPHONE NOVO SEM VENDER O RIM",
+  "texto_original": "PRA QUEM QUER IPHONE NOVO SEM VENDER O RIM\n\n📱 Apple iPhone 16e 128GB\n💵 DE 3.999 | POR 3.035 no Pix ou 3.299 em até 12x sem juros\n\nPreto: https://amzlink.to/az0dXl18EXibP\nBranco: https://amzlink.to/az09xYGDKZY3B",
+  "preco": 3035.0,
+  "preco_de": 3999.0,
+  "link_original": "https://www.amazon.com.br/Apple-iPhone-16e-128-GB/dp/B0DXR7GNWJ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 24.1% (de R$3999.00 por R$3035.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221244"
  }
 ]
