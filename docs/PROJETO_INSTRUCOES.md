@@ -1,0 +1,47 @@
+# Projeto de promoções: instruções do projeto (documentador)
+
+Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a partir do que a Maitê pede. Última revisão: 07/12/2026 02h BRT.
+
+## Parte 1: grupos e validade (já roda)
+- Checa os grupos de promoção, a validade das promoções e reposta quando preciso.
+
+## Parte 2: especialistas (um robô por tópico)
+- Cada especialista rastreia só o seu nicho. Hoje só a API da Shopee; Amazon depois; Mercado Livre não terá.
+- Mandam o que acharam ao REVISOR, que posta no grupo se aprovado (ou rejeita).
+- A lista de produtos por tópico diz o que procurar (arroz, feijão, macarrão etc).
+- Sem filtro de marca em nenhum especialista. Só o organizador de mercado usa marcas.
+- Tópicos novos: viagens (21) e serviços (27) também têm especialista.
+
+## Parte 3: ORGANIZADOR
+- Organiza promoções dos grupos e dos especialistas.
+- Fura-fila: diferença absurda de preço (erro de preço) ou últimos produtos em super promoção. Posta na hora.
+- As demais entram na fila pelo cronograma de 3 turnos (manhã, tarde, noite).
+- 15 min antes do horário de cada categoria entrega a lista do que será postado nela (desde as 23:30 do dia anterior).
+- A cada 30 min organiza os links por categoria e manda ao agente só a lista da próxima categoria.
+- Com a lista, o agente recorta imagens, põe títulos e posta.
+
+## Parte 4: AVISOS
+- Avisa o agente quando há tarefa: a cada 15 min para gerar imagens.
+- 3x ao dia (horário sorteado todo dia) manda ler os grupos de promoção do WhatsApp: 5h-6h (noite), 11h-12h (manhã), 17h-18h (tarde).
+- Banco de imagens: reutilizar recortes corretos (produto repete).
+
+## NOTIFICAÇÕES (reações)
+- Fura-fila: reage com 🔥. 12h: 🔥 no post mais barato da manhã. 18h: 🔥 no de desconto mais agressivo da tarde (noite igual).
+- Mais de 30% de desconto em produto acima de R$10: ❤️‍🔥.
+- Problema: reação de bot talvez não valha, só a dela. Achar solução (ex: encaminhar ao onsinhabot).
+
+## RECAPS
+- 4 posts por dia: 12h (manhã, soma dos descontos), 18h (tarde), 0h (noite) e recap do dia.
+- Sábado 12h: recap da semana (quanto economizou).
+- Listas de supermercado fictícias (ela vai mandar): semanal, quinzenal, mensal. Recaps semanal, quinzenal e mensal usam essas listas.
+- Semestre (junho e dezembro): soma dos mensais. Dezembro: recap anual (12 listas).
+
+## DOCUMENTADOR
+- A cada 1h documenta aqui só as instruções de projeto (sem desabafo, sem curiosidade), por projeto.
+
+## Cronograma (BRT)
+5h carta do dia; 5h-6h tabela Zaffari/Panvel (randomizar); 6h bazar>farmácia>pets; 6h30 mercado; 7h domésticos; 7h30 eletrônicos; 8h esportes; 8h30 cosméticos; 9h livros; 9h30 makes; 10h grow>jardinagem; 10h30 serviços>hobbies; 11h viagens>camping>carros; 11h30 esotéricos>unhas>calçados>acessórios>moda. Às 12h e 18h repete (12h mercado>farmácia>pets; 12h30 bazar; demais iguais), até 23h30.
+
+## Regras gerais
+- Grátis: nenhuma API paga. Todo link postado é afiliado dela. Sem de/por real, não posta.
+- Não repostar; correção de foto só por edição.
