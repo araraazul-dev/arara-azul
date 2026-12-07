@@ -52,3 +52,4 @@ Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a p
 - Reações e todos os bots devem rodar no GitHub dela (nada em script local). Regra ❤️‍🔥: 30% de desconto até R$50, 50% acima. 🔥 em desconto >70% e no maior desconto do período.
 - Nunca antecipar o horário de postagem (nada de "fingir que postou na hora").
 - Especialistas devem usar o histórico de compras dela (Shopee e Mercado Livre) como base de gosto, sem custo e sem repostar. Falta o export dos pedidos.
+- Gatilhos autônomos: os crons do GitHub não disparam. src/maestro.py roda dentro da auto-cadeia do keepalive (10 min) e dispara organizador, avisos (após 00h05 BRT), reações (12h/18h/23:59) e especialistas (30 a 5 min antes do slot, um por vez), sem agente e sem custo.
