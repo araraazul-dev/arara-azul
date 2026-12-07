@@ -3326,7 +3326,15 @@
   "pobres/46967": "2026-12-07T15:33:31.907516+00:00",
   "pobres/46968": "2026-12-07T15:33:31.907517+00:00",
   "promonocontext/155430": "2026-12-07T15:33:31.907518+00:00",
-  "promonocontext/155431": "2026-12-07T15:33:31.907520+00:00"
+  "promonocontext/155431": "2026-12-07T15:33:31.907520+00:00",
+  "ClubeKotas/51604": "2026-12-07T15:37:30.449440+00:00",
+  "gatunopromos/140093": "2026-12-07T15:37:30.449454+00:00",
+  "lobaopromo/221517": "2026-12-07T15:37:30.449457+00:00",
+  "lobaopromo/221518": "2026-12-07T15:37:30.449458+00:00",
+  "lobaopromo/221519": "2026-12-07T15:37:30.449459+00:00",
+  "lobaopromo/221520": "2026-12-07T15:37:30.449461+00:00",
+  "lobaopromo/221521": "2026-12-07T15:37:30.449462+00:00",
+  "urubupromo/44934": "2026-12-07T15:37:30.449463+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -5269,7 +5277,12 @@
   "amazon.com.br|/Smart-TV-LG-LB650-2026/dp/B0H5F85BZC|987.00": "2026-12-07T15:35:16.699878+00:00",
   "amazon.com.br|/dp/B0DXMKMXCG|40.75": "2026-12-07T15:35:24.467061+00:00",
   "mercadolivre.com.br|/social/agenciarice/lists/c3e8264e-c140-4566-aa77-dd1ead996cb7|1469.00": "2026-12-07T15:35:34.766324+00:00",
-  "amzlinks.in|/B07Sp7fOr|?": "2026-12-07T15:35:57.332157+00:00"
+  "amzlinks.in|/B07Sp7fOr|?": "2026-12-07T15:35:57.332157+00:00",
+  "amazon.com.br|/dp/B0DBJHWC1Y|?": "2026-12-07T15:37:53.617166+00:00",
+  "mercadolivre.com.br|/social/agenciarice|93.00": "2026-12-07T15:38:18.191465+00:00",
+  "mercadolivre.com.br|/social/urubupromo|110.32": "2026-12-07T15:38:29.337087+00:00",
+  "mercadolivre.com.br|/social/agenciarice|392.00": "2026-12-07T15:39:12.474903+00:00",
+  "amazon.com.br|/dp/B094S8TXCT|66.39": "2026-12-07T15:39:21.469925+00:00"
  },
  "bootstrap_done": true
 }

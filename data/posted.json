@@ -32237,5 +32237,105 @@
   "de_fonte": null,
   "topico_sugerido": "bazar",
   "fonte": "https://t.me/ClubeKotas/51603"
+ },
+ {
+  "ts": "2026-12-07T15:38:03.776808+00:00",
+  "message_id": 1417,
+  "titulo": "PRA VOCÊ QUE VIVE FALANDO QUE VAI FAZER UM ARTESANATO 🔌",
+  "texto_original": "PRA VOCÊ QUE VIVE FALANDO QUE VAI FAZER UM ARTESANATO 🔌\n\nMicro Retífica Mondial 180W 220V Vermelho/Preto\n\n💵 R$ 321 (R$ 53 cada)\n🎟️ Resgate o cupom no anúncio\n\n👉 https://amzlink.to/az0kURhhVXVZV",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.amazon.com.br/dp/B0DBJHWC1Y",
+  "marketplace": "amazon",
+  "veredito": "reprovado",
+  "motivos": [
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221518"
+ },
+ {
+  "ts": "2026-12-07T15:38:18.191498+00:00",
+  "message_id": null,
+  "titulo": "3 CORES PRA ESCOLHER 👟",
+  "texto_original": "3 CORES PRA ESCOLHER 👟\n\nTênis Kappa Galaxy\n\n💵 De R$ 169 por R$ 93 (-45%)\n🎟️ Cupom: LOOKDODIA\n\n👉 https://meli.la/2cg6NDZ",
+  "preco": 93.0,
+  "preco_de": 169.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-feminino-academia-esportivo-caminhada-corrida/up/MLBU3934350661",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 45.0% (de R$169.00 por R$93.00, referencia: post)",
+   "preco na pagina diverge do post (R$141.99 vs R$93.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/lobaopromo/221519"
+ },
+ {
+  "ts": "2026-12-07T15:38:44.015455+00:00",
+  "message_id": 1418,
+  "titulo": "🥈JOGUE FORA SUAS CUECAS FURADAS",
+  "texto_original": "🥈JOGUE FORA SUAS CUECAS FURADAS\n\nKit 10 Cuecas Mash Boxer Original Masculino Algodão Atacado\n\n🎟 Cupom: MELI0R\npor 110,32 no pix\nhttps://meli.la/2pGv9zQ",
+  "preco": 110.32,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/kit-10-cuecas-boxer-zorba-algodao-sem-costura-box-masculina/up/MLBU3816515118",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$110.32 nao esta abaixo de nenhuma referencia (outros sites R$70-83, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina diverge do post (R$137.99 vs R$110.32): posta com o preco do canal, causa registrada",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/urubupromo/44934"
+ },
+ {
+  "ts": "2026-12-07T15:39:12.474936+00:00",
+  "message_id": null,
+  "titulo": "ESSE FILTRO DE TORNEIRA SEU NAO FILTRA MAIS NADA 🧴",
+  "texto_original": "ESSE FILTRO DE TORNEIRA SEU NAO FILTRA MAIS NADA 🧴\n\nPurificador de Água Consul\n\n💵 De R$ 559 por R$ 392 (-30%)\n🎟️ Cupom: OFERTATECHCASA\n\n👉 https://meli.la/2YTu7am",
+  "preco": 392.0,
+  "preco_de": 559.0,
+  "link_original": "https://www.mercadolivre.com.br/purificador-de-agua-consul-refrigerado-natural-e-gelada-com-protecao-antibacterias-bivolt-consul-branco-cpb34asvna/p/MLB23501697",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 29.9% (de R$559.00 por R$392.00, referencia: post)",
+   "preco na pagina abaixo do post (R$317.37): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/lobaopromo/221520"
+ },
+ {
+  "ts": "2026-12-07T15:39:21.469957+00:00",
+  "message_id": null,
+  "titulo": "PRA GUARDAR OS TEMPEROS",
+  "texto_original": "PRA GUARDAR OS TEMPEROS\n\n✅ Potes Herméticos com Tampa de Bambu Electrolux - 4 unidades\n\n🔥 DE 159 | POR 66,39\n🔗 https://amzn.divulgador.link/NMAS79Yo",
+  "preco": 66.39,
+  "preco_de": 159.0,
+  "link_original": "https://www.amazon.com.br/dp/B094S8TXCT",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 58.2% (de R$159.00 por R$66.39, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "bazar",
+  "fonte": "https://t.me/gatunopromos/140093"
  }
 ]
