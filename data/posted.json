@@ -20942,5 +20942,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/gatunopromos/139972"
+ },
+ {
+  "ts": "2026-12-07T01:58:04.427698+00:00",
+  "message_id": 692,
+  "titulo": "ATIVA OS CUPONS ANTES DE ENCHER O CARRINHO",
+  "texto_original": "ATIVA OS CUPONS ANTES DE ENCHER O CARRINHO\n\n🎟 Cupom AliExpress: R$ 12 OFF em compras acima de R$ 95\n- Resgate o cupom: TDP1\n\n🎟 Cupom AliExpress: R$ 25 OFF em compras acima de R$ 200\n- Resgate o cupom: TDP2\n\n🎟 Cupom AliExpress: R$ 45 OFF em compras acima de R$ 350\n- Resgate o cupom: TDP3\n\n🎟 Cupom AliExpress: R$ 95 OFF em compras acima de R$ 750\n- Resgate o cupom: TDP4\n\n🎟 Cupom AliExpress: R$ 180 OFF em compras acima de R$ 1.420\n- Resgate o cupom: TDP5\n\n🎟 Cupom AliExpress: R$ 260 OFF em compras acima de R$ 2.100\n- Resgate o cupom: TDP6\n\n🎟 Cupom AliExpress: R$ 340 OFF em compras acima de R$ 2\n\nhttps://s.click.aliexpress.com/e/_c2wv1XYD",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.aliexpress.com/item/1005011613713263.html?aff_fcid=1356eaa27c1747bd9894d742a03e80c8-1796608679835-01512-_c2wv1XYD&aff_fsk=_c2wv1XYD&aff_platform=api-new-link-generate&sk=_c2wv1XYD&aff_trace_key=1356eaa27c1747bd9894d742a03e80c8-1796608679835-01512-_c2wv1XYD&terminal_id=4f4db96d65c642d08a36a0f945ed7c6d&afSmartRedirect=y",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "loja fora da base conhecida (aliexpress.com)",
+   "desconto nao calculado no post: sem referencia (post, anuncio, tabelas, historico, outros sites)",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/lobaopromo/221060"
  }
 ]
