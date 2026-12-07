@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-07 07:06",
+ "gerado": "2026-12-07 13:07",
  "topico": "eletronicos",
  "thread": 20,
- "erros": 2,
+ "erros": 1,
  "candidatos": [
   {
    "categoria": "caixa de som bluetooth",
@@ -37,7 +37,7 @@
    "por": 2588.99,
    "taxa": 34.0,
    "loja": "TNTinfoLoja",
-   "nota": "5",
+   "nota": "4.9",
    "vendas": 998,
    "link_produto": "https://shopee.com.br/product/344381236/50801661798",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821d7-mh7w8c1tekg93a",
@@ -200,19 +200,6 @@
    "turno": "noite"
   },
   {
-   "categoria": "ssd",
-   "produto": "Computador Home Essential S, Intel Core i5, 8GB DE RAM, SSD 120GB, Completo com Monitor e Periféricos",
-   "de": 1522.63,
-   "por": 913.58,
-   "taxa": 40.0,
-   "loja": "Pichau",
-   "nota": "4.9",
-   "vendas": 207,
-   "link_produto": "https://shopee.com.br/product/627750190/22899492773",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mso4h5lze13891",
-   "turno": "manha"
-  },
-  {
    "categoria": "roteador wifi",
    "produto": "HUAWEI WiFi BE3 | Roteador | 3.6 Gpbs Dual-Band Wi-Fi 7 | Porta de 2.5 Gbps",
    "de": 889.19,
@@ -223,7 +210,7 @@
    "vendas": 69,
    "link_produto": "https://shopee.com.br/product/1494995608/23298324640",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me9rity3s54w1c",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "ssd",
@@ -236,7 +223,7 @@
    "vendas": 171,
    "link_produto": "https://shopee.com.br/product/1644527155/22794641465",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mgdtmx6nbf2k15",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -249,7 +236,7 @@
    "vendas": 39,
    "link_produto": "https://shopee.com.br/product/627750190/58266117353",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mru31heaenep5e",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -262,7 +249,7 @@
    "vendas": 2213,
    "link_produto": "https://shopee.com.br/product/344381236/51551740372",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821cy-mh9ayg1zfa4s4a",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "smartwatch",
@@ -275,7 +262,7 @@
    "vendas": 441,
    "link_produto": "https://shopee.com.br/product/1114645438/26682882775",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-msnhvmn82yo6f4",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "smartwatch",
@@ -288,6 +275,19 @@
    "vendas": 309,
    "link_produto": "https://shopee.com.br/product/1494995608/56559188991",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mu6byfiq0z5sb6",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Computador Home Essential S, Intel Core i5, 8GB DE RAM, SSD 120GB, Completo com Monitor e Periféricos",
+   "de": 1499.85,
+   "por": 1019.9,
+   "taxa": 32.0,
+   "loja": "Pichau",
+   "nota": "4.9",
+   "vendas": 207,
+   "link_produto": "https://shopee.com.br/product/627750190/22899492773",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mso4h5lze13891",
    "turno": "manha"
   },
   {
@@ -318,19 +318,6 @@
   },
   {
    "categoria": "ssd",
-   "produto": "PC Gamer Forge, Intel Core i5, HD Graphics, 16GB DE RAM, SSD 240GB, Fonte 500W",
-   "de": 1490.41,
-   "por": 1013.48,
-   "taxa": 32.0,
-   "loja": "Pichau",
-   "nota": "4.8",
-   "vendas": 149,
-   "link_produto": "https://shopee.com.br/product/627750190/58265896536",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mrq5kwn8pnnqca",
-   "turno": "manha"
-  },
-  {
-   "categoria": "ssd",
    "produto": "Notebook ASUS Vivobook Go 15 E1504FA AMD Ryzen 5 7520U 16GB Ram 512GB SSD Linux Tela 15,6\"LED NJ1288",
    "de": 3938.39,
    "por": 3505.17,
@@ -340,7 +327,7 @@
    "vendas": 119,
    "link_produto": "https://shopee.com.br/product/1644527155/22994626012",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mgdsby78ym165e",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "ssd",
@@ -353,7 +340,7 @@
    "vendas": 227,
    "link_produto": "https://shopee.com.br/product/627750190/58260944241",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yv-mofhna52latr0d",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -366,7 +353,7 @@
    "vendas": 174,
    "link_produto": "https://shopee.com.br/product/1494297971/18198179258",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ng9ispjn5ub3",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "ssd",
@@ -379,7 +366,7 @@
    "vendas": 171,
    "link_produto": "https://shopee.com.br/product/1644527155/22799142917",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mgdtoxcdtlou45",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "roteador wifi",
@@ -392,7 +379,7 @@
    "vendas": 50,
    "link_produto": "https://shopee.com.br/product/1719323300/58254788627",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke5icsudzpfad",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "smartwatch",
@@ -405,7 +392,7 @@
    "vendas": 2190,
    "link_produto": "https://shopee.com.br/product/1114645438/44213872297",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-msjcgt0pai9we6",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "ssd",
@@ -418,7 +405,7 @@
    "vendas": 413,
    "link_produto": "https://shopee.com.br/product/627750190/58265892092",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mrq5lg2s5f5wc2",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "ssd",
@@ -431,7 +418,7 @@
    "vendas": 233,
    "link_produto": "https://shopee.com.br/product/627750190/58215729785",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259v-mrkm4u3m7kzr10",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -444,7 +431,7 @@
    "vendas": 34,
    "link_produto": "https://shopee.com.br/product/1001075556/22694199345",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbyqp5fjb3vd31",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "ssd",
@@ -457,7 +444,7 @@
    "vendas": 56,
    "link_produto": "https://shopee.com.br/product/627750190/58213922919",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258y-mqf3uikftogd20",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "roteador wifi",
@@ -470,7 +457,7 @@
    "vendas": 2552,
    "link_produto": "https://shopee.com.br/product/1494995608/18398161750",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me9rity3qqkg1d",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -483,6 +470,19 @@
    "vendas": 112,
    "link_produto": "https://shopee.com.br/product/1644527155/23994620823",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mgds233d4k5l9d",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, Intel Core i5, HD Graphics, 16GB DE RAM, SSD 240GB, Fonte 500W",
+   "de": 1477.09,
+   "por": 1166.9,
+   "taxa": 21.0,
+   "loja": "Pichau",
+   "nota": "4.8",
+   "vendas": 149,
+   "link_produto": "https://shopee.com.br/product/627750190/58265896536",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mrq5kwn8pnnqca",
    "turno": "manha"
   },
   {
