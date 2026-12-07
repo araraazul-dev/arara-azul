@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-07 12:07",
+ "gerado": "2026-12-07 18:12",
  "topico": "pets",
  "thread": 17,
- "erros": 4,
+ "erros": 1,
  "candidatos": [
   {
    "categoria": "racao para gato",
@@ -12,7 +12,7 @@
    "taxa": 46.0,
    "loja": "GP ECOMMERCE.",
    "nota": "4.9",
-   "vendas": 648,
+   "vendas": 651,
    "link_produto": "https://shopee.com.br/product/442964228/23796653237",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma0b3lbc0it5d0",
    "turno": "manha"
@@ -25,7 +25,7 @@
    "taxa": 51.0,
    "loja": "GP ECOMMERCE.",
    "nota": "4.9",
-   "vendas": 316,
+   "vendas": 322,
    "link_produto": "https://shopee.com.br/product/442964228/22392157753",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly5iemxirn7kb1",
    "turno": "tarde"
@@ -38,7 +38,7 @@
    "taxa": 46.0,
    "loja": "GP ECOMMERCE.",
    "nota": "4.9",
-   "vendas": 434,
+   "vendas": 429,
    "link_produto": "https://shopee.com.br/product/442964228/22392157760",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0knrwomgas8b",
    "turno": "noite"
@@ -51,22 +51,22 @@
    "taxa": 51.0,
    "loja": "GP ECOMMERCE.",
    "nota": "4.9",
-   "vendas": 689,
+   "vendas": 683,
    "link_produto": "https://shopee.com.br/product/442964228/22392157748",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0knrwoe0w475",
    "turno": "manha"
   },
   {
-   "categoria": "racao para gato",
-   "produto": "Ração pra Gatos Adultos sabor Carne 10.1kg Golden",
-   "de": 203.43,
-   "por": 117.99,
-   "taxa": 42.0,
-   "loja": "Chegô",
-   "nota": "5",
-   "vendas": 658,
-   "link_produto": "https://shopee.com.br/product/1248266601/23999131063",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ms6161riceth2d",
+   "categoria": "petisco para cachorro",
+   "produto": "Kit 2 Petisco Para Gatos ChuChups Cream Pote Sortido com 24 Tubos",
+   "de": 225.24,
+   "por": 112.62,
+   "taxa": 50.0,
+   "loja": "mypetone",
+   "nota": "4.9",
+   "vendas": 227,
+   "link_produto": "https://shopee.com.br/product/290073877/41324335720",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ar-mfv4o9hzx3pr4c",
    "turno": "tarde"
   },
   {
@@ -77,23 +77,10 @@
    "taxa": 35.0,
    "loja": "LeluPets",
    "nota": "4.9",
-   "vendas": 2219,
+   "vendas": 2180,
    "link_produto": "https://shopee.com.br/product/293152127/20030133399",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1ybjv489gm76a",
    "turno": "noite"
-  },
-  {
-   "categoria": "racao para gato",
-   "produto": "Ração Whiskas 10Kg Ração Gato Castrado Adulto 1+ Sabor Carne Ração para Gatos Castrados 10kg",
-   "de": 212.95,
-   "por": 129.9,
-   "taxa": 39.0,
-   "loja": "Marcinho PET",
-   "nota": "5",
-   "vendas": 553,
-   "link_produto": "https://shopee.com.br/product/1194006916/23092864059",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rce1-ltb3ak2s3bptf9",
-   "turno": "manha"
   },
   {
    "categoria": "racao para gato",
@@ -103,10 +90,10 @@
    "taxa": 34.0,
    "loja": "Chegô",
    "nota": "4.9",
-   "vendas": 641,
+   "vendas": 629,
    "link_produto": "https://shopee.com.br/product/1248266601/22199173113",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821eo-mh9719ent5hkf5",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "cama pet",
@@ -116,10 +103,10 @@
    "taxa": 67.0,
    "loja": "mypetone",
    "nota": "4.8",
-   "vendas": 1403,
+   "vendas": 1369,
    "link_produto": "https://shopee.com.br/product/290073877/23694409684",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mer8eca2wg7576",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "racao para gato",
@@ -129,10 +116,10 @@
    "taxa": 36.0,
    "loja": "LeluPets",
    "nota": "4.9",
-   "vendas": 2213,
+   "vendas": 2179,
    "link_produto": "https://shopee.com.br/product/293152127/22393210542",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxy-lyp80d99dpwa3a",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "racao para cachorro",
@@ -142,10 +129,10 @@
    "taxa": 41.0,
    "loja": "PORTAL PET AGRO LTDA ME",
    "nota": "4.9",
-   "vendas": 265,
+   "vendas": 263,
    "link_produto": "https://shopee.com.br/product/464043565/23820180033",
    "imagem": "https://cf.shopee.com.br/file/br-11134201-23010-vnqeblpvjsmvdc",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "racao para cachorro",
@@ -155,10 +142,10 @@
    "taxa": 36.0,
    "loja": "Chegô",
    "nota": "5",
-   "vendas": 1788,
+   "vendas": 1768,
    "link_produto": "https://shopee.com.br/product/1248266601/18398355263",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259k-mg5l2f32aex893",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "racao para gato",
@@ -168,10 +155,10 @@
    "taxa": 32.0,
    "loja": "mypetone",
    "nota": "4.9",
-   "vendas": 3257,
+   "vendas": 3196,
    "link_produto": "https://shopee.com.br/product/290073877/22298591472",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratw-mao7j6757dvnee",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "racao para cachorro",
@@ -181,10 +168,10 @@
    "taxa": 41.0,
    "loja": "MANADA ANIMAL COMÉRCIO",
    "nota": "4.9",
-   "vendas": 367,
+   "vendas": 361,
    "link_produto": "https://shopee.com.br/product/1009890604/23194864251",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zo-ml6bew40s1sfb1",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "racao para cachorro",
@@ -194,10 +181,10 @@
    "taxa": 48.0,
    "loja": "GP ECOMMERCE.",
    "nota": "5",
-   "vendas": 516,
+   "vendas": 521,
    "link_produto": "https://shopee.com.br/product/442964228/23792156625",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0kv74hdg5jf1",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "racao para gato",
@@ -207,9 +194,22 @@
    "taxa": 48.0,
    "loja": "mypetone",
    "nota": "5",
-   "vendas": 805,
+   "vendas": 812,
    "link_produto": "https://shopee.com.br/product/290073877/28242972451",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mfv4ev86uh3fab",
+   "turno": "noite"
+  },
+  {
+   "categoria": "racao para gato",
+   "produto": "Ração Whiskas 10Kg Ração Gato Castrado Adulto 1+ Sabor Carne Ração para Gatos Castrados 10kg",
+   "de": 213.2,
+   "por": 159.9,
+   "taxa": 25.0,
+   "loja": "Marcinho PET",
+   "nota": "5",
+   "vendas": 523,
+   "link_produto": "https://shopee.com.br/product/1194006916/23092864059",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rce1-ltb3ak2s3bptf9",
    "turno": "manha"
   },
   {
@@ -220,22 +220,22 @@
    "taxa": 52.0,
    "loja": "ESPAÇO DE BICHO",
    "nota": "4.9",
-   "vendas": 1546,
+   "vendas": 1573,
    "link_produto": "https://shopee.com.br/product/823664460/23294747653",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mial9m3i30n5ef",
    "turno": "tarde"
   },
   {
-   "categoria": "racao para cachorro",
-   "produto": "Ração Special Dog Carne Plus Adulto Premium 15 kg",
-   "de": 166.65,
-   "por": 114.99,
-   "taxa": 31.0,
-   "loja": "PORTAL PET AGRO LTDA ME",
+   "categoria": "petisco para cachorro",
+   "produto": "Premier Vitta Natural 15kg Cães Adultos Porte Pequeno Carne",
+   "de": 175.22,
+   "por": 126.16,
+   "taxa": 28.0,
+   "loja": "mypetone",
    "nota": "4.9",
-   "vendas": 424,
-   "link_produto": "https://shopee.com.br/product/464043565/16992281628",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-li7njywzzz913e",
+   "vendas": 113,
+   "link_produto": "https://shopee.com.br/product/290073877/54406745711",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mlfbh8fcs8w632",
    "turno": "noite"
   },
   {
@@ -246,7 +246,7 @@
    "taxa": 29.0,
    "loja": "LeluPets",
    "nota": "4.9",
-   "vendas": 348,
+   "vendas": 330,
    "link_produto": "https://shopee.com.br/product/293152127/23993189785",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpmlvjcedgqp17",
    "turno": "manha"
@@ -259,7 +259,7 @@
    "taxa": 42.0,
    "loja": "mypetone",
    "nota": "4.8",
-   "vendas": 1782,
+   "vendas": 1805,
    "link_produto": "https://shopee.com.br/product/290073877/22694420249",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mermfwmoidc342",
    "turno": "tarde"
@@ -272,7 +272,7 @@
    "taxa": 58.0,
    "loja": "LeluPets",
    "nota": "4.8",
-   "vendas": 1308,
+   "vendas": 1301,
    "link_produto": "https://shopee.com.br/product/293152127/23097899234",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyx-m0w2wg7zdcxc62",
    "turno": "noite"
@@ -285,10 +285,23 @@
    "taxa": 23.0,
    "loja": "Popular Pet",
    "nota": "4.9",
-   "vendas": 1107,
+   "vendas": 1086,
    "link_produto": "https://shopee.com.br/product/398944029/13746319989",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mqlzlrycnj0gf0",
    "turno": "manha"
+  },
+  {
+   "categoria": "racao para gato",
+   "produto": "Ração pra Gatos Adultos sabor Carne 10.1kg Golden",
+   "de": 203.83,
+   "por": 158.99,
+   "taxa": 22.0,
+   "loja": "Chegô",
+   "nota": "5",
+   "vendas": 616,
+   "link_produto": "https://shopee.com.br/product/1248266601/23999131063",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ms6161riceth2d",
+   "turno": "tarde"
   },
   {
    "categoria": "racao para cachorro",
@@ -298,22 +311,9 @@
    "taxa": 32.0,
    "loja": "PORTAL PET AGRO LTDA ME",
    "nota": "4.9",
-   "vendas": 248,
+   "vendas": 254,
    "link_produto": "https://shopee.com.br/product/464043565/17492293269",
    "imagem": "https://cf.shopee.com.br/file/br-11134201-23010-atp1x3j4jsmvc9",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "cama pet",
-   "produto": "Kadi Areia Biodegradável Grãos Fino Gato 4kg Milho Mandioca 4 kg Cat Gatos Grao Finos Bio Verde",
-   "de": 72.42,
-   "por": 28.97,
-   "taxa": 60.0,
-   "loja": "MANADA ANIMAL",
-   "nota": "4.8",
-   "vendas": 1156,
-   "link_produto": "https://shopee.com.br/product/450664666/19098264765",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcm5momkwshe16",
    "turno": "noite"
   },
   {
@@ -324,7 +324,7 @@
    "taxa": 54.0,
    "loja": "LeluPets",
    "nota": "5",
-   "vendas": 20275,
+   "vendas": 20311,
    "link_produto": "https://shopee.com.br/product/293152127/45054396139",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqce0aqfsikhfd",
    "turno": "manha"
@@ -337,7 +337,7 @@
    "taxa": 51.0,
    "loja": "LeluPets",
    "nota": "5",
-   "vendas": 1724,
+   "vendas": 1750,
    "link_produto": "https://shopee.com.br/product/293152127/57404370857",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ms2v0d0gl9mu9c",
    "turno": "tarde"
@@ -350,10 +350,23 @@
    "taxa": 25.0,
    "loja": "mypetone",
    "nota": "4.9",
-   "vendas": 493,
+   "vendas": 476,
    "link_produto": "https://shopee.com.br/product/290073877/49469749208",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mumh6rb553wh4a",
    "turno": "noite"
+  },
+  {
+   "categoria": "cama pet",
+   "produto": "Kadi Areia Biodegradável Grãos Fino Gato 4kg Milho Mandioca 4 kg Cat Gatos Grao Finos Bio Verde",
+   "de": 73.7,
+   "por": 34.64,
+   "taxa": 53.0,
+   "loja": "MANADA ANIMAL",
+   "nota": "4.8",
+   "vendas": 1152,
+   "link_produto": "https://shopee.com.br/product/450664666/19098264765",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcm5momkwshe16",
+   "turno": "manha"
   },
   {
    "categoria": "racao para gato",
@@ -363,22 +376,9 @@
    "taxa": 19.0,
    "loja": "Marcinho PET",
    "nota": "4.9",
-   "vendas": 589,
+   "vendas": 566,
    "link_produto": "https://shopee.com.br/product/1194006916/22593058408",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd72-lvt04eugw3tpbe",
-   "turno": "manha"
-  },
-  {
-   "categoria": "racao para gato",
-   "produto": "Ração Golden Para Gatos Adultos Castrados Sabor Carne 10,1kg",
-   "de": 184.99,
-   "por": 147.99,
-   "taxa": 20.0,
-   "loja": "Popular Pet",
-   "nota": "5",
-   "vendas": 699,
-   "link_produto": "https://shopee.com.br/product/398944029/12546336563",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mrqcw2j2dafbb6",
    "turno": "tarde"
   },
   {
@@ -389,7 +389,7 @@
    "taxa": 30.0,
    "loja": "Chegô",
    "nota": "5",
-   "vendas": 377,
+   "vendas": 369,
    "link_produto": "https://shopee.com.br/product/1248266601/58200607028",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-ms648kxn5udh73",
    "turno": "noite"
@@ -415,7 +415,7 @@
    "taxa": 37.0,
    "loja": "Pet Charm",
    "nota": "4.7",
-   "vendas": 58,
+   "vendas": 57,
    "link_produto": "https://shopee.com.br/product/908280603/50106219958",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260l-mkr9qvlsbzeqd4",
    "turno": "tarde"
@@ -428,10 +428,23 @@
    "taxa": 28.0,
    "loja": "Popular Pet",
    "nota": "4.9",
-   "vendas": 1464,
+   "vendas": 1453,
    "link_produto": "https://shopee.com.br/product/398944029/14604313620",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m67cbhbc6hmaf0",
    "turno": "noite"
+  },
+  {
+   "categoria": "racao para gato",
+   "produto": "Ração Golden Para Gatos Adultos Castrados Sabor Carne 10,1kg",
+   "de": 182.8,
+   "por": 149.9,
+   "taxa": 18.0,
+   "loja": "Popular Pet",
+   "nota": "5",
+   "vendas": 676,
+   "link_produto": "https://shopee.com.br/product/398944029/12546336563",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mrqcw2j2dafbb6",
+   "turno": "manha"
   },
   {
    "categoria": "racao para cachorro",
@@ -441,22 +454,9 @@
    "taxa": 27.0,
    "loja": "Chegô",
    "nota": "4.9",
-   "vendas": 360,
+   "vendas": 362,
    "link_produto": "https://shopee.com.br/product/1248266601/22899050359",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mg5jztkdrd3g2a",
-   "turno": "manha"
-  },
-  {
-   "categoria": "racao para cachorro",
-   "produto": "Ração Magnus Todo Dia Pequeno Porte Carne e Frango 10,1kg",
-   "de": 111.1,
-   "por": 79.99,
-   "taxa": 28.0,
-   "loja": "Popular Pet",
-   "nota": "4.9",
-   "vendas": 567,
-   "link_produto": "https://shopee.com.br/product/398944029/28729347835",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6e-m79pwydoeqp80d",
    "turno": "tarde"
   },
   {
@@ -467,7 +467,7 @@
    "taxa": 40.0,
    "loja": "Popular Pet",
    "nota": "5",
-   "vendas": 1460,
+   "vendas": 1484,
    "link_produto": "https://shopee.com.br/product/398944029/22202389512",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1plzu4dymmgae",
    "turno": "noite"
@@ -480,7 +480,7 @@
    "taxa": 17.0,
    "loja": "Popular Pet",
    "nota": "5",
-   "vendas": 1746,
+   "vendas": 1742,
    "link_produto": "https://shopee.com.br/product/398944029/12746344833",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mrlxqq5kmmmc2d",
    "turno": "manha"
@@ -493,7 +493,7 @@
    "taxa": 39.0,
    "loja": "Popular Pet",
    "nota": "5",
-   "vendas": 598,
+   "vendas": 599,
    "link_produto": "https://shopee.com.br/product/398944029/18947452690",
    "imagem": "https://cf.shopee.com.br/file/fc22509af54408245862ebb98ba58433",
    "turno": "tarde"
@@ -506,7 +506,7 @@
    "taxa": 48.0,
    "loja": "Marcinho PET",
    "nota": "5",
-   "vendas": 5443,
+   "vendas": 5580,
    "link_produto": "https://shopee.com.br/product/1194006916/22893283679",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mut4i4hfcjczb9",
    "turno": "noite"
@@ -519,7 +519,7 @@
    "taxa": 53.0,
    "loja": "Pet Charm",
    "nota": "4.7",
-   "vendas": 617,
+   "vendas": 609,
    "link_produto": "https://shopee.com.br/product/908280603/46005963779",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mstqcixcpjpg90",
    "turno": "manha"
