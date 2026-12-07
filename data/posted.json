@@ -23686,5 +23686,25 @@
   "de_fonte": null,
   "topico_sugerido": "bazar",
   "fonte": "https://t.me/urubupromo/44916"
+ },
+ {
+  "ts": "2026-12-07T11:22:21.109761+00:00",
+  "message_id": null,
+  "titulo": "Tênis Adidas Supernova Stride 2",
+  "texto_original": "Tênis Adidas Supernova Stride 2\n\nDe R$ 800 Por R$ 454 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2N5tVE7",
+  "preco": 454.0,
+  "preco_de": 800.0,
+  "link_original": "https://www.mercadolivre.com.br/tenis-adidas-supernova-stride-2-corrida-macio-leve-aderente/up/MLBU4528746363",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 43.2% (de R$800.00 por R$454.00, referencia: post)",
+   "preco na pagina abaixo do post (R$254.91): melhor ainda"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/promonocontext/155130"
  }
 ]
