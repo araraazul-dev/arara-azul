@@ -27561,5 +27561,65 @@
   "de_fonte": "post",
   "topico_sugerido": "mercado",
   "fonte": "https://t.me/ClubeKotas/51557"
+ },
+ {
+  "ts": "2026-12-07T13:02:26.552735+00:00",
+  "message_id": 1241,
+  "titulo": "SUA COZINHA VAI FICAR LINDA",
+  "texto_original": "SUA COZINHA VAI FICAR LINDA\n\n🧊 Geladeira Frost Free Electrolux 3 Portas Inverter 596L\n\n🔥 POR 6.049,00 em 10x\n🎟 CUPOM: OFERTATECHCASA\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1hXYJ2Z\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 6049.0,
+  "preco_de": null,
+  "link_original": "https://www.mercadolivre.com.br/geladeira-frost-free-electrolux-3-portas-inverter-596l-im8b/up/MLBU6012338079",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$6049.00 nao esta abaixo de nenhuma referencia (outros sites R$2799-3999, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina diverge do post (R$6740.53 vs R$6049.00): posta com o preco do canal, causa registrada",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51558"
+ },
+ {
+  "ts": "2026-12-07T13:02:29.694936+00:00",
+  "message_id": null,
+  "titulo": "Perfume Lacoste L.12.12 Blanc EDT 175ml",
+  "texto_original": "Perfume Lacoste L.12.12 Blanc EDT 175ml\n\nDe R$ 499 Por R$ 294 💵\n\nPRA CHEGAR NO VALOR:\n- oferta exclusiva no APP\n- use o cupom: CURTENATAL 📌\n- desconto na finalização\n\nLoja na Amazon:\nhttps://amazn.pro/r/Q7KnBW",
+  "preco": 294.0,
+  "preco_de": 893.07,
+  "link_original": "https://www.amazon.com.br/LACOSTE-L1212-BLANC-EDT-175ML/dp/B0CQ31ZMWQ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 67.1% (de R$893.07 por R$294.00, referencia: outros sites R$893-1077)"
+  ],
+  "de_fonte": "outros sites R$893-1077",
+  "topico_sugerido": "cosmeticos",
+  "fonte": "https://t.me/promonocontext/155254"
+ },
+ {
+  "ts": "2026-12-07T13:02:30.845323+00:00",
+  "message_id": null,
+  "titulo": "UMA ÓTIMA REDE DE APOIO",
+  "texto_original": "UMA ÓTIMA REDE DE APOIO\n\n🤩 Cadeira De Descanso Bebê Musical Funtime Belle Cinza Maxi Baby\n\n😵 De: R$ 367\n🤑 Por: R$ 149 no Pix\n🎟️ CUPOM: HORADABRINCADEIRA\n\n⭐️Anúncio | ML\n🔗 https://meli.la/1sD74FZ\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 149.0,
+  "preco_de": 367.0,
+  "link_original": "https://www.mercadolivre.com.br/cadeira-de-descanso-bebe-musical-funtime-belle-cinza-maxi-baby/p/MLB58712927",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 59.4% (de R$367.00 por R$149.00, referencia: post)",
+   "preco na pagina diverge do post (R$169.91 vs R$149.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "general",
+  "fonte": "https://t.me/ClubeKotas/51559"
  }
 ]

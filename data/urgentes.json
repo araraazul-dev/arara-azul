@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:04:04.160667+00:00",
-   "message_id": null,
-   "titulo": "BOTA UMA DESSA NO SEU QUARTO ",
-   "texto_original": "BOTA UMA DESSA NO SEU QUARTO \n\n📺 Smart Tv Aoc 32\" Roku Tv\n\n🔥 DE 2.054 | POR 792,39 no Pix\n🎟 CUPOM: PROMOTECH\n\n🔗 https://meli.la/22Tpo6u",
-   "preco": 792.39,
-   "preco_de": 2054.0,
-   "link_original": "https://www.mercadolivre.com.br/smart-tv-aoc-32-roku-32s515578g/p/MLB60728265",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "eletronicos",
-   "fonte": "https://t.me/gatunopromos/139806",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T11:04:08.418640-03:00"
-  },
-  {
    "ts": "2026-12-06T14:04:06.178367+00:00",
    "message_id": null,
    "titulo": "TV NOVA NO QUARTO E ZERO DESCULPA PRA LEVANTAR 🖥️",
@@ -1034,6 +1019,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-masculino-break-start-adidas/up/MLBU3950197206",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155250"
+  },
+  {
+   "ts": "2026-12-07T13:02:29.694106+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Perfume Lacoste L.12.12 Blanc EDT 175ml",
+   "preco": 294.0,
+   "preco_de": 893.07,
+   "link_original": "https://www.amazon.com.br/LACOSTE-L1212-BLANC-EDT-175ML/dp/B0CQ31ZMWQ",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/promonocontext/155254"
   }
  ]
 }
