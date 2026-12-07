@@ -2600,7 +2600,18 @@
   "promonocontext/155142": "2026-12-07T11:35:25.772856+00:00",
   "promonocontext/155143": "2026-12-07T11:35:25.772859+00:00",
   "promonocontext/155144": "2026-12-07T11:38:22.538417+00:00",
-  "promonocontext/155145": "2026-12-07T11:38:22.538432+00:00"
+  "promonocontext/155145": "2026-12-07T11:38:22.538432+00:00",
+  "gatunopromos/140027": "2026-12-07T11:42:44.351378+00:00",
+  "gatunopromos/140028": "2026-12-07T11:42:44.351392+00:00",
+  "lobaopromo/221257": "2026-12-07T11:42:44.351395+00:00",
+  "lobaopromo/221258": "2026-12-07T11:42:44.351399+00:00",
+  "pobres/46917": "2026-12-07T11:42:44.351401+00:00",
+  "promonocontext/155146": "2026-12-07T11:42:44.351402+00:00",
+  "promonocontext/155147": "2026-12-07T11:42:44.351404+00:00",
+  "promonocontext/155148": "2026-12-07T11:42:44.351405+00:00",
+  "promonocontext/155149": "2026-12-07T11:42:44.351406+00:00",
+  "promonocontext/155150": "2026-12-07T11:42:44.351408+00:00",
+  "promonocontext/155151": "2026-12-07T11:42:44.351409+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4126,7 +4137,14 @@
   "mercadolivre.com.br|/social/ofcprominho|32.00": "2026-12-07T11:34:07.283353+00:00",
   "amazon.com.br|/dp/B0CX5DHV4Q|129.89": "2026-12-07T11:34:36.433120+00:00",
   "amazon.com.br|/dp/B0CX5DHV4Q|129.00": "2026-12-07T11:35:32.206480+00:00",
-  "mercadolivre.com.br|/social/ofcprominho|88.00": "2026-12-07T11:38:26.109891+00:00"
+  "mercadolivre.com.br|/social/ofcprominho|88.00": "2026-12-07T11:38:26.109891+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|461.00": "2026-12-07T11:42:47.770286+00:00",
+  "amazon.com.br|/Ra%C3%A7%C3%A3o-%C3%9Amida-Whiskas-Frango-Adultos/dp/B0F96F3CXL|44.05": "2026-12-07T11:42:49.871512+00:00",
+  "amazon.com.br|/dp/B0FDBJZ8DF|120.90": "2026-12-07T11:42:53.646102+00:00",
+  "amazon.com.br|/dp/B00T5AVD0C|80.00": "2026-12-07T11:42:57.810655+00:00",
+  "amazon.com.br|/dp/B0FDBJZ8DF|120.00": "2026-12-07T11:42:59.581035+00:00",
+  "shopee.com.br|/opaanlp/408653169/23615780781|?": "2026-12-07T11:43:00.293083+00:00",
+  "amazon.com.br|/dp/B0719S9TPB|203.00": "2026-12-07T11:43:08.848455+00:00"
  },
  "bootstrap_done": true
 }

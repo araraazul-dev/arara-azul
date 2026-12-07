@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T12:33:35.461692+00:00",
-   "message_id": null,
-   "titulo": "FORTALECER ESSAS MADEIXAS",
-   "texto_original": "FORTALECER ESSAS MADEIXAS\n\n🧴 Máscara Reconstrutora Intensiva 300g Amend Complete Repair\n\n🔥 DE 69 | POR 26,91\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/vnVBvy6J",
-   "preco": 26.91,
-   "preco_de": 69.0,
-   "link_original": "https://www.amazon.com.br/Reconstrutora-Intensiva-Complete-Repair-Amend/dp/B0713TJNJ5",
-   "marketplace": "amazon",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/gatunopromos/139774",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T09:33:37.534772-03:00"
-  },
-  {
    "ts": "2026-12-06T12:40:55.661749+00:00",
    "message_id": null,
    "titulo": "SOM DE QUALIDADE E AINDA VEM DESPERTADOR JUNTO 🔊",
@@ -1119,6 +1104,16 @@
    "link_original": "https://www.mercadolivre.com.br/tenis-puma-suede-xl-skatista-academia-treino-macio-envio-ful/up/MLBU5592296397",
    "marketplace": "ml",
    "fonte": "https://t.me/promonocontext/155137"
+  },
+  {
+   "ts": "2026-12-07T11:43:08.848863+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Perfume Armani Beauty Stronger With You EDT 50ml",
+   "preco": 203.0,
+   "preco_de": 549.0,
+   "link_original": "https://www.amazon.com.br/dp/B0719S9TPB",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/promonocontext/155151"
   }
  ]
 }
