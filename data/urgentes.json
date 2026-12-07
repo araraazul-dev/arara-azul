@@ -1,16 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T14:34:02.671844+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "PROS HOMENS CHIQUES",
-   "preco": 43.0,
-   "preco_de": 129.0,
-   "link_original": "https://www.mercadolivre.com.br/bermuda-masculina-plus-size-50-a-56-algodao-sarja-jeans-full/up/MLBU3850712047",
-   "marketplace": "ml",
-   "fonte": "https://t.me/ClubeKotas/51500"
-  },
-  {
    "ts": "2026-12-06T14:34:29.405132+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "REGULAR O PH DO CABELÃO",
@@ -999,6 +989,16 @@
    "link_original": "https://www.mercadolivre.com.br/mixer-oster-processador-versatil-black-3-em-1/up/MLBU2799703975",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221411"
+  },
+  {
+   "ts": "2026-12-07T13:30:31.629893+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "AJUDA DEMAIS PRA QUEM TREINA ⌚️",
+   "preco": 144.0,
+   "preco_de": 559.0,
+   "link_original": "https://www.mercadolivre.com.br/relogio-smartwatch-w11-pro-mini-42mm-amoled-gps-nfc-whatsapp/up/MLBU5308390148",
+   "marketplace": "ml",
+   "fonte": "https://t.me/lobaopromo/221413"
   }
  ]
 }
