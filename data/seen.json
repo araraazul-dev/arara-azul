@@ -2582,7 +2582,9 @@
   "promonocontext/155133": "2026-12-07T11:25:15.510958+00:00",
   "promonocontext/155134": "2026-12-07T11:25:15.510959+00:00",
   "gatunopromos/140023": "2026-12-07T11:26:42.955882+00:00",
-  "promonocontext/155135": "2026-12-07T11:26:42.955894+00:00"
+  "promonocontext/155135": "2026-12-07T11:26:42.955894+00:00",
+  "lobaopromo/221253": "2026-12-07T11:27:23.599411+00:00",
+  "promonocontext/155136": "2026-12-07T11:27:23.599423+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4098,7 +4100,8 @@
   "mercadolivre.com.br|/social/gatuna|27.99": "2026-12-07T11:25:20.207855+00:00",
   "mercadolivre.com.br|/social/agenciarice|27.99": "2026-12-07T11:25:21.820581+00:00",
   "amazon.com.br|/M%C3%A1scara-Capilar-Morte-S%C3%BAbita-Anos/dp/B0H6GJ48BP|45.98": "2026-12-07T11:25:25.102095+00:00",
-  "mercadolivre.com.br|/social/gatuna|359.91": "2026-12-07T11:26:46.309754+00:00"
+  "mercadolivre.com.br|/social/gatuna|359.91": "2026-12-07T11:26:46.309754+00:00",
+  "mercadolivre.com.br|/social/agenciarice|359.91": "2026-12-07T11:27:27.329327+00:00"
  },
  "bootstrap_done": true
 }
