@@ -3038,7 +3038,9 @@
   "promonocontext/155308": "2026-12-07T13:47:48.920949+00:00",
   "promonocontext/155309": "2026-12-07T13:47:48.920950+00:00",
   "promonocontext/155310": "2026-12-07T13:47:48.920951+00:00",
-  "ClubeKotas/51569": "2026-12-07T13:48:30.518782+00:00"
+  "ClubeKotas/51569": "2026-12-07T13:48:30.518782+00:00",
+  "promonocontext/155311": "2026-12-07T13:48:50.552992+00:00",
+  "promonocontext/155312": "2026-12-07T13:48:50.553003+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4831,7 +4833,8 @@
   "amazon.com.br|/dp/B0FLDF8C1P|?": "2026-12-07T13:48:07.541797+00:00",
   "magazinevoce.com.br|/magazinetododiapromoseco|?": "2026-12-07T13:48:13.360882+00:00",
   "mercadolivre.com.br|/social/ofcprominho|52.00": "2026-12-07T13:48:17.087337+00:00",
-  "mercadolivre.com.br|/social/clubekotas|81.22": "2026-12-07T13:48:33.361432+00:00"
+  "mercadolivre.com.br|/social/clubekotas|81.22": "2026-12-07T13:48:33.361432+00:00",
+  "amazon.com.br|/dp/B08XMB1XFJ|54.00": "2026-12-07T13:48:55.465234+00:00"
  },
  "bootstrap_done": true
 }
