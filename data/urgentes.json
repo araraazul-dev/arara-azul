@@ -1,26 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T21:59:06.166268+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "TÁ NA HORA DE TROCAR AS PANELAS AMASSADAS",
-   "preco": 242.0,
-   "preco_de": 899.0,
-   "link_original": "https://www.mercadolivre.com.br/brinox-jogo-de-panelas-antiaderente-ceramic-life-6-pecas-easy-carbono/p/MLB32636500",
-   "marketplace": "ml",
-   "fonte": "https://t.me/gatunopromos/139932"
-  },
-  {
-   "ts": "2026-12-06T22:02:05.712059+00:00",
-   "motivo": "diferenca absurda de preco",
-   "titulo": "Kit C/ 4 Toalha De Banho Gigante 80x1,50",
-   "preco": 51.0,
-   "preco_de": 154.0,
-   "link_original": "https://www.mercadolivre.com.br/kit-c-4-toalha-de-banho-gigante-80-x-150-cm-atacado-softmax/p/MLB29561684",
-   "marketplace": "ml",
-   "fonte": "https://t.me/promonocontext/155060"
-  },
-  {
    "ts": "2026-12-06T22:02:07.093760+00:00",
    "motivo": "diferenca absurda de preco",
    "titulo": "TROCA ESSA MEIA TODA FURADA AI ",
@@ -999,6 +979,26 @@
    "link_original": "https://meli.la/2DEh7n6",
    "marketplace": "outro",
    "fonte": "https://t.me/promonocontext/155566"
+  },
+  {
+   "ts": "2026-12-07T20:38:29.739821+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Kit Jogo de Ferramentas 46 Peças Catraca",
+   "preco": 24.0,
+   "preco_de": 68.16,
+   "link_original": "https://meli.la/2C59vvC",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155567"
+  },
+  {
+   "ts": "2026-12-07T20:39:02.262821+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Tenis Mizuno Esportivo Jet 8",
+   "preco": 223.0,
+   "preco_de": 699.0,
+   "link_original": "https://meli.la/24f13Pg",
+   "marketplace": "outro",
+   "fonte": "https://t.me/promonocontext/155568"
   }
  ]
 }
