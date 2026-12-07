@@ -22809,5 +22809,82 @@
   "de_fonte": "outros sites R$43-128",
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221207"
+ },
+ {
+  "ts": "2026-12-07T10:53:10.087764+00:00",
+  "message_id": null,
+  "titulo": "LIMPA ESSA PELE POR FAVOR",
+  "texto_original": "LIMPA ESSA PELE POR FAVOR\n\n🫧 NIVEA Água Micelar Solução de Limpeza 7 em 1 Refrescante 200ml\n\n🔥 DE 29 | POR 17,98\n↪️ Selecione \"programe e poupe\". Cancele quando quiser.\n\n🔗 https://amzn.divulgador.link/jC4YxYXf",
+  "preco": 17.98,
+  "preco_de": 29.0,
+  "link_original": "https://www.amazon.com.br/dp/B07GBQH128",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 38.0% (de R$29.00 por R$17.98, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/gatunopromos/140012"
+ },
+ {
+  "ts": "2026-12-07T10:53:11.893063+00:00",
+  "message_id": null,
+  "titulo": "DORMIR DE MAQUIAGEM NÃO TEM DESCULPA 🧴",
+  "texto_original": "DORMIR DE MAQUIAGEM NÃO TEM DESCULPA 🧴\n\nNIVEA Água Micelar Solução de Limpeza 7 em 1 Refrescante 200ml\n\n💵 De R$ 29 por R$ 17,98 (-38%)\n\n↩️ Selecione \"Programe e Poupe\" (cancele quando quiser)\n\n👉 https://amzlink.to/az0LPaOAoWN8P",
+  "preco": 17.98,
+  "preco_de": 29.0,
+  "link_original": "https://www.amazon.com.br/NIVEA-Refrescante-Demaquila-Profundamente-Purifica/dp/B07GBQH128",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 38.0% (de R$29.00 por R$17.98, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "mercado",
+  "fonte": "https://t.me/lobaopromo/221208"
+ },
+ {
+  "ts": "2026-12-07T10:53:30.576519+00:00",
+  "message_id": 851,
+  "titulo": "TO VENDO VC FAZER AS TOALHAS DE PANO DE CHÃO",
+  "texto_original": "TO VENDO VC FAZER AS TOALHAS DE PANO DE CHÃO\n\nFlash Limp Mop FIT Giratório + Balde\n\nde 89,99 por 39,59 à vista\nhttps://link.amazon/B04JvzIs8",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://amzlinks.in/B04JvzIs8",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link nao abre (HTTP sem resposta)"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/pobres/46907"
+ },
+ {
+  "ts": "2026-12-07T10:53:32.254248+00:00",
+  "message_id": null,
+  "titulo": "SEU CHÃO NÃO PRECISA DE TOALHA VELHA, PRECISA DE MOP 🧹",
+  "texto_original": "SEU CHÃO NÃO PRECISA DE TOALHA VELHA, PRECISA DE MOP 🧹\n\nFlash Limp Mop FIT Giratório + Balde\n\n💵 De R$ 89,99 por R$ 39,59 (-56%) à vista\n\n👉 https://amzlink.to/az0TaMSIZbAJr",
+  "preco": 39.59,
+  "preco_de": 89.99,
+  "link_original": "https://www.amazon.com.br/Mop-Giratorio-Flash-Limp-Cinza/dp/B07NQ9PFKN",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 56.0% (de R$89.99 por R$39.59, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "domesticos",
+  "fonte": "https://t.me/lobaopromo/221209"
  }
 ]
