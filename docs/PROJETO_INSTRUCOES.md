@@ -53,3 +53,6 @@ Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a p
 - Nunca antecipar o horário de postagem (nada de "fingir que postou na hora").
 - Especialistas devem usar o histórico de compras dela (Shopee e Mercado Livre) como base de gosto, sem custo e sem repostar. Falta o export dos pedidos.
 - Gatilhos autônomos: os crons do GitHub não disparam. src/maestro.py roda dentro da auto-cadeia do keepalive (10 min) e dispara organizador, avisos (após 00h05 BRT), reações (12h/18h/23:59) e especialistas (30 a 5 min antes do slot, um por vez), sem agente e sem custo.
+
+## Prompts de imagem e titulo (07/12)
+- prompts/imagem.md e prompts/titulo.md sao a fonte unica das regras de foto e titulo. O pipeline/agente le os dois a cada slot (tambem o revisor). Foto do anuncio ruim: Google Imagens, maior resolucao, so fundo externo removido.
