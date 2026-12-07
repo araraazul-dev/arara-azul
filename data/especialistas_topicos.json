@@ -1,17 +1,273 @@
 {
- "calcados": {"thread": 13, "slot": "11:30", "kw": ["tenis masculino", "tenis feminino", "sandalia feminina", "chinelo", "bota feminina", "sapatenis", "rasteirinha", "tenis infantil", "sapato social masculino", "papete"]},
- "domesticos": {"thread": 14, "slot": "07:00", "kw": ["air fryer", "liquidificador", "batedeira", "cafeteira", "panela antiaderente", "jogo de panelas", "aspirador de po", "ferro de passar", "ventilador", "sanduicheira", "secador de cabelo", "chapinha", "processador de alimentos", "garrafa termica", "organizador de cozinha"]},
- "pets": {"thread": 17, "slot": "06:30", "kw": ["racao para cachorro", "racao para gato", "areia sanitaria", "coleira", "cama pet", "brinquedo para cachorro", "arranhador", "petisco para cachorro", "comedouro", "caixa de transporte pet"]},
- "camping": {"thread": 18, "slot": "11:00", "kw": ["barraca de camping", "saco de dormir", "cadeira dobravel", "lanterna led", "mochila de trilha", "caixa termica", "fogareiro", "colchonete", "garrafa termica esportiva"]},
- "carros": {"thread": 19, "slot": "11:00", "kw": ["aspirador automotivo", "capa de banco automotivo", "suporte de celular veicular", "tapete automotivo", "compressor de ar portatil", "camera de re", "carregador veicular", "limpador automotivo", "cera automotiva", "som automotivo"]},
- "eletronicos": {"thread": 20, "slot": "07:30", "kw": ["fone de ouvido bluetooth", "caixa de som bluetooth", "smartwatch", "carregador portatil", "cabo usb c", "mouse sem fio", "teclado sem fio", "webcam", "ssd", "roteador wifi", "camera de seguranca", "lampada inteligente"]},
- "unhas": {"thread": 22, "slot": "11:30", "kw": ["esmalte", "gel para unhas", "alicate de cuticula", "lixa de unha", "cabine de unha", "kit de unhas", "unhas postica"]},
- "makes": {"thread": 23, "slot": "09:30", "kw": ["base liquida", "batom", "mascara de cilios", "paleta de sombras", "po compacto", "corretivo liquido", "pincel de maquiagem", "gloss labial", "delineador", "blush"]},
- "esotericos": {"thread": 25, "slot": "11:30", "kw": ["incenso", "cristal de quartzo", "baralho de tarot", "vela aromatica", "pedra natural", "difusor de aromas", "oraculo", "sal grosso"]},
- "hobbies": {"thread": 26, "slot": "10:30", "kw": ["quebra cabeca", "kit de pintura", "massinha de modelar", "jogo de tabuleiro", "caneta brush", "kit de croche", "lego", "violao", "bastidor de bordado", "caderno de desenho"]},
- "livros": {"thread": 28, "slot": "09:00", "kw": ["livro", "box de livros", "livro infantil", "livro de colorir", "agenda", "caderno", "livro de receitas", "manga"]},
- "acessorios": {"thread": 29, "slot": "11:30", "kw": ["relogio feminino", "relogio masculino", "bolsa feminina", "mochila", "oculos de sol", "carteira", "colar feminino", "brinco", "pulseira", "cinto"]},
- "esportes": {"thread": 30, "slot": "08:00", "kw": ["tenis de corrida", "bola de futebol", "halter", "corda de pular", "tapete de yoga", "luva de academia", "garrafa de agua esportiva", "bicicleta ergometrica", "camisa de time", "elastico de treino"]},
- "jardinagem": {"thread": 35, "slot": "10:00", "kw": ["vaso para plantas", "mangueira de jardim", "regador", "terra adubada", "tesoura de poda", "kit de jardinagem", "semente", "suporte para vasos", "pulverizador"]},
- "moda": {"thread": 16, "slot": "11:30", "kw": ["vestido feminino", "calca jeans feminina", "camiseta masculina", "conjunto feminino", "moletom", "jaqueta", "blusa feminina", "legging", "pijama", "bermuda masculina", "biquini"]}
+ "calcados": {
+  "thread": 13,
+  "slot": "11:30",
+  "kw": [
+   "tenis masculino",
+   "tenis feminino",
+   "sandalia feminina",
+   "chinelo",
+   "bota feminina",
+   "sapatenis",
+   "rasteirinha",
+   "tenis infantil",
+   "sapato social masculino",
+   "papete"
+  ]
+ },
+ "domesticos": {
+  "thread": 14,
+  "slot": "07:00",
+  "kw": [
+   "air fryer",
+   "liquidificador",
+   "batedeira",
+   "cafeteira",
+   "panela antiaderente",
+   "jogo de panelas",
+   "aspirador de po",
+   "ferro de passar",
+   "ventilador",
+   "sanduicheira",
+   "secador de cabelo",
+   "chapinha",
+   "processador de alimentos",
+   "garrafa termica",
+   "organizador de cozinha"
+  ]
+ },
+ "pets": {
+  "thread": 17,
+  "slot": "06:30",
+  "kw": [
+   "racao para cachorro",
+   "racao para gato",
+   "areia sanitaria",
+   "coleira",
+   "cama pet",
+   "brinquedo para cachorro",
+   "arranhador",
+   "petisco para cachorro",
+   "comedouro",
+   "caixa de transporte pet"
+  ]
+ },
+ "camping": {
+  "thread": 18,
+  "slot": "11:00",
+  "kw": [
+   "barraca de camping",
+   "saco de dormir",
+   "cadeira dobravel",
+   "lanterna led",
+   "mochila de trilha",
+   "caixa termica",
+   "fogareiro",
+   "colchonete",
+   "garrafa termica esportiva"
+  ]
+ },
+ "carros": {
+  "thread": 19,
+  "slot": "11:00",
+  "kw": [
+   "aspirador automotivo",
+   "capa de banco automotivo",
+   "suporte de celular veicular",
+   "tapete automotivo",
+   "compressor de ar portatil",
+   "camera de re",
+   "carregador veicular",
+   "limpador automotivo",
+   "cera automotiva",
+   "som automotivo"
+  ]
+ },
+ "eletronicos": {
+  "thread": 20,
+  "slot": "07:30",
+  "kw": [
+   "fone de ouvido bluetooth",
+   "caixa de som bluetooth",
+   "smartwatch",
+   "carregador portatil",
+   "cabo usb c",
+   "mouse sem fio",
+   "teclado sem fio",
+   "webcam",
+   "ssd",
+   "roteador wifi",
+   "camera de seguranca",
+   "lampada inteligente"
+  ]
+ },
+ "unhas": {
+  "thread": 22,
+  "slot": "11:30",
+  "kw": [
+   "esmalte",
+   "gel para unhas",
+   "alicate de cuticula",
+   "lixa de unha",
+   "cabine de unha",
+   "kit de unhas",
+   "unhas postica"
+  ]
+ },
+ "makes": {
+  "thread": 23,
+  "slot": "09:30",
+  "kw": [
+   "base liquida",
+   "batom",
+   "mascara de cilios",
+   "paleta de sombras",
+   "po compacto",
+   "corretivo liquido",
+   "pincel de maquiagem",
+   "gloss labial",
+   "delineador",
+   "blush"
+  ]
+ },
+ "esotericos": {
+  "thread": 25,
+  "slot": "11:30",
+  "kw": [
+   "incenso",
+   "cristal de quartzo",
+   "baralho de tarot",
+   "vela aromatica",
+   "pedra natural",
+   "difusor de aromas",
+   "oraculo",
+   "sal grosso"
+  ]
+ },
+ "hobbies": {
+  "thread": 26,
+  "slot": "10:30",
+  "kw": [
+   "quebra cabeca",
+   "kit de pintura",
+   "massinha de modelar",
+   "jogo de tabuleiro",
+   "caneta brush",
+   "kit de croche",
+   "lego",
+   "violao",
+   "bastidor de bordado",
+   "caderno de desenho"
+  ]
+ },
+ "livros": {
+  "thread": 28,
+  "slot": "09:00",
+  "kw": [
+   "livro",
+   "box de livros",
+   "livro infantil",
+   "livro de colorir",
+   "agenda",
+   "caderno",
+   "livro de receitas",
+   "manga"
+  ]
+ },
+ "acessorios": {
+  "thread": 29,
+  "slot": "11:30",
+  "kw": [
+   "relogio feminino",
+   "relogio masculino",
+   "bolsa feminina",
+   "mochila",
+   "oculos de sol",
+   "carteira",
+   "colar feminino",
+   "brinco",
+   "pulseira",
+   "cinto"
+  ]
+ },
+ "esportes": {
+  "thread": 30,
+  "slot": "08:00",
+  "kw": [
+   "tenis de corrida",
+   "bola de futebol",
+   "halter",
+   "corda de pular",
+   "tapete de yoga",
+   "luva de academia",
+   "garrafa de agua esportiva",
+   "bicicleta ergometrica",
+   "camisa de time",
+   "elastico de treino"
+  ]
+ },
+ "jardinagem": {
+  "thread": 35,
+  "slot": "10:00",
+  "kw": [
+   "vaso para plantas",
+   "mangueira de jardim",
+   "regador",
+   "terra adubada",
+   "tesoura de poda",
+   "kit de jardinagem",
+   "semente",
+   "suporte para vasos",
+   "pulverizador"
+  ]
+ },
+ "moda": {
+  "thread": 16,
+  "slot": "11:30",
+  "kw": [
+   "vestido feminino",
+   "calca jeans feminina",
+   "camiseta masculina",
+   "conjunto feminino",
+   "moletom",
+   "jaqueta",
+   "blusa feminina",
+   "legging",
+   "pijama",
+   "bermuda masculina",
+   "biquini"
+  ]
+ },
+ "viagens": {
+  "thread": 21,
+  "slot": "11:00",
+  "kw": [
+   "mala de viagem",
+   "mochila de viagem",
+   "necessaire de viagem",
+   "travesseiro de pescoco",
+   "organizador de mala",
+   "adaptador de tomada universal",
+   "cadeado tsa",
+   "balanca de mala",
+   "capa de mala",
+   "kit frascos de viagem"
+  ]
+ },
+ "servicos": {
+  "thread": 27,
+  "slot": "10:30",
+  "kw": [
+   "caneca personalizada",
+   "convite personalizado",
+   "cartao de visita",
+   "adesivo personalizado",
+   "carimbo personalizado",
+   "topo de bolo personalizado",
+   "impressao 3d",
+   "planner digital",
+   "camiseta personalizada",
+   "lembrancinha personalizada"
+  ]
+ }
 }
