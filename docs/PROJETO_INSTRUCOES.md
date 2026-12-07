@@ -56,3 +56,9 @@ Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a p
 
 ## Prompts de imagem e titulo (07/12)
 - prompts/imagem.md e prompts/titulo.md sao a fonte unica das regras de foto e titulo. O pipeline/agente le os dois a cada slot (tambem o revisor). Foto do anuncio ruim: Google Imagens, maior resolucao, so fundo externo removido.
+
+## Meta de volume (07/12, via Maitê)
+- Alvo: 10 promoções por slot de 30 min, as 10 melhores dos candidatos dos especialistas (melhor de/por real, foto limpa, categoria do slot).
+- Sem falsear preço/desconto, sem gasto. Link sempre o dela (Shopee gerar_link_shopee, Amazon tag, ML meli.la, Shein onelink).
+- Candidato descartado por foto: reprocessar com Google Imagens (maior resolução). Sem preço de comparação: checar Google (src/google_preco.py).
+- Registrar por slot: quantos saíram e o que bloqueou o resto (foto limpa, ML sem meli.la, Shein sem onelink).
