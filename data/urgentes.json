@@ -1,21 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T13:29:38.055072+00:00",
-   "message_id": null,
-   "titulo": "Camisa Polo Lisa Piquet Slim",
-   "texto_original": "Camisa Polo Lisa Piquet Slim\n\nDe R$ 54 por R$ 28 no Pix 💵\n\nLoja no Mercado Livre:\nhttps://meli.la/2maQBcx",
-   "preco": 28.0,
-   "preco_de": 71.92,
-   "link_original": "https://www.mercadolivre.com.br/polo-masculina-pitt-piquet-com-bolso-9537074642/up/MLBU6053791822",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/promonocontext/154877",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T10:29:40.373946-03:00"
-  },
-  {
    "ts": "2026-12-06T13:29:40.206238+00:00",
    "message_id": null,
    "titulo": "PRO SONIN FICAR COMO",
@@ -1069,6 +1054,16 @@
    "link_original": "https://www.mercadolivre.com.br/mindset-dweck-carol-s-objetiva-capa-mole/p/MLB19400652",
    "marketplace": "ml",
    "fonte": "https://t.me/ClubeKotas/51550"
+  },
+  {
+   "ts": "2026-12-07T12:35:09.493957+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "NÃO DEIXE TUA SÉRIE ESPERANDO",
+   "preco": 775.16,
+   "preco_de": 2054.0,
+   "link_original": "https://www.mercadolivre.com.br/smart-tv-aoc-32-led-hd-32s515578g-roku-wifi-hdmi-dolby/up/MLBU3902332151",
+   "marketplace": "ml",
+   "fonte": "https://t.me/ClubeKotas/51551"
   }
  ]
 }

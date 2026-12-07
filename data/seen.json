@@ -2762,7 +2762,18 @@
   "promonocontext/155196": "2026-12-07T12:31:04.878511+00:00",
   "promonocontext/155197": "2026-12-07T12:31:04.878512+00:00",
   "promonocontext/155198": "2026-12-07T12:31:04.878513+00:00",
-  "urubupromo/44929": "2026-12-07T12:31:04.878514+00:00"
+  "urubupromo/44929": "2026-12-07T12:31:04.878514+00:00",
+  "ClubeKotas/51551": "2026-12-07T12:35:02.179886+00:00",
+  "gatunopromos/140043": "2026-12-07T12:35:02.179901+00:00",
+  "gatunopromos/140044": "2026-12-07T12:35:02.179904+00:00",
+  "lobaopromo/221323": "2026-12-07T12:35:02.179905+00:00",
+  "pobres/46925": "2026-12-07T12:35:02.179907+00:00",
+  "promonocontext/155199": "2026-12-07T12:35:02.179908+00:00",
+  "promonocontext/155200": "2026-12-07T12:35:02.179909+00:00",
+  "promonocontext/155201": "2026-12-07T12:35:02.179910+00:00",
+  "promonocontext/155202": "2026-12-07T12:35:02.179911+00:00",
+  "promonocontext/155203": "2026-12-07T12:35:02.179912+00:00",
+  "promonocontext/155204": "2026-12-07T12:35:02.179913+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4390,7 +4401,14 @@
   "mercadolivre.com.br|/social/agenciarice|1518.10": "2026-12-07T12:31:09.673680+00:00",
   "mercadolivre.com.br|/social/clubekotas|51.23": "2026-12-07T12:31:10.765802+00:00",
   "amazon.com.br|/dp/B0D9MQGN5N|52.00": "2026-12-07T12:31:13.008635+00:00",
-  "mercadolivre.com.br|/social/clubekotas|26.00": "2026-12-07T12:31:16.363198+00:00"
+  "mercadolivre.com.br|/social/clubekotas|26.00": "2026-12-07T12:31:16.363198+00:00",
+  "amazon.com.br|/dp/B07NDYX5W4|207.89": "2026-12-07T12:35:07.502222+00:00",
+  "mercadolivre.com.br|/social/clubekotas|775.16": "2026-12-07T12:35:09.493621+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|296.00": "2026-12-07T12:35:13.789398+00:00",
+  "amazon.com.br|/dp/B0H56PMJF1|330.00": "2026-12-07T12:35:18.710084+00:00",
+  "amazon.com.br|/dp/B0DGGT9PLB|?": "2026-12-07T12:35:20.907605+00:00",
+  "amazon.com.br|/dp/B0H56PMJF1|329.40": "2026-12-07T12:35:25.756630+00:00",
+  "mercadolivre.com.br|/social/gatuna|477.00": "2026-12-07T12:35:27.523077+00:00"
  },
  "bootstrap_done": true
 }
