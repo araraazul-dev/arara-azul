@@ -2303,7 +2303,9 @@
   "lobaopromo/221057": "2026-12-07T01:40:31.701537+00:00",
   "promonocontext/155111": "2026-12-07T01:40:58.097759+00:00",
   "gatunopromos/139971": "2026-12-07T01:44:55.978004+00:00",
-  "lobaopromo/221058": "2026-12-07T01:45:30.645532+00:00"
+  "lobaopromo/221058": "2026-12-07T01:45:30.645532+00:00",
+  "gatunopromos/139972": "2026-12-07T01:53:29.485407+00:00",
+  "lobaopromo/221059": "2026-12-07T01:53:29.485416+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -3663,7 +3665,8 @@
   "mercadolivre.com.br|/social/agenciarice|19.63": "2026-12-07T01:31:55.430576+00:00",
   "amazon.com.br|/Brigadeiro-Colher-Flormel-200-gramas/dp/B0B6LG6C73|14.14": "2026-12-07T01:40:36.857987+00:00",
   "mercadolivre.com.br|/social/ofcprominho|28.21": "2026-12-07T01:41:02.105523+00:00",
-  "amazon.com.br|/Caf%C3%A9-STARBUCKS-Frappuccino-Mocha-280ml/dp/B0CR4SWQXY|8.63": "2026-12-07T01:45:01.943985+00:00"
+  "amazon.com.br|/Caf%C3%A9-STARBUCKS-Frappuccino-Mocha-280ml/dp/B0CR4SWQXY|8.63": "2026-12-07T01:45:01.943985+00:00",
+  "amazon.com.br|/Salgadinho-Pringles-Tripack-Especial-Futebol/dp/B0GTRKK1R2|25.90": "2026-12-07T01:53:34.277732+00:00"
  },
  "bootstrap_done": true
 }
