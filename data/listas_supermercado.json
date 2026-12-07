@@ -1,0 +1,124 @@
+{
+ "_nota": "Listas do supermercado fictício (preço de prateleira de referência em R$). Recap compara com o preço de promoção postado do mesmo item.",
+ "semanal": [
+  [
+   "arroz 5kg",
+   29.9
+  ],
+  [
+   "feijão 1kg",
+   8.5
+  ],
+  [
+   "macarrão 500g",
+   5.2
+  ],
+  [
+   "óleo de soja 900ml",
+   7.9
+  ],
+  [
+   "leite 1l (6un)",
+   36.0
+  ],
+  [
+   "ovos (30un)",
+   24.0
+  ],
+  [
+   "café 500g",
+   19.9
+  ],
+  [
+   "pão de forma",
+   8.9
+  ],
+  [
+   "carne moída 1kg",
+   34.9
+  ],
+  [
+   "frango 1kg",
+   14.9
+  ],
+  [
+   "sabonete (4un)",
+   6.5
+  ],
+  [
+   "papel higiênico (12 rolos)",
+   21.9
+  ]
+ ],
+ "quinzenal": [
+  [
+   "pasta de dente (3un)",
+   12.9
+  ],
+  [
+   "refrigerante 2l (4un)",
+   30.0
+  ],
+  [
+   "detergente (5un)",
+   10.5
+  ],
+  [
+   "sabão em pó 1,6kg",
+   24.9
+  ],
+  [
+   "amaciante 2l",
+   16.9
+  ],
+  [
+   "biscoito (5un)",
+   20.0
+  ],
+  [
+   "suco em pó (6un)",
+   9.0
+  ],
+  [
+   "desodorante",
+   13.9
+  ]
+ ],
+ "mensal": [
+  [
+   "shampoo 350ml",
+   16.9
+  ],
+  [
+   "condicionador 350ml",
+   16.9
+  ],
+  [
+   "água sanitária 2l",
+   6.5
+  ],
+  [
+   "desinfetante 2l",
+   9.9
+  ],
+  [
+   "limpa-vidros",
+   11.9
+  ],
+  [
+   "esponja (6un)",
+   7.5
+  ],
+  [
+   "saco de lixo 50un",
+   12.9
+  ],
+  [
+   "multiuso 500ml",
+   8.5
+  ]
+ ],
+ "semanal_total": 218.5,
+ "quinzenal_total": 138.1,
+ "mensal_total": 91.0
+}
