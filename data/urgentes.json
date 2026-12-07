@@ -1,36 +1,6 @@
 {
  "itens": [
   {
-   "ts": "2026-12-06T13:23:39.427168+00:00",
-   "message_id": null,
-   "titulo": "Polo Piquet Premium",
-   "texto_original": "Polo Piquet Premium\n\nPor R$ 27 💵\nUse o Cupom: MAISOFERTAS30 📌\n\nLoja no Mercado Livre:\nhttps://meli.la/1Nj5tAC",
-   "preco": 27.0,
-   "preco_de": 67.9,
-   "link_original": "https://www.mercadolivre.com.br/polo-masculina-piquet-premium-confortavel/up/MLBU3785309157",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/promonocontext/154871",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T10:23:42.575107-03:00"
-  },
-  {
-   "ts": "2026-12-06T13:23:40.822484+00:00",
-   "message_id": null,
-   "titulo": "PRA TREINAR COM AQUELE PIQUE 💪",
-   "texto_original": "PRA TREINAR COM AQUELE PIQUE 💪\n\nPre Treino Venom Underground 300g Dark Lab\n\n💵 De R$ 399,90 por R$ 84,59 (-79%) no pix\n🎟️ Cupom: LEVEAGORA15\n\n👉 https://meli.la/2m2QpRC",
-   "preco": 84.59,
-   "preco_de": 399.9,
-   "link_original": "https://www.mercadolivre.com.br/pre-treino-venom-underground-300g-frutas-vermelhas-dark-lab/p/MLB20553131",
-   "marketplace": "ml",
-   "veredito": "ok",
-   "topico": "general",
-   "fonte": "https://t.me/lobaopromo/220742",
-   "urgente_motivo": "diferenca absurda de preco",
-   "gerado_em": "2026-12-06T10:23:42.575107-03:00"
-  },
-  {
    "ts": "2026-12-06T13:27:58.313516+00:00",
    "message_id": null,
    "titulo": "BORA CONSTRUIR ESSA MASSA MUSCULAR 💪",
@@ -1094,6 +1064,26 @@
    "link_original": "https://www.mercadolivre.com.br/suplemento-proteico-cleanpro-whey-chocolate-450g-nutrify/up/MLBU2626615089",
    "marketplace": "ml",
    "fonte": "https://t.me/lobaopromo/221278"
+  },
+  {
+   "ts": "2026-12-07T12:19:43.966348+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Stanley Copo Quencher Cream 1.18L",
+   "preco": 116.0,
+   "preco_de": 359.0,
+   "link_original": "https://www.amazon.com.br/dp/B0BTHPGVWZ",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/promonocontext/155174"
+  },
+  {
+   "ts": "2026-12-07T12:20:08.292170+00:00",
+   "motivo": "diferenca absurda de preco",
+   "titulo": "Montblanc Emblem EDT 100ml",
+   "preco": 207.0,
+   "preco_de": 549.0,
+   "link_original": "https://www.amazon.com.br/dp/B07NDYX5W4",
+   "marketplace": "amazon",
+   "fonte": "https://t.me/promonocontext/155178"
   }
  ]
 }
