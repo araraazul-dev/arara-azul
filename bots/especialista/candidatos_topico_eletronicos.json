@@ -1,20 +1,21 @@
 {
- "gerado": "2026-12-06 20:44",
+ "gerado": "2026-12-06 21:34",
  "topico": "eletronicos",
  "thread": 20,
- "erros": 3,
+ "erros": 0,
  "candidatos": [
   {
-   "categoria": "caixa de som bluetooth",
-   "produto": "Caixa de Som Jbl Boombox 4 Bluetooth 34h Ip68 210rms Preta",
-   "de": 4125.4,
-   "por": 2599.0,
-   "taxa": 37.0,
-   "loja": "Rep Store",
-   "nota": "4.9",
-   "vendas": 783,
-   "link_afiliado": "https://s.shopee.com.br/qldhfKuIU",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g9-mernkc7rt8naf6"
+   "categoria": "ssd",
+   "produto": "Notebook VAIO FE16 AMD Ryzen 7 5825U, Linux, 8GB RAM 256GB M.2 NVMe 16\"  IPS - Cinza Grafite fe 16",
+   "de": 4967.4,
+   "por": 3477.18,
+   "taxa": 30.0,
+   "loja": "Positivo Tecnologia",
+   "nota": "5",
+   "vendas": 327,
+   "link_produto": "https://shopee.com.br/product/688161501/20297464007",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zup-mkv2xqtnpf5ue9",
+   "turno": "manha"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -25,8 +26,61 @@
    "loja": "TNTinfoLoja",
    "nota": "5",
    "vendas": 998,
-   "link_afiliado": "https://s.shopee.com.br/gSDUms5wy",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821d7-mh7w8c1tekg93a"
+   "link_produto": "https://shopee.com.br/product/344381236/50801661798",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821d7-mh7w8c1tekg93a",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 240GB, Completo com Monitor 23\" 144Hz e Periféricos",
+   "de": 5422.8,
+   "por": 4067.1,
+   "taxa": 25.0,
+   "loja": "Pichau",
+   "nota": "4.8",
+   "vendas": 39,
+   "link_produto": "https://shopee.com.br/product/627750190/58266117353",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mru31heaenep5e",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 8GB DDR4, SSD 240GB, 500W 80 Plus",
+   "de": 4373.75,
+   "por": 3149.1,
+   "taxa": 28.0,
+   "loja": "Pichau",
+   "nota": "4.8",
+   "vendas": 69,
+   "link_produto": "https://shopee.com.br/product/627750190/22299485227",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822wr-mofsajuai134b9",
+   "turno": "manha"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 480GB, Completo com Monitor 144Hz e Periféricos",
+   "de": 5524.18,
+   "por": 4364.1,
+   "taxa": 21.0,
+   "loja": "Pichau",
+   "nota": "4.7",
+   "vendas": 56,
+   "link_produto": "https://shopee.com.br/product/627750190/58213922919",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258y-mqf3uikftogd20",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, Intel Core i7, 16GB DE RAM, SSD 480GB, Completo com Monitor + Periféricos",
+   "de": 2824.97,
+   "por": 1836.23,
+   "taxa": 35.0,
+   "loja": "Pichau",
+   "nota": "4.9",
+   "vendas": 47,
+   "link_produto": "https://shopee.com.br/product/627750190/58265896603",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ag-mrq5mj94jr4220",
+   "turno": "noite"
   },
   {
    "categoria": "smartwatch",
@@ -37,8 +91,9 @@
    "loja": "HAYLOU Lojas Oficiais",
    "nota": "4.9",
    "vendas": 374,
-   "link_afiliado": "https://s.shopee.com.br/7VIXdPHFlG",
-   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnb799rtyo74cb"
+   "link_produto": "https://shopee.com.br/product/250735991/46354110755",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnb799rtyo74cb",
+   "turno": "manha"
   },
   {
    "categoria": "roteador wifi",
@@ -49,8 +104,9 @@
    "loja": "HUAWEl Loja Autorizada",
    "nota": "5",
    "vendas": 56,
-   "link_afiliado": "https://s.shopee.com.br/4qHmSEcflB",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mpy1b84ifabl6c"
+   "link_produto": "https://shopee.com.br/product/1802508013/58213284948",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mpy1b84ifabl6c",
+   "turno": "tarde"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -61,8 +117,9 @@
    "loja": "Inova Loja Oficial",
    "nota": "4.9",
    "vendas": 132,
-   "link_afiliado": "https://s.shopee.com.br/AUw9DQk6gz",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln6ptifj0i50"
+   "link_produto": "https://shopee.com.br/product/1573953914/22594312047",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln6ptifj0i50",
+   "turno": "noite"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -73,8 +130,9 @@
    "loja": "Mercado Fácil",
    "nota": "4.9",
    "vendas": 1002,
-   "link_afiliado": "https://s.shopee.com.br/AKcj0YHIKU",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f6-mgmgc84dqebxe9"
+   "link_produto": "https://shopee.com.br/product/1062544851/23798229513",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f6-mgmgc84dqebxe9",
+   "turno": "manha"
   },
   {
    "categoria": "mouse sem fio",
@@ -85,8 +143,9 @@
    "loja": "Bettdow",
    "nota": "4.9",
    "vendas": 148,
-   "link_afiliado": "https://s.shopee.com.br/5VXTFKmZvP",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23"
+   "link_produto": "https://shopee.com.br/product/1114645438/22992653456",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23",
+   "turno": "tarde"
   },
   {
    "categoria": "roteador wifi",
@@ -97,8 +156,22 @@
    "loja": "HUAWEl Loja Autorizada",
    "nota": "5",
    "vendas": 48,
-   "link_afiliado": "https://s.shopee.com.br/4fyMFvdJ68",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mpsa66oaaha961"
+   "link_produto": "https://shopee.com.br/product/1802508013/58212987699",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mpsa66oaaha961",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Mancer, AMD Ryzen 5, RX Vega 11, 16GB DDR4, SSD 480GB, Fonte 400W 80 Plus",
+   "de": 3658.41,
+   "por": 2999.9,
+   "taxa": 18.0,
+   "loja": "Pichau",
+   "nota": "4.8",
+   "vendas": 63,
+   "link_produto": "https://shopee.com.br/product/627750190/18197903367",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc11bmnewsyv2c",
+   "turno": "manha"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -109,8 +182,9 @@
    "loja": "Astgn X Basike",
    "nota": "4.9",
    "vendas": 717,
-   "link_afiliado": "https://s.shopee.com.br/1qeAsvnea3",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f"
+   "link_produto": "https://shopee.com.br/product/992612253/41368657771",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f",
+   "turno": "tarde"
   },
   {
    "categoria": "roteador wifi",
@@ -121,8 +195,9 @@
    "loja": "TP-Link Brasil",
    "nota": "5",
    "vendas": 162,
-   "link_afiliado": "https://s.shopee.com.br/BVwtdZK9p",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke5icst998i02"
+   "link_produto": "https://shopee.com.br/product/1719323300/23799322848",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke5icst998i02",
+   "turno": "noite"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -133,8 +208,9 @@
    "loja": "Basike Mega Loja",
    "nota": "4.9",
    "vendas": 755,
-   "link_afiliado": "https://s.shopee.com.br/1gKkgcoHv0",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpak19fy8q2pb1"
+   "link_produto": "https://shopee.com.br/product/1658183207/58262231858",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpak19fy8q2pb1",
+   "turno": "manha"
   },
   {
    "categoria": "roteador wifi",
@@ -145,8 +221,35 @@
    "loja": "HUAWEI Loja Oficial",
    "nota": "4.9",
    "vendas": 69,
-   "link_afiliado": "https://s.shopee.com.br/2VtrfwlYV1",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me9rity3s54w1c"
+   "link_produto": "https://shopee.com.br/product/1494995608/23298324640",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me9rity3s54w1c",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Notebook ASUS Vivobook 15 M1502YA AMD Ryzen 7 5825U 8GB Ram 512GB SSD Linux 15,6\" FHD Silver - NJ611",
+   "de": 3870.31,
+   "por": 3328.47,
+   "taxa": 14.0,
+   "loja": "Loja ASUS",
+   "nota": "4.9",
+   "vendas": 179,
+   "link_produto": "https://shopee.com.br/product/1644527155/22794641465",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mgdtmx6nbf2k15",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer, Intel Core i5, GT 610 2GB, 16GB DE RAM, SSD 240GB, Completo, Monitor + Adaptador WI-FI",
+   "de": 2308.96,
+   "por": 1777.9,
+   "taxa": 23.0,
+   "loja": "Pichau",
+   "nota": "4.8",
+   "vendas": 49,
+   "link_produto": "https://shopee.com.br/product/627750190/19998294524",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw5-mdoqjxj14rit8d",
+   "turno": "manha"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -157,8 +260,9 @@
    "loja": "TNTinfoLoja",
    "nota": "4.9",
    "vendas": 2134,
-   "link_afiliado": "https://s.shopee.com.br/80EoEGQB44",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821cy-mh9ayg1zfa4s4a"
+   "link_produto": "https://shopee.com.br/product/344381236/51551740372",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821cy-mh9ayg1zfa4s4a",
+   "turno": "tarde"
   },
   {
    "categoria": "smartwatch",
@@ -169,8 +273,9 @@
    "loja": "Bettdow",
    "nota": "4.9",
    "vendas": 441,
-   "link_afiliado": "https://s.shopee.com.br/1gKkggdSbZ",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-msnhvmn82yo6f4"
+   "link_produto": "https://shopee.com.br/product/1114645438/26682882775",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-msnhvmn82yo6f4",
+   "turno": "noite"
   },
   {
    "categoria": "smartwatch",
@@ -181,8 +286,74 @@
    "loja": "HUAWEI Loja Oficial",
    "nota": "5",
    "vendas": 309,
-   "link_afiliado": "https://s.shopee.com.br/2qWi4pZ1Eg",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mu6byfiq0z5sb6"
+   "link_produto": "https://shopee.com.br/product/1494995608/56559188991",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mu6byfiq0z5sb6",
+   "turno": "manha"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Computador Home Essential S, Intel Core i5, 8GB DE RAM, SSD 120GB, Completo com Monitor e Periféricos",
+   "de": 1499.85,
+   "por": 1019.9,
+   "taxa": 32.0,
+   "loja": "Pichau",
+   "nota": "4.9",
+   "vendas": 195,
+   "link_produto": "https://shopee.com.br/product/627750190/22899492773",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mso4h5lze13891",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Notebook ASUS Vivobook Go 15 E1504FA AMD Ryzen 5 7520U 16GB Ram 512GB SSD Linux Tela 15,6\"LED NJ1288",
+   "de": 3938.39,
+   "por": 3505.17,
+   "taxa": 11.0,
+   "loja": "Loja ASUS",
+   "nota": "4.9",
+   "vendas": 119,
+   "link_produto": "https://shopee.com.br/product/1644527155/22994626012",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mgdsby78ym165e",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, AMD Ryzen 5 3400G, 8GB DDR4, SSD 240GB, 400W 80 Plus",
+   "de": 2752.82,
+   "por": 2339.9,
+   "taxa": 15.0,
+   "loja": "Pichau",
+   "nota": "4.9",
+   "vendas": 221,
+   "link_produto": "https://shopee.com.br/product/627750190/58260944241",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yv-mofhna52latr0d",
+   "turno": "manha"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "SSD M.2 NVMe Kingston NV3 1TB - Ultra Velocidade para Seu PC ou Notebook!",
+   "de": 1640.12,
+   "por": 1230.09,
+   "taxa": 25.0,
+   "loja": "BESTBYBRASILGOLD",
+   "nota": "4.9",
+   "vendas": 174,
+   "link_produto": "https://shopee.com.br/product/1494297971/18198179258",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ng9ispjn5ub3",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Notebook ASUS Vivobook 15 M1502YA AMD Ryzen 7 5825U 16GB Ram 512GB SSD Linux 15,6\" FHD Silver  NJ612",
+   "de": 4321.95,
+   "por": 3932.97,
+   "taxa": 9.0,
+   "loja": "Loja ASUS",
+   "nota": "5",
+   "vendas": 153,
+   "link_produto": "https://shopee.com.br/product/1644527155/22799142917",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mgdtoxcdtlou45",
+   "turno": "noite"
   },
   {
    "categoria": "roteador wifi",
@@ -193,8 +364,9 @@
    "loja": "TP-Link Brasil",
    "nota": "5",
    "vendas": 50,
-   "link_afiliado": "https://s.shopee.com.br/BVwteuREj",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke5icsudzpfad"
+   "link_produto": "https://shopee.com.br/product/1719323300/58254788627",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke5icsudzpfad",
+   "turno": "manha"
   },
   {
    "categoria": "smartwatch",
@@ -205,8 +377,48 @@
    "loja": "Bettdow",
    "nota": "4.9",
    "vendas": 2139,
-   "link_afiliado": "https://s.shopee.com.br/5VXTFihLrC",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-msjcgt0pai9we6"
+   "link_produto": "https://shopee.com.br/product/1114645438/44213872297",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-msjcgt0pai9we6",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, Intel Core i5, 16GB DE RAM, SSD 240GB, Completo com Monitor + Periféricos",
+   "de": 1898.62,
+   "por": 1518.9,
+   "taxa": 20.0,
+   "loja": "Pichau",
+   "nota": "4.9",
+   "vendas": 413,
+   "link_produto": "https://shopee.com.br/product/627750190/58265892092",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mrq5lg2s5f5wc2",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, AMD RYZEN 5 3400G, Radeon Vega 11, 8GB DDR4, SSD 240GB, Completo com Monitor 21 e Periféricos",
+   "de": 3258.31,
+   "por": 2899.9,
+   "taxa": 11.0,
+   "loja": "Pichau",
+   "nota": "4.9",
+   "vendas": 226,
+   "link_produto": "https://shopee.com.br/product/627750190/58215729785",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259v-mrkm4u3m7kzr10",
+   "turno": "manha"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, Intel Core i5, HD Graphics, 16GB DE RAM, SSD 240GB, Fonte 500W",
+   "de": 1479.22,
+   "por": 1139.0,
+   "taxa": 23.0,
+   "loja": "Pichau",
+   "nota": "4.8",
+   "vendas": 149,
+   "link_produto": "https://shopee.com.br/product/627750190/58265896536",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mrq5kwn8pnnqca",
+   "turno": "tarde"
   },
   {
    "categoria": "roteador wifi",
@@ -217,8 +429,61 @@
    "loja": "HUAWEI Loja Oficial",
    "nota": "5",
    "vendas": 2578,
-   "link_afiliado": "https://s.shopee.com.br/6fjQdaAZxQ",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me9rity3qqkg1d"
+   "link_produto": "https://shopee.com.br/product/1494995608/18398161750",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me9rity3qqkg1d",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Pc Gamer COMPLETO Intel I5, 16GB RAM, SSD 240GB, Vídeo 1GB",
+   "de": 2254.88,
+   "por": 1849.0,
+   "taxa": 18.0,
+   "loja": "SETUP NINJA",
+   "nota": "4.7",
+   "vendas": 30,
+   "link_produto": "https://shopee.com.br/product/1001075556/22694199345",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbyqp5fjb3vd31",
+   "turno": "manha"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Notebook ASUS Vivobook Go E1504FA AMD Ryzen 5 7520U 8GB Ram 256GB SSD W11 Tela 15,6\" FHD - NJ825W",
+   "de": 3515.38,
+   "por": 3199.0,
+   "taxa": 9.0,
+   "loja": "Loja ASUS",
+   "nota": "5",
+   "vendas": 100,
+   "link_produto": "https://shopee.com.br/product/1644527155/23994620823",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mgds233d4k5l9d",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Notebook ASUS Vivobook Go 15 E1504FA AMD Ryzen 5 7520U 8Gb Ram 256Gb Ssd Linux 15,6\" FHD - NJ731",
+   "de": 3098.97,
+   "por": 2789.07,
+   "taxa": 10.0,
+   "loja": "Loja ASUS",
+   "nota": "4.9",
+   "vendas": 135,
+   "link_produto": "https://shopee.com.br/product/1644527155/23499028535",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mfu4pvd7o1e4a4",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC CPU Completo Mancer, Intel Core I5, 8GB De Memória Ram, SSD 240GB, Monitor + Teclado e mouse",
+   "de": 1342.99,
+   "por": 1034.1,
+   "taxa": 23.0,
+   "loja": "Pichau",
+   "nota": "4.9",
+   "vendas": 83,
+   "link_produto": "https://shopee.com.br/product/627750190/23093092258",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mor2y6xo8ao663",
+   "turno": "manha"
   },
   {
    "categoria": "mouse sem fio",
@@ -229,8 +494,9 @@
    "loja": "Kivee X Basike",
    "nota": "4.9",
    "vendas": 353,
-   "link_afiliado": "https://s.shopee.com.br/6VQ0Ri4de6",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-muvu941e9wqq07"
+   "link_produto": "https://shopee.com.br/product/1376503103/47469367453",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-muvu941e9wqq07",
+   "turno": "tarde"
   },
   {
    "categoria": "teclado sem fio",
@@ -241,248 +507,22 @@
    "loja": "Oi Vida Oficial",
    "nota": "4.9",
    "vendas": 653,
-   "link_afiliado": "https://s.shopee.com.br/3g5p3yOQJX",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mu0s6queups397"
+   "link_produto": "https://shopee.com.br/product/1333507062/58217052865",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mu0s6queups397",
+   "turno": "noite"
   },
   {
-   "categoria": "carregador portatil",
-   "produto": "Basike Power Bank Turbo 20000mAh 65W TurboCharge，Carregador Portátil Rápido com Cabo Incluso e Display Digital，b203b",
-   "de": 455.75,
-   "por": 236.99,
-   "taxa": 48.0,
-   "loja": "Basike Loja Oficial",
-   "nota": "4.9",
-   "vendas": 1261,
-   "link_afiliado": "https://s.shopee.com.br/AUw9Cy0DnL",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsjm3m21cli76"
-  },
-  {
-   "categoria": "smartwatch",
-   "produto": "BETTDOW Smart Watch Mulheres Homens Bluetooth GPS Resposta Chamada Modo Esportivo IP67 À Prova D 'Água",
-   "de": 361.68,
-   "por": 169.99,
-   "taxa": 53.0,
-   "loja": "Bettdow",
-   "nota": "4.9",
-   "vendas": 567,
-   "link_afiliado": "https://s.shopee.com.br/7pvO21Fz5I",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mo58gc5bsao114"
-  },
-  {
-   "categoria": "teclado sem fio",
-   "produto": "MOUSE GAMER BASIKE SEM FIO 3 MODOS | CONEXÃO BLUETOOTH 5.1, 2.4G e USB | RGB, 12800 DPI, RECARREGÁVEL",
-   "de": 299.97,
-   "por": 119.99,
-   "taxa": 60.0,
-   "loja": "Inova Loja Oficial",
-   "nota": "4.9",
-   "vendas": 78,
-   "link_afiliado": "https://s.shopee.com.br/4LLVrjCt39",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9d5dhp1vr62b"
-  },
-  {
-   "categoria": "caixa de som bluetooth",
-   "produto": "Inova caixa de som bluetooth tws Luz RGB Xtreme 4 Pen Drive FM Tipo-C Resistente A Água IPX6 Caixinha de Som Boombox",
-   "de": 339.96,
-   "por": 169.98,
-   "taxa": 50.0,
-   "loja": "Inova Loja Oficial",
-   "nota": "4.9",
-   "vendas": 952,
-   "link_afiliado": "https://s.shopee.com.br/1153tOqpH4",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md18ytp2loaa9c"
-  },
-  {
-   "categoria": "smartwatch",
-   "produto": "Smartwatch feminino BETTDOW: tela LCD de 1,27 polegadas, resistência à água IP68, caixa de liga metálica, modo esportivo",
-   "de": 399.98,
-   "por": 239.99,
-   "taxa": 40.0,
-   "loja": "Bettdow",
-   "nota": "4.9",
-   "vendas": 974,
-   "link_afiliado": "https://s.shopee.com.br/1CWhc2I1c",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgqblqq60zyc66"
-  },
-  {
-   "categoria": "carregador portatil",
-   "produto": "Basike Power Bank 10000mah PD 22.5 W Mini，Bateria portátil Carregamento sem fio para celulares/relógios/fones，b200b",
-   "de": 299.98,
-   "por": 146.99,
-   "taxa": 51.0,
-   "loja": "Basike Loja Oficial",
-   "nota": "4.9",
-   "vendas": 871,
-   "link_afiliado": "https://s.shopee.com.br/8pnvDu6ZB7",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mie9bqaiky6b91"
-  },
-  {
-   "categoria": "smartwatch",
-   "produto": "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Recebe Chamada",
-   "de": 192.27,
-   "por": 49.99,
-   "taxa": 74.0,
-   "loja": "benedo",
-   "nota": "4.9",
-   "vendas": 2404,
-   "link_afiliado": "https://s.shopee.com.br/5fqtS1giWD",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mpp5kpuip537a4"
-  },
-  {
-   "categoria": "mouse sem fio",
-   "produto": "Delux M900 PRO PAW3395 Mouse Para Jogos DPI MAX 26000 Com Fio 2.4G Sem Recarregável Dock De Carregamento Magnético RGB 6",
-   "de": 326.56,
-   "por": 209.0,
-   "taxa": 36.0,
-   "loja": "Delux official store",
-   "nota": "4.8",
-   "vendas": 253,
-   "link_afiliado": "https://s.shopee.com.br/2LaRTWTV1f",
-   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mw2q7o1xhedme5"
-  },
-  {
-   "categoria": "smartwatch",
-   "produto": "Smartwatch S11 46mm Series 11 2026 Relogio Microwear  2 Pulseira capa pelicula , Chat Gpt",
-   "de": 199.98,
-   "por": 89.99,
-   "taxa": 55.0,
-   "loja": "benedo",
-   "nota": "4.9",
-   "vendas": 388,
-   "link_afiliado": "https://s.shopee.com.br/2VtrgDaHum",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mm21e7dso2rk3f"
-  },
-  {
-   "categoria": "teclado sem fio",
-   "produto": "Teclado Sem Fio Aitek ATE-W11 ABNT2 2.4GHz Wireless Office PC Notebook Preto Branco",
-   "de": 160.58,
-   "por": 52.99,
-   "taxa": 67.0,
-   "loja": "BuddyShopping",
-   "nota": "4.9",
-   "vendas": 142,
-   "link_afiliado": "https://s.shopee.com.br/qldhIQD9U",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zue-mkvcn3cgei9s29"
-  },
-  {
-   "categoria": "mouse sem fio",
-   "produto": "Ataque SHARK X11 PAW3311 Mouse Sem Fio Tri-Mode 2.4 Ghz/Com/Bluetooth Touch Base De Carregamento Magnética Para Jogos Ul",
-   "de": 234.53,
-   "por": 128.99,
-   "taxa": 45.0,
-   "loja": "attacksharkoffical.br",
-   "nota": "4.9",
-   "vendas": 473,
-   "link_afiliado": "https://s.shopee.com.br/4Vew3VLFcs",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821g9-mgisk41a172l29"
-  },
-  {
-   "categoria": "carregador portatil",
-   "produto": "Basike Carregador Portátil Power Bank 20000mAh Bateria Externa Para iPhone Samsung Pow079",
-   "de": 199.98,
-   "por": 113.99,
-   "taxa": 43.0,
-   "loja": "Basike Loja Oficial",
-   "nota": "4.9",
-   "vendas": 2723,
-   "link_afiliado": "https://s.shopee.com.br/2gDHsX03Gt",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvclbo1ynim94e"
-  },
-  {
-   "categoria": "teclado sem fio",
-   "produto": "Teclado Mouse Adaptador Usb Sem Fio Wb-8066 Pc",
-   "de": 144.07,
-   "por": 63.39,
-   "taxa": 56.0,
-   "loja": "Keedi Eletrônicos",
-   "nota": "4.8",
-   "vendas": 115,
-   "link_afiliado": "https://s.shopee.com.br/2qWi4yIb5g",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd67-m7gmo8wuv5f9c5"
-  },
-  {
-   "categoria": "fone de ouvido bluetooth",
-   "produto": "Fones de ouvido Bluetooth 5.3 com cancelamento de ruído à prova d'água IPX5 da BETTDOW com microfone integrado",
-   "de": 100.0,
-   "por": 39.0,
-   "taxa": 61.0,
-   "loja": "Bettdow",
-   "nota": "4.9",
-   "vendas": 2093,
-   "link_afiliado": "https://s.shopee.com.br/2Vtrg73zlf",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv5t7hdbdzmle6"
-  },
-  {
-   "categoria": "teclado sem fio",
-   "produto": "Inova Kit Teclado e Mouse Sem Fio ABNT2 KV-800 Silencioso Ergonômico 2.4G 107 Teclas Windows Mac Preto",
-   "de": 140.33,
-   "por": 79.99,
-   "taxa": 43.0,
-   "loja": "Inova Loja Oficial",
-   "nota": "4.9",
-   "vendas": 218,
-   "link_afiliado": "https://s.shopee.com.br/4Vew42CFiA",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv7a7atfq58ibb"
-  },
-  {
-   "categoria": "roteador wifi",
-   "produto": "Repetidor e Roteador Wifi 4 Antenas Amplificador De Sinal 1200Mbps  -G8",
-   "de": 119.98,
-   "por": 59.99,
-   "taxa": 50.0,
-   "loja": "KODI Baby Brasil Oficial",
-   "nota": "4.9",
-   "vendas": 24,
-   "link_afiliado": "https://s.shopee.com.br/2LaRTdmBpy",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mveagri4bmrk59"
-  },
-  {
-   "categoria": "smartwatch",
-   "produto": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite",
-   "de": 285.42,
-   "por": 245.46,
-   "taxa": 14.0,
-   "loja": "Mega Byte Magazine",
-   "nota": "5",
-   "vendas": 547,
-   "link_afiliado": "https://s.shopee.com.br/7Kz7R6Ht6F",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwf-mcjnhbqzlmww8c"
-  },
-  {
-   "categoria": "carregador portatil",
-   "produto": "Carregador Portátil 20000mAh ANJGG Powerbank com Fio e Indução",
-   "de": 120.47,
-   "por": 99.99,
-   "taxa": 17.0,
-   "loja": "JORTAN",
-   "nota": "4.8",
-   "vendas": 4934,
-   "link_afiliado": "https://s.shopee.com.br/9V3c15a2Oo",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258p-mrqj8l1jctms3c"
-  },
-  {
-   "categoria": "cabo usb c",
-   "produto": "Baseus Cabo Turbo Tipo-C P/ Tipo-C Cafule 60w 20v 3a 2m Quick Charge 3.0 iPhone 15 e Android",
-   "de": 53.58,
-   "por": 35.9,
-   "taxa": 33.0,
-   "loja": "Baseus Oficial",
-   "nota": "5",
-   "vendas": 1071,
-   "link_afiliado": "https://s.shopee.com.br/7AfhENtQJU",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-modrimw9i8ee31"
-  },
-  {
-   "categoria": "webcam",
-   "produto": "Webcam Mancer Tarot V2, 1080p, USB, Preto, MCR-TRT-BL02",
-   "de": 142.85,
-   "por": 129.99,
-   "taxa": 9.0,
+   "categoria": "ssd",
+   "produto": "PC CPU Mancer, Intel Core I5, 8GB de memória ram, SSD 120GB",
+   "de": 933.87,
+   "por": 709.74,
+   "taxa": 24.0,
    "loja": "Pichau",
    "nota": "4.9",
-   "vendas": 73,
-   "link_afiliado": "https://s.shopee.com.br/9fN2DXiy16",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gi-meor94508ufb26"
+   "vendas": 58,
+   "link_produto": "https://shopee.com.br/product/627750190/20999297131",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd66-lwg5cym1h3aq35",
+   "turno": "manha"
   }
  ]
 }
