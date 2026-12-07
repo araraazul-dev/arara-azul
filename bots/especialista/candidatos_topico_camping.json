@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-07 10:35",
+ "gerado": "2026-12-07 16:56",
  "topico": "camping",
  "thread": 18,
- "erros": 3,
+ "erros": 0,
  "candidatos": [
   {
    "categoria": "barraca de camping",
@@ -12,7 +12,7 @@
    "taxa": 64.0,
    "loja": "JOYFOX",
    "nota": "4.9",
-   "vendas": 99,
+   "vendas": 101,
    "link_produto": "https://shopee.com.br/product/1063922972/22093431701",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m14zsan3848j7a",
    "turno": "manha"
@@ -38,7 +38,7 @@
    "taxa": 70.0,
    "loja": "HI SPORTS",
    "nota": "4.9",
-   "vendas": 189,
+   "vendas": 192,
    "link_produto": "https://shopee.com.br/product/1687489154/58213102311",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muh7addv18g23e",
    "turno": "noite"
@@ -46,12 +46,12 @@
   {
    "categoria": "barraca de camping",
    "produto": "Barraca Camping Familiar 5-6 Pessoas FORESTDOG Automática Grande Com Toldo E Tela Mosquiteiro",
-   "de": 514.98,
-   "por": 205.99,
-   "taxa": 60.0,
+   "de": 497.5,
+   "por": 179.1,
+   "taxa": 64.0,
    "loja": "HI SPORTS",
    "nota": "4.9",
-   "vendas": 329,
+   "vendas": 332,
    "link_produto": "https://shopee.com.br/product/1687489154/23399490410",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mp3ffrajlds335",
    "turno": "manha"
@@ -60,11 +60,11 @@
    "categoria": "mochila de trilha",
    "produto": "Mochila 70L Impermeavel Trilha Camping Viagem Reforcada 65+5L Cor Laranja Desenho Do Tecido Nylon",
    "de": 497.5,
-   "por": 199.0,
-   "taxa": 60.0,
+   "por": 179.1,
+   "taxa": 64.0,
    "loja": "JOYFOX",
    "nota": "5",
-   "vendas": 175,
+   "vendas": 177,
    "link_produto": "https://shopee.com.br/product/1063922972/20399579730",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhrc8ajm65mp3a",
    "turno": "tarde"
@@ -73,27 +73,53 @@
    "categoria": "mochila de trilha",
    "produto": "Mochila Camping 70L Impermeavel Trilha Camping Viagem Reforcada 65+5L Cor Laranja Desenho Do Tecido Nylon",
    "de": 497.5,
-   "por": 199.0,
-   "taxa": 60.0,
+   "por": 179.1,
+   "taxa": 64.0,
    "loja": "JOYFOX Loja Oficial",
    "nota": "5",
-   "vendas": 55,
+   "vendas": 58,
    "link_produto": "https://shopee.com.br/product/1932427736/58218879899",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-mti3t2wowe837c",
    "turno": "noite"
   },
   {
+   "categoria": "lanterna led",
+   "produto": "Compressor de Ar Portátil 4 em 1 Sem Fio + Auxiliar de Partida + Power Bank + Lanterna LED Carro Moto",
+   "de": 458.95,
+   "por": 178.99,
+   "taxa": 61.0,
+   "loja": "CARPEI ACESSORIO LTDA",
+   "nota": "4.9",
+   "vendas": 3420,
+   "link_produto": "https://shopee.com.br/product/1177319319/58257139840",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mlz1bgcccop350",
+   "turno": "manha"
+  },
+  {
    "categoria": "barraca de camping",
    "produto": "JOYFOX Barraca Camping Automática 3/4 Pessoas Impermeável Proteção UV Praia Pesca Trilha",
-   "de": 483.85,
-   "por": 188.7,
+   "de": 456.92,
+   "por": 178.2,
    "taxa": 61.0,
    "loja": "JOYFOX",
    "nota": "4.9",
-   "vendas": 105,
+   "vendas": 108,
    "link_produto": "https://shopee.com.br/product/1063922972/22797079347",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mvzhggo640777a",
-   "turno": "manha"
+   "turno": "tarde"
+  },
+  {
+   "categoria": "colchonete",
+   "produto": "Berço Moisés Portátil e Dobrável com Balanço Mosquiteiro Colchonete e Cesto Organizador",
+   "de": 704.79,
+   "por": 429.92,
+   "taxa": 39.0,
+   "loja": "Kababy_Oficial",
+   "nota": "4.9",
+   "vendas": 308,
+   "link_produto": "https://shopee.com.br/product/1009324389/23598068438",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259v-mt9wjiqbj18oce",
+   "turno": "noite"
   },
   {
    "categoria": "barraca de camping",
@@ -103,9 +129,22 @@
    "taxa": 54.0,
    "loja": "Canga e Cia Import",
    "nota": "4.9",
-   "vendas": 232,
+   "vendas": 246,
    "link_produto": "https://shopee.com.br/product/415129379/20233558849",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mayarldg50nj09",
+   "turno": "manha"
+  },
+  {
+   "categoria": "garrafa termica esportiva",
+   "produto": "Garrafa Modus 1l Térmica Esportiva De Aço Inoxidável Com Isolamento A Vácuo",
+   "de": 222.19,
+   "por": 79.99,
+   "taxa": 64.0,
+   "loja": "MODUS",
+   "nota": "5",
+   "vendas": 145,
+   "link_produto": "https://shopee.com.br/product/534109767/51500796813",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbw56mhvr4389",
    "turno": "tarde"
   },
   {
@@ -116,10 +155,23 @@
    "taxa": 65.0,
    "loja": "LuvinCo",
    "nota": "4.9",
-   "vendas": 1804,
+   "vendas": 1873,
    "link_produto": "https://shopee.com.br/product/1495626487/46407347628",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mswy0rh4md519b",
    "turno": "noite"
+  },
+  {
+   "categoria": "cadeira dobravel",
+   "produto": "Cadeira Portátil Dobrável Até 115Kg com Apoio de Braço e Porta Copos",
+   "de": 178.13,
+   "por": 57.0,
+   "taxa": 68.0,
+   "loja": "Deli Brasil",
+   "nota": "4.9",
+   "vendas": 107,
+   "link_produto": "https://shopee.com.br/product/1747380222/58215769564",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-msctq7597ax159",
+   "turno": "manha"
   },
   {
    "categoria": "cadeira dobravel",
@@ -129,10 +181,23 @@
    "taxa": 31.0,
    "loja": "Revomax Comercial",
    "nota": "4.9",
-   "vendas": 216,
+   "vendas": 225,
    "link_produto": "https://shopee.com.br/product/885825996/43260676999",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mnvfxxig4d8k3c",
-   "turno": "manha"
+   "turno": "tarde"
+  },
+  {
+   "categoria": "garrafa termica esportiva",
+   "produto": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
+   "de": 179.46,
+   "por": 69.99,
+   "taxa": 61.0,
+   "loja": "MODUS",
+   "nota": "5",
+   "vendas": 148,
+   "link_produto": "https://shopee.com.br/product/534109767/41578987568",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mlbr1u458op30d",
+   "turno": "noite"
   },
   {
    "categoria": "cadeira dobravel",
@@ -142,10 +207,10 @@
    "taxa": 35.0,
    "loja": "Nutreline Distribuidora ",
    "nota": "4.9",
-   "vendas": 152,
+   "vendas": 141,
    "link_produto": "https://shopee.com.br/product/965164614/56567730322",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82581-mszly5m6mxa81a",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "fogareiro",
@@ -155,22 +220,35 @@
    "taxa": 50.0,
    "loja": "LDL Toys",
    "nota": "4.8",
-   "vendas": 115,
+   "vendas": 114,
    "link_produto": "https://shopee.com.br/product/1314314958/51967785041",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mt2duebj6i2td1",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "saco de dormir",
+   "produto": "Colchão Inflável Suporta 300kg Casal Camping Praia + Bomba de Ar Manual Bestway",
+   "de": 219.47,
+   "por": 125.1,
+   "taxa": 43.0,
+   "loja": "Bestway Store",
+   "nota": "4.9",
+   "vendas": 566,
+   "link_produto": "https://shopee.com.br/product/1316514850/22193259076",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mu0or7zymhhf2b",
    "turno": "noite"
   },
   {
-   "categoria": "cadeira dobravel",
-   "produto": "Cadeira Portátil Dobrável Até 115Kg com Apoio de Braço e Porta Copos",
-   "de": 175.33,
-   "por": 78.9,
+   "categoria": "garrafa termica esportiva",
+   "produto": "Modus Garrafa Térmica 1L Esportiva Aço Inoxidável Com Tampa Rosqueável Para Academia Caminhada Viagem",
+   "de": 168.87,
+   "por": 75.99,
    "taxa": 55.0,
-   "loja": "Deli Brasil",
+   "loja": "MODUS Loja Autorizada",
    "nota": "4.9",
-   "vendas": 109,
-   "link_produto": "https://shopee.com.br/product/1747380222/58215769564",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-msctq7597ax159",
+   "vendas": 381,
+   "link_produto": "https://shopee.com.br/product/1118395504/44857985031",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mrjniw27glj987",
    "turno": "manha"
   },
   {
@@ -181,7 +259,7 @@
    "taxa": 57.0,
    "loja": "Palácio das Ferramentas 01",
    "nota": "4.9",
-   "vendas": 273,
+   "vendas": 271,
    "link_produto": "https://shopee.com.br/product/1287093777/22594466041",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824h9-mfe0ndg8o5567f",
    "turno": "tarde"
@@ -194,7 +272,7 @@
    "taxa": 45.0,
    "loja": "SKYBOARD",
    "nota": "4.7",
-   "vendas": 170,
+   "vendas": 175,
    "link_produto": "https://shopee.com.br/product/855448900/23093855599",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mlvfzz8nss1y98",
    "turno": "noite"
@@ -207,9 +285,48 @@
    "taxa": 16.0,
    "loja": "OPACOTE",
    "nota": "4.9",
-   "vendas": 938,
+   "vendas": 952,
    "link_produto": "https://shopee.com.br/product/762383390/23594318110",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259n-mrhs7wyy2z2ebe",
+   "turno": "manha"
+  },
+  {
+   "categoria": "garrafa termica esportiva",
+   "produto": "Modus Garrafa Térmica Esportiva 1000ml com Alça Portátil Tampa Antivazamento para Academia e Outdoor",
+   "de": 168.16,
+   "por": 73.99,
+   "taxa": 56.0,
+   "loja": "MODUS Loja Autorizada",
+   "nota": "4.9",
+   "vendas": 30,
+   "link_produto": "https://shopee.com.br/product/1118395504/44905875405",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mqwzu2si2zuv1a",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "garrafa termica esportiva",
+   "produto": "Garrafa Térmica Café 650ml Inox Alça Esportiva Academia Sem BPA para Café da Manhã, Trabalho e Estudo Design Moderno",
+   "de": 119.21,
+   "por": 46.49,
+   "taxa": 61.0,
+   "loja": "WATERSY",
+   "nota": "5",
+   "vendas": 43,
+   "link_produto": "https://shopee.com.br/product/1543737245/45955472614",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mvy0j2ytv2m996",
+   "turno": "noite"
+  },
+  {
+   "categoria": "garrafa termica esportiva",
+   "produto": "MODUS Garrafa Térmica  950ML Esportiva Aço Inox Isolamento Vácuo Base Borracha Grande Capacidade Quente e Frio Com Alça",
+   "de": 166.43,
+   "por": 69.9,
+   "taxa": 58.0,
+   "loja": "MODUS Loja Autorizada",
+   "nota": "5",
+   "vendas": 27,
+   "link_produto": "https://shopee.com.br/product/1118395504/54906857574",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mvsjf67xt0cgfd",
    "turno": "manha"
   },
   {
@@ -220,7 +337,7 @@
    "taxa": 32.0,
    "loja": "Lonas Frassatto",
    "nota": "4.6",
-   "vendas": 180,
+   "vendas": 184,
    "link_produto": "https://shopee.com.br/product/368542732/23595627317",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mo73c3pd6ih0b1",
    "turno": "tarde"
@@ -233,7 +350,7 @@
    "taxa": 22.0,
    "loja": "Palácio das Ferramentas",
    "nota": "4.9",
-   "vendas": 319,
+   "vendas": 313,
    "link_produto": "https://shopee.com.br/product/357239640/21635509846",
    "imagem": "https://cf.shopee.com.br/file/7cdd8b4c7a1eb35a5e02b53b2ff52767",
    "turno": "noite"
@@ -246,7 +363,7 @@
    "taxa": 36.0,
    "loja": "Sombrisul Equipamentos",
    "nota": "4.9",
-   "vendas": 81,
+   "vendas": 80,
    "link_produto": "https://shopee.com.br/product/601021305/23194195271",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpme980azzb2a",
    "turno": "manha"
@@ -259,7 +376,7 @@
    "taxa": 62.0,
    "loja": "Mecolour loja oficial",
    "nota": "4.9",
-   "vendas": 216,
+   "vendas": 219,
    "link_produto": "https://shopee.com.br/product/1049850872/45302148966",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhitle533xmpa0",
    "turno": "tarde"
@@ -272,7 +389,7 @@
    "taxa": 28.0,
    "loja": "Maxi Baby Store",
    "nota": "5",
-   "vendas": 242,
+   "vendas": 237,
    "link_produto": "https://shopee.com.br/product/828882817/22294334383",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyp-mdere2abs61wc8",
    "turno": "noite"
@@ -285,7 +402,7 @@
    "taxa": 32.0,
    "loja": "Sombrisul Equipamentos",
    "nota": "4.9",
-   "vendas": 401,
+   "vendas": 385,
    "link_produto": "https://shopee.com.br/product/601021305/41172307675",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8fh3hkbe2ufc",
    "turno": "manha"
@@ -298,10 +415,23 @@
    "taxa": 32.0,
    "loja": "Sombrisul Equipamentos",
    "nota": "4.9",
-   "vendas": 324,
+   "vendas": 333,
    "link_produto": "https://shopee.com.br/product/601021305/47453816024",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mipx765qocnadc",
    "turno": "tarde"
+  },
+  {
+   "categoria": "garrafa termica esportiva",
+   "produto": "MODUS Garrafa Térmica Esportiva De Aço Inoxidável Com Isolamento A Vácuo De 1000ml",
+   "de": 179.46,
+   "por": 69.99,
+   "taxa": 61.0,
+   "loja": "MODUS",
+   "nota": "4.9",
+   "vendas": 15,
+   "link_produto": "https://shopee.com.br/product/534109767/51206645790",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mlbt1k717l6u7c",
+   "turno": "noite"
   },
   {
    "categoria": "fogareiro",
@@ -311,10 +441,23 @@
    "taxa": 31.0,
    "loja": "Tubarão Max",
    "nota": "4.9",
-   "vendas": 142,
+   "vendas": 137,
    "link_produto": "https://shopee.com.br/product/1314243679/22593501563",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renc-m1zy66m91xpz5d",
-   "turno": "noite"
+   "turno": "manha"
+  },
+  {
+   "categoria": "garrafa termica esportiva",
+   "produto": "GARRAFA TERMICA GROWLER NAUTIKA INOX 1,9 LITROS VERDE",
+   "de": 195.08,
+   "por": 122.9,
+   "taxa": 37.0,
+   "loja": "Tudão Tech  Ltda",
+   "nota": "4.9",
+   "vendas": 27,
+   "link_produto": "https://shopee.com.br/product/1051446617/47306998990",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82630-mlmfeq85szk355",
+   "turno": "tarde"
   },
   {
    "categoria": "barraca de camping",
@@ -324,10 +467,10 @@
    "taxa": 60.0,
    "loja": "TNT FERRAMENTAS",
    "nota": "4.7",
-   "vendas": 237,
+   "vendas": 236,
    "link_produto": "https://shopee.com.br/product/308179417/8494709824",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mwaarx0tjm6908",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "barraca de camping",
@@ -337,10 +480,10 @@
    "taxa": 48.0,
    "loja": "Lonas Frassatto",
    "nota": "4.8",
-   "vendas": 1030,
+   "vendas": 1041,
    "link_produto": "https://shopee.com.br/product/368542732/21698967190",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mukrtd9jv7r7fb",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "mochila de trilha",
@@ -350,10 +493,10 @@
    "taxa": 56.0,
    "loja": "XIAOBANG SHOP",
    "nota": "4.8",
-   "vendas": 34,
+   "vendas": 35,
    "link_produto": "https://shopee.com.br/product/1568715888/22599178736",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgw978qol3b8a2",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "mochila de trilha",
@@ -366,7 +509,7 @@
    "vendas": 25,
    "link_produto": "https://shopee.com.br/product/441209003/23593518061",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mstafgjym1ol58",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "fogareiro",
@@ -376,152 +519,9 @@
    "taxa": 54.0,
    "loja": "BuddyShopping",
    "nota": "5",
-   "vendas": 195,
+   "vendas": 191,
    "link_produto": "https://shopee.com.br/product/1655406395/58220303983",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mu89j2ge04ci77",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "fogareiro",
-   "produto": "Fogareiro Portátil Fogão á Gás Ingnição Automática Camping Viagem Dobrável Luatek",
-   "de": 64.91,
-   "por": 29.86,
-   "taxa": 54.0,
-   "loja": "Belin Life ",
-   "nota": "5",
-   "vendas": 547,
-   "link_produto": "https://shopee.com.br/product/1232299933/56569129260",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82595-mu8a3kkl00lie3",
-   "turno": "noite"
-  },
-  {
-   "categoria": "cadeira dobravel",
-   "produto": "Cadeira Infantil Praia MOR Dobrável Alumínio Reforçada Criança Praia Camping Verão Piscina Jardim",
-   "de": 98.56,
-   "por": 68.99,
-   "taxa": 30.0,
-   "loja": "Sombrisul Equipamentos",
-   "nota": "4.9",
-   "vendas": 204,
-   "link_produto": "https://shopee.com.br/product/601021305/22394375266",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me5ss59zjk76aa",
-   "turno": "manha"
-  },
-  {
-   "categoria": "caixa termica",
-   "produto": "Caixa Térmica Cooler 18 Litros Suporta 24 Latas - Mor Verão Praia Piscina Lazer Várias Cores",
-   "de": 99.86,
-   "por": 70.9,
-   "taxa": 29.0,
-   "loja": "A Casa do Pintor",
-   "nota": "4.9",
-   "vendas": 278,
-   "link_produto": "https://shopee.com.br/product/705932885/22694370485",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mwbro27djzltcc",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "caixa termica",
-   "produto": "Cooler Caixa Térmica Preto Com Alça 12 Litros Para Bebidas Lanches",
-   "de": 89.56,
-   "por": 60.9,
-   "taxa": 32.0,
-   "loja": "A Casa do Pintor",
-   "nota": "4.9",
-   "vendas": 169,
-   "link_produto": "https://shopee.com.br/product/705932885/20998296304",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mwbro27dle6923",
-   "turno": "noite"
-  },
-  {
-   "categoria": "cadeira dobravel",
-   "produto": "Cadeira Alta de Praia MOR Dobrável Preta Leve Reforçada e Confortável",
-   "de": 99.31,
-   "por": 71.5,
-   "taxa": 28.0,
-   "loja": "UmbrellaShop",
-   "nota": "4.9",
-   "vendas": 4255,
-   "link_produto": "https://shopee.com.br/product/886464374/58253136466",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjeh779spx52dc",
-   "turno": "manha"
-  },
-  {
-   "categoria": "caixa termica",
-   "produto": "Caixa Térmica 5 Litros Portátil com Alça Para Praia Camping Viagem Lancheira Bebidas Sorvete Alimentos Cooler 5L Preto",
-   "de": 66.0,
-   "por": 42.9,
-   "taxa": 35.0,
-   "loja": "Âncora Shopp",
-   "nota": "4.9",
-   "vendas": 175,
-   "link_produto": "https://shopee.com.br/product/316557325/43111902243",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mswtj8oskrgk68",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "caixa termica",
-   "produto": "Caixa Térmica 12 Litros Rosa Bel ",
-   "de": 101.14,
-   "por": 79.9,
-   "taxa": 21.0,
-   "loja": "Bel Oficial",
-   "nota": "5",
-   "vendas": 101,
-   "link_produto": "https://shopee.com.br/product/757094384/23194993597",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ak-muutw7b5hf5v19",
-   "turno": "noite"
-  },
-  {
-   "categoria": "caixa termica",
-   "produto": "Caixa Térmica Cooler 12 Litros Preto Médio Com Alça Soprano",
-   "de": 79.87,
-   "por": 59.9,
-   "taxa": 25.0,
-   "loja": "Amarinne Home ",
-   "nota": "4.9",
-   "vendas": 260,
-   "link_produto": "https://shopee.com.br/product/455103761/18599865815",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meefydrah0qp8b",
-   "turno": "manha"
-  },
-  {
-   "categoria": "barraca de camping",
-   "produto": "Lona Plástica Construções Obra Reforma Pintura Agricultura Camping Barraca Preta Vários Tamanhos",
-   "de": 44.07,
-   "por": 24.24,
-   "taxa": 45.0,
-   "loja": "BRESTER MÁQUINAS E FERRAMENTAS",
-   "nota": "4.8",
-   "vendas": 102,
-   "link_produto": "https://shopee.com.br/product/442506479/41281289450",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823rb-motyio3onuvff1",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "caixa termica",
-   "produto": "Caixa Térmica 42 Litros Preta Com Rodas 25108220 MOR",
-   "de": 316.91,
-   "por": 297.9,
-   "taxa": 6.0,
-   "loja": "Palácio das Ferramentas",
-   "nota": "4.9",
-   "vendas": 264,
-   "link_produto": "https://shopee.com.br/product/357239640/18466920236",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-22120-8byjidd3xpkv2c",
-   "turno": "noite"
-  },
-  {
-   "categoria": "caixa termica",
-   "produto": "Caixa Térmica Cooler Pequeno 5 Litros com Alça Soprano",
-   "de": 55.0,
-   "por": 39.6,
-   "taxa": 28.0,
-   "loja": "Amarinne Home ",
-   "nota": "4.9",
-   "vendas": 783,
-   "link_produto": "https://shopee.com.br/product/455103761/22594296686",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mwc4fcbzeosgfc",
    "turno": "manha"
   }
  ]
