@@ -27,22 +27,22 @@
   "ultima": "2026-12-06T21:01:13.540204+00:00"
  },
  "magazinevoce.com.br": {
-  "checagens": 10,
-  "com_queda": 4,
+  "checagens": 11,
+  "com_queda": 5,
   "oficial": 0,
   "primeira": "2026-12-06T11:06:34.793705+00:00",
-  "reprovadas": 10,
-  "soma_queda_pct": 109.7,
-  "ultima": "2026-12-07T14:08:01.766188+00:00"
+  "reprovadas": 11,
+  "soma_queda_pct": 132.3,
+  "ultima": "2026-12-07T14:11:44.801765+00:00"
  },
  "mercadolivre.com.br": {
-  "checagens": 2030,
-  "com_queda": 1618,
-  "oficial": 2029,
+  "checagens": 2036,
+  "com_queda": 1624,
+  "oficial": 2035,
   "primeira": "2026-12-05T10:46:00.435330+00:00",
   "reprovadas": 366,
-  "soma_queda_pct": 76259.6,
-  "ultima": "2026-12-07T14:07:21.945793+00:00"
+  "soma_queda_pct": 76576.5,
+  "ultima": "2026-12-07T14:11:51.418887+00:00"
  },
  "minhaloja.natura.com": {
   "checagens": 1,
