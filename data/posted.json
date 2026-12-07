@@ -29615,5 +29615,85 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/ClubeKotas/51577"
+ },
+ {
+  "ts": "2026-12-07T13:57:59.593843+00:00",
+  "message_id": 1311,
+  "titulo": "O LANÇAMENTO DA SAMSUNG JÁ VEM COM FONE DE BRINDE 📱",
+  "texto_original": "O LANÇAMENTO DA SAMSUNG JÁ VEM COM FONE DE BRINDE 📱\n\nSmartphone Samsung Galaxy S26 256GB Preto 5G\n\n💵 R$ 4.147 no app\n🎟️ Resgate o cupom: INFLU300\n\n👉 https://www.magazinevoce.com.br/magazinetododiapromoseco/botdoafiliado/p/239227300/in/waco",
+  "preco": null,
+  "preco_de": null,
+  "link_original": "https://www.magazinevoce.com.br/magazinetododiapromoseco/smartphone-samsung-galaxy-s26-256gb-preto-5g-fone-de-ouvido-bluetooth-samsung-galaxy-buds/p/239227300/te/gs26/",
+  "marketplace": "outro",
+  "veredito": "reprovado",
+  "motivos": [
+   "link abre",
+   "loja fora da base conhecida (magazinevoce.com.br)",
+   "desconto nao calculado: preco R$4447.80 nao esta abaixo de nenhuma referencia (outros sites R$3999-7018, sem 'de' no post/anuncio/tabelas/historico)",
+   "loja fora da base conhecida, sem validacao possivel: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221440"
+ },
+ {
+  "ts": "2026-12-07T13:58:01.091482+00:00",
+  "message_id": null,
+  "titulo": "BASIQUINHO PRA MEXER COM DOCUMENTOS",
+  "texto_original": "BASIQUINHO PRA MEXER COM DOCUMENTOS\n\n💻 Notebook Positivo Vision C14 Intel\n\n🔥 DE 2.099,90 | POR 1.549,00\n🎟 CUPOM: OFERTATECHCASA\n\n🔗 https://meli.la/2BX1SQR",
+  "preco": 1549.0,
+  "preco_de": 2133.81,
+  "link_original": "https://www.mercadolivre.com.br/notebook-positivo-vision-c14-intel-celeron-linux-4gb-128gb-emmc-14-hd-lumina-bar-cinza/p/MLB28083229",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 27.4% (de R$2133.81 por R$1549.00, referencia: outros sites R$2134-3029)",
+   "preco na pagina diverge do post (R$1899.05 vs R$1549.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "outros sites R$2134-3029",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/gatunopromos/140068"
+ },
+ {
+  "ts": "2026-12-07T13:58:02.299077+00:00",
+  "message_id": null,
+  "titulo": "O CASUAL QUE VAI VIVER NO TEU PÉ",
+  "texto_original": "O CASUAL QUE VAI VIVER NO TEU PÉ\n\nTênis Drift Osklen (39 ao 44)\n\nDe R$ 347 por R$ 179 em 6x\nUse o Cupom: LOOKDODIA 🎟️\n\n⭐️Anúncio | ML\n🔗 https://meli.la/2LYYfST\n\n🔗 Convide um amigo pro grupo: https://promo.clubekotas.com.br/EntreNoClube",
+  "preco": 179.0,
+  "preco_de": 369.9,
+  "link_original": "https://www.mercadolivre.com.br/tenis-masculino-drift-osklen/up/MLBU3989657406",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 51.6% (de R$369.90 por R$179.00, referencia: outros sites R$370-540)",
+   "preco na pagina confere com o post (R$170.99)"
+  ],
+  "de_fonte": "outros sites R$370-540",
+  "topico_sugerido": "calcados",
+  "fonte": "https://t.me/ClubeKotas/51578"
+ },
+ {
+  "ts": "2026-12-07T13:58:04.577737+00:00",
+  "message_id": null,
+  "titulo": "PRA VOCÊ QUE SÓ PRECISA ABRIR WORD E PDF 💻",
+  "texto_original": "PRA VOCÊ QUE SÓ PRECISA ABRIR WORD E PDF 💻\n\nNotebook Positivo Vision C14 Intel\n\n💵 De R$ 2.099,90 por R$ 1.549,00 (-26%)\n🎟️ Resgate o cupom: OFERTATECHCASA\n\n👉 https://meli.la/1St58ck",
+  "preco": 1549.0,
+  "preco_de": 2133.81,
+  "link_original": "https://www.mercadolivre.com.br/notebook-positivo-vision-c14-intel-celeron-linux-4gb-128gb-emmc-14-hd-lumina-bar-cinza/p/MLB28083229",
+  "marketplace": "ml",
+  "veredito": "ok",
+  "motivos": [
+   "marketplace (mercadolivre.com.br)",
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "queda de 27.4% (de R$2133.81 por R$1549.00, referencia: outros sites R$2134-3029)",
+   "preco na pagina diverge do post (R$2249.10 vs R$1549.00): posta com o preco do canal, causa registrada"
+  ],
+  "de_fonte": "outros sites R$2134-3029",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/lobaopromo/221442"
  }
 ]

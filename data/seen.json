@@ -3068,7 +3068,13 @@
   "promonocontext/155319": "2026-12-07T13:57:02.454949+00:00",
   "promonocontext/155320": "2026-12-07T13:57:02.454950+00:00",
   "promonocontext/155321": "2026-12-07T13:57:02.454952+00:00",
-  "promonocontext/155322": "2026-12-07T13:57:02.454953+00:00"
+  "promonocontext/155322": "2026-12-07T13:57:02.454953+00:00",
+  "ClubeKotas/51578": "2026-12-07T13:57:51.718496+00:00",
+  "gatunopromos/140068": "2026-12-07T13:57:51.718509+00:00",
+  "lobaopromo/221440": "2026-12-07T13:57:51.718512+00:00",
+  "lobaopromo/221442": "2026-12-07T13:57:51.718514+00:00",
+  "promonocontext/155323": "2026-12-07T13:57:51.718516+00:00",
+  "promonocontext/155324": "2026-12-07T13:57:51.718518+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4878,7 +4884,11 @@
   "amazon.com.br|/dp/B09HW92VTZ|35.00": "2026-12-07T13:57:18.108486+00:00",
   "mercadolivre.com.br|/social/clubekotas|168.00": "2026-12-07T13:57:20.003125+00:00",
   "amazon.com.br|/dp/B098CL79W1|32.28": "2026-12-07T13:57:21.286554+00:00",
-  "mercadolivre.com.br|/social/clubekotas|116.00": "2026-12-07T13:57:24.615755+00:00"
+  "mercadolivre.com.br|/social/clubekotas|116.00": "2026-12-07T13:57:24.615755+00:00",
+  "magazinevoce.com.br|/magazinetododiapromoseco/smartphone-samsung-galaxy-s26-256gb-preto-5g-fone-de-o|?": "2026-12-07T13:57:57.412149+00:00",
+  "mercadolivre.com.br|/social/gatuna|1549.00": "2026-12-07T13:58:01.091457+00:00",
+  "mercadolivre.com.br|/social/clubekotas|179.00": "2026-12-07T13:58:02.299036+00:00",
+  "mercadolivre.com.br|/social/agenciarice|1549.00": "2026-12-07T13:58:04.577707+00:00"
  },
  "bootstrap_done": true
 }
