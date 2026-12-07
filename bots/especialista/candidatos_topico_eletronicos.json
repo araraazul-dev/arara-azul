@@ -1,9 +1,22 @@
 {
- "gerado": "2026-12-06 21:34",
+ "gerado": "2026-12-07 07:06",
  "topico": "eletronicos",
  "thread": 20,
- "erros": 0,
+ "erros": 2,
  "candidatos": [
+  {
+   "categoria": "caixa de som bluetooth",
+   "produto": "Caixa de Som Jbl Boombox 4 Bluetooth 34h Ip68 210rms Preta",
+   "de": 4107.0,
+   "por": 2340.99,
+   "taxa": 43.0,
+   "loja": "Rep Store",
+   "nota": "4.9",
+   "vendas": 861,
+   "link_produto": "https://shopee.com.br/product/898761179/20198314386",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g9-mernkc7rt8naf6",
+   "turno": "manha"
+  },
   {
    "categoria": "ssd",
    "produto": "Notebook VAIO FE16 AMD Ryzen 7 5825U, Linux, 8GB RAM 256GB M.2 NVMe 16\"  IPS - Cinza Grafite fe 16",
@@ -12,10 +25,10 @@
    "taxa": 30.0,
    "loja": "Positivo Tecnologia",
    "nota": "5",
-   "vendas": 327,
+   "vendas": 341,
    "link_produto": "https://shopee.com.br/product/688161501/20297464007",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81zup-mkv2xqtnpf5ue9",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -28,46 +41,7 @@
    "vendas": 998,
    "link_produto": "https://shopee.com.br/product/344381236/50801661798",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821d7-mh7w8c1tekg93a",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "ssd",
-   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 240GB, Completo com Monitor 23\" 144Hz e Periféricos",
-   "de": 5422.8,
-   "por": 4067.1,
-   "taxa": 25.0,
-   "loja": "Pichau",
-   "nota": "4.8",
-   "vendas": 39,
-   "link_produto": "https://shopee.com.br/product/627750190/58266117353",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mru31heaenep5e",
    "turno": "noite"
-  },
-  {
-   "categoria": "ssd",
-   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 8GB DDR4, SSD 240GB, 500W 80 Plus",
-   "de": 4373.75,
-   "por": 3149.1,
-   "taxa": 28.0,
-   "loja": "Pichau",
-   "nota": "4.8",
-   "vendas": 69,
-   "link_produto": "https://shopee.com.br/product/627750190/22299485227",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822wr-mofsajuai134b9",
-   "turno": "manha"
-  },
-  {
-   "categoria": "ssd",
-   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 480GB, Completo com Monitor 144Hz e Periféricos",
-   "de": 5524.18,
-   "por": 4364.1,
-   "taxa": 21.0,
-   "loja": "Pichau",
-   "nota": "4.7",
-   "vendas": 56,
-   "link_produto": "https://shopee.com.br/product/627750190/58213922919",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258y-mqf3uikftogd20",
-   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -77,23 +51,23 @@
    "taxa": 35.0,
    "loja": "Pichau",
    "nota": "4.9",
-   "vendas": 47,
+   "vendas": 49,
    "link_produto": "https://shopee.com.br/product/627750190/58265896603",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ag-mrq5mj94jr4220",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "smartwatch",
    "produto": "Haylou Solar Lite 2 Smartwatch Relogio Esporte Correndo Ritmo AMOLED AOD 1ATM Bluetooth 5.4 Masculino Feminino",
-   "de": 992.79,
-   "por": 138.99,
+   "de": 978.5,
+   "por": 136.99,
    "taxa": 86.0,
    "loja": "HAYLOU Lojas Oficiais",
    "nota": "4.9",
    "vendas": 374,
    "link_produto": "https://shopee.com.br/product/250735991/46354110755",
    "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnb799rtyo74cb",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "roteador wifi",
@@ -106,7 +80,20 @@
    "vendas": 56,
    "link_produto": "https://shopee.com.br/product/1802508013/58213284948",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mpy1b84ifabl6c",
-   "turno": "tarde"
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer, Intel Core i5, GT 610 2GB, 16GB DE RAM, SSD 240GB, Completo, Monitor + Adaptador WI-FI",
+   "de": 2310.99,
+   "por": 1548.36,
+   "taxa": 33.0,
+   "loja": "Pichau",
+   "nota": "4.8",
+   "vendas": 46,
+   "link_produto": "https://shopee.com.br/product/627750190/19998294524",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw5-mdoqjxj14rit8d",
+   "turno": "manha"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -119,7 +106,7 @@
    "vendas": 132,
    "link_produto": "https://shopee.com.br/product/1573953914/22594312047",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln6ptifj0i50",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -132,7 +119,7 @@
    "vendas": 1002,
    "link_produto": "https://shopee.com.br/product/1062544851/23798229513",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f6-mgmgc84dqebxe9",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "mouse sem fio",
@@ -145,7 +132,7 @@
    "vendas": 148,
    "link_produto": "https://shopee.com.br/product/1114645438/22992653456",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "roteador wifi",
@@ -155,10 +142,10 @@
    "taxa": 68.0,
    "loja": "HUAWEl Loja Autorizada",
    "nota": "5",
-   "vendas": 48,
+   "vendas": 44,
    "link_produto": "https://shopee.com.br/product/1802508013/58212987699",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mpsa66oaaha961",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -168,10 +155,10 @@
    "taxa": 18.0,
    "loja": "Pichau",
    "nota": "4.8",
-   "vendas": 63,
+   "vendas": 67,
    "link_produto": "https://shopee.com.br/product/627750190/18197903367",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc11bmnewsyv2c",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -181,10 +168,10 @@
    "taxa": 63.0,
    "loja": "Astgn X Basike",
    "nota": "4.9",
-   "vendas": 717,
+   "vendas": 728,
    "link_produto": "https://shopee.com.br/product/992612253/41368657771",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "roteador wifi",
@@ -194,10 +181,10 @@
    "taxa": 38.0,
    "loja": "TP-Link Brasil",
    "nota": "5",
-   "vendas": 162,
+   "vendas": 170,
    "link_produto": "https://shopee.com.br/product/1719323300/23799322848",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke5icst998i02",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "caixa de som bluetooth",
@@ -210,6 +197,19 @@
    "vendas": 755,
    "link_produto": "https://shopee.com.br/product/1658183207/58262231858",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpak19fy8q2pb1",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "Computador Home Essential S, Intel Core i5, 8GB DE RAM, SSD 120GB, Completo com Monitor e Periféricos",
+   "de": 1522.63,
+   "por": 913.58,
+   "taxa": 40.0,
+   "loja": "Pichau",
+   "nota": "4.9",
+   "vendas": 207,
+   "link_produto": "https://shopee.com.br/product/627750190/22899492773",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mso4h5lze13891",
    "turno": "manha"
   },
   {
@@ -233,22 +233,22 @@
    "taxa": 14.0,
    "loja": "Loja ASUS",
    "nota": "4.9",
-   "vendas": 179,
+   "vendas": 171,
    "link_produto": "https://shopee.com.br/product/1644527155/22794641465",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mgdtmx6nbf2k15",
    "turno": "noite"
   },
   {
    "categoria": "ssd",
-   "produto": "PC Gamer, Intel Core i5, GT 610 2GB, 16GB DE RAM, SSD 240GB, Completo, Monitor + Adaptador WI-FI",
-   "de": 2308.96,
-   "por": 1777.9,
-   "taxa": 23.0,
+   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 240GB, Completo com Monitor 23\" 144Hz e Periféricos",
+   "de": 5473.22,
+   "por": 4925.9,
+   "taxa": 10.0,
    "loja": "Pichau",
    "nota": "4.8",
-   "vendas": 49,
-   "link_produto": "https://shopee.com.br/product/627750190/19998294524",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw5-mdoqjxj14rit8d",
+   "vendas": 39,
+   "link_produto": "https://shopee.com.br/product/627750190/58266117353",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mru31heaenep5e",
    "turno": "manha"
   },
   {
@@ -259,7 +259,7 @@
    "taxa": 16.0,
    "loja": "TNTinfoLoja",
    "nota": "4.9",
-   "vendas": 2134,
+   "vendas": 2213,
    "link_produto": "https://shopee.com.br/product/344381236/51551740372",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821cy-mh9ayg1zfa4s4a",
    "turno": "tarde"
@@ -292,16 +292,42 @@
   },
   {
    "categoria": "ssd",
-   "produto": "Computador Home Essential S, Intel Core i5, 8GB DE RAM, SSD 120GB, Completo com Monitor e Periféricos",
-   "de": 1499.85,
-   "por": 1019.9,
+   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 8GB DDR4, SSD 240GB, 500W 80 Plus",
+   "de": 4348.2,
+   "por": 3869.9,
+   "taxa": 11.0,
+   "loja": "Pichau",
+   "nota": "4.8",
+   "vendas": 68,
+   "link_produto": "https://shopee.com.br/product/627750190/22299485227",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822wr-mofsajuai134b9",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Mancer, Intel Core i5, RX 580 8GB, 8GB DE RAM, SSD 240GB, Fonte 500W 80 Plus",
+   "de": 2804.03,
+   "por": 2159.1,
+   "taxa": 23.0,
+   "loja": "Pichau",
+   "nota": "4.7",
+   "vendas": 27,
+   "link_produto": "https://shopee.com.br/product/627750190/22298834972",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw0-mddmpr71z3ztc1",
+   "turno": "noite"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, Intel Core i5, HD Graphics, 16GB DE RAM, SSD 240GB, Fonte 500W",
+   "de": 1490.41,
+   "por": 1013.48,
    "taxa": 32.0,
    "loja": "Pichau",
-   "nota": "4.9",
-   "vendas": 195,
-   "link_produto": "https://shopee.com.br/product/627750190/22899492773",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mso4h5lze13891",
-   "turno": "tarde"
+   "nota": "4.8",
+   "vendas": 149,
+   "link_produto": "https://shopee.com.br/product/627750190/58265896536",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mrq5kwn8pnnqca",
+   "turno": "manha"
   },
   {
    "categoria": "ssd",
@@ -314,7 +340,7 @@
    "vendas": 119,
    "link_produto": "https://shopee.com.br/product/1644527155/22994626012",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mgdsby78ym165e",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -324,10 +350,10 @@
    "taxa": 15.0,
    "loja": "Pichau",
    "nota": "4.9",
-   "vendas": 221,
+   "vendas": 227,
    "link_produto": "https://shopee.com.br/product/627750190/58260944241",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yv-mofhna52latr0d",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "ssd",
@@ -340,7 +366,7 @@
    "vendas": 174,
    "link_produto": "https://shopee.com.br/product/1494297971/18198179258",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ng9ispjn5ub3",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "ssd",
@@ -350,10 +376,10 @@
    "taxa": 9.0,
    "loja": "Loja ASUS",
    "nota": "5",
-   "vendas": 153,
+   "vendas": 171,
    "link_produto": "https://shopee.com.br/product/1644527155/22799142917",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mgdtoxcdtlou45",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "roteador wifi",
@@ -366,7 +392,7 @@
    "vendas": 50,
    "link_produto": "https://shopee.com.br/product/1719323300/58254788627",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke5icsudzpfad",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "smartwatch",
@@ -376,10 +402,10 @@
    "taxa": 54.0,
    "loja": "Bettdow",
    "nota": "4.9",
-   "vendas": 2139,
+   "vendas": 2190,
    "link_produto": "https://shopee.com.br/product/1114645438/44213872297",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-msjcgt0pai9we6",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "ssd",
@@ -392,7 +418,7 @@
    "vendas": 413,
    "link_produto": "https://shopee.com.br/product/627750190/58265892092",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mrq5lg2s5f5wc2",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -402,35 +428,9 @@
    "taxa": 11.0,
    "loja": "Pichau",
    "nota": "4.9",
-   "vendas": 226,
+   "vendas": 233,
    "link_produto": "https://shopee.com.br/product/627750190/58215729785",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259v-mrkm4u3m7kzr10",
-   "turno": "manha"
-  },
-  {
-   "categoria": "ssd",
-   "produto": "PC Gamer Forge, Intel Core i5, HD Graphics, 16GB DE RAM, SSD 240GB, Fonte 500W",
-   "de": 1479.22,
-   "por": 1139.0,
-   "taxa": 23.0,
-   "loja": "Pichau",
-   "nota": "4.8",
-   "vendas": 149,
-   "link_produto": "https://shopee.com.br/product/627750190/58265896536",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mrq5kwn8pnnqca",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "roteador wifi",
-   "produto": "HUAWEI WiFi AX2S | Roteador | WS7000 V2 |  Dual Band | 4 Antenas | 5 GHz Wi-Fi 6",
-   "de": 497.06,
-   "por": 169.0,
-   "taxa": 66.0,
-   "loja": "HUAWEI Loja Oficial",
-   "nota": "5",
-   "vendas": 2578,
-   "link_produto": "https://shopee.com.br/product/1494995608/18398161750",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me9rity3qqkg1d",
    "turno": "noite"
   },
   {
@@ -441,10 +441,36 @@
    "taxa": 18.0,
    "loja": "SETUP NINJA",
    "nota": "4.7",
-   "vendas": 30,
+   "vendas": 34,
    "link_produto": "https://shopee.com.br/product/1001075556/22694199345",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbyqp5fjb3vd31",
    "turno": "manha"
+  },
+  {
+   "categoria": "ssd",
+   "produto": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 480GB, Completo com Monitor 144Hz e Periféricos",
+   "de": 5560.53,
+   "por": 5226.9,
+   "taxa": 6.0,
+   "loja": "Pichau",
+   "nota": "4.7",
+   "vendas": 56,
+   "link_produto": "https://shopee.com.br/product/627750190/58213922919",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258y-mqf3uikftogd20",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "roteador wifi",
+   "produto": "HUAWEI WiFi AX2S | Roteador | WS7000 V2 |  Dual Band | 4 Antenas | 5 GHz Wi-Fi 6",
+   "de": 497.06,
+   "por": 169.0,
+   "taxa": 66.0,
+   "loja": "HUAWEI Loja Oficial",
+   "nota": "5",
+   "vendas": 2552,
+   "link_produto": "https://shopee.com.br/product/1494995608/18398161750",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me9rity3qqkg1d",
+   "turno": "noite"
   },
   {
    "categoria": "ssd",
@@ -454,10 +480,10 @@
    "taxa": 9.0,
    "loja": "Loja ASUS",
    "nota": "5",
-   "vendas": 100,
+   "vendas": 112,
    "link_produto": "https://shopee.com.br/product/1644527155/23994620823",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mgds233d4k5l9d",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "ssd",
@@ -470,7 +496,7 @@
    "vendas": 135,
    "link_produto": "https://shopee.com.br/product/1644527155/23499028535",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mfu4pvd7o1e4a4",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "ssd",
@@ -483,7 +509,7 @@
    "vendas": 83,
    "link_produto": "https://shopee.com.br/product/627750190/23093092258",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mor2y6xo8ao663",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "mouse sem fio",
@@ -492,36 +518,10 @@
    "por": 142.0,
    "taxa": 64.0,
    "loja": "Kivee X Basike",
-   "nota": "4.9",
-   "vendas": 353,
+   "nota": "5",
+   "vendas": 406,
    "link_produto": "https://shopee.com.br/product/1376503103/47469367453",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-muvu941e9wqq07",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "teclado sem fio",
-   "produto": "Teclado Sem Fio Gamer Magnético Rapid Trigger 0,01mm 8000hz Rgb Fire Phoenix",
-   "de": 502.98,
-   "por": 251.49,
-   "taxa": 50.0,
-   "loja": "Oi Vida Oficial",
-   "nota": "4.9",
-   "vendas": 653,
-   "link_produto": "https://shopee.com.br/product/1333507062/58217052865",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mu0s6queups397",
-   "turno": "noite"
-  },
-  {
-   "categoria": "ssd",
-   "produto": "PC CPU Mancer, Intel Core I5, 8GB de memória ram, SSD 120GB",
-   "de": 933.87,
-   "por": 709.74,
-   "taxa": 24.0,
-   "loja": "Pichau",
-   "nota": "4.9",
-   "vendas": 58,
-   "link_produto": "https://shopee.com.br/product/627750190/20999297131",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd66-lwg5cym1h3aq35",
    "turno": "manha"
   }
  ]
