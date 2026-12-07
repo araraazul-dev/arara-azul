@@ -166,9 +166,10 @@
   ],
   "rodada": 3,
   "acionou_em": "2026-12-06T17:47:20.660316-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 22
+  "comecou_em": "2026-12-07T19:08:53.405664-03:00",
+  "postou_em": "2026-12-07T19:08:53.405664-03:00",
+  "itens": 22,
+  "obs": "6 posts pets (racoes). mercado/farmacia: itens Amazon sem preco vivo (Amazon 503 a partir de 21:33Z, bloqueio ate ~22:36Z) e ML sem meli.la; sem pool Shopee com de/por."
  },
  {
   "slot": "18:30",
@@ -177,9 +178,10 @@
   ],
   "rodada": 3,
   "acionou_em": "2026-12-06T18:16:36.743956-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 5
+  "comecou_em": "2026-12-07T19:08:53.405664-03:00",
+  "postou_em": "2026-12-07T19:08:53.405664-03:00",
+  "itens": 5,
+  "obs": "0 posts: bazar so Amazon/ML; Amazon 503; caixas termicas do pool camping deram duplicado/foto ruim."
  },
  {
   "slot": "19:00",
@@ -188,9 +190,10 @@
   ],
   "rodada": 3,
   "acionou_em": "2026-12-06T18:45:48.013622-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 15
+  "comecou_em": "2026-12-07T19:08:53.405664-03:00",
+  "postou_em": "2026-12-07T19:08:53.405664-03:00",
+  "itens": 15,
+  "obs": "4 posts domesticos Shopee (extratora vonder, secador lizze, prancha lizze, panelas ppg). Amazon 503; ML sem meli.la; cafeteira/batedeira duplicados; fotos ruins descartadas."
  },
  {
   "slot": "19:30",
@@ -620,9 +623,10 @@
   ],
   "rodada": 3,
   "acionou_em": "2026-12-07T17:47:05.297674-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 20
+  "comecou_em": "2026-12-07T19:08:53.405664-03:00",
+  "postou_em": "2026-12-07T19:08:53.405664-03:00",
+  "itens": 20,
+  "obs": "6 posts pets (racoes). mercado/farmacia: itens Amazon sem preco vivo (Amazon 503 a partir de 21:33Z, bloqueio ate ~22:36Z) e ML sem meli.la; sem pool Shopee com de/por."
  },
  {
   "slot": "18:30",
@@ -631,9 +635,10 @@
   ],
   "rodada": 3,
   "acionou_em": "2026-12-07T18:16:28.116470-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 4
+  "comecou_em": "2026-12-07T19:08:53.405664-03:00",
+  "postou_em": "2026-12-07T19:08:53.405664-03:00",
+  "itens": 4,
+  "obs": "0 posts: bazar so Amazon/ML; Amazon 503; caixas termicas do pool camping deram duplicado/foto ruim."
  },
  {
   "slot": "19:00",
@@ -642,8 +647,9 @@
   ],
   "rodada": 3,
   "acionou_em": "2026-12-07T18:45:50.400094-03:00",
-  "comecou_em": null,
-  "postou_em": null,
-  "itens": 17
+  "comecou_em": "2026-12-07T19:08:53.405664-03:00",
+  "postou_em": "2026-12-07T19:08:53.405664-03:00",
+  "itens": 17,
+  "obs": "4 posts domesticos Shopee (extratora vonder, secador lizze, prancha lizze, panelas ppg). Amazon 503; ML sem meli.la; cafeteira/batedeira duplicados; fotos ruins descartadas."
  }
 ]
