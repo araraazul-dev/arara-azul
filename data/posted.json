@@ -21081,5 +21081,25 @@
   "de_fonte": null,
   "topico_sugerido": "general",
   "fonte": "https://t.me/lobaopromo/221064"
+ },
+ {
+  "ts": "2026-12-07T02:44:20.746767+00:00",
+  "message_id": null,
+  "titulo": "TEU NOVO BFF DE BUSÃO",
+  "texto_original": "TEU NOVO BFF DE BUSÃO\n\n🎧 Fone de Ouvido Philips sem Fio TWS\n\n🔥 DE 130 | POR 99\n🔗 https://amzn.divulgador.link/rkWmfz45",
+  "preco": 99.0,
+  "preco_de": 130.0,
+  "link_original": "https://www.amazon.com.br/PHILIPS-TAT1109WT-00-Bluetooth-Microfone/dp/B0DVMZVMYQ",
+  "marketplace": "amazon",
+  "veredito": "ok",
+  "motivos": [
+   "link abre",
+   "marketplace (amazon.com.br)",
+   "amazon sem como conferir vendedor: posta mesmo assim, regra da operadora",
+   "queda de 23.8% (de R$130.00 por R$99.00, referencia: post)"
+  ],
+  "de_fonte": "post",
+  "topico_sugerido": "eletronicos",
+  "fonte": "https://t.me/gatunopromos/139981"
  }
 ]
