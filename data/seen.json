@@ -2672,7 +2672,19 @@
   "urubupromo/44921": "2026-12-07T12:09:49.837814+00:00",
   "urubupromo/44922": "2026-12-07T12:09:49.837816+00:00",
   "ClubeKotas/51543": "2026-12-07T12:10:44.380326+00:00",
-  "ClubeKotas/51544": "2026-12-07T12:11:17.511125+00:00"
+  "ClubeKotas/51544": "2026-12-07T12:11:17.511125+00:00",
+  "ClubeKotas/51545": "2026-12-07T12:14:43.029995+00:00",
+  "gatunopromos/140036": "2026-12-07T12:14:43.030012+00:00",
+  "lobaopromo/221281": "2026-12-07T12:14:43.030016+00:00",
+  "lobaopromo/221282": "2026-12-07T12:14:43.030018+00:00",
+  "lobaopromo/221283": "2026-12-07T12:14:43.030020+00:00",
+  "lobaopromo/221284": "2026-12-07T12:14:43.030022+00:00",
+  "lobaopromo/221285": "2026-12-07T12:14:43.030024+00:00",
+  "promonocontext/155170": "2026-12-07T12:14:43.030026+00:00",
+  "promonocontext/155171": "2026-12-07T12:14:43.030027+00:00",
+  "promonocontext/155172": "2026-12-07T12:14:43.030029+00:00",
+  "urubupromo/44923": "2026-12-07T12:14:43.030031+00:00",
+  "urubupromo/44924": "2026-12-07T12:14:43.030033+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4236,7 +4248,15 @@
   "magazinevoce.com.br|/magazinetododiapromoseco/caixa-de-som-bluetooth-jbl-partybox-encore-essential-2|?": "2026-12-07T12:10:21.716555+00:00",
   "mercadolivre.com.br|/social/ofcprominho|3068.00": "2026-12-07T12:10:25.038891+00:00",
   "mercadolivre.com.br|/social/clubekotas|36.54": "2026-12-07T12:10:46.924431+00:00",
-  "mercadolivre.com.br|/social/clubekotas|132.05": "2026-12-07T12:11:21.475278+00:00"
+  "mercadolivre.com.br|/social/clubekotas|132.05": "2026-12-07T12:11:21.475278+00:00",
+  "magazinevoce.com.br|/magazinetododiapromoseco/notebook-asus-vivobook-15-m1502ya-amd-ryzen-7-5825u-16|3654.15": "2026-12-07T12:14:53.738149+00:00",
+  "mercadolivre.com.br|/social/urubupromo|2213.00": "2026-12-07T12:14:58.616873+00:00",
+  "amazon.com.br|/dp/B0C6YCW4WW|188.00": "2026-12-07T12:15:05.690002+00:00",
+  "mercadolivre.com.br|/social/agenciarice|861.29": "2026-12-07T12:15:08.312824+00:00",
+  "mercadolivre.com.br|/social/urubupromo|365.75": "2026-12-07T12:15:10.533495+00:00",
+  "amazon.com.br|/dp/B0GKQK9ZVT|5298.00": "2026-12-07T12:15:13.693481+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|131.00": "2026-12-07T12:15:16.099062+00:00",
+  "mercadolivre.com.br|/social/clubekotas|3068.00": "2026-12-07T12:15:21.734187+00:00"
  },
  "bootstrap_done": true
 }
