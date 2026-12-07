@@ -23966,5 +23966,25 @@
   "de_fonte": "post",
   "topico_sugerido": "general",
   "fonte": "https://t.me/promonocontext/155143"
+ },
+ {
+  "ts": "2026-12-07T11:38:28.246416+00:00",
+  "message_id": 926,
+  "titulo": "POR MENOS DE 100 PILA ",
+  "texto_original": "POR MENOS DE 100 PILA \n\nSuplemento Proteico Cleanpro Whey Chocolate 450g Nutrify\n\nPor: R$ 88 no pix 💵\n\nLoja Oficial Mercado Livre:\nhttps://meli.la/25N8vWJ",
+  "preco": 88.0,
+  "preco_de": 88.0,
+  "link_original": "https://www.mercadolivre.com.br/suplemento-proteico-cleanpro-whey-chocolate-450g-nutrify/up/MLBU2626615089",
+  "marketplace": "ml",
+  "veredito": "reprovado",
+  "motivos": [
+   "VENDEDOR: loja oficial no Mercado Livre (aprova instantaneo)",
+   "desconto nao calculado: preco R$88.00 nao esta abaixo de nenhuma referencia (outros sites R$78-227, sem 'de' no post/anuncio/tabelas/historico)",
+   "preco na pagina confere com o post (R$88.31)",
+   "desconto nao calculado no post: descarta"
+  ],
+  "de_fonte": null,
+  "topico_sugerido": "farmacia",
+  "fonte": "https://t.me/promonocontext/155145"
  }
 ]
