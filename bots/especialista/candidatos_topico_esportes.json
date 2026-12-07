@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06 22:36",
+ "gerado": "2026-12-07 07:36",
  "topico": "esportes",
  "thread": 30,
  "erros": 1,
@@ -25,7 +25,7 @@
    "taxa": 40.0,
    "loja": "Webcontinental ES",
    "nota": "4.8",
-   "vendas": 85,
+   "vendas": 84,
    "link_produto": "https://shopee.com.br/product/1059412251/21699592884",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-23010-k8c2h9bgdomv17",
    "turno": "tarde"
@@ -38,7 +38,7 @@
    "taxa": 63.0,
    "loja": "Webcontinental",
    "nota": "4.9",
-   "vendas": 98,
+   "vendas": 96,
    "link_produto": "https://shopee.com.br/product/889973435/22193362587",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82599-mq6ckk9kd7nk83",
    "turno": "noite"
@@ -90,10 +90,23 @@
    "taxa": 60.0,
    "loja": "Allmind",
    "nota": "4.8",
-   "vendas": 4838,
+   "vendas": 5214,
    "link_produto": "https://shopee.com.br/product/356560587/44852505821",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-muxzp1ypmr5t4e",
    "turno": "manha"
+  },
+  {
+   "categoria": "bicicleta ergometrica",
+   "produto": "Bicicleta Ergométrica Spinning Magnética Gallant Elite Roda de Inércia 13 kg (GSB13HMGA-PT)",
+   "de": 2394.18,
+   "por": 1723.81,
+   "taxa": 28.0,
+   "loja": "Webcontinental ES",
+   "nota": "4.9",
+   "vendas": 133,
+   "link_produto": "https://shopee.com.br/product/1059412251/23093666638",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq975814hs6f7",
+   "turno": "tarde"
   },
   {
    "categoria": "bicicleta ergometrica",
@@ -103,10 +116,10 @@
    "taxa": 62.0,
    "loja": "SKYBOARD",
    "nota": "4.8",
-   "vendas": 684,
+   "vendas": 704,
    "link_produto": "https://shopee.com.br/product/855448900/22898218673",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-madtyeom91n3f7",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "bicicleta ergometrica",
@@ -116,10 +129,10 @@
    "taxa": 56.0,
    "loja": "Allmind_Oficial",
    "nota": "4.8",
-   "vendas": 92,
+   "vendas": 91,
    "link_produto": "https://shopee.com.br/product/627790091/45718597890",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mvnc4b1roverf7",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "bicicleta ergometrica",
@@ -132,7 +145,20 @@
    "vendas": 139,
    "link_produto": "https://shopee.com.br/product/407831463/19698844948",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qveo-lkigidel6cft93",
-   "turno": "manha"
+   "turno": "tarde"
+  },
+  {
+   "categoria": "bicicleta ergometrica",
+   "produto": "Bicicleta Ergométrica Vertical Gallant Flow (GBE1HBTB-PT)",
+   "de": 802.78,
+   "por": 289.0,
+   "taxa": 64.0,
+   "loja": "Webcontinental ES",
+   "nota": "4.9",
+   "vendas": 506,
+   "link_produto": "https://shopee.com.br/product/1059412251/22998163314",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmq-m5keaexhjf8ece",
+   "turno": "noite"
   },
   {
    "categoria": "bicicleta ergometrica",
@@ -142,23 +168,10 @@
    "taxa": 24.0,
    "loja": "Webcontinental",
    "nota": "5",
-   "vendas": 121,
+   "vendas": 123,
    "link_produto": "https://shopee.com.br/product/889973435/58214788377",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mtzjbfjaduyo8c",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "bicicleta ergometrica",
-   "produto": "Bicicleta Ergométrica Vertical Gallant Flow (GBE1HBTB-PT)",
-   "de": 792.13,
-   "por": 308.93,
-   "taxa": 61.0,
-   "loja": "Webcontinental ES",
-   "nota": "4.9",
-   "vendas": 434,
-   "link_produto": "https://shopee.com.br/product/1059412251/22998163314",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmq-m5keaexhjf8ece",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "bicicleta ergometrica",
@@ -168,10 +181,10 @@
    "taxa": 68.0,
    "loja": "MOVIT sports",
    "nota": "4.9",
-   "vendas": 1013,
+   "vendas": 996,
    "link_produto": "https://shopee.com.br/product/1768728309/58259516785",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mrbu9x4289hi80",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "bicicleta ergometrica",
@@ -184,46 +197,124 @@
    "vendas": 76,
    "link_produto": "https://shopee.com.br/product/582386382/23296074441",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m84z5awyblzl99",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "bicicleta ergometrica",
-   "produto": "Bicicleta Ergométrica Spinning Magnética Gallant Elite Roda de Inércia 13 kg (GSB13HMGA-PT)",
-   "de": 2390.22,
-   "por": 2199.0,
-   "taxa": 8.0,
-   "loja": "Webcontinental ES",
-   "nota": "4.9",
-   "vendas": 137,
-   "link_produto": "https://shopee.com.br/product/1059412251/23093666638",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq975814hs6f7",
    "turno": "noite"
   },
   {
-   "categoria": "garrafa de agua esportiva",
-   "produto": "Garrafa Modus 1l Térmica Esportiva De Aço Inoxidável Com Isolamento A Vácuo",
-   "de": 219.97,
-   "por": 79.19,
-   "taxa": 64.0,
-   "loja": "MODUS",
+   "categoria": "tenis de corrida",
+   "produto": "Tênis De Corrida Masculino Qiaodan TG 2.0 SE Almofada Rocker Grossa Leve Treinamento De Longa Distância LEILI",
+   "de": 611.1,
+   "por": 384.99,
+   "taxa": 37.0,
+   "loja": "Qiaodan Store",
    "nota": "5",
-   "vendas": 145,
-   "link_produto": "https://shopee.com.br/product/534109767/51500796813",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbw56mhvr4389",
+   "vendas": 1895,
+   "link_produto": "https://shopee.com.br/product/1535859203/53064516146",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvo276d4jpj875",
+   "turno": "manha"
+  },
+  {
+   "categoria": "tenis de corrida",
+   "produto": "Tênis De Corrida Masculino Qiaodan TG 2.0 , Estável , Grosso , Almofada Rocker , Leve , Treinamento De Longa Distância ,",
+   "de": 611.1,
+   "por": 384.99,
+   "taxa": 37.0,
+   "loja": "Qiaodan Store",
+   "nota": "5",
+   "vendas": 1170,
+   "link_produto": "https://shopee.com.br/product/1535859203/50364521192",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlfd3bx5a892a",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "tenis de corrida",
+   "produto": "CHUNTA Tênis Corrida placa carbono Preto Maratona Unissex Amortecimento Leve Respirável Esportivo",
+   "de": 317.0,
+   "por": 148.99,
+   "taxa": 53.0,
+   "loja": "CHUNTA",
+   "nota": "4.9",
+   "vendas": 1455,
+   "link_produto": "https://shopee.com.br/product/1783487305/55416666328",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msbifhwyaayte6",
+   "turno": "noite"
+  },
+  {
+   "categoria": "tenis de corrida",
+   "produto": "Tênis De Corrida Malha Respirável Absorção De Choque Profissional Maratona Treinamento CHUNTA",
+   "de": 299.98,
+   "por": 152.99,
+   "taxa": 49.0,
+   "loja": "CHUNTA",
+   "nota": "4.9",
+   "vendas": 632,
+   "link_produto": "https://shopee.com.br/product/1783487305/46460073095",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnlce1dqqcjsb7",
    "turno": "manha"
   },
   {
    "categoria": "garrafa de agua esportiva",
-   "produto": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
-   "de": 179.97,
-   "por": 68.39,
-   "taxa": 62.0,
+   "produto": "Garrafa Modus 1l Térmica Esportiva De Aço Inoxidável Com Isolamento A Vácuo",
+   "de": 222.19,
+   "por": 79.99,
+   "taxa": 64.0,
    "loja": "MODUS",
    "nota": "5",
-   "vendas": 147,
+   "vendas": 146,
+   "link_produto": "https://shopee.com.br/product/534109767/51500796813",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbw56mhvr4389",
+   "turno": "tarde"
+  },
+  {
+   "categoria": "tenis de corrida",
+   "produto": "Kappa Tênis Pulse RX Masculino Feminino",
+   "de": 290.31,
+   "por": 179.99,
+   "taxa": 38.0,
+   "loja": "Kappa Oficial",
+   "nota": "4.8",
+   "vendas": 588,
+   "link_produto": "https://shopee.com.br/product/1515894191/42469220095",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mo1p9ur7ij2826",
+   "turno": "noite"
+  },
+  {
+   "categoria": "garrafa de agua esportiva",
+   "produto": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
+   "de": 179.46,
+   "por": 69.99,
+   "taxa": 61.0,
+   "loja": "MODUS",
+   "nota": "5",
+   "vendas": 148,
    "link_produto": "https://shopee.com.br/product/534109767/41578987568",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mlbr1u458op30d",
+   "turno": "manha"
+  },
+  {
+   "categoria": "tenis de corrida",
+   "produto": "Kappa Run 200 Tenis Feminino Masculino  Original Confortável Corrida Caminhada Treino Academia",
+   "de": 189.87,
+   "por": 89.24,
+   "taxa": 53.0,
+   "loja": "Kappa Oficial",
+   "nota": "4.8",
+   "vendas": 1063,
+   "link_produto": "https://shopee.com.br/product/1515894191/23398420630",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mu45fsw5np4x7a",
    "turno": "tarde"
+  },
+  {
+   "categoria": "tenis de corrida",
+   "produto": "Kappa Masculino Feminino Tenis Pulse Original Casual Confortável Macio",
+   "de": 261.23,
+   "por": 169.8,
+   "taxa": 35.0,
+   "loja": "Kappa Oficial",
+   "nota": "4.8",
+   "vendas": 615,
+   "link_produto": "https://shopee.com.br/product/1515894191/23398557578",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rato-maiqdxgllern57",
+   "turno": "noite"
   },
   {
    "categoria": "bola de futebol",
@@ -233,10 +324,10 @@
    "taxa": 46.0,
    "loja": "Usee Brasil Sports",
    "nota": "4.9",
-   "vendas": 443,
+   "vendas": 477,
    "link_produto": "https://shopee.com.br/product/1559054473/49155040155",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjr2kix7hce949",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "bola de futebol",
@@ -246,10 +337,10 @@
    "taxa": 54.0,
    "loja": "LOJA PLASÚTIL",
    "nota": "5",
-   "vendas": 555,
+   "vendas": 543,
    "link_produto": "https://shopee.com.br/product/648928964/58203880914",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260h-mjsxr23d493a53",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "bola de futebol",
@@ -259,22 +350,9 @@
    "taxa": 35.0,
    "loja": "Usee Brasil Sports",
    "nota": "5",
-   "vendas": 162,
+   "vendas": 158,
    "link_produto": "https://shopee.com.br/product/1559054473/21698258522",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-msye68hi5d6w40",
-   "turno": "tarde"
-  },
-  {
-   "categoria": "elastico de treino",
-   "produto": "Kit 3 bermudas masculinas premium academia Luzzoo treino praia corrida shorts elástico tecido leve",
-   "de": 157.94,
-   "por": 107.4,
-   "taxa": 32.0,
-   "loja": "Grupo LUZZOO",
-   "nota": "4.9",
-   "vendas": 1211,
-   "link_produto": "https://shopee.com.br/product/1041565530/18098113124",
-   "imagem": "https://cf.shopee.com.br/file/br-11134211-820lf-mml89r6lpbly7f",
    "turno": "noite"
   },
   {
@@ -285,7 +363,7 @@
    "taxa": 45.0,
    "loja": "Usee Brasil Sports",
    "nota": "4.8",
-   "vendas": 650,
+   "vendas": 675,
    "link_produto": "https://shopee.com.br/product/1559054473/45019522981",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mui6qwl6h9fk51",
    "turno": "manha"
@@ -298,7 +376,7 @@
    "taxa": 34.0,
    "loja": "DUDUSHOP OFICIAL",
    "nota": "4.8",
-   "vendas": 395,
+   "vendas": 400,
    "link_produto": "https://shopee.com.br/product/436723291/25594485282",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mudjivdl026adb",
    "turno": "tarde"
@@ -311,7 +389,7 @@
    "taxa": 50.0,
    "loja": "Avant SC",
    "nota": "4.9",
-   "vendas": 347,
+   "vendas": 355,
    "link_produto": "https://shopee.com.br/product/1275385296/20299382497",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mtpj6w6n7bb40d",
    "turno": "noite"
@@ -324,7 +402,7 @@
    "taxa": 63.0,
    "loja": "Kikos Fitness",
    "nota": "4.9",
-   "vendas": 598,
+   "vendas": 630,
    "link_produto": "https://shopee.com.br/product/1082126160/23997386268",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdo-lsltwuok4ghr03",
    "turno": "manha"
@@ -337,7 +415,7 @@
    "taxa": 17.0,
    "loja": "Bolinha Mágica",
    "nota": "4.9",
-   "vendas": 180,
+   "vendas": 192,
    "link_produto": "https://shopee.com.br/product/1045133925/19498987681",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-muhpc250m1a9f5",
    "turno": "tarde"
@@ -350,7 +428,7 @@
    "taxa": 41.0,
    "loja": "DUDUSHOP OFICIAL",
    "nota": "4.8",
-   "vendas": 137,
+   "vendas": 142,
    "link_produto": "https://shopee.com.br/product/436723291/43453856314",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-masojg8zxwnj2b",
    "turno": "noite"
@@ -376,7 +454,7 @@
    "taxa": 12.0,
    "loja": "Atentu",
    "nota": "4.9",
-   "vendas": 251,
+   "vendas": 253,
    "link_produto": "https://shopee.com.br/product/1384111782/23698050238",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m79hzbk89gzubc",
    "turno": "tarde"
