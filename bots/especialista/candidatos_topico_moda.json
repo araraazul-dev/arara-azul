@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06 23:37",
+ "gerado": "2026-12-07 11:24",
  "topico": "moda",
  "thread": 16,
  "erros": 0,
@@ -12,7 +12,7 @@
    "taxa": 64.0,
    "loja": "Clea Oficial",
    "nota": "4.9",
-   "vendas": 2722,
+   "vendas": 2631,
    "link_produto": "https://shopee.com.br/product/1404108062/22999371257",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mlmulmuv7z0m11",
    "turno": "manha"
@@ -40,7 +40,7 @@
    "nota": "4.9",
    "vendas": 17150,
    "link_produto": "https://shopee.com.br/product/1462595809/51417153718",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259c-mslhqjs9rqip42",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mslhnz1zwxe07c",
    "turno": "noite"
   },
   {
@@ -51,7 +51,7 @@
    "taxa": 65.0,
    "loja": "Poloinfantil.store",
    "nota": "4.8",
-   "vendas": 593,
+   "vendas": 583,
    "link_produto": "https://shopee.com.br/product/341167297/22736205362",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mn1et7jzfnk4b1",
    "turno": "manha"
@@ -64,9 +64,9 @@
    "taxa": 64.0,
    "loja": "INSIDER",
    "nota": "4.9",
-   "vendas": 2814,
+   "vendas": 2874,
    "link_produto": "https://shopee.com.br/product/1462595809/22098406235",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zuu-mimqz58mb8xudf",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zut-mimqxj7b318mbd",
    "turno": "tarde"
   },
   {
@@ -77,7 +77,7 @@
    "taxa": 63.0,
    "loja": "Naraka",
    "nota": "4.8",
-   "vendas": 1910,
+   "vendas": 1901,
    "link_produto": "https://shopee.com.br/product/1784695268/58258307172",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mmqizemhsxzab5",
    "turno": "noite"
@@ -90,7 +90,7 @@
    "taxa": 40.0,
    "loja": "Deccó",
    "nota": "4.9",
-   "vendas": 1897,
+   "vendas": 1865,
    "link_produto": "https://shopee.com.br/product/800864347/19646145273",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mtqpjx92cw7411",
    "turno": "manha"
@@ -98,9 +98,9 @@
   {
    "categoria": "calca jeans feminina",
    "produto": "Calça Mom Jeans Feminina Cintura Alta",
-   "de": 138.76,
-   "por": 67.99,
-   "taxa": 51.0,
+   "de": 139.98,
+   "por": 62.99,
+   "taxa": 55.0,
    "loja": "Naraka",
    "nota": "4.8",
    "vendas": 1373,
@@ -129,9 +129,9 @@
    "taxa": 47.0,
    "loja": "INSIDER",
    "nota": "4.9",
-   "vendas": 10368,
+   "vendas": 10974,
    "link_produto": "https://shopee.com.br/product/1462595809/22493863963",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a2-mg4k43a2v40ac2",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j3-mfo1d0tts1l4ea",
    "turno": "manha"
   },
   {
@@ -142,22 +142,22 @@
    "taxa": 52.0,
    "loja": "Lovito Brasil Oficial",
    "nota": "4.9",
-   "vendas": 1930,
+   "vendas": 1940,
    "link_produto": "https://shopee.com.br/product/1632995122/48359146201",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mth1gbs535kw17",
    "turno": "tarde"
   },
   {
    "categoria": "camiseta masculina",
-   "produto": "Camiseta Daily T-shirt Insider",
+   "produto": "Daily T-shirt Insider",
    "de": 138.89,
    "por": 75.0,
    "taxa": 46.0,
    "loja": "INSIDER",
    "nota": "4.9",
-   "vendas": 8269,
+   "vendas": 7912,
    "link_produto": "https://shopee.com.br/product/1462595809/23793879757",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259t-mr9fqp009se909",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zw6-mimqzuhq8m4g75",
    "turno": "noite"
   },
   {
@@ -188,6 +188,19 @@
   },
   {
    "categoria": "moletom",
+   "produto": "Kit 4 Peças Moletom Minimalista Bebê Menino Neném Blusa e Calça Manga Longa Roupa de Frio Inverno Masculino Liso",
+   "de": 99.78,
+   "por": 50.89,
+   "taxa": 49.0,
+   "loja": "Poloinfantil.store",
+   "nota": "4.8",
+   "vendas": 1189,
+   "link_produto": "https://shopee.com.br/product/341167297/44506971957",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mn0gxqnjpxc057",
+   "turno": "noite"
+  },
+  {
+   "categoria": "moletom",
    "produto": "Kit Sortido 4 Peças Moletom Roupa De Bebê Menina Infantil Inverno - 2 Casacos + 2 Calças - Tamanhos 6 Meses a 24 Meses",
    "de": 99.79,
    "por": 52.89,
@@ -197,20 +210,20 @@
    "vendas": 389,
    "link_produto": "https://shopee.com.br/product/341167297/23997496332",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1gxe6gf4utk9e",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "moletom",
    "produto": "Kit 6 Peças Moletom Infantil Menino Conjunto 1 ao 14 Masculino Inverno Manga Longa",
-   "de": 109.52,
-   "por": 67.9,
-   "taxa": 38.0,
+   "de": 110.0,
+   "por": 64.9,
+   "taxa": 41.0,
    "loja": "Balloon Kids",
    "nota": "4.8",
-   "vendas": 1149,
+   "vendas": 1060,
    "link_produto": "https://shopee.com.br/product/436773535/17523677884",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mlw7jd4n7mdi09",
-   "turno": "manha"
+   "turno": "tarde"
   },
   {
    "categoria": "moletom",
@@ -220,10 +233,10 @@
    "taxa": 57.0,
    "loja": "Poloinfantil.store",
    "nota": "4.8",
-   "vendas": 1183,
+   "vendas": 1176,
    "link_produto": "https://shopee.com.br/product/341167297/23098766321",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mlmeb1wcfo5g1b",
-   "turno": "tarde"
+   "turno": "noite"
   },
   {
    "categoria": "moletom",
@@ -236,7 +249,7 @@
    "vendas": 1518,
    "link_produto": "https://shopee.com.br/product/341167297/20698276094",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mmt2ay8nyu4ge2",
-   "turno": "noite"
+   "turno": "manha"
   },
   {
    "categoria": "conjunto feminino",
@@ -246,36 +259,10 @@
    "taxa": 49.0,
    "loja": "Balloon Kids",
    "nota": "4.8",
-   "vendas": 2354,
+   "vendas": 2562,
    "link_produto": "https://shopee.com.br/product/436773535/21038591899",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mqmos424l0xu1c",
-   "turno": "manha"
-  },
-  {
-   "categoria": "moletom",
-   "produto": "Kit 4 Peças Moletom Minimalista Bebê Menino Neném Blusa e Calça Manga Longa Roupa de Frio Inverno Masculino Liso",
-   "de": 99.82,
-   "por": 61.89,
-   "taxa": 38.0,
-   "loja": "Poloinfantil.store",
-   "nota": "4.8",
-   "vendas": 1222,
-   "link_produto": "https://shopee.com.br/product/341167297/44506971957",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mn0gxqnjpxc057",
    "turno": "tarde"
-  },
-  {
-   "categoria": "blusa feminina",
-   "produto": "Scarpin Feminino Shekinah Bico Fino Salto Bloco Grosso Noiva Casamento",
-   "de": 105.65,
-   "por": 69.73,
-   "taxa": 34.0,
-   "loja": "Shekinah Calçados",
-   "nota": "4.9",
-   "vendas": 3527,
-   "link_produto": "https://shopee.com.br/product/375175329/22892923302",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msk80zc2xjpg6c",
-   "turno": "noite"
   },
   {
    "categoria": "pijama",
@@ -285,10 +272,10 @@
    "taxa": 51.0,
    "loja": "Balloon Kids",
    "nota": "4.8",
-   "vendas": 1440,
+   "vendas": 1420,
    "link_produto": "https://shopee.com.br/product/436773535/22898347074",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjebx0vxa1oi7c",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "moletom",
@@ -298,10 +285,10 @@
    "taxa": 45.0,
    "loja": "Poloinfantil.store",
    "nota": "4.8",
-   "vendas": 612,
+   "vendas": 591,
    "link_produto": "https://shopee.com.br/product/341167297/21898263594",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mlzhobyp86iudc",
-   "turno": "tarde"
+   "turno": "manha"
   },
   {
    "categoria": "camiseta masculina",
@@ -311,10 +298,10 @@
    "taxa": 50.0,
    "loja": "Hering_Oficial",
    "nota": "4.9",
-   "vendas": 1756,
+   "vendas": 1753,
    "link_produto": "https://shopee.com.br/product/1024179833/58270029815",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mu27ec87a6tj3f",
-   "turno": "noite"
+   "turno": "tarde"
   },
   {
    "categoria": "pijama",
@@ -327,7 +314,7 @@
    "vendas": 1136,
    "link_produto": "https://shopee.com.br/product/341167297/46303601591",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-min1em7bm3up6f",
-   "turno": "manha"
+   "turno": "noite"
   },
   {
    "categoria": "pijama",
@@ -340,6 +327,19 @@
    "vendas": 920,
    "link_produto": "https://shopee.com.br/product/341167297/27043867803",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-min0agqfsow1da",
+   "turno": "manha"
+  },
+  {
+   "categoria": "pijama",
+   "produto": "Pijama Infantil Bebê Menina Manga Curta com Estampas Fofas e Conforto Roupa para dormir Bebê Feminino Verão Calor L06",
+   "de": 49.97,
+   "por": 19.99,
+   "taxa": 60.0,
+   "loja": "Poloinfantil.store",
+   "nota": "4.9",
+   "vendas": 883,
+   "link_produto": "https://shopee.com.br/product/341167297/53003585950",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-min0agqfrabl7e",
    "turno": "tarde"
   },
   {
@@ -389,7 +389,7 @@
    "taxa": 29.0,
    "loja": "Lovito Loja Oficial",
    "nota": "4.9",
-   "vendas": 1491,
+   "vendas": 1400,
    "link_produto": "https://shopee.com.br/product/426378412/27565454598",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rat7-mb7malx9ius18c",
    "turno": "noite"
@@ -402,7 +402,7 @@
    "taxa": 45.0,
    "loja": "Poloinfantil.store",
    "nota": "4.9",
-   "vendas": 921,
+   "vendas": 942,
    "link_produto": "https://shopee.com.br/product/341167297/23794265125",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-moy75vag8xl14d",
    "turno": "manha"
@@ -415,22 +415,22 @@
    "taxa": 54.0,
    "loja": "Poloinfantil.store",
    "nota": "4.9",
-   "vendas": 1905,
+   "vendas": 2097,
    "link_produto": "https://shopee.com.br/product/341167297/27942725723",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mu9hxrtt7e2o91",
    "turno": "tarde"
   },
   {
-   "categoria": "pijama",
-   "produto": "Pijama Infantil Bebê Menina Manga Curta com Estampas Fofas e Conforto Roupa para dormir Bebê Feminino Verão Calor L06",
-   "de": 49.81,
-   "por": 25.9,
-   "taxa": 48.0,
-   "loja": "Poloinfantil.store",
+   "categoria": "blusa feminina",
+   "produto": "Scarpin Feminino Shekinah Bico Fino Salto Bloco Grosso Noiva Casamento",
+   "de": 105.25,
+   "por": 79.99,
+   "taxa": 24.0,
+   "loja": "Shekinah Calçados",
    "nota": "4.9",
-   "vendas": 882,
-   "link_produto": "https://shopee.com.br/product/341167297/53003585950",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-min0agqfrabl7e",
+   "vendas": 3527,
+   "link_produto": "https://shopee.com.br/product/375175329/22892923302",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msk80zc2xjpg6c",
    "turno": "noite"
   },
   {
@@ -441,7 +441,7 @@
    "taxa": 28.0,
    "loja": "Na Web Group De Marcas",
    "nota": "4.8",
-   "vendas": 2853,
+   "vendas": 2867,
    "link_produto": "https://shopee.com.br/product/325008325/19771589018",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m728cmxjrhbbc0",
    "turno": "manha"
@@ -454,7 +454,7 @@
    "taxa": 31.0,
    "loja": "Lovito Loja Oficial",
    "nota": "4.8",
-   "vendas": 2362,
+   "vendas": 2143,
    "link_produto": "https://shopee.com.br/product/426378412/44067056509",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gv-meibo2yaf6dhdd",
    "turno": "tarde"
