@@ -3020,7 +3020,24 @@
   "promonocontext/155299": "2026-12-07T13:43:16.873354+00:00",
   "promonocontext/155300": "2026-12-07T13:44:05.554626+00:00",
   "promonocontext/155301": "2026-12-07T13:44:05.554644+00:00",
-  "urubupromo/44932": "2026-12-07T13:44:05.554647+00:00"
+  "urubupromo/44932": "2026-12-07T13:44:05.554647+00:00",
+  "gatunopromos/140064": "2026-12-07T13:47:48.920914+00:00",
+  "gatunopromos/140065": "2026-12-07T13:47:48.920927+00:00",
+  "lobaopromo/221430": "2026-12-07T13:47:48.920930+00:00",
+  "lobaopromo/221431": "2026-12-07T13:47:48.920932+00:00",
+  "lobaopromo/221432": "2026-12-07T13:47:48.920933+00:00",
+  "lobaopromo/221433": "2026-12-07T13:47:48.920935+00:00",
+  "lobaopromo/221434": "2026-12-07T13:47:48.920936+00:00",
+  "pobres/46941": "2026-12-07T13:47:48.920938+00:00",
+  "promonocontext/155302": "2026-12-07T13:47:48.920939+00:00",
+  "promonocontext/155303": "2026-12-07T13:47:48.920940+00:00",
+  "promonocontext/155304": "2026-12-07T13:47:48.920942+00:00",
+  "promonocontext/155305": "2026-12-07T13:47:48.920943+00:00",
+  "promonocontext/155306": "2026-12-07T13:47:48.920944+00:00",
+  "promonocontext/155307": "2026-12-07T13:47:48.920945+00:00",
+  "promonocontext/155308": "2026-12-07T13:47:48.920949+00:00",
+  "promonocontext/155309": "2026-12-07T13:47:48.920950+00:00",
+  "promonocontext/155310": "2026-12-07T13:47:48.920951+00:00"
  },
  "sigs": {
   "mercadolivre.com.br|/social/pobredasofertas|no esqueam das vitaminas multivitaminico|39.90": "2026-12-05T10:16:06.336835+00:00",
@@ -4804,7 +4821,15 @@
   "amazon.com.br|/dp/B0BTHPGVWZ|108.33": "2026-12-07T13:43:23.366758+00:00",
   "magazinevoce.com.br|/magazinetododiapromoseco/jogo-de-potes-de-vidro-brinox-com-tampa-redondo-500ml-|54.00": "2026-12-07T13:43:30.143652+00:00",
   "amazon.com.br|/dp/B0H7TCHRQJ|97.00": "2026-12-07T13:44:09.799749+00:00",
-  "mercadolivre.com.br|/social/urubupromo|81.22": "2026-12-07T13:44:11.826002+00:00"
+  "mercadolivre.com.br|/social/urubupromo|81.22": "2026-12-07T13:44:11.826002+00:00",
+  "amazon.com.br|/Sabonete-Glicerina-Tradicional-Granado-Amarelo/dp/B07D2FXHM1|15.89": "2026-12-07T13:47:56.324079+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|699.00": "2026-12-07T13:48:03.034302+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|1025.00": "2026-12-07T13:48:04.274300+00:00",
+  "amazon.com.br|/dp/B07T9LP2C3|79.00": "2026-12-07T13:48:05.319623+00:00",
+  "amazon.com.br|/dp/B09HW92VTZ|35.91": "2026-12-07T13:48:06.379594+00:00",
+  "amazon.com.br|/dp/B0FLDF8C1P|?": "2026-12-07T13:48:07.541797+00:00",
+  "magazinevoce.com.br|/magazinetododiapromoseco|?": "2026-12-07T13:48:13.360882+00:00",
+  "mercadolivre.com.br|/social/ofcprominho|52.00": "2026-12-07T13:48:17.087337+00:00"
  },
  "bootstrap_done": true
 }
