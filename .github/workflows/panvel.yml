@@ -35,16 +35,30 @@ jobs:
       - name: Instala curl_cffi (imita o TLS do Chrome; sem isso a Akamai da Panvel da 403)
         run: pip install curl_cffi
 
+      - name: Pula se a tabela de hoje ja existe
+        id: check
+        run: |
+          D=$(python3 -c "import json;print(json.load(open('bots/panvel/data/tabela_panvel.json'))['atualizado_em'][:10])" 2>/dev/null || echo "")
+          H=$(TZ=America/Sao_Paulo date +%F)
+          if [ "$D" = "$H" ]; then echo "tabela de hoje ($H) ja existe, pulando"; echo "rodar=nao" >> "$GITHUB_OUTPUT"; else echo "rodar=sim" >> "$GITHUB_OUTPUT"; fi
+
       - name: Sorteia o minuto entre 4h00 e 4h55 (horario de Brasilia)
-        if: github.event_name == 'schedule'
-        run: sleep $((RANDOM % 3300))
+        if: github.event_name == 'schedule' && steps.check.outputs.rodar == 'sim'
+        run: |
+          ALVO=$(TZ=America/Sao_Paulo date -d "04:55" +%s)
+          AGORA=$(date +%s)
+          MAX=$((ALVO > AGORA ? ALVO - AGORA : 0))
+          [ $MAX -gt 3300 ] && MAX=3300
+          if [ $MAX -gt 0 ]; then sleep $((RANDOM % MAX)); fi
 
       - name: Coleta o catalogo Panvel (so vendido e entregue pela propria Panvel)
+        if: steps.check.outputs.rodar == 'sim'
         run: |
           if [ "${{ github.event.inputs.forcar_erro }}" = "sim" ]; then echo "erro forcado (teste)"; exit 1; fi
           python3 bots/panvel/coletor.py
 
       - name: Monta a tabela e envia pro grupo adm promos
+        if: steps.check.outputs.rodar == 'sim'
         env:
           PANVEL_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
           PANVEL_CHAT_ID: ${{ secrets.PANVEL_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
@@ -65,6 +79,7 @@ jobs:
             --data-urlencode "text=⚠️ Bot 2 Panvel: erro no run de hoje (${H} BRT). Tabela nao enviada; bots 3/4 usam a anterior. Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
 
       - name: Commita a tabela do dia
+        if: steps.check.outputs.rodar == 'sim'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
