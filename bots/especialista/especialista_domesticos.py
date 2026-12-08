@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import comum_topico as C
 
-CFG = {"thread": 14, "slot": "07:00", "kw": ["air fryer", "liquidificador", "batedeira", "cafeteira", "panela antiaderente", "jogo de panelas", "aspirador de po", "ferro de passar", "ventilador", "sanduicheira", "secador de cabelo", "chapinha", "processador de alimentos", "garrafa termica", "organizador de cozinha"]}
+CFG = {"thread": 14, "slot": "07:00", "kw": ["air fryer", "liquidificador", "batedeira", "cafeteira", "aspirador de po", "ferro de passar", "ventilador", "sanduicheira", "secador de cabelo", "chapinha", "processador de alimentos"]}
 
 if __name__ == "__main__":
     C.rodar("domesticos", CFG)

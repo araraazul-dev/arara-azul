@@ -107,12 +107,21 @@ _ELETRO = ("camera veicular", "dashcam", "dash cam", "fone", "caixa de som", "sm
            "smartphone", "smartwatch", "relogio inteligente", "carregador", "power bank", "tablet", "notebook",
            "roteador", "tv box", "streaming", "alexa", "echo dot", "mouse", "teclado", "webcam", "gopro", "drone")
 _DOMEST = ("lavadora", "aspirador", "air fryer", "airfryer", "fritadeira", "ventilador", "ferro de passar", "ferro a vapor",
-           "cafeteira", "liquidificador", "batedeira", "panela", "omeleteira", "purificador", "microondas", "forno eletrico",
+           "cafeteira", "moedor", "liquidificador", "batedeira", "panela eletrica", "panela de arroz", "omeleteira", "purificador", "microondas", "forno eletrico",
            "geladeira", "fogao", "secador de cabelo", "chapinha", "umidificador", "sanduicheira", "processador")
+
+
+_BAZAR = ("pote ", "potes", "panela", "frigideira", "tabua de corte", "garrafa termica")
 
 
 def reclassificar_topico(titulo, texto, topico):
     t = " " + norm(" ".join(str(x or "") for x in (titulo, texto))) + " "
+    # lista dela (data/taxonomia.json): potes, panelas, frigideiras, tabuas = Bazar (panela eletrica = Domesticos)
+    if topico in ("domesticos", "mercado", "general", "bazar") and any(k in t for k in _BAZAR) \
+            and not any(k in t for k in ("panela eletrica", "panela de arroz", "ração", "racao")):
+        return "bazar"
+    if topico == "mercado" and any(k in t for k in _DOMEST) and "capsula" not in t:
+        return "domesticos"  # lista dela: cafeteiras e moedores = Domesticos
     if topico not in ("carros", "general", "bazar", "camping", "viagens", "esportes"):
         return topico
     if any(k in t for k in _CARRO) and "camera veicular" not in t and "dashcam" not in t and "lavadora" not in t:
