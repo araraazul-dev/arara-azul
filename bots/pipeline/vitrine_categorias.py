@@ -54,7 +54,7 @@ def kws(*words):
 
 RULES = [
     ("Beleza", kws("skincare", "skin care")),  # guarda: rotina de pele nao e suplemento
-    ("Mãe e Bebê" kws("mae e bebe", "maternidade", "gestante", "fralda", "mamadeira", "chupeta",
+    ("Mãe e Bebê", kws("mae e bebe", "maternidade", "gestante", "fralda", "mamadeira", "chupeta",
         "berco", "carrinho de bebe", "cadeirinha de bebe", "banheira de bebe", "babador", "naninha",
         "bomba de leite", "sling", "andador de bebe", "mordedor", "esterilizador", "roupa de bebe",
         "body bebe", "conjunto bebe", "saidinha maternidade", "trocador de fralda", "enxoval")),
@@ -96,10 +96,10 @@ RULES = [
         "calca masculina", "cueca", "moletom masculino", "conjunto masculino", "regata masculina",
         "jaqueta masculina", "polo masculina", "short masculino", "sunga", "calca cargo masculina",
         "sueter masculino", "casaco masculino", "blusa masculina", "social masculina")),
-    ("Bolsas Femininas", kws("bolsa feminina", "mochila feminina", "pochete", "necessaire",
-        "carteira feminina", "tote bag", "clutch", "bag feminina", "mochila", "bolsa", "frasqueira")),
     ("Bolsas Masculinas", kws("mochila masculina", "carteira masculina", "pasta masculina",
         "shoulder bag masculina", "bolsa masculina")),
+    ("Bolsas Femininas", kws("bolsa feminina", "mochila feminina", "pochete", "necessaire",
+        "carteira feminina", "tote bag", "clutch", "bag feminina", "mochila", "bolsa", "frasqueira")),
     ("Brinquedos e Hobbies", kws("brinquedo", "boneca", "boneco", "pelucia", "lego", "blocos de montar",
         "quebra cabeca", "jogo de tabuleiro", "slime", "massinha", "carrinho de brinquedo",
         "carrinho de controle remoto", "action figure", "funko", "colecionavel", "croche", "trico",
@@ -113,6 +113,10 @@ RULES = [
         "squeeze", "luva de academia", "joelheira", "munhequeira", "cinta de levantamento", "kimono jiu",
         "raquete", "tenis de mesa", "ping pong", "trilha", "mochila de trilha", "lanterna de cabeca",
         "isolante termico", "saco de dormir", "rede de descanso", "kayak", "caiaque", "stand up")),
+    ("Computadores e Acessórios", kws("notebook", "mouse", "teclado", "monitor", "gabinete",
+        "placa de video", "ssd", "hd externo", "pendrive", "pen drive", "memoria ram", "processador",
+        "placa mae", "webcam", "mousepad", "hub usb", "suporte para notebook", "impressora",
+        "roteador", "cabo hdmi", "computador", "all in one", "chromebook", "macbook")),
     ("Jogos e Consoles", kws("console", "playstation", "ps4", "ps5", "xbox", "nintendo", "videogame",
         "joystick", "controle de videogame", "jogo de videogame", "cadeira gamer", "mesa gamer",
         "headset gamer", "mouse gamer", "teclado gamer", "gamer", "minecraft", "roblox", "steam deck")),
@@ -123,10 +127,6 @@ RULES = [
         "redmi", "poco phone", "motorola", "realme", "pulseira de smartwatch")),
     ("Áudio", kws("fone de ouvido", "fone bluetooth", "headphone", "headset", "caixa de som", "soundbar",
         "microfone", "alto falante", "tws", "earbuds", "speaker", "fone sem fio", "airpods")),
-    ("Computadores e Acessórios", kws("notebook", "mouse", "teclado", "monitor", "gabinete",
-        "placa de video", "ssd", "hd externo", "pendrive", "pen drive", "memoria ram", "processador",
-        "placa mae", "webcam", "mousepad", "hub usb", "suporte para notebook", "impressora",
-        "roteador", "cabo hdmi", "computador", "all in one", "chromebook", "macbook")),
     ("Câmeras e Drones", kws("camera fotografica", "camera digital", "drone", "gopro", "lente de camera",
         "filmadora", "instax", "polaroid", "tripe fotografico", "camera de seguranca", "camera ip",
         "camera de acao")),
@@ -142,13 +142,13 @@ RULES = [
         "geleia", "mel ", "bebida", "energetico", "refrigerante", "suco", "vinho", "cerveja",
         "kit festa", "aniversario kit", "leite condensado", "farofa", "pipoca", "castanha",
         "amendoim", "barra de cereais", "cereal")),
+    ("Livros e Revistas", kws("livro", "livros", "box livros", "romance", "manga", "quadrinhos", "revista", "box de livros",
+        "livro infantil", "literatura")),
     ("Papelaria", kws("caderno", "caneta", "lapis", "borracha escolar", "estojo", "marca texto",
         "post it", "adesivo", "planner", "agenda", "fichario", "clips", "grampeador", "tesoura escolar",
         "regua", "calculadora", "kit escolar", "material escolar", "diario", "sketchbook", "canetinha",
         "giz de cera", "tinta guache", "aquarela", "pincel", "apontador", "corretivo escolar",
         "lousa magica", "papel sulfite")),
-    ("Livros e Revistas", kws("livro", "romance", "manga", "quadrinhos", "revista", "box de livros",
-        "livro infantil", "literatura")),
     ("Relógios", kws("relogio de pulso", "relogio masculino", "relogio feminino", "relogio")),
     ("Acessórios de Moda", kws("colar", "brinco", "pulseira", "anel", "tornozeleira", "berloque",
         "choker", "gargantilha", "bijuteria", "semijoia", "semi joia", "cinto", "carteira",
@@ -188,64 +188,65 @@ def classifica(nome):
     return "outros"
 
 # ---------------- execucao ----------------
+if __name__ == "__main__":
 
-tree_site = json.load(open("data/vitrine_cat_tree_site.json", encoding="utf-8"))
-l1 = {cid: v["nome"] for cid, v in tree_site.items() if not v.get("parent") or v["parent"] == "0"}
+    tree_site = json.load(open("data/vitrine_cat_tree_site.json", encoding="utf-8"))
+    l1 = {cid: v["nome"] for cid, v in tree_site.items() if not v.get("parent") or v["parent"] == "0"}
 
-rows = list(csv.DictReader(open("data/vitrine_cat_input.csv", encoding="utf-8")))
-print("links:", len(rows), flush=True)
+    rows = list(csv.DictReader(open("data/vitrine_cat_input.csv", encoding="utf-8")))
+    print("links:", len(rows), flush=True)
 
-# preserva cat_ids do CSV anterior (taxonomia 100xxx, so referencia)
-catids_ant = {}
-try:
-    for r in csv.DictReader(open("data/vitrine_categorias.csv", encoding="utf-8")):
-        catids_ant[r["link_afiliado"]] = r.get("cat_ids", "")
-except FileNotFoundError:
-    pass
+    # preserva cat_ids do CSV anterior (taxonomia 100xxx, so referencia)
+    catids_ant = {}
+    try:
+        for r in csv.DictReader(open("data/vitrine_categorias.csv", encoding="utf-8")):
+            catids_ant[r["link_afiliado"]] = r.get("cat_ids", "")
+    except FileNotFoundError:
+        pass
 
-out = open("data/vitrine_categorias.csv", "w", encoding="utf-8", newline="")
-w = csv.writer(out)
-w.writerow(["link_afiliado", "categoria_nivel1", "categoria_nivel2", "cat_ids", "nome_produto"])
+    out = open("data/vitrine_categorias.csv", "w", encoding="utf-8", newline="")
+    w = csv.writer(out)
+    w.writerow(["link_afiliado", "categoria_nivel1", "categoria_nivel2", "cat_ids", "nome_produto"])
 
-ok = fail = 0
-contagem = {}
-for i, r in enumerate(rows):
-    shop, item, link = r["shop_id"], r["item_id"], r["link_afiliado"]
-    nome = None
-    q = 'query{productOfferV2(itemId:%s,shopId:%s){nodes{productName}}}' % (item, shop)
-    for t in range(3):
-        try:
-            d = gql(q)
-            nodes = (((d.get("data") or {}).get("productOfferV2") or {}).get("nodes")) or []
-            if nodes:
-                nome = nodes[0].get("productName") or ""
-            elif not d.get("errors"):
-                nome = ""
-            if nome is not None:
-                break
-        except Exception as e:
-            print("retry", i, str(e)[:80], flush=True)
-            time.sleep(3)
-    if nome is None:
-        fail += 1
-        cat = "outros"
-        nome = ""
-    else:
-        ok += 1
-        cat = classifica(nome)
-    contagem[cat] = contagem.get(cat, 0) + 1
-    w.writerow([link, cat, "", catids_ant.get(link, ""), nome])
-    if i % 50 == 0:
-        print("progresso", i, "ok", ok, "fail", fail, flush=True)
-    time.sleep(1)
+    ok = fail = 0
+    contagem = {}
+    for i, r in enumerate(rows):
+        shop, item, link = r["shop_id"], r["item_id"], r["link_afiliado"]
+        nome = None
+        q = 'query{productOfferV2(itemId:%s,shopId:%s){nodes{productName}}}' % (item, shop)
+        for t in range(3):
+            try:
+                d = gql(q)
+                nodes = (((d.get("data") or {}).get("productOfferV2") or {}).get("nodes")) or []
+                if nodes:
+                    nome = nodes[0].get("productName") or ""
+                elif not d.get("errors"):
+                    nome = ""
+                if nome is not None:
+                    break
+            except Exception as e:
+                print("retry", i, str(e)[:80], flush=True)
+                time.sleep(3)
+        if nome is None:
+            fail += 1
+            cat = "outros"
+            nome = ""
+        else:
+            ok += 1
+            cat = classifica(nome)
+        contagem[cat] = contagem.get(cat, 0) + 1
+        w.writerow([link, cat, "", catids_ant.get(link, ""), nome])
+        if i % 50 == 0:
+            print("progresso", i, "ok", ok, "fail", fail, flush=True)
+        time.sleep(1)
 
-out.close()
+    out.close()
 
-with open("data/vitrine_categorias_lista.txt", "w", encoding="utf-8") as f:
-    f.write("cat_id_site,categoria_nivel1\n")
-    for cid, nome in sorted(l1.items(), key=lambda x: x[1]):
-        f.write("%s,%s\n" % (cid, nome))
-    f.write(",outros\n")
+    with open("data/vitrine_categorias_lista.txt", "w", encoding="utf-8") as f:
+        f.write("cat_id_site,categoria_nivel1\n")
+        for cid, nome in sorted(l1.items(), key=lambda x: x[1]):
+            f.write("%s,%s\n" % (cid, nome))
+        f.write(",outros\n")
 
-print("fim. ok", ok, "fail", fail, flush=True)
-print("contagem:", json.dumps(contagem, ensure_ascii=False, sort_keys=True), flush=True)
+    print("fim. ok", ok, "fail", fail, flush=True)
+    print("contagem:", json.dumps(contagem, ensure_ascii=False, sort_keys=True), flush=True)
