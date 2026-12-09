@@ -113,10 +113,16 @@ _DOMEST = ("lavadora", "aspirador", "air fryer", "airfryer", "fritadeira", "vent
 
 _BAZAR = ("pote ", "potes", "panela", "frigideira", "tabua de corte", "garrafa termica")
 
+# prioridade dela (9/dez): cristais, palo santo, salvia branca e caixas de incenso = Esotericos
+_ESO = ("palo santo", "salvia branca", "incenso", "defuma", "selenita", "pedra natural", "pedras naturais",
+        "kit de cristais", "kit cristais", "cristal de quartzo", "quartzo rosa", "ametista", "pirita", "tarot", "oraculo")
+
 
 def reclassificar_topico(titulo, texto, topico):
     t = " " + norm(" ".join(str(x or "") for x in (titulo, texto))) + " "
     # lista dela (data/taxonomia.json): potes, panelas, frigideiras, tabuas = Bazar (panela eletrica = Domesticos)
+    if any(k in t for k in _ESO):
+        return "esotericos"
     if topico in ("domesticos", "mercado", "general", "bazar") and any(k in t for k in _BAZAR) \
             and not any(k in t for k in ("panela eletrica", "panela de arroz", "ração", "racao")):
         return "bazar"
