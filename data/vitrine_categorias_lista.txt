@@ -30,4 +30,5 @@ cat_id_site,categoria_nivel1
 11115518,Shopee Doações
 11059995,Viagens e Bagagens
 11059971,Áudio
+,Esotéricos
 ,outros
