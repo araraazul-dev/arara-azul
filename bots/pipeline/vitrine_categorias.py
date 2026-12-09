@@ -20,6 +20,28 @@ def gql(query):
     return json.load(urllib.request.urlopen(req, timeout=25))
 
 
+
+if os.environ.get("PROBE") == "1":
+    def unwrap(t):
+        while t and t.get("kind") in ("NON_NULL", "LIST"):
+            t = t.get("ofType")
+        return (t or {}).get("name")
+    d = gql("query{__schema{queryType{fields{name type{kind name ofType{kind name ofType{kind name}}}}}}}")
+    for f in d["data"]["__schema"]["queryType"]["fields"]:
+        tn = unwrap(f["type"])
+        print("QUERY", f["name"], "->", tn, flush=True)
+        if f["name"] in ("productOfferV2", "listItemFeeds", "getItemFeedData", "shopeeOfferV2", "shopOfferV2") and tn:
+            d2 = gql('query{__type(name:"%s"){fields{name type{kind name ofType{kind name ofType{kind name}}}}}}' % tn)
+            for g in ((d2.get("data") or {}).get("__type") or {}).get("fields") or []:
+                gn = unwrap(g["type"])
+                print("  FIELD", g["name"], "->", gn, flush=True)
+                if gn and gn not in ("String", "Int", "Float", "Boolean", "ID"):
+                    d3 = gql('query{__type(name:"%s"){fields{name}}}' % gn)
+                    fs = ((d3.get("data") or {}).get("__type") or {}).get("fields") or []
+                    print("    SUB", gn, [x["name"] for x in fs], flush=True)
+                time.sleep(0.3)
+    raise SystemExit
+
 # 1) introspeccao: quais queries existem (procurar categoria)
 tree = {}
 try:

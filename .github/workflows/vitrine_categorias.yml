@@ -1,6 +1,10 @@
 name: vitrine_categorias
 on:
   workflow_dispatch:
+    inputs:
+      probe:
+        description: "1 = so introspeccao de tipos"
+        default: "0"
 concurrency: vitrine_categorias
 permissions:
   contents: write
@@ -14,6 +18,7 @@ jobs:
         env:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          PROBE: ${{ github.event.inputs.probe }}
       - uses: actions/upload-artifact@v4
         with:
           name: vitrine_categorias
