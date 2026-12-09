@@ -1,0 +1,1138 @@
+{
+ "11059998": {
+  "nome": "Roupas Femininas",
+  "parent": null
+ },
+ "11060245": {
+  "nome": "Vestidos",
+  "parent": "11059998"
+ },
+ "11060261": {
+  "nome": "Blusas",
+  "parent": "11059998"
+ },
+ "11060257": {
+  "nome": "Saias",
+  "parent": "11059998"
+ },
+ "11060256": {
+  "nome": "Shorts",
+  "parent": "11059998"
+ },
+ "11060249": {
+  "nome": "Jeans",
+  "parent": "11059998"
+ },
+ "11060254": {
+  "nome": "Calças e Leggings",
+  "parent": "11059998"
+ },
+ "11060255": {
+  "nome": "Conjuntos",
+  "parent": "11059998"
+ },
+ "11060251": {
+  "nome": "Lingerie e Roupa Íntima",
+  "parent": "11059998"
+ },
+ "11060258": {
+  "nome": "Traje para dormir e Pijamas",
+  "parent": "11059998"
+ },
+ "11060250": {
+  "nome": "Macacões, Macaquinhos e Jardineiras",
+  "parent": "11059998"
+ },
+ "11060248": {
+  "nome": "Jaquetas, Casacos e Coletes",
+  "parent": "11059998"
+ },
+ "11060247": {
+  "nome": "Moletons e Suéteres",
+  "parent": "11059998"
+ },
+ "11060260": {
+  "nome": "Agasalhos e Cardigans",
+  "parent": "11059998"
+ },
+ "11060252": {
+  "nome": "Roupas de Maternidade",
+  "parent": "11059998"
+ },
+ "11060259": {
+  "nome": "Meias",
+  "parent": "11059998"
+ },
+ "11060262": {
+  "nome": "Roupas Tradicionais",
+  "parent": "11059998"
+ },
+ "11060244": {
+  "nome": "Fantasias e Cosplay",
+  "parent": "11059998"
+ },
+ "11060263": {
+  "nome": "Vestidos de Casamento",
+  "parent": "11059998"
+ },
+ "11060246": {
+  "nome": "Tecidos",
+  "parent": "11059998"
+ },
+ "11060253": {
+  "nome": "Outros",
+  "parent": "11059998"
+ },
+ "11059983": {
+  "nome": "Casa e Construção",
+  "parent": null
+ },
+ "11060107": {
+  "nome": "Decoração",
+  "parent": "11059983"
+ },
+ "11060116": {
+  "nome": "Artigos de Cozinha",
+  "parent": "11059983"
+ },
+ "11060106": {
+  "nome": "Roupas de Cama",
+  "parent": "11059983"
+ },
+ "11060110": {
+  "nome": "Móveis",
+  "parent": "11059983"
+ },
+ "11060105": {
+  "nome": "Banheiros",
+  "parent": "11059983"
+ },
+ "11060108": {
+  "nome": "Louça",
+  "parent": "11059983"
+ },
+ "11060117": {
+  "nome": "Iluminação",
+  "parent": "11059983"
+ },
+ "11060115": {
+  "nome": "Organizadores para Casa",
+  "parent": "11059983"
+ },
+ "11060114": {
+  "nome": "Fragrância da Casa e Aromaterapia",
+  "parent": "11059983"
+ },
+ "11060113": {
+  "nome": "Artigos de Cuidados com a Casa",
+  "parent": "11059983"
+ },
+ "11060111": {
+  "nome": "Jardinagem",
+  "parent": "11059983"
+ },
+ "11060119": {
+  "nome": "Artigos de Festa",
+  "parent": "11059983"
+ },
+ "11060121": {
+  "nome": "Ferramentas e Melhorias para a Casa",
+  "parent": "11059983"
+ },
+ "11060120": {
+  "nome": "Segurança",
+  "parent": "11059983"
+ },
+ "11060109": {
+  "nome": "Artigos Religiosos e de Fengshui",
+  "parent": "11059983"
+ },
+ "11060112": {
+  "nome": "Aquecedores de Mãos, Bolsas de Água Quente e Bolsas de Gelo",
+  "parent": "11059983"
+ },
+ "11060118": {
+  "nome": "Outros",
+  "parent": "11059983"
+ },
+ "11116689": {
+  "nome": "Roupas Plus Size",
+  "parent": null
+ },
+ "11116737": {
+  "nome": "Roupas Esportivas",
+  "parent": "11116689"
+ },
+ "11116768": {
+  "nome": "Outros",
+  "parent": "11116689"
+ },
+ "11116690": {
+  "nome": "Roupas Femininas",
+  "parent": "11116689"
+ },
+ "11116691": {
+  "nome": "Roupas Masculinas",
+  "parent": "11116689"
+ },
+ "11059974": {
+  "nome": "Beleza",
+  "parent": null
+ },
+ "11060029": {
+  "nome": "Maquiagem",
+  "parent": "11059974"
+ },
+ "11060027": {
+  "nome": "Cuidados com o Cabelo",
+  "parent": "11059974"
+ },
+ "11060032": {
+  "nome": "Perfumes e Fragrâncias",
+  "parent": "11059974"
+ },
+ "11060024": {
+  "nome": "Banho e Cuidados com o Corpo",
+  "parent": "11059974"
+ },
+ "11060033": {
+  "nome": "Cuidados com a Pele",
+  "parent": "11059974"
+ },
+ "11060026": {
+  "nome": "Utensílios de Beleza",
+  "parent": "11059974"
+ },
+ "11060028": {
+  "nome": "Cuidados com as Mãos, Pés e Unhas",
+  "parent": "11059974"
+ },
+ "11060030": {
+  "nome": "Cuidados Masculinos",
+  "parent": "11059974"
+ },
+ "11060025": {
+  "nome": "Pacotes e Conjuntos de Beleza",
+  "parent": "11059974"
+ },
+ "11060031": {
+  "nome": "Outros",
+  "parent": "11059974"
+ },
+ "11059986": {
+  "nome": "Roupas Masculinas",
+  "parent": null
+ },
+ "11060155": {
+  "nome": "Blusas",
+  "parent": "11059986"
+ },
+ "11060142": {
+  "nome": "Moletons e Suéteres",
+  "parent": "11059986"
+ },
+ "11060144": {
+  "nome": "Jaquetas, Casacos e Coletes",
+  "parent": "11059986"
+ },
+ "11060148": {
+  "nome": "Calças",
+  "parent": "11059986"
+ },
+ "11060145": {
+  "nome": "Jeans",
+  "parent": "11059986"
+ },
+ "11060143": {
+  "nome": "Roupa íntima",
+  "parent": "11059986"
+ },
+ "11060150": {
+  "nome": "Bermudas",
+  "parent": "11059986"
+ },
+ "11060154": {
+  "nome": "Agasalhos e Cardigans",
+  "parent": "11059986"
+ },
+ "11060152": {
+  "nome": "Meias",
+  "parent": "11059986"
+ },
+ "11060151": {
+  "nome": "Traje para dormir",
+  "parent": "11059986"
+ },
+ "11060149": {
+  "nome": "Conjuntos",
+  "parent": "11059986"
+ },
+ "11060153": {
+  "nome": "Ternos",
+  "parent": "11059986"
+ },
+ "11060156": {
+  "nome": "Roupas Tradicionais",
+  "parent": "11059986"
+ },
+ "11060141": {
+  "nome": "Fantasias e Cosplay",
+  "parent": "11059986"
+ },
+ "11060146": {
+  "nome": "Vestuário Profissional",
+  "parent": "11059986"
+ },
+ "11060147": {
+  "nome": "Outros",
+  "parent": "11059986"
+ },
+ "11059999": {
+  "nome": "Sapatos Femininos",
+  "parent": null
+ },
+ "11060270": {
+  "nome": "Tênis",
+  "parent": "11059999"
+ },
+ "11060264": {
+  "nome": "Botas",
+  "parent": "11059999"
+ },
+ "11060267": {
+  "nome": "Saltos e Tamancos",
+  "parent": "11059999"
+ },
+ "11060265": {
+  "nome": "Sandálias e Chinelos",
+  "parent": "11059999"
+ },
+ "11060266": {
+  "nome": "Sapatos",
+  "parent": "11059999"
+ },
+ "11060271": {
+  "nome": "Plataformas",
+  "parent": "11059999"
+ },
+ "11060269": {
+  "nome": "Cuidados com Calçados e Acessórios",
+  "parent": "11059999"
+ },
+ "11060268": {
+  "nome": "Outros",
+  "parent": "11059999"
+ },
+ "11059987": {
+  "nome": "Sapatos Masculinos",
+  "parent": null
+ },
+ "11060164": {
+  "nome": "Tênis",
+  "parent": "11059987"
+ },
+ "11060157": {
+  "nome": "Botas",
+  "parent": "11059987"
+ },
+ "11060161": {
+  "nome": "Sandálias e Chinelos",
+  "parent": "11059987"
+ },
+ "11060163": {
+  "nome": "Slip on e Mule",
+  "parent": "11059987"
+ },
+ "11060158": {
+  "nome": "Mocassins",
+  "parent": "11059987"
+ },
+ "11060160": {
+  "nome": "Oxfords",
+  "parent": "11059987"
+ },
+ "11060162": {
+  "nome": "Acessórios e Cuidados para Calçados",
+  "parent": "11059987"
+ },
+ "11060159": {
+  "nome": "Outros",
+  "parent": "11059987"
+ },
+ "11059973": {
+  "nome": "Moda Infantil",
+  "parent": null
+ },
+ "11060021": {
+  "nome": "Roupas de Meninas",
+  "parent": "11059973"
+ },
+ "11060019": {
+  "nome": "Roupas de Meninos",
+  "parent": "11059973"
+ },
+ "11060022": {
+  "nome": "Calçados de Menina",
+  "parent": "11059973"
+ },
+ "11060020": {
+  "nome": "Calçados de Menino",
+  "parent": "11059973"
+ },
+ "11060016": {
+  "nome": "Acessórios Infantis",
+  "parent": "11059973"
+ },
+ "11060018": {
+  "nome": "Luvas e Calçados Infantis",
+  "parent": "11059973"
+ },
+ "11060017": {
+  "nome": "Roupas Infantis",
+  "parent": "11059973"
+ },
+ "11060023": {
+  "nome": "Outros",
+  "parent": "11059973"
+ },
+ "11059978": {
+  "nome": "Acessórios de Moda",
+  "parent": null
+ },
+ "11060065": {
+  "nome": "Óculos",
+  "parent": "11059978"
+ },
+ "11060073": {
+  "nome": "Anéis",
+  "parent": "11059978"
+ },
+ "11060070": {
+  "nome": "Colares",
+  "parent": "11059978"
+ },
+ "11060068": {
+  "nome": "Bonés, Chapéus e Toucas",
+  "parent": "11059978"
+ },
+ "11060063": {
+  "nome": "Pulseiras e Braceletes",
+  "parent": "11059978"
+ },
+ "11060064": {
+  "nome": "Brincos",
+  "parent": "11059978"
+ },
+ "11060062": {
+  "nome": "Cintos",
+  "parent": "11059978"
+ },
+ "11060074": {
+  "nome": "Cachecóis e Lenços",
+  "parent": "11059978"
+ },
+ "11060059": {
+  "nome": "Conjuntos e Pacotes de Acessórios",
+  "parent": "11059978"
+ },
+ "11060067": {
+  "nome": "Acessórios de Cabelo",
+  "parent": "11059978"
+ },
+ "11060061": {
+  "nome": "Tornozeleiras",
+  "parent": "11059978"
+ },
+ "11060066": {
+  "nome": "Luvas",
+  "parent": "11059978"
+ },
+ "11060071": {
+  "nome": "Gravatas e Gravatas Borboleta",
+  "parent": "11059978"
+ },
+ "11060069": {
+  "nome": "Metais Preciosos de Investimento",
+  "parent": "11059978"
+ },
+ "11060060": {
+  "nome": "Acessórios Adicionais",
+  "parent": "11059978"
+ },
+ "11060072": {
+  "nome": "Outros",
+  "parent": "11059978"
+ },
+ "11059996": {
+  "nome": "Relógios",
+  "parent": null
+ },
+ "11060229": {
+  "nome": "Relógios Masculinos",
+  "parent": "11059996"
+ },
+ "11060233": {
+  "nome": "Relógios Femininos",
+  "parent": "11059996"
+ },
+ "11060232": {
+  "nome": "Acessórios de Relógios",
+  "parent": "11059996"
+ },
+ "11060231": {
+  "nome": "Conjuntos e Pares de Relógios",
+  "parent": "11059996"
+ },
+ "11060230": {
+  "nome": "Outros",
+  "parent": "11059996"
+ },
+ "11059988": {
+  "nome": "Celulares e Dispositivos",
+  "parent": null
+ },
+ "11060166": {
+  "nome": "Celulares",
+  "parent": "11059988"
+ },
+ "11060169": {
+  "nome": "Tablets",
+  "parent": "11059988"
+ },
+ "11060165": {
+  "nome": "Acessórios",
+  "parent": "11059988"
+ },
+ "11060171": {
+  "nome": "Aparelhos Vestíveis",
+  "parent": "11059988"
+ },
+ "11060170": {
+  "nome": "Walkie Talkies",
+  "parent": "11059988"
+ },
+ "11060167": {
+  "nome": "Outros",
+  "parent": "11059988"
+ },
+ "11059992": {
+  "nome": "Esportes e Lazer",
+  "parent": null
+ },
+ "11060200": {
+  "nome": "Equipamentos Esportivos e Recreação ao Ar Livre",
+  "parent": "11059992"
+ },
+ "11060199": {
+  "nome": "Vestimentas Esportivas e para o Ar Livre",
+  "parent": "11059992"
+ },
+ "11060201": {
+  "nome": "Calçados Esportivos",
+  "parent": "11059992"
+ },
+ "11060198": {
+  "nome": "Acessórios Esportivos e Atividades ao Ar Livre",
+  "parent": "11059992"
+ },
+ "11060197": {
+  "nome": "Outros",
+  "parent": "11059992"
+ },
+ "11059984": {
+  "nome": "Eletrodomésticos",
+  "parent": null
+ },
+ "11060125": {
+  "nome": "Utensílios de Cozinha",
+  "parent": "11059984"
+ },
+ "11060130": {
+  "nome": "Eletrodomésticos Pequenos",
+  "parent": "11059984"
+ },
+ "11060128": {
+  "nome": "Projetores e Acessórios",
+  "parent": "11059984"
+ },
+ "11060122": {
+  "nome": "Baterias",
+  "parent": "11059984"
+ },
+ "11060126": {
+  "nome": "Eletrodomésticos Grandes",
+  "parent": "11059984"
+ },
+ "11060131": {
+  "nome": "TVs e Acessórios",
+  "parent": "11059984"
+ },
+ "11060124": {
+  "nome": "Peças e Circuitos Elétricos",
+  "parent": "11059984"
+ },
+ "11060129": {
+  "nome": "Controles Remoto",
+  "parent": "11059984"
+ },
+ "11060127": {
+  "nome": "Outros",
+  "parent": "11059984"
+ },
+ "11059982": {
+  "nome": "Brinquedos e Hobbies",
+  "parent": null
+ },
+ "11060103": {
+  "nome": "Brinquedos e Jogos",
+  "parent": "11059982"
+ },
+ "11060098": {
+  "nome": "Instrumentos Musicais e Acessórios",
+  "parent": "11059982"
+ },
+ "11060097": {
+  "nome": "Itens Colecionáveis",
+  "parent": "11059982"
+ },
+ "11060102": {
+  "nome": "Souvenirs",
+  "parent": "11059982"
+ },
+ "11060101": {
+  "nome": "Álbum de Fotos",
+  "parent": "11059982"
+ },
+ "11060096": {
+  "nome": "CD, DVD e Bluray",
+  "parent": "11059982"
+ },
+ "11060104": {
+  "nome": "Discos de Vinil",
+  "parent": "11059982"
+ },
+ "11060099": {
+  "nome": "Bordado",
+  "parent": "11059982"
+ },
+ "11060100": {
+  "nome": "Outros",
+  "parent": "11059982"
+ },
+ "11059972": {
+  "nome": "Automóveis",
+  "parent": null
+ },
+ "11117089": {
+  "nome": "Acessórios para Veículos",
+  "parent": null
+ },
+ "11117121": {
+  "nome": "Pneus e Rodas",
+  "parent": "11117089"
+ },
+ "11117098": {
+  "nome": "Acessórios Internos para Automóveis",
+  "parent": "11117089"
+ },
+ "11117095": {
+  "nome": "Acessórios Externos para Automóveis",
+  "parent": "11117089"
+ },
+ "11117635": {
+  "nome": "Peças de Reposição para Automóveis",
+  "parent": "11117089"
+ },
+ "11117123": {
+  "nome": "Ferramentas Veiculares",
+  "parent": "11117089"
+ },
+ "11117126": {
+  "nome": "Limpeza Veicular",
+  "parent": "11117089"
+ },
+ "11117577": {
+  "nome": "Segurança Veicular",
+  "parent": "11117089"
+ },
+ "11117116": {
+  "nome": "Peças de Reposição para Motocicletas",
+  "parent": "11117089"
+ },
+ "11117090": {
+  "nome": "Acessórios para Motocicletas",
+  "parent": "11117089"
+ },
+ "11117654": {
+  "nome": "Veículos Pesados e Barcos",
+  "parent": "11117089"
+ },
+ "11117115": {
+  "nome": "Outros",
+  "parent": "11117089"
+ },
+ "11059981": {
+  "nome": "Saúde",
+  "parent": null
+ },
+ "11060091": {
+  "nome": "Suplementos Alimentares",
+  "parent": "11059981"
+ },
+ "11060094": {
+  "nome": "Cuidados Pessoais",
+  "parent": "11059981"
+ },
+ "11060095": {
+  "nome": "Bem-Estar Sexual",
+  "parent": "11059981"
+ },
+ "11060092": {
+  "nome": "Suprimentos Médicos",
+  "parent": "11059981"
+ },
+ "11060093": {
+  "nome": "Outros",
+  "parent": "11059981"
+ },
+ "11059990": {
+  "nome": "Motocicletas",
+  "parent": null
+ },
+ "11059971": {
+  "nome": "Áudio",
+  "parent": null
+ },
+ "11060004": {
+  "nome": "Reprodutores de Mídia",
+  "parent": "11059971"
+ },
+ "11060002": {
+  "nome": "Fones de Ouvido, Headphones e Headsets",
+  "parent": "11059971"
+ },
+ "11060005": {
+  "nome": "Microfones",
+  "parent": "11059971"
+ },
+ "11060000": {
+  "nome": "Amplificadores e Mixers",
+  "parent": "11059971"
+ },
+ "11060003": {
+  "nome": "Áudio e Alto Falantes para Casa",
+  "parent": "11059971"
+ },
+ "11060001": {
+  "nome": "Cabos e Conversores de Áudio e Vídeo",
+  "parent": "11059971"
+ },
+ "11060006": {
+  "nome": "Outros",
+  "parent": "11059971"
+ },
+ "11059989": {
+  "nome": "Mãe e Bebê",
+  "parent": null
+ },
+ "11060175": {
+  "nome": "Banho e Cuidados com o Corpo",
+  "parent": "11059989"
+ },
+ "11060179": {
+  "nome": "Acessórios para Grávidas",
+  "parent": "11059989"
+ },
+ "11060184": {
+  "nome": "Brinquedos",
+  "parent": "11059989"
+ },
+ "11060176": {
+  "nome": "Fraldas e Penicos",
+  "parent": "11059989"
+ },
+ "11060182": {
+  "nome": "Berçário",
+  "parent": "11059989"
+ },
+ "11060174": {
+  "nome": "Coisas Essenciais para Viagens com Bebês",
+  "parent": "11059989"
+ },
+ "11060180": {
+  "nome": "Saúde na Gravidez",
+  "parent": "11059989"
+ },
+ "11060173": {
+  "nome": "Segurança do Bebê",
+  "parent": "11059989"
+ },
+ "11060181": {
+  "nome": "Leite em Pó e Comida para Bebês",
+  "parent": "11059989"
+ },
+ "11060172": {
+  "nome": "Cuidados com a Saúde do Bebê",
+  "parent": "11059989"
+ },
+ "11060177": {
+  "nome": "Alimentos Essenciais",
+  "parent": "11059989"
+ },
+ "11060178": {
+  "nome": "Pacotes e Conjuntos de Presentes",
+  "parent": "11059989"
+ },
+ "11060183": {
+  "nome": "Outros",
+  "parent": "11059989"
+ },
+ "11059997": {
+  "nome": "Bolsas Femininas",
+  "parent": null
+ },
+ "11060237": {
+  "nome": "Bolsas transversais e de ombro",
+  "parent": "11059997"
+ },
+ "11060241": {
+  "nome": "Bolsas Tote",
+  "parent": "11059997"
+ },
+ "11060234": {
+  "nome": "Mochilas",
+  "parent": "11059997"
+ },
+ "11060240": {
+  "nome": "Bolsas com alça",
+  "parent": "11059997"
+ },
+ "11060243": {
+  "nome": "Carteiras",
+  "parent": "11059997"
+ },
+ "11060238": {
+  "nome": "Malas de Notebook",
+  "parent": "11059997"
+ },
+ "11060242": {
+  "nome": "Pochetes e Chest Bags",
+  "parent": "11059997"
+ },
+ "11060236": {
+  "nome": "Clutches & Carteiras",
+  "parent": "11059997"
+ },
+ "11060235": {
+  "nome": "Acessórios de Bolsas",
+  "parent": "11059997"
+ },
+ "11060239": {
+  "nome": "Outros",
+  "parent": "11059997"
+ },
+ "11059985": {
+  "nome": "Bolsas Masculinas",
+  "parent": null
+ },
+ "11060132": {
+  "nome": "Mochilas",
+  "parent": "11059985"
+ },
+ "11060136": {
+  "nome": "Mala de Notebook",
+  "parent": "11059985"
+ },
+ "11060140": {
+  "nome": "Carteiras",
+  "parent": "11059985"
+ },
+ "11060139": {
+  "nome": "Pochetes e Chest bags",
+  "parent": "11059985"
+ },
+ "11060133": {
+  "nome": "Pastas",
+  "parent": "11059985"
+ },
+ "11060135": {
+  "nome": "Bolsas Tranversais e de ombro",
+  "parent": "11059985"
+ },
+ "11060134": {
+  "nome": "Bolsas de Mão",
+  "parent": "11059985"
+ },
+ "11060138": {
+  "nome": "Bolsas Tote",
+  "parent": "11059985"
+ },
+ "11060137": {
+  "nome": "Outros",
+  "parent": "11059985"
+ },
+ "11059991": {
+  "nome": "Animais Domésticos",
+  "parent": null
+ },
+ "11060194": {
+  "nome": "Ração dos Animais Domésticos",
+  "parent": "11059991"
+ },
+ "11060195": {
+  "nome": "Cuidados com Animais Domésticos",
+  "parent": "11059991"
+ },
+ "11060196": {
+  "nome": "Bem-Estar dos Animais Domésticos",
+  "parent": "11059991"
+ },
+ "11060190": {
+  "nome": "Cama e Banheiro",
+  "parent": "11059991"
+ },
+ "11060192": {
+  "nome": "Acessórios para Animais de Estimação",
+  "parent": "11059991"
+ },
+ "11060193": {
+  "nome": "Roupas e Acessórios para Animais Domésticos",
+  "parent": "11059991"
+ },
+ "11060191": {
+  "nome": "Outros",
+  "parent": "11059991"
+ },
+ "11059993": {
+  "nome": "Papelaria",
+  "parent": null
+ },
+ "11060205": {
+  "nome": "Cadernos e Papéis",
+  "parent": "11059993"
+ },
+ "11060208": {
+  "nome": "Escrita e Correção",
+  "parent": "11059993"
+ },
+ "11060207": {
+  "nome": "Equipamento Escolar e de Escritório",
+  "parent": "11059993"
+ },
+ "11060202": {
+  "nome": "Artigos de Arte",
+  "parent": "11059993"
+ },
+ "11060203": {
+  "nome": "Presentes e Embalagens",
+  "parent": "11059993"
+ },
+ "11060204": {
+  "nome": "Cartas e Envelopes",
+  "parent": "11059993"
+ },
+ "11060206": {
+  "nome": "Outros",
+  "parent": "11059993"
+ },
+ "11059977": {
+  "nome": "Computadores e Acessórios",
+  "parent": null
+ },
+ "11060054": {
+  "nome": "Equipamentos de Escritório",
+  "parent": "11059977"
+ },
+ "11060057": {
+  "nome": "Impressoras e Scanners",
+  "parent": "11059977"
+ },
+ "11060047": {
+  "nome": "Armazenamento de Dados",
+  "parent": "11059977"
+ },
+ "11060056": {
+  "nome": "Acessórios e Periféricos",
+  "parent": "11059977"
+ },
+ "11060049": {
+  "nome": "Computadores Desktop",
+  "parent": "11059977"
+ },
+ "11060048": {
+  "nome": "Componentes de Computadores e Notebooks",
+  "parent": "11059977"
+ },
+ "11060052": {
+  "nome": "Monitores",
+  "parent": "11059977"
+ },
+ "11060051": {
+  "nome": "Notebooks",
+  "parent": "11059977"
+ },
+ "11060053": {
+  "nome": "Componentes de Rede",
+  "parent": "11059977"
+ },
+ "11060050": {
+  "nome": "Teclados e Mouses",
+  "parent": "11059977"
+ },
+ "11060055": {
+  "nome": "Outros",
+  "parent": "11059977"
+ },
+ "11059979": {
+  "nome": "Alimentos e Bebidas",
+  "parent": null
+ },
+ "11060086": {
+  "nome": "Lanches",
+  "parent": "11059979"
+ },
+ "11060076": {
+  "nome": "Padaria",
+  "parent": "11059979"
+ },
+ "11060075": {
+  "nome": "Bebidas Alcoólicas",
+  "parent": "11059979"
+ },
+ "11060078": {
+  "nome": "Bebidas",
+  "parent": "11059979"
+ },
+ "11060081": {
+  "nome": "Essenciais para Culinária",
+  "parent": "11059979"
+ },
+ "11060079": {
+  "nome": "Cereais e Geléias de Café da Manhã",
+  "parent": "11059979"
+ },
+ "11060084": {
+  "nome": "Conjunto de Presentes e Cestas",
+  "parent": "11059979"
+ },
+ "11060080": {
+  "nome": "Conveniência / Pronto-para-comer",
+  "parent": "11059979"
+ },
+ "11060082": {
+  "nome": "Laticínios",
+  "parent": "11059979"
+ },
+ "11060077": {
+  "nome": "Essenciais para Assar",
+  "parent": "11059979"
+ },
+ "11115334": {
+  "nome": "Alimentos básicos",
+  "parent": "11059979"
+ },
+ "11060085": {
+  "nome": "Outros",
+  "parent": "11059979"
+ },
+ "11059980": {
+  "nome": "Jogos e Consoles",
+  "parent": null
+ },
+ "11060088": {
+  "nome": "Consoles",
+  "parent": "11059980"
+ },
+ "11060087": {
+  "nome": "Acessórios de Consoles",
+  "parent": "11059980"
+ },
+ "11060090": {
+  "nome": "Jogos",
+  "parent": "11059980"
+ },
+ "11060089": {
+  "nome": "Outros",
+  "parent": "11059980"
+ },
+ "11059976": {
+  "nome": "Câmeras e Drones",
+  "parent": null
+ },
+ "11060039": {
+  "nome": "Cuidados com a Câmera",
+  "parent": "11059976"
+ },
+ "11060043": {
+  "nome": "Acessórios de Lentes",
+  "parent": "11059976"
+ },
+ "11060040": {
+  "nome": "Câmeras",
+  "parent": "11059976"
+ },
+ "11060044": {
+  "nome": "Lentes",
+  "parent": "11059976"
+ },
+ "11060046": {
+  "nome": "Câmeras e Sistemas de Segurança",
+  "parent": "11059976"
+ },
+ "11060038": {
+  "nome": "Acessórios de Câmera",
+  "parent": "11059976"
+ },
+ "11060041": {
+  "nome": "Acessórios de Drones",
+  "parent": "11059976"
+ },
+ "11060042": {
+  "nome": "Drones",
+  "parent": "11059976"
+ },
+ "11060045": {
+  "nome": "Outros",
+  "parent": "11059976"
+ },
+ "11059995": {
+  "nome": "Viagens e Bagagens",
+  "parent": null
+ },
+ "11060228": {
+  "nome": "Malas de Viagem",
+  "parent": "11059995"
+ },
+ "11060225": {
+  "nome": "Bagagens",
+  "parent": "11059995"
+ },
+ "11060227": {
+  "nome": "Acessórios de Viagem",
+  "parent": "11059995"
+ },
+ "11060226": {
+  "nome": "Outros",
+  "parent": "11059995"
+ },
+ "11059975": {
+  "nome": "Livros e Revistas",
+  "parent": null
+ },
+ "11060034": {
+  "nome": "Livros",
+  "parent": "11059975"
+ },
+ "11060036": {
+  "nome": "Revistas e Jornais",
+  "parent": "11059975"
+ },
+ "11060037": {
+  "nome": "Outros",
+  "parent": "11059975"
+ },
+ "11115518": {
+  "nome": "Shopee Doações",
+  "parent": null
+ }
+}
