@@ -1,0 +1,25 @@
+name: fix_colisoes
+on:
+  workflow_dispatch:
+concurrency: fix_colisoes
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 bots/pipeline/fix_colisoes.py
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: colisoes_map
+          path: data/colisoes_map.json
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add data/lote5.csv data/colisoes_map.json data/vitrine_shopee.csv
+          git commit -qm "fix colisoes de link_afiliado via generateShortLink" || true
+          git pull -q --rebase -X theirs; git push
