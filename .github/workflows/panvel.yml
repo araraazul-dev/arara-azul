@@ -1,12 +1,13 @@
 name: Tabela Panvel diaria
 
+# Sem cron: o agendamento do GitHub nao dispara neste repo. Auto-cadeia
+# (padrao keepalive/curadoria): cada run dorme ~9 min e dispara o proximo
+# via workflow_dispatch com o GITHUB_TOKEN. O primeiro ciclo apos o
+# horario sorteado do dia (4h00-4h45 BRT, em bots/panvel/data/horario_do_dia.json)
+# coleta e envia a tabela; os demais ciclos so acorrentam. Se a cadeia
+# morrer, a contingencia do agente (wake diario ~4h50 BRT) gera a tabela
+# e re-dispara este workflow.
 on:
-  schedule:
-    # 07:00 UTC = 4h00 em Sao Paulo. O minuto exato e sorteado dentro
-    # da rodada (sleep aleatorio), entao a tabela sai num horario
-    # randomico entre 4h00 e 4h55 BRT. O GitHub pode atrasar alguns
-    # minutos em horario de pico, e normal.
-    - cron: "0 7 * * 0"
   workflow_dispatch:
     inputs:
       enviar:
@@ -19,12 +20,17 @@ on:
         default: "nao"
 
 permissions:
-  contents: write   # pra commitar bots/panvel/data (a tabela do dia)
+  contents: write   # commitar bots/panvel/data (tabela e horario do dia)
+  actions: write    # auto-cadeia: cada run agenda o proximo
+
+concurrency:
+  group: panvel-cadeia
+  cancel-in-progress: false
 
 jobs:
   tabela:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -35,21 +41,32 @@ jobs:
       - name: Instala curl_cffi (imita o TLS do Chrome; sem isso a Akamai da Panvel da 403)
         run: pip install curl_cffi
 
-      - name: Pula se a tabela de hoje ja existe
+      - name: Sorteia o horario do dia (1x por dia, 4h00-4h45 BRT)
+        id: sorteio
+        run: |
+          OUT=$(python3 bots/panvel/sorteia_horario.py)
+          echo "horario=$(echo "$OUT" | tail -1)" >> "$GITHUB_OUTPUT"
+          if echo "$OUT" | grep -q NOVO; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add bots/panvel/data/horario_do_dia.json
+            git commit -qm "panvel: horario sorteado do dia [skip ci]"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+          fi
+
+      - name: Decide se coleta agora (tabela de hoje existe? ja passou do horario?)
         id: check
         run: |
           D=$(python3 -c "import json;print(json.load(open('bots/panvel/data/tabela_panvel.json'))['atualizado_em'][:10])" 2>/dev/null || echo "")
-          H=$(TZ=America/Sao_Paulo date +%F)
-          if [ "$D" = "$H" ]; then echo "tabela de hoje ($H) ja existe, pulando"; echo "rodar=nao" >> "$GITHUB_OUTPUT"; else echo "rodar=sim" >> "$GITHUB_OUTPUT"; fi
-
-      - name: Sorteia o minuto entre 4h00 e 4h55 (horario de Brasilia)
-        if: github.event_name == 'schedule' && steps.check.outputs.rodar == 'sim'
-        run: |
-          ALVO=$(TZ=America/Sao_Paulo date -d "04:55" +%s)
-          AGORA=$(date +%s)
-          MAX=$((ALVO > AGORA ? ALVO - AGORA : 0))
-          [ $MAX -gt 3300 ] && MAX=3300
-          if [ $MAX -gt 0 ]; then sleep $((RANDOM % MAX)); fi
+          HOJE=$(TZ=America/Sao_Paulo date +%F)
+          AGORA=$(TZ=America/Sao_Paulo date +%H:%M)
+          if [ "$D" = "$HOJE" ]; then
+            echo "tabela de hoje ($HOJE) ja existe, so acorrentando"; echo "rodar=nao" >> "$GITHUB_OUTPUT"
+          elif [[ "$AGORA" < "${{ steps.sorteio.outputs.horario }}" ]]; then
+            echo "cedo ($AGORA BRT, alvo ${{ steps.sorteio.outputs.horario }}), so acorrentando"; echo "rodar=nao" >> "$GITHUB_OUTPUT"
+          else
+            echo "rodar=sim" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Coleta o catalogo Panvel (so vendido e entregue pela propria Panvel)
         if: steps.check.outputs.rodar == 'sim'
@@ -60,23 +77,10 @@ jobs:
       - name: Monta a tabela e envia pro grupo adm promos
         if: steps.check.outputs.rodar == 'sim'
         env:
-          PANVEL_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
-          PANVEL_CHAT_ID: ${{ secrets.PANVEL_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
-          PANVEL_ENVIAR: ${{ github.event_name == 'schedule' && '1' || inputs.enviar }}
+          PANVEL_BOT_TOKEN: ${{ secrets.PANVEL_BOT_TOKEN }}
+          PANVEL_CHAT_ID: ${{ secrets.PANVEL_CHAT_ID }}
+          PANVEL_ENVIAR: ${{ inputs.enviar || '1' }}
         run: python3 bots/panvel/monta_tabela.py bots/panvel/data/coleta_panvel_raw.json
-
-      - name: Avisa o erro no adm promos
-        if: failure()
-        env:
-          PANVEL_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN_ESPECIALISTAS }}
-        run: |
-          BOT=$(curl -s "https://api.telegram.org/bot${PANVEL_BOT_TOKEN}/getMe" | python3 -c "import json,sys;print(json.load(sys.stdin).get('result',{}).get('username','?'))")
-          echo "bot do aviso: @$BOT"
-          if [ "$BOT" != "curadoriapromosonsabot" ]; then echo "bot errado, aviso NAO enviado"; exit 1; fi
-          H=$(TZ=America/Sao_Paulo date +%H:%M)
-          curl -s -o /dev/null -X POST "https://api.telegram.org/bot${PANVEL_BOT_TOKEN}/sendMessage" \
-            --data-urlencode "chat_id=-5387656596" --data-urlencode "disable_notification=true" \
-            --data-urlencode "text=⚠️ Bot 2 Panvel: erro no run de hoje (${H} BRT). Tabela nao enviada; bots 3/4 usam a anterior. Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
 
       - name: Commita a tabela do dia
         if: steps.check.outputs.rodar == 'sim'
@@ -89,3 +93,37 @@ jobs:
             git pull --rebase origin main && git push && break
             sleep 5
           done
+
+      - name: Avisa o erro no adm promos (1x por dia)
+        if: failure()
+        env:
+          PANVEL_BOT_TOKEN: ${{ secrets.PANVEL_BOT_TOKEN }}
+        run: |
+          BOT=$(curl -s "https://api.telegram.org/bot${PANVEL_BOT_TOKEN}/getMe" | python3 -c "import json,sys;print(json.load(sys.stdin).get('result',{}).get('username','?'))")
+          echo "bot do aviso: @$BOT"
+          if [ "$BOT" != "curadoriapromosonsabot" ]; then echo "bot errado, aviso NAO enviado"; exit 1; fi
+          HOJE=$(TZ=America/Sao_Paulo date +%F)
+          M=bots/panvel/data/ultimo_erro_avisado.json
+          E=$(python3 -c "import json;print(json.load(open('$M')).get('dia',''))" 2>/dev/null || echo "")
+          if [ "$E" = "$HOJE" ]; then echo "aviso de erro ja enviado hoje, nao repete"; exit 0; fi
+          H=$(TZ=America/Sao_Paulo date +%H:%M)
+          curl -s -o /dev/null -X POST "https://api.telegram.org/bot${PANVEL_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=-5387656596" --data-urlencode "disable_notification=true" \
+            --data-urlencode "text=⚠️ Bot 2 Panvel: erro no run de hoje (${H} BRT). Tabela nao enviada; a cadeia tenta de novo no proximo ciclo. Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          echo "{\"dia\": \"$HOJE\"}" > "$M"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$M"; git commit -qm "panvel: erro avisado [skip ci]" || true
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+
+      - name: Agenda o proximo ciclo (auto-cadeia, sem cron nem agente)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 540
+          curl -sS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/panvel.yml/dispatches" \
+            -d '{"ref":"main"}'
