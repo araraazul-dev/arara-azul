@@ -88,6 +88,24 @@ def shopee(keyword, pagina=1, app=None, sec=None):
             if t == 3: raise
             time.sleep(5 * (t + 1))
 
+def shopee_loja(shopid, pagina=1, app=None, sec=None):
+    """Itens de UMA loja monitorada (pedido dela 82323278: especialista acompanha lojas)."""
+    import urllib.request
+    q = ('{productOfferV2(shopId:%d,limit:50,page:%d){nodes{productName price priceMin priceMax priceDiscountRate shopName shopType ratingStar sales productLink imageUrl}}}'
+         % (int(shopid), pagina))
+    p = json.dumps({"query": q}, separators=(",", ":")); ts = str(int(time.time()))
+    sig = hashlib.sha256((app + ts + p + sec).encode()).hexdigest()
+    req = urllib.request.Request("https://open-api.affiliate.shopee.com.br/graphql", p.encode(),
+        {"Content-Type": "application/json", "Authorization": "SHA256 Credential=%s, Timestamp=%s, Signature=%s" % (app, ts, sig)})
+    for t in range(4):
+        try:
+            d = json.load(urllib.request.urlopen(req, timeout=25))
+            if d.get("errors"): raise RuntimeError(str(d["errors"])[:200])
+            return d["data"]["productOfferV2"]["nodes"]
+        except Exception as e:
+            if t == 3: raise
+            time.sleep(5 * (t + 1))
+
 def oficial(c):
     st = c.get("shopType") or []
     return 1 in st or 2 in st  # 1 = Shopee Mall (loja oficial), 2 = Preferido(nao basta sozinho; exige nota abaixo)

@@ -17,7 +17,8 @@ def rodar(topico, cfg):
     app, sec = os.environ.get("SHOPEE_APP_ID", "").strip(), os.environ.get("SHOPEE_SECRET", "").strip()
     if not app or not sec: E.avisar("faltam secrets Shopee (%s)" % topico); sys.exit(2)
     cands, erros, seg, vistos = [], 0, 0, set()
-    for kw in cfg["kw"]:
+    buscas = list(cfg["kw"])
+    for kw in buscas:
         if time.time() > limite: break
         try:
             nodes = []
@@ -47,6 +48,34 @@ def rodar(topico, cfg):
             cands.append({"categoria": kw, "produto": c["productName"], "de": de, "por": por, "taxa": taxa, "loja": c.get("shopName"),
                           "nota": c.get("ratingStar"), "vendas": c.get("sales"), "link_produto": c.get("productLink"), "imagem": c.get("imageUrl")})
         print("busca %s: %s" % (kw, st)); time.sleep(4.0)
+    # lojas monitoradas do topico (pedido dela 82323278): varre o catalogo da loja inteira
+    for shopid in cfg.get("lojas", []):
+        if time.time() > limite: break
+        try:
+            nodes = []
+            for pg in range(1, 21):
+                n = E.shopee_loja(shopid, pg, app, sec); nodes += n
+                if len(n) < 50: break
+                time.sleep(2.5)
+        except Exception as e:
+            erros += 1; print("erro loja %s: %s" % (shopid, str(e)[:120]), file=sys.stderr); continue
+        st = {"n": len(nodes), "taxa": 0, "loja": 0, "lim": 0}
+        for c in nodes:
+            try:
+                por = float(c.get("priceMin") or c["price"]); taxa = float(c.get("priceDiscountRate") or 0)
+            except (ValueError, KeyError): continue
+            if taxa > 0: st["taxa"] += 1
+            if taxa <= 0 or taxa >= 95: continue
+            st["loja"] += 1
+            de = round(por / (1 - taxa / 100.0), 2)
+            if not E.limiar_ok(de, por) or por < 5: continue
+            st["lim"] += 1
+            k = c.get("productLink") or c["productName"]
+            if k in vistos: continue
+            vistos.add(k)
+            cands.append({"categoria": "loja:%s" % (c.get("shopName") or shopid), "produto": c["productName"], "de": de, "por": por, "taxa": taxa, "loja": c.get("shopName"),
+                          "nota": c.get("ratingStar"), "vendas": c.get("sales"), "link_produto": c.get("productLink"), "imagem": c.get("imageUrl")})
+        print("loja %s: %s" % (shopid, st)); time.sleep(4.0)
     cands.sort(key=lambda x: -(x["de"] - x["por"]) * min(1, float(x.get("vendas") or 0) / 50.0 + 0.2))
     hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d %H:%M")
     # lista grande: divide entre os 3 turnos (manha 06-12h, tarde 12-18h, noite 18-24h BRT), melhores espalhados
