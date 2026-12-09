@@ -1,0 +1,25 @@
+name: vitrine_shopee
+on:
+  workflow_dispatch:
+concurrency: vitrine_shopee
+permissions:
+  contents: write
+jobs:
+  vitrine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 bots/pipeline/vitrine_shopee.py
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vitrine_shopee_csv
+          path: data/vitrine_shopee.csv
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add data/vitrine_shopee.csv
+          git commit -qm "vitrine shopee csv" || true
+          git pull -q --rebase -X theirs; git push
