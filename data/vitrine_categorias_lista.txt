@@ -1,0 +1,33 @@
+cat_id_site,categoria_nivel1
+11059978,Acessórios de Moda
+11117089,Acessórios para Veículos
+11059979,Alimentos e Bebidas
+11059991,Animais Domésticos
+11059972,Automóveis
+11059974,Beleza
+11059997,Bolsas Femininas
+11059985,Bolsas Masculinas
+11059982,Brinquedos e Hobbies
+11059983,Casa e Construção
+11059988,Celulares e Dispositivos
+11059977,Computadores e Acessórios
+11059976,Câmeras e Drones
+11059984,Eletrodomésticos
+11059992,Esportes e Lazer
+11059980,Jogos e Consoles
+11059975,Livros e Revistas
+11059973,Moda Infantil
+11059990,Motocicletas
+11059989,Mãe e Bebê
+11059993,Papelaria
+11059996,Relógios
+11059998,Roupas Femininas
+11059986,Roupas Masculinas
+11116689,Roupas Plus Size
+11059999,Sapatos Femininos
+11059987,Sapatos Masculinos
+11059981,Saúde
+11115518,Shopee Doações
+11059995,Viagens e Bagagens
+11059971,Áudio
+,outros
