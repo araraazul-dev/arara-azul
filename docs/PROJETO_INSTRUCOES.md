@@ -78,4 +78,49 @@ Só instruções de projeto, organizadas por bot. Atualizado de hora em hora a p
 - Foto sempre com fundo externo removido; foto rejeitada por qualidade: Google Imagens (mesmo modelo). Relogio: pulseira nunca cortada.
 - Varredura Shein (aprovada): data/shein_varredura.json, 31 lojas, itens com selo >=40%; lista nao traz "de" real, so por e %.
 
-Ultima revisao: 07/12 18:05 BRT
+
+
+## Atualizações 09/12 (BRT)
+
+### Fila de afiliados: roteamento e cota
+- COMPRADOS → tópico 16 do grupo onsa pintada (t.me/xXonsinhapintadaXx/16). FAVORITOS → grupo promoções da onsa (82328774).
+- Cota: 75 itens/dia, 5 por hora; manhã 8-12h, tarde 13-17h, noite 18-22h BRT (82283171/82288790/82289098/82290332). Quando ela cobrar atraso, completar a cota sem esperar o ritmo de 5/hora (84849530).
+- Sex shop: pular e listar (82294685); marcar sexshop=SIM nos CSVs de afiliados; cuidado com falso positivo (lote 3b corrigiu). Sem itens religiosos cristãos.
+- Ela mesma pode postar: quando pedir, mandar SÓ a lista de links de afiliada dos itens que já deveriam ter sido postados, sem texto extra (84859459/84860192).
+- NÃO apagar/repostar posts errados sem ok explícito (84793369 "NAO").
+- Fila PAUSADA desde 09/12 10:44 BRT (84781353); retomar só quando ela mandar.
+
+### Fotos (vale sobre regras antigas)
+- Fonte: foto original do anúncio OU busca reversa do mesmo produto em ALTA resolução (84845358/84845677). NUNCA etiqueta/selo/logo/watermark Shopee (84846094). Em foto pesquisada: sem mãos, sem infográfico.
+- PROVAS pra ela ANTES de qualquer post ou troca de foto (84849939/84859100); nada aplicado sem ok explícito dela (85068373/85072142).
+- Sem foto boa achada: pula o item, não posta com a original ruim (84796522).
+- Recorte: remover SÓ o fundo; produto inteiro; manter dimensão/proporção original (82369872/82370235); bordas limpas; mão que segura o produto fica na foto (82365103); nivelar item torto sem distorcer (fluxo tigela v14).
+- Antes de editar, confirmar o produto do post PELO TÍTULO; nunca aplicar foto de produto parecido (85086130: tigela tibetana foi parar no post da tigela de quartzo).
+- editMessageMedia SEMPRE com o campo caption: a API do Telegram APAGA a legenda se ele for omitido (incidente 85059500). Correção de foto só por edição, nunca repostar.
+
+### Legenda (padrão 67314228)
+- Tudo minúsculo; título "☆ o que é + marca" ≤30 chars, sem modelo/linha, marca sem abreviar (67967035). Exceções: potência em eletrodoméstico/eletroportátil, peso em ração pet, creatina e whey (67981278/67981784/67982362).
+- "de: r$X" tachado; negrito só se de>1,3×por e por>R$10; SEM percentual; link em tudo exceto preço antigo; marketplace minúsculo linkado com 🐆 dentro do link (linha 3, sem colchetes).
+- "de" de links manuais: o desconto que ela informar (de = por/(1-%)); ou das tabelas Zaffari/Panvel/Sephora quando ela mandar (77935137).
+- Reações: ❤️‍🔥 >30% (R$10-50) ou >50% (>R$50); 🔥 >70% na hora. Abaixo de R$10 sem ❤️‍🔥. Engine de reações não "corrigir" quando vazia abaixo do limiar.
+
+### Tópicos (correções 08/12)
+- Checar categoria contra a lista dela antes de postar (77953434; lista categoria→tópico enviada por ela em 77956165).
+- shampoo → farmácia; pote/panela/frigideira/tábua/copo stanley → bazar; cafeteira/moedor → domésticos; cabelo (secador, chapinha, modelador, escova secadora) → domésticos (14).
+- Esotéricos: prioridade cristais, palo santo, sálvia branca, incensos massala/nag champa/satya (82360374).
+
+### Vitrine (projeto novo, 09/12)
+- Vitrine de afiliada: docs/vitrine/index.html no repo arara-azul; publicação GitHub Pages (toggle admin pelo agente do domínio); ela edita o index e manda o arquivo pronto para substituir.
+- data/vitrine_shopee.csv: imagem/preço dos 332 comprados Shopee via workflow vitrine_shopee.yml (API afiliados, productOfferV2; 86 itens sem imagem na API). Só link_afiliado e imagem importam pra ela.
+- Colisões de link_afiliado (mesmo shortlink em produtos diferentes): corrigir via generateShortLink da API Shopee a partir do link_original, NUNCA abrindo PDP no navegador (85045701). 100 links/200 linhas corrigidos em 09/12; 90 colisões AliExpress fora do escopo.
+- Modo ?editar=1 do index guarda remoções só no navegador dela: item que "saiu da vitrine" precisa ser removido no fonte (repo) também.
+
+### Nutrify (09/12)
+- Histórico de compras está na Amazon (85046468). Amazon bloqueada no navegador Instinct: levantar via emails de pedido no Gmail. Comprados conhecidos: b12 (post 409), magnésio (762), e pedido de 09/12: zinco 60 caps, Complexo Mag 5 90 caps, Vit B Complex 60 caps.
+
+### Infra
+- Cadeia do keepalive (maestro) morreu 07/12 ~22h UTC: especialistas e reações do repo não disparam sem ela; religar a auto-cadeia.
+- @onsinhabot ESTÁ no grupo onsa pintada (84857075) — checagem de "left" por API estava errada.
+- Falha de reação ❤️‍🔥 em lote (763-772): tratar retry/rate limit no tg.py e reaplicar.
+
+Ultima revisao: 09/12 11:47 BRT
