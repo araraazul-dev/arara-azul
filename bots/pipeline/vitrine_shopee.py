@@ -35,18 +35,23 @@ for i, r in enumerate(comp):
         w.writerow([r.get("produto", ""), r.get("link_afiliado", ""), "", "", "ERRO url sem shop/item id"])
         continue
     shop, item = m.group(1), m.group(2)
-    q = 'query{productOfferV2(itemId:%s,shopId:%s){nodes{productName productLink offerLink imageUrl price priceDiscountRate}}}' % (item, shop)
     node = None
-    for t in range(3):
-        try:
-            d = gql(q)
-            nodes = (((d.get("data") or {}).get("productOfferV2") or {}).get("nodes")) or []
-            node = nodes[0] if nodes else None
-            if node or not d.get("errors"):
-                break
-        except Exception as e:
-            print("retry", i, str(e)[:80], flush=True)
-            time.sleep(3)
+    for q in ('query{productOfferV2(itemId:%s,shopId:%s){nodes{productName productLink offerLink imageUrl price priceDiscountRate}}}' % (item, shop),
+              'query{productOfferV2(itemId:%s){nodes{productName productLink offerLink imageUrl price priceDiscountRate}}}' % item):
+        for t in range(3):
+            try:
+                d = gql(q)
+                nodes = (((d.get("data") or {}).get("productOfferV2") or {}).get("nodes")) or []
+                if nodes:
+                    node = nodes[0]; break
+                if not d.get("errors"):
+                    break
+            except Exception as e:
+                print("retry", i, str(e)[:80], flush=True)
+                time.sleep(3)
+        if node:
+            break
+        time.sleep(0.5)
     if node:
         ok += 1
         try:
