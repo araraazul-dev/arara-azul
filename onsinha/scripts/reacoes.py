@@ -16,7 +16,7 @@ import json, os, re, subprocess, sys, time, html
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-CHAT = '-1005612336690'
+CHAT = os.environ.get('TG_CHAT') or '-1005612336690'
 TZ = ZoneInfo('America/Sao_Paulo')
 STATE = '/downloads/state/reacoes_estado.json'
 CFG = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'config_regras.json')

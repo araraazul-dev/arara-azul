@@ -2,7 +2,29 @@ import sys,json,subprocess
 sys.path.insert(0,'/downloads/state')
 from lint import check
 if sys.argv[1] in ('send','sendid','edit','media'):check(sys.argv[3] if sys.argv[1] in ('send','sendid','edit') else sys.argv[4])
-import hashlib,os
+import hashlib,os,re
+def _dedupe_envio(cap):
+    """ULTIMO passo antes de enviar ao grupo (regra dela 07/12, 74652409): duplicado nunca vai.
+    Chaves: ASIN, MLB, link curto (shopee/meli.la/s.click), AliExpress item, titulo. Ledger gravado ANTES do envio."""
+    ks=[]
+    for u in re.findall(r'href="([^"]+)"',cap):
+        m=re.search(r'/(?:dp|gp/product)/([A-Z0-9]{10})',u)
+        if m: ks.append('A:'+m.group(1))
+        m=re.search(r'MLB-?(\d{6,})',u)
+        if m: ks.append('MLB:'+m.group(1))
+        m=re.search(r'aliexpress\.com/item/(\d+)',u)
+        if m: ks.append('AE:'+m.group(1))
+        if re.search(r'(s\.shopee\.com\.br|meli\.la|s\.click\.aliexpress\.com)/',u): ks.append('L:'+u.split('?')[0])
+    ls=re.sub(r'<[^>]+>','',cap).split('\n')
+    if len(ls)>1: ks.append('T:'+ls[0].strip().lower()+'|'+ls[1].strip().lower())
+    p='/downloads/state/v2/ledger_envio_'+__import__('datetime').date.today().isoformat()+'.txt'
+    led=set(open(p).read().split('\n')) if os.path.exists(p) else set()
+    hit=[k for k in ks if k in led]
+    if hit:
+        print('BLOQUEADO: duplicado (ja enviado hoje):',hit[:2]);sys.exit(1)
+    open(p,'a').write('\n'.join(ks)+'\n')
+if sys.argv[1] in ('send','sendid') and not os.environ.get('ALLOW_DUP'):
+    _dedupe_envio(sys.argv[3])
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import reacoes
 if sys.argv[1] in ('send','media') and not os.environ.get('ALLOW_NOONCA'):
@@ -11,7 +33,7 @@ if sys.argv[1] in ('send','media') and not os.environ.get('ALLOW_NOONCA'):
     if _h not in open('/downloads/state/onca_ok.txt').read().split():
         print('BLOQUEADO: foto não passou pelo recorte com fundo de onça (cut4)');sys.exit(1)
 T=open('/home/sandbox/.vault/onsinhabot-36aeba/password').read().strip()
-CHAT='-1005612336690'
+CHAT=os.environ.get('TG_CHAT') or '-1005612336690'  # comprado: TG_CHAT=-1003446787229 (onsa pintada); favorito: default (promoções)
 def api(m,data,files=None):
     c=['curl','-s','-m','25','-X','POST',f'https://api.telegram.org/bot{T}/{m}']
     for k,v in data.items(): c+=['--form-string',f'{k}={v}']
