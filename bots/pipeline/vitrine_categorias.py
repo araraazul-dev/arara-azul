@@ -22,24 +22,25 @@ def gql(query):
 
 
 if os.environ.get("PROBE") == "1":
-    def unwrap(t):
-        while t and t.get("kind") in ("NON_NULL", "LIST"):
-            t = t.get("ofType")
-        return (t or {}).get("name")
-    d = gql("query{__schema{queryType{fields{name type{kind name ofType{kind name ofType{kind name}}}}}}}")
-    for f in d["data"]["__schema"]["queryType"]["fields"]:
-        tn = unwrap(f["type"])
-        print("QUERY", f["name"], "->", tn, flush=True)
-        if f["name"] in ("productOfferV2", "listItemFeeds", "getItemFeedData", "shopeeOfferV2", "shopOfferV2") and tn:
-            d2 = gql('query{__type(name:"%s"){fields{name type{kind name ofType{kind name ofType{kind name}}}}}}' % tn)
-            for g in ((d2.get("data") or {}).get("__type") or {}).get("fields") or []:
-                gn = unwrap(g["type"])
-                print("  FIELD", g["name"], "->", gn, flush=True)
-                if gn and gn not in ("String", "Int", "Float", "Boolean", "ID"):
-                    d3 = gql('query{__type(name:"%s"){fields{name}}}' % gn)
-                    fs = ((d3.get("data") or {}).get("__type") or {}).get("fields") or []
-                    print("    SUB", gn, [x["name"] for x in fs], flush=True)
-                time.sleep(0.3)
+    # probe v2: feeds de itens - listItemFeeds -> getItemFeedData (campos da linha)
+    try:
+        d = gql("query{listItemFeeds{feeds{feedId feedName}}}")
+        feeds = (((d.get("data") or {}).get("listItemFeeds") or {}).get("feeds")) or []
+        print("FEEDS:", [(f.get("feedId"), f.get("feedName")) for f in feeds[:20]], flush=True)
+    except Exception as e:
+        print("listItemFeeds falhou:", str(e)[:200], flush=True)
+        feeds = []
+    if feeds:
+        fid = feeds[0].get("feedId")
+        for fields in ("{rows{itemId itemName categoryId categoryName catId catName commissionRate price sales imageUrl}}",
+                       "{rows{itemId}}"):
+            try:
+                d = gql("query{getItemFeedData(feedId:%s,limit:1)%s}" % (fid, fields))
+                print("FEEDDATA", fields[:40], "->", json.dumps(d)[:900], flush=True)
+                if not d.get("errors"):
+                    break
+            except Exception as e:
+                print("getItemFeedData falhou:", str(e)[:200], flush=True)
     raise SystemExit
 
 # 1) introspeccao: quais queries existem (procurar categoria)
