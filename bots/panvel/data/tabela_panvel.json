@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-11T04:30:52.141133-03:00",
+ "atualizado_em": "2026-12-12T04:32:21.015485-03:00",
  "fonte": "panvel.com /api/v3/search (seller=Panvel)",
- "total": 10731,
- "excluidos_medicamentos": 7929,
+ "total": 10829,
+ "excluidos_medicamentos": 7951,
  "tabela": [
   {
    "produto": " Algodão Quadrado Panvel Baby Com 200 Unidades",
@@ -401,6 +401,12 @@
    "link": "https://www.panvel.com/panvel/absorvente-carefree-protetor-diario-frescor-diario-com-perfume-40-unidades/p-397911"
   },
   {
+   "produto": "Absorvente De Seios Total Confort Panvel Mamy  30 Unidades",
+   "marca": "PANVEL",
+   "preco": 34.99,
+   "link": "https://www.panvel.com/panvel/absorvente-de-seios-total-confort-panvel-mamy-30-unidades/p-86566"
+  },
+  {
    "produto": "Absorvente Externo Intimus Noturno Longo Extra Suave 10 Unidades",
    "marca": "INTIMUS",
    "preco": 38.99,
@@ -437,6 +443,12 @@
    "link": "https://www.panvel.com/panvel/absorvente-interno-intimus-discreto-mini-16-unidades/p-707310"
   },
   {
+   "produto": "Absorvente Interno Intimus Discreto Mini - 8 Unidades",
+   "marca": "INTIMUS",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/absorvente-interno-intimus-discreto-mini-8-unidades/p-952150"
+  },
+  {
    "produto": "Absorvente Interno Intimus Discreto Médio - 16 Unidades",
    "marca": "INTIMUS",
    "preco": 28.99,
@@ -449,6 +461,12 @@
    "link": "https://www.panvel.com/panvel/absorvente-interno-intimus-discreto-medio-24-unidades/p-117807"
   },
   {
+   "produto": "Absorvente Interno Intimus Discreto Médio - 8 Unidades",
+   "marca": "INTIMUS",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/absorvente-interno-intimus-discreto-medio-8-unidades/p-952160"
+  },
+  {
    "produto": "Absorvente Interno Intimus Discreto Médio Com Aplicador 8 Unidades",
    "marca": "INTIMUS",
    "preco": 28.99,
@@ -459,6 +477,12 @@
    "marca": "INTIMUS",
    "preco": 28.99,
    "link": "https://www.panvel.com/panvel/absorvente-interno-intimus-discreto-super-16-unidades/p-707340"
+  },
+  {
+   "produto": "Absorvente Interno Intimus Discreto Super - 8 Unidades",
+   "marca": "INTIMUS",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/absorvente-interno-intimus-discreto-super-8-unidades/p-952170"
   },
   {
    "produto": "Absorvente Interno Intimus Super Com Aplicador 8 Unidades",
@@ -593,6 +617,12 @@
    "link": "https://www.panvel.com/panvel/absorvente-intimus-noturno-toda-tranquila-extralongo-8-unidades/p-86849"
   },
   {
+   "produto": "Absorvente Intimus Tripla Proteção Dia Seca Com Abas Fluxo Moderado 16 Unidades",
+   "marca": "INTIMUS",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/absorvente-intimus-tripla-protecao-dia-seca-com-abas-fluxo-moderado-16-unidades/p-631690"
+  },
+  {
    "produto": "Absorvente Intimus Tripla Proteção Dia Seca Com Abas Fluxo Moderado 32 Unidades",
    "marca": "INTIMUS",
    "preco": 28.99,
@@ -609,6 +639,12 @@
    "marca": "INTIMUS",
    "preco": 8.99,
    "link": "https://www.panvel.com/panvel/absorvente-intimus-tripla-protecao-dia-seca-com-abas-fluxo-moderado-8-unidades/p-811760"
+  },
+  {
+   "produto": "Absorvente Intimus Tripla Proteção Dia Suave Com Abas Fluxo Moderado 16 Unidades",
+   "marca": "INTIMUS",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/absorvente-intimus-tripla-protecao-dia-suave-com-abas-fluxo-moderado-16-unidades/p-631680"
   },
   {
    "produto": "Absorvente Intimus Tripla Proteção Dia Suave Com Abas Fluxo Moderado 32 Unidades",
@@ -935,10 +971,22 @@
    "link": "https://www.panvel.com/panvel/absorvente-reutilizavel-huggies-eco-protect-8-unidades/p-94458"
   },
   {
+   "produto": "Absorvente Sempre Livre Adapt Cobertura Suave Com Abas 16 Unidades",
+   "marca": "SEMPRE LIVRE",
+   "preco": 14.49,
+   "link": "https://www.panvel.com/panvel/absorvente-sempre-livre-adapt-cobertura-suave-com-abas-16-unidades/p-948660"
+  },
+  {
    "produto": "Absorvente Sempre Livre Adapt Plus Suave Com Abas 8 Unidades",
    "marca": "SEMPRE LIVRE",
    "preco": 9.49,
    "link": "https://www.panvel.com/panvel/absorvente-sempre-livre-adapt-plus-suave-com-abas-8-unidades/p-811720"
+  },
+  {
+   "produto": "Absorvente Sempre Livre Adapt Plus Suave Com Abas Leve 16 Pague 14",
+   "marca": "SEMPRE LIVRE",
+   "preco": 16.49,
+   "link": "https://www.panvel.com/panvel/absorvente-sempre-livre-adapt-plus-suave-com-abas-leve-16-pague-14/p-675290"
   },
   {
    "produto": "Absorvente Sempre Livre Adapt Plus Suave Com Abas Leve 32 Pague 24",
@@ -1277,18 +1325,6 @@
    "link": "https://www.panvel.com/panvel/alfajor-odara-crocante-prestigio-40g/p-87161"
   },
   {
-   "produto": "Alfajor Odara Zero Branco 45g",
-   "marca": "ODARA",
-   "preco": 11.99,
-   "link": "https://www.panvel.com/panvel/alfajor-odara-zero-branco-45g/p-86762"
-  },
-  {
-   "produto": "Alfajor Odara Zero Tradicional 45g",
-   "marca": "ODARA",
-   "preco": 11.99,
-   "link": "https://www.panvel.com/panvel/alfajor-odara-zero-tradicional-45g/p-86764"
-  },
-  {
    "produto": "Algodão Cremer Caixa 50g",
    "marca": "CREMER",
    "preco": 10.99,
@@ -1365,12 +1401,6 @@
    "marca": "MUNDIAL",
    "preco": 54.99,
    "link": "https://www.panvel.com/panvel/alicate-mundial-cuticula-inox-777/p-604430"
-  },
-  {
-   "produto": "Alicate Mundial Cuticula R/522",
-   "marca": "MUNDIAL",
-   "preco": 36.99,
-   "link": "https://www.panvel.com/panvel/alicate-mundial-cuticula-r-522/p-127159"
   },
   {
    "produto": "Alicate Para Cutículas Merheje Basic Com Pinça Rosa",
@@ -2243,34 +2273,16 @@
    "link": "https://www.panvel.com/panvel/bala-docile-pulseira-de-gelatina-60g/p-84066"
   },
   {
-   "produto": "Bala Docile Tijolinho Azedinho 70g",
-   "marca": "DOCILE",
-   "preco": 7.49,
-   "link": "https://www.panvel.com/panvel/bala-docile-tijolinho-azedinho-70g/p-92652"
-  },
-  {
    "produto": "Bala Fini Bananas 90g",
    "marca": "FINI",
    "preco": 9.99,
    "link": "https://www.panvel.com/panvel/bala-fini-bananas-90g/p-99506"
   },
   {
-   "produto": "Bala Fini Beijos 80g",
-   "marca": "FINI",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/bala-fini-beijos-80g/p-99860"
-  },
-  {
    "produto": "Bala Fini Colágeno 18g",
    "marca": "FINI",
    "preco": 6.49,
    "link": "https://www.panvel.com/panvel/bala-fini-colageno-18g/p-498280"
-  },
-  {
-   "produto": "Bala Fini Dentaduras 90g",
-   "marca": "FINI",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/bala-fini-dentaduras-90g/p-99861"
   },
   {
    "produto": "Bala Fini Diet Zero 18g",
@@ -2325,18 +2337,6 @@
    "marca": "FINI",
    "preco": 9.99,
    "link": "https://www.panvel.com/panvel/bala-fini-tubes-azedissimo-80g/p-87849"
-  },
-  {
-   "produto": "Bala Fini Tubes Morango 80g",
-   "marca": "FINI",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/bala-fini-tubes-morango-80g/p-99863"
-  },
-  {
-   "produto": "Bala Fini Tubes Ácido Morango 80g",
-   "marca": "FINI",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/bala-fini-tubes-acido-morango-80g/p-99864"
   },
   {
    "produto": "Bala Fini Vitamina C Laranja 18g",
@@ -2411,24 +2411,6 @@
    "link": "https://www.panvel.com/panvel/bala-halls-sabor-extra-forte-28g/p-100976"
   },
   {
-   "produto": "Bala Halls Sabor Menta 28g",
-   "marca": "HALLS",
-   "preco": 2.99,
-   "link": "https://www.panvel.com/panvel/bala-halls-sabor-menta-28g/p-100979"
-  },
-  {
-   "produto": "Bala Halls Sabor Morango 28g",
-   "marca": "HALLS",
-   "preco": 2.99,
-   "link": "https://www.panvel.com/panvel/bala-halls-sabor-morango-28g/p-100980"
-  },
-  {
-   "produto": "Bala Halls Sabor Uva Verde 28g",
-   "marca": "HALLS",
-   "preco": 2.99,
-   "link": "https://www.panvel.com/panvel/bala-halls-sabor-uva-verde-28g/p-100975"
-  },
-  {
    "produto": "Bala Laranja Panvel Nutrabem 33g",
    "marca": "PANVEL",
    "preco": 9.99,
@@ -2445,18 +2427,6 @@
    "marca": "MENTOS",
    "preco": 3.99,
    "link": "https://www.panvel.com/panvel/bala-mentos-stick-brasil-375g/p-86656"
-  },
-  {
-   "produto": "Bala Mentos Stick Fruit 37,5g",
-   "marca": "MENTOS",
-   "preco": 4.99,
-   "link": "https://www.panvel.com/panvel/bala-mentos-stick-fruit-375g/p-100393"
-  },
-  {
-   "produto": "Bala Mentos Stick Mint 37,5g",
-   "marca": "MENTOS",
-   "preco": 4.99,
-   "link": "https://www.panvel.com/panvel/bala-mentos-stick-mint-375g/p-100395"
   },
   {
    "produto": "Bala Mentos Stick Rainbow 37,5g",
@@ -3185,10 +3155,28 @@
    "link": "https://www.panvel.com/panvel/barra-de-proteina-nutrata-caramel-protein-45g/p-92367"
   },
   {
+   "produto": "Barra De Proteína Nutrata Charge 45g",
+   "marca": "NUTRATA",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/barra-de-proteina-nutrata-charge-45g/p-85791"
+  },
+  {
    "produto": "Barra De Proteína Nutrata Dark Caramel Protein 45g",
    "marca": "NUTRATA",
    "preco": 12.99,
    "link": "https://www.panvel.com/panvel/barra-de-proteina-nutrata-dark-caramel-protein-45g/p-92369"
+  },
+  {
+   "produto": "Barra De Proteína Nutrata Whey Grego Havanna Banoffe 40g",
+   "marca": "NUTRATA",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/barra-de-proteina-nutrata-whey-grego-havanna-banoffe-40g/p-87586"
+  },
+  {
+   "produto": "Barra De Proteína Nutrata Whey Grego Havanna Brownie De Chocolate Com Dulce De Leche 40g",
+   "marca": "NUTRATA",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/barra-de-proteina-nutrata-whey-grego-havanna-brownie-de-chocolate-com-dulce-de-leche-40g/p-87584"
   },
   {
    "produto": "Barra De Proteína Nutrata Whey Grego Morango Com Chantilly 40g",
@@ -3665,12 +3653,6 @@
    "link": "https://www.panvel.com/panvel/base-fortalecedora-para-unhas-panvel-make-up-concreto-8ml/p-90088"
   },
   {
-   "produto": "Base Fortalecedora Risqué Care 8ml",
-   "marca": "RISQUÉ",
-   "preco": 7.99,
-   "link": "https://www.panvel.com/panvel/base-fortalecedora-risque-care-8ml/p-484380"
-  },
-  {
    "produto": "Base Força Extrema Impala 7,5ml",
    "marca": "IMPALA",
    "preco": 8.99,
@@ -3705,12 +3687,6 @@
    "marca": "IMPALA",
    "preco": 8.99,
    "link": "https://www.panvel.com/panvel/base-impala-cobertura-extra-fosca-secagem-rapida/p-436370"
-  },
-  {
-   "produto": "Base Impala Fortalecedora Casco De Cavalo",
-   "marca": "IMPALA",
-   "preco": 8.99,
-   "link": "https://www.panvel.com/panvel/base-impala-fortalecedora-casco-de-cavalo/p-436380"
   },
   {
    "produto": "Base Impala Recuperadora",
@@ -4703,30 +4679,6 @@
    "link": "https://www.panvel.com/panvel/batata-frita-ondulada-ruffles-original-68g/p-87700"
   },
   {
-   "produto": "Batata Pringles Churrasco 109g",
-   "marca": "PRINGLES",
-   "preco": 17.49,
-   "link": "https://www.panvel.com/panvel/batata-pringles-churrasco-109g/p-95013"
-  },
-  {
-   "produto": "Batata Pringles Creme E Cebola 109g",
-   "marca": "PRINGLES",
-   "preco": 17.49,
-   "link": "https://www.panvel.com/panvel/batata-pringles-creme-e-cebola-109g/p-95014"
-  },
-  {
-   "produto": "Batata Pringles Original 104g",
-   "marca": "PRINGLES",
-   "preco": 17.49,
-   "link": "https://www.panvel.com/panvel/batata-pringles-original-104g/p-95015"
-  },
-  {
-   "produto": "Batata Pringles Queijo 109g",
-   "marca": "PRINGLES",
-   "preco": 17.49,
-   "link": "https://www.panvel.com/panvel/batata-pringles-queijo-109g/p-95016"
-  },
-  {
    "produto": "Batom Cacau Quente Hidramatte Panvel Make Up 3,4g",
    "marca": "PANVEL",
    "preco": 25.99,
@@ -5693,6 +5645,12 @@
    "link": "https://www.panvel.com/panvel/bebida-lactea-neston-vitamina-de-maca-banana-mamao-280ml/p-93353"
   },
   {
+   "produto": "Bebida Láctea Nutren Protein 15g De Proteínas Chocolate 25% Grátis 260ml",
+   "marca": "NUTREN",
+   "preco": 7.99,
+   "link": "https://www.panvel.com/panvel/bebida-lactea-nutren-protein-15g-de-proteinas-chocolate-25-gratis-260ml/p-85576"
+  },
+  {
    "produto": "Bebida Láctea Nutren Protein 15g De Proteínas Colágeno Chocolate 260ml",
    "marca": "NUTREN",
    "preco": 12.49,
@@ -5729,10 +5687,28 @@
    "link": "https://www.panvel.com/panvel/bebida-lactea-piracanjuba-cacau-show-la-creme-gold-250ml/p-84587"
   },
   {
+   "produto": "Bebida Láctea Piracanjuba Milky Moo Mimosa 15g 250ml",
+   "marca": "PIRACANJUBA",
+   "preco": 11.99,
+   "link": "https://www.panvel.com/panvel/bebida-lactea-piracanjuba-milky-moo-mimosa-15g-250ml/p-87615"
+  },
+  {
+   "produto": "Bebida Láctea Piracanjuba Milky Moo Pandora 15g 250ml",
+   "marca": "PIRACANJUBA",
+   "preco": 11.99,
+   "link": "https://www.panvel.com/panvel/bebida-lactea-piracanjuba-milky-moo-pandora-15g-250ml/p-87616"
+  },
+  {
    "produto": "Bebida Láctea Piracanjuba Pro Force Cacau 23g 250ml",
    "marca": "PIRACANJUBA",
    "preco": 13.99,
    "link": "https://www.panvel.com/panvel/bebida-lactea-piracanjuba-pro-force-cacau-23g-250ml/p-101305"
+  },
+  {
+   "produto": "Bebida Láctea Piracanjuba Pro Force Cookies 23g 250ml",
+   "marca": "PIRACANJUBA",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/bebida-lactea-piracanjuba-pro-force-cookies-23g-250ml/p-87619"
   },
   {
    "produto": "Bebida Láctea Piracanjuba Whey Pasta De Amendoim 23g 250ml",
@@ -5771,6 +5747,12 @@
    "link": "https://www.panvel.com/panvel/bebida-lactea-yopro-baunilha-15g-250ml/p-94023"
   },
   {
+   "produto": "Bebida Láctea Yopro Baunilha 23g 250ml",
+   "marca": "YOPRO",
+   "preco": 14.99,
+   "link": "https://www.panvel.com/panvel/bebida-lactea-yopro-baunilha-23g-250ml/p-87512"
+  },
+  {
    "produto": "Bebida Láctea Yopro Café Expresso 15g 250ml",
    "marca": "YOPRO",
    "preco": 14.99,
@@ -5793,6 +5775,12 @@
    "marca": "YOPRO",
    "preco": 142.49,
    "link": "https://www.panvel.com/panvel/bebida-lactea-yopro-chocolate-15g-250ml-12-unidades/p-97520"
+  },
+  {
+   "produto": "Bebida Láctea Yopro Chocolate 23g 250ml",
+   "marca": "YOPRO",
+   "preco": 14.99,
+   "link": "https://www.panvel.com/panvel/bebida-lactea-yopro-chocolate-23g-250ml/p-87511"
   },
   {
    "produto": "Bebida Láctea Yopro Doce De Leite Havanna 15g 250ml",
@@ -6167,12 +6155,6 @@
    "link": "https://www.panvel.com/panvel/biscoito-integral-nestle-nesfit-banana-aveia-e-canela-160g/p-99230"
   },
   {
-   "produto": "Biscoito Integral Nestlé Nesfit Cacau E Cereais 160g",
-   "marca": "NESFIT",
-   "preco": 6.49,
-   "link": "https://www.panvel.com/panvel/biscoito-integral-nestle-nesfit-cacau-e-cereais-160g/p-100492"
-  },
-  {
    "produto": "Biscoito Integral Nestlé Nesfit Morango  Cereais 160g",
    "marca": "NESFIT",
    "preco": 6.49,
@@ -6351,6 +6333,12 @@
    "marca": "BAUNY",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/blush-compacto-bauny-acucena-5g/p-87276"
+  },
+  {
+   "produto": "Blush Compacto Bauny Caribe 5g",
+   "marca": "BAUNY",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/blush-compacto-bauny-caribe-5g/p-87277"
   },
   {
    "produto": "Blush Compacto Bauny Cherry Mocha 5g ",
@@ -7649,6 +7637,12 @@
    "link": "https://www.panvel.com/panvel/bruma-facial-fixadora-dailus-fix-tudo-150ml/p-87571"
   },
   {
+   "produto": "Bruma Facial Hidratante Panvel Faces Pele Normal A Seca 120ml",
+   "marca": "PANVEL",
+   "preco": 39.99,
+   "link": "https://www.panvel.com/panvel/bruma-facial-hidratante-panvel-faces-pele-normal-a-seca-120ml/p-88927"
+  },
+  {
    "produto": "Bruma Fixadora De Maquiagem Glow Panvel Make Up Iconic Edition 110ml",
    "marca": "PANVEL",
    "preco": 35.99,
@@ -7671,12 +7665,6 @@
    "marca": "PANVEL",
    "preco": 16.99,
    "link": "https://www.panvel.com/panvel/bucha-vegetal-oval-panvel-acessorios/p-105754"
-  },
-  {
-   "produto": "Bucha Vegetal Pedaço Unitária Panvel Acessórios",
-   "marca": "PANVEL",
-   "preco": 8.99,
-   "link": "https://www.panvel.com/panvel/bucha-vegetal-pedaco-unitaria-panvel-acessorios/p-105734"
   },
   {
    "produto": "Buclina Dicloridrato De Buclizina 25mg 30 Comprimidos",
@@ -8171,6 +8159,12 @@
    "link": "https://www.panvel.com/panvel/cappuccino-proteico-mais-mu-canela-e-pimenta-200g/p-116165"
   },
   {
+   "produto": "Carefree Protetor Diário Proteção Com Fragrância 80 Unidades",
+   "marca": "CAREFREE",
+   "preco": 35.99,
+   "link": "https://www.panvel.com/panvel/carefree-protetor-diario-protecao-com-fragrancia-80-unidades/p-675300"
+  },
+  {
    "produto": "Carefree Protetor Diário Proteção Sem Perfume 40 Unidades",
    "marca": "CAREFREE",
    "preco": 20.49,
@@ -8355,6 +8349,18 @@
    "marca": "PAPAPA",
    "preco": 19.99,
    "link": "https://www.panvel.com/panvel/caseirinho-organico-papapa-arroz-carne-e-legumes-180g/p-94937"
+  },
+  {
+   "produto": "Castanha Caju Panvel Nutrabem 30g",
+   "marca": "PANVEL",
+   "preco": 7.99,
+   "link": "https://www.panvel.com/panvel/castanha-caju-panvel-nutrabem-30g/p-105815"
+  },
+  {
+   "produto": "Castanha Do Para Panvel Nutrabem 30g",
+   "marca": "PANVEL",
+   "preco": 6.99,
+   "link": "https://www.panvel.com/panvel/castanha-do-para-panvel-nutrabem-30g/p-105568"
   },
   {
    "produto": "Cb2 Balm Simple Organic 12g",
@@ -8801,18 +8807,6 @@
    "link": "https://www.panvel.com/panvel/chocolate-barra-garoto-ao-leite-80g/p-93290"
   },
   {
-   "produto": "Chocolate Barra Hersheys Ao Leite Ovomaltine 77g",
-   "marca": "HERSHEYS",
-   "preco": 11.99,
-   "link": "https://www.panvel.com/panvel/chocolate-barra-hersheys-ao-leite-ovomaltine-77g/p-92074"
-  },
-  {
-   "produto": "Chocolate Barra Hersheys Cookies N Creme 77g",
-   "marca": "HERSHEYS",
-   "preco": 11.99,
-   "link": "https://www.panvel.com/panvel/chocolate-barra-hersheys-cookies-n-creme-77g/p-92856"
-  },
-  {
    "produto": "Chocolate Barra Lacta Ao Leite 80g",
    "marca": "LACTA",
    "preco": 12.99,
@@ -8855,12 +8849,6 @@
    "link": "https://www.panvel.com/panvel/chocolate-barra-luckau-ao-leite-com-pedacos-de-pistache-20g/p-91172"
   },
   {
-   "produto": "Chocolate Barra Suflair Duo Ao Leite E Branco 80gav",
-   "marca": "SUFLAIR",
-   "preco": 16.49,
-   "link": "https://www.panvel.com/panvel/chocolate-barra-suflair-duo-ao-leite-e-branco-80gav/p-92472"
-  },
-  {
    "produto": "Chocolate Bibs Amendoim 40g",
    "marca": "NEUGEBAUER",
    "preco": 6.99,
@@ -8901,12 +8889,6 @@
    "marca": "LACTA",
    "preco": 4.49,
    "link": "https://www.panvel.com/panvel/chocolate-branco-lacta-laka-28g/p-88646"
-  },
-  {
-   "produto": "Chocolate Branco Nestle Galak 80g",
-   "marca": "NESTLE",
-   "preco": 16.49,
-   "link": "https://www.panvel.com/panvel/chocolate-branco-nestle-galak-80g/p-99949"
   },
   {
    "produto": "Chocolate Dark Zero Linea 30g",
@@ -8999,22 +8981,10 @@
    "link": "https://www.panvel.com/panvel/chocolate-em-barra-napolitano-neugebauer-70g/p-102923"
   },
   {
-   "produto": "Chocolate Em Barra Nestlé Alpino 80g",
-   "marca": "ALPINO",
-   "preco": 16.49,
-   "link": "https://www.panvel.com/panvel/chocolate-em-barra-nestle-alpino-80g/p-86556"
-  },
-  {
    "produto": "Chocolate Em Barra Nestlé Charge Recheado 90g",
    "marca": "NESTLE",
    "preco": 16.49,
    "link": "https://www.panvel.com/panvel/chocolate-em-barra-nestle-charge-recheado-90g/p-86966"
-  },
-  {
-   "produto": "Chocolate Em Barra Nestlé Classic Ao Leite 80g",
-   "marca": "NESTLE",
-   "preco": 16.49,
-   "link": "https://www.panvel.com/panvel/chocolate-em-barra-nestle-classic-ao-leite-80g/p-100258"
   },
   {
    "produto": "Chocolate Em Barra Nestlé Negresco Recheado 90g",
@@ -9107,6 +9077,12 @@
    "link": "https://www.panvel.com/panvel/chocolate-garoto-talento-ao-leite-recheado-com-morango-85g/p-89201"
   },
   {
+   "produto": "Chocolate Garoto Talento Diet Avelãs 25g",
+   "marca": "TALENTO",
+   "preco": 9.99,
+   "link": "https://www.panvel.com/panvel/chocolate-garoto-talento-diet-avelas-25g/p-105574"
+  },
+  {
    "produto": "Chocolate Kinder Bueno White 39g",
    "marca": "KINDER",
    "preco": 10.99,
@@ -9191,18 +9167,6 @@
    "link": "https://www.panvel.com/panvel/chocolate-mms-ao-leite-132g/p-88289"
   },
   {
-   "produto": "Chocolate Mms Ao Leite Tubo 30g",
-   "marca": "M&M'S",
-   "preco": 8.99,
-   "link": "https://www.panvel.com/panvel/chocolate-mms-ao-leite-tubo-30g/p-100412"
-  },
-  {
-   "produto": "Chocolate Mms Brownie 35g",
-   "marca": "M&M'S",
-   "preco": 7.99,
-   "link": "https://www.panvel.com/panvel/chocolate-mms-brownie-35g/p-86661"
-  },
-  {
    "produto": "Chocolate Mms Sabor Amendoim 40g",
    "marca": "M&M'S",
    "preco": 8.49,
@@ -9213,12 +9177,6 @@
    "marca": "M&M'S",
    "preco": 8.49,
    "link": "https://www.panvel.com/panvel/chocolate-mms-sabor-ao-leite-40g/p-88293"
-  },
-  {
-   "produto": "Chocolate Nestle Crunch 80g",
-   "marca": "NESTLE",
-   "preco": 16.49,
-   "link": "https://www.panvel.com/panvel/chocolate-nestle-crunch-80g/p-99947"
   },
   {
    "produto": "Chocolate Nestle Kit Kat Ao Leite 41,5g",
@@ -9299,12 +9257,6 @@
    "link": "https://www.panvel.com/panvel/chocolate-nestle-surpresa-ao-leite-20g/p-90668"
   },
   {
-   "produto": "Chocolate Neugebauer Napolitano 40g",
-   "marca": "NEUGEBAUER",
-   "preco": 4.49,
-   "link": "https://www.panvel.com/panvel/chocolate-neugebauer-napolitano-40g/p-92492"
-  },
-  {
    "produto": "Chocolate Neugebauer Stikadinho Go 40g",
    "marca": "NEUGEBAUER",
    "preco": 6.99,
@@ -9333,12 +9285,6 @@
    "marca": "NUTELLA",
    "preco": 6.79,
    "link": "https://www.panvel.com/panvel/chocolate-nutella-b-ready-22g/p-96858"
-  },
-  {
-   "produto": "Chocolate Proteico Bold Tube Avelã 40g",
-   "marca": "BOLD",
-   "preco": 12.99,
-   "link": "https://www.panvel.com/panvel/chocolate-proteico-bold-tube-avela-40g/p-92078"
   },
   {
    "produto": "Chocolate Proteico Bold Tube Trufa 40g",
@@ -9371,12 +9317,6 @@
    "link": "https://www.panvel.com/panvel/chocolate-snickers-dark-40g/p-85361"
   },
   {
-   "produto": "Chocolate Snickers Dark 42g",
-   "marca": "SNICKERS",
-   "preco": 6.49,
-   "link": "https://www.panvel.com/panvel/chocolate-snickers-dark-42g/p-100410"
-  },
-  {
    "produto": "Chocolate Snickers Duas Barras 78g",
    "marca": "SNICKERS",
    "preco": 10.49,
@@ -9389,12 +9329,6 @@
    "link": "https://www.panvel.com/panvel/chocolate-snickers-maracuja-40g/p-85363"
   },
   {
-   "produto": "Chocolate Snickers Morango 42g",
-   "marca": "SNICKERS",
-   "preco": 6.49,
-   "link": "https://www.panvel.com/panvel/chocolate-snickers-morango-42g/p-95027"
-  },
-  {
    "produto": "Chocolate Snickers Mousse De Maracujá 42g",
    "marca": "SNICKERS",
    "preco": 6.49,
@@ -9405,12 +9339,6 @@
    "marca": "SNICKERS",
    "preco": 6.49,
    "link": "https://www.panvel.com/panvel/chocolate-snickers-original-40g/p-85357"
-  },
-  {
-   "produto": "Chocolate Snickers Original 45g",
-   "marca": "SNICKERS",
-   "preco": 6.49,
-   "link": "https://www.panvel.com/panvel/chocolate-snickers-original-45g/p-100401"
   },
   {
    "produto": "Chocolate Snickers Original Duo 70g",
@@ -9465,12 +9393,6 @@
    "marca": "TRENTO",
    "preco": 4.09,
    "link": "https://www.panvel.com/panvel/chocolate-trento-branco-dark-29g/p-91916"
-  },
-  {
-   "produto": "Chocolate Trento Chocolate 29g",
-   "marca": "TRENTO",
-   "preco": 4.09,
-   "link": "https://www.panvel.com/panvel/chocolate-trento-chocolate-29g/p-92648"
   },
   {
    "produto": "Chocolate Trento Dark 29g",
@@ -9531,12 +9453,6 @@
    "marca": "TRENTO",
    "preco": 4.09,
    "link": "https://www.panvel.com/panvel/chocolate-trento-torta-de-limao-29g/p-997494"
-  },
-  {
-   "produto": "Chocolate Twix Original 40g",
-   "marca": "TWIX",
-   "preco": 6.99,
-   "link": "https://www.panvel.com/panvel/chocolate-twix-original-40g/p-100416"
   },
   {
    "produto": "Chocowheyfer Max Mais Mu Chocolate 50g",
@@ -10211,16 +10127,16 @@
    "link": "https://www.panvel.com/panvel/cobavital-1-4mg-16-comprimidos/p-3344"
   },
   {
+   "produto": "Cobavital 1/4mg 30 Comprimidos",
+   "marca": "COBAVITAL",
+   "preco": 47.85,
+   "link": "https://www.panvel.com/panvel/cobavital-1-4mg-30-comprimidos/p-859840"
+  },
+  {
    "produto": "Cobertura Brilhante Risqué Care 8ml",
    "marca": "RISQUÉ",
    "preco": 12.99,
    "link": "https://www.panvel.com/panvel/cobertura-brilhante-risque-care-8ml/p-605310"
-  },
-  {
-   "produto": "Cocada Com Chocolate Panvel Nutrabem 14g",
-   "marca": "PANVEL",
-   "preco": 3.99,
-   "link": "https://www.panvel.com/panvel/cocada-com-chocolate-panvel-nutrabem-14g/p-92595"
   },
   {
    "produto": "Cocada Panvel Nutrabem 14g",
@@ -10715,6 +10631,12 @@
    "link": "https://www.panvel.com/panvel/colageno-verisol-25g-stem-vitamina-a-100-capsulas/p-119853"
   },
   {
+   "produto": "Colágeno Verisol 2,5g Stem 100 Cápsulas",
+   "marca": "STEM",
+   "preco": 77.99,
+   "link": "https://www.panvel.com/panvel/colageno-verisol-25g-stem-100-capsulas/p-929670"
+  },
+  {
    "produto": "Colágeno Verisol 2,5g Stem Com Laranja Moro 90 Cápsulas",
    "marca": "STEM",
    "preco": 174.99,
@@ -10845,6 +10767,12 @@
    "marca": "PHEBO",
    "preco": 151.49,
    "link": "https://www.panvel.com/panvel/colonia-aguas-de-phebo-rosmarino-260ml/p-115943"
+  },
+  {
+   "produto": "Combi Ad 30 Ml",
+   "marca": "COMBI",
+   "preco": 67.29,
+   "link": "https://www.panvel.com/panvel/combi-ad-30-ml/p-877340"
   },
   {
    "produto": "Complemento Alimentar Nutren 1.5 Morango 200ml",
@@ -11097,6 +11025,12 @@
    "marca": "PANVEL",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/complexo-b-panvel-vita-500mg-60-comprimidos/p-92201"
+  },
+  {
+   "produto": "Complexo B Stem 30 Comprimidos",
+   "marca": "STEM",
+   "preco": 26.99,
+   "link": "https://www.panvel.com/panvel/complexo-b-stem-30-comprimidos/p-557770"
   },
   {
    "produto": "Composto De Mel E Extrato De Própolis Panvel Sabores Eucalipto, Hortelã, Romã E Agrião 170g",
@@ -11459,6 +11393,12 @@
    "link": "https://www.panvel.com/panvel/condicionador-dove-bond-intense-repair-250ml/p-94521"
   },
   {
+   "produto": "Condicionador Dove Bond Repair + Peptídeos 600ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/condicionador-dove-bond-repair-peptideos-600ml/p-88837"
+  },
+  {
    "produto": "Condicionador Dove Cachos Ativos + Biotina 370ml",
    "marca": "DOVE",
    "preco": 32.99,
@@ -11483,6 +11423,12 @@
    "link": "https://www.panvel.com/panvel/condicionador-dove-hidratacao-hialuron-vit-expert-em-danos-370ml/p-88813"
   },
   {
+   "produto": "Condicionador Dove Hidratação + Hialuron-vit Expert Em Danos 600ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/condicionador-dove-hidratacao-hialuron-vit-expert-em-danos-600ml/p-88814"
+  },
+  {
    "produto": "Condicionador Dove Nutrição + Tri Óleos 370ml",
    "marca": "DOVE",
    "preco": 32.99,
@@ -11493,6 +11439,12 @@
    "marca": "DOVE",
    "preco": 32.99,
    "link": "https://www.panvel.com/panvel/condicionador-dove-reconstrucao-aminoacido-370ml/p-88807"
+  },
+  {
+   "produto": "Condicionador Dove Reconstrução+aminoácido 600ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/condicionador-dove-reconstrucao-aminoacido-600ml/p-88808"
   },
   {
    "produto": "Condicionador Dove Umectação + Coco Antioxi Expert Em Danos 370ml",
@@ -11507,6 +11459,12 @@
    "link": "https://www.panvel.com/panvel/condicionador-dove-uv-repair-glow-ferulico-250ml/p-88245"
   },
   {
+   "produto": "Condicionador Dove Uv Repair  Glow Ferúlico 600ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/condicionador-dove-uv-repair-glow-ferulico-600ml/p-88246"
+  },
+  {
    "produto": "Condicionador E Máscara Infantil Para Cabelos Crespos Johnson's Blackinho Poderoso 380ml",
    "marca": "JOHNSONS BABY",
    "preco": 45.49,
@@ -11517,6 +11475,18 @@
    "marca": "ELIZAVECCA",
    "preco": 349.99,
    "link": "https://www.panvel.com/panvel/condicionador-elizavecca-cer-100-revestimento-de-colageno-capilar-a-muscle-500ml/p-86741"
+  },
+  {
+   "produto": "Condicionador Elseve Collagen Lifter 200ml",
+   "marca": "ELSEVE",
+   "preco": 26.99,
+   "link": "https://www.panvel.com/panvel/condicionador-elseve-collagen-lifter-200ml/p-87194"
+  },
+  {
+   "produto": "Condicionador Elseve Collagen Lifter 400ml",
+   "marca": "ELSEVE",
+   "preco": 42.99,
+   "link": "https://www.panvel.com/panvel/condicionador-elseve-collagen-lifter-400ml/p-87195"
   },
   {
    "produto": "Condicionador Elseve L'oréal Paris Liso Dos Sonhos 200ml",
@@ -11585,6 +11555,12 @@
    "link": "https://www.panvel.com/panvel/condicionador-eudora-siage-liso-intenso-200ml/p-117924"
   },
   {
+   "produto": "Condicionador Eudora Siàge Nutri Acid Complex 200ml",
+   "marca": "EUDORA SIAGE",
+   "preco": 58.99,
+   "link": "https://www.panvel.com/panvel/condicionador-eudora-siage-nutri-acid-complex-200ml/p-89353"
+  },
+  {
    "produto": "Condicionador Eudora Siàge Pro Cronology 200ml",
    "marca": "EUDORA SIAGE",
    "preco": 54.99,
@@ -11601,6 +11577,12 @@
    "marca": "EUDORA SIAGE",
    "preco": 54.99,
    "link": "https://www.panvel.com/panvel/condicionador-eudora-siage-reconstroi-os-fios-200ml/p-117921"
+  },
+  {
+   "produto": "Condicionador Eudora Siàge Resgate Imediato 200ml",
+   "marca": "EUDORA SIAGE",
+   "preco": 58.99,
+   "link": "https://www.panvel.com/panvel/condicionador-eudora-siage-resgate-imediato-200ml/p-93929"
   },
   {
    "produto": "Condicionador Eudora Siàge Ultra Bond Reset 200ml",
@@ -11933,6 +11915,12 @@
    "link": "https://www.panvel.com/panvel/condicionador-kerasys-oriental-premium-200ml/p-84637"
   },
   {
+   "produto": "Condicionador Kids Panvel Lilica Ripilica 300ml",
+   "marca": "PANVEL",
+   "preco": 24.99,
+   "link": "https://www.panvel.com/panvel/condicionador-kids-panvel-lilica-ripilica-300ml/p-89386"
+  },
+  {
    "produto": "Condicionador Knut Absolut 250ml",
    "marca": "KNUT",
    "preco": 59.99,
@@ -12203,10 +12191,22 @@
    "link": "https://www.panvel.com/panvel/condicionador-pantene-bambu-250ml/p-112344"
   },
   {
+   "produto": "Condicionador Pantene Bambu 510ml",
+   "marca": "PANTENE",
+   "preco": 49.99,
+   "link": "https://www.panvel.com/panvel/condicionador-pantene-bambu-510ml/p-87567"
+  },
+  {
    "produto": "Condicionador Pantene Biotinamina B3 Antiqueda 150ml",
    "marca": "PANTENE",
    "preco": 22.99,
    "link": "https://www.panvel.com/panvel/condicionador-pantene-biotinamina-b3-antiqueda-150ml/p-90346"
+  },
+  {
+   "produto": "Condicionador Pantene Biotinamina B3 Antiqueda 1l",
+   "marca": "PANTENE",
+   "preco": 84.99,
+   "link": "https://www.panvel.com/panvel/condicionador-pantene-biotinamina-b3-antiqueda-1l/p-87569"
   },
   {
    "produto": "Condicionador Pantene Biotinamina B3 Antiqueda 250ml",
@@ -12239,16 +12239,22 @@
    "link": "https://www.panvel.com/panvel/condicionador-pantene-diamond-glow-250ml/p-997349"
   },
   {
-   "produto": "Condicionador Pantene Diamond Glow 510ml",
-   "marca": "PANTENE",
-   "preco": 49.99,
-   "link": "https://www.panvel.com/panvel/condicionador-pantene-diamond-glow-510ml/p-997351"
-  },
-  {
    "produto": "Condicionador Pantene Liso Extremo 400ml",
    "marca": "PANTENE",
    "preco": 38.99,
    "link": "https://www.panvel.com/panvel/condicionador-pantene-liso-extremo-400ml/p-950800"
+  },
+  {
+   "produto": "Condicionador Pantene Molecular Bond Repair 1l",
+   "marca": "PANTENE",
+   "preco": 84.99,
+   "link": "https://www.panvel.com/panvel/condicionador-pantene-molecular-bond-repair-1l/p-87554"
+  },
+  {
+   "produto": "Condicionador Pantene Molecular Bond Repair 250ml",
+   "marca": "PANTENE",
+   "preco": 32.99,
+   "link": "https://www.panvel.com/panvel/condicionador-pantene-molecular-bond-repair-250ml/p-87558"
   },
   {
    "produto": "Condicionador Pantene Molecular Bond Repair 510ml",
@@ -13179,12 +13185,6 @@
    "marca": "PAYOT CHÉRIE",
    "preco": 39.99,
    "link": "https://www.panvel.com/panvel/corretivo-liquido-payot-cherie-alta-cobertura-cor-25-4g/p-93416"
-  },
-  {
-   "produto": "Corretivo Líquido Payot Chérie Alta Cobertura Cor 3 4g",
-   "marca": "PAYOT CHÉRIE",
-   "preco": 39.99,
-   "link": "https://www.panvel.com/panvel/corretivo-liquido-payot-cherie-alta-cobertura-cor-3-4g/p-93417"
   },
   {
    "produto": "Corretivo Líquido Payot Chérie Alta Cobertura Cor 4 4g",
@@ -14237,12 +14237,6 @@
    "link": "https://www.panvel.com/panvel/creme-dental-closeup-carvao-ativado-85g/p-96645"
   },
   {
-   "produto": "Creme Dental Closeup Dentes + Brancos Menta Refrescante 130g",
-   "marca": "CLOSE-UP",
-   "preco": 6.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-closeup-dentes-brancos-menta-refrescante-130g/p-103050"
-  },
-  {
    "produto": "Creme Dental Closeup Proteção Bioativa Bloqueio Anticáries 70g",
    "marca": "CLOSE-UP",
    "preco": 5.99,
@@ -14277,12 +14271,6 @@
    "marca": "CLOSE-UP",
    "preco": 9.49,
    "link": "https://www.panvel.com/panvel/creme-dental-closeup-white-now-remove-manchas-70g/p-84111"
-  },
-  {
-   "produto": "Creme Dental Colgate Luminous White Brilliant 70g",
-   "marca": "COLGATE",
-   "preco": 13.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-colgate-luminous-white-brilliant-70g/p-442100"
   },
   {
    "produto": "Creme Dental Colgate Luminous White Brilliant Mint 140g",
@@ -14327,12 +14315,6 @@
    "link": "https://www.panvel.com/panvel/creme-dental-colgate-luminous-white-lovers-manchas-de-cafe-70g/p-106891"
   },
   {
-   "produto": "Creme Dental Colgate Máxima Proteção Anticáries 50g",
-   "marca": "COLGATE",
-   "preco": 5.49,
-   "link": "https://www.panvel.com/panvel/creme-dental-colgate-maxima-protecao-anticaries-50g/p-465930"
-  },
-  {
    "produto": "Creme Dental Colgate Máxima Proteção Anticáries Mais Neutraçúcar 70g",
    "marca": "COLGATE",
    "preco": 9.99,
@@ -14349,12 +14331,6 @@
    "marca": "COLGATE",
    "preco": 19.99,
    "link": "https://www.panvel.com/panvel/creme-dental-colgate-natural-extracts-carvao-ativado-e-menta-140g-preco-especial/p-108075"
-  },
-  {
-   "produto": "Creme Dental Colgate Natural Extracts Citrus E Eucalipto 140g",
-   "marca": "COLGATE",
-   "preco": 19.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-colgate-natural-extracts-citrus-e-eucalipto-140g/p-108077"
   },
   {
    "produto": "Creme Dental Colgate Natural Extracts Citrus E Eucalipto 90g",
@@ -14381,12 +14357,6 @@
    "link": "https://www.panvel.com/panvel/creme-dental-colgate-periogard-60g/p-88747"
   },
   {
-   "produto": "Creme Dental Colgate Pro Alivio Imediato Original 60g",
-   "marca": "COLGATE",
-   "preco": 17.49,
-   "link": "https://www.panvel.com/panvel/creme-dental-colgate-pro-alivio-imediato-original-60g/p-106989"
-  },
-  {
    "produto": "Creme Dental Colgate Sensitive Pro Alívio Imediato Original 140g",
    "marca": "COLGATE",
    "preco": 24.99,
@@ -14403,12 +14373,6 @@
    "marca": "COLGATE",
    "preco": 16.99,
    "link": "https://www.panvel.com/panvel/creme-dental-colgate-sensitive-pro-alivio-imediato-gengiva-60g/p-106796"
-  },
-  {
-   "produto": "Creme Dental Colgate Sensitive Pró-alívio Imediato Gengivas 140g",
-   "marca": "COLGATE",
-   "preco": 24.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-colgate-sensitive-pro-alivio-imediato-gengivas-140g/p-108018"
   },
   {
    "produto": "Creme Dental Colgate Total  Anti Tártaro 140g",
@@ -14537,22 +14501,10 @@
    "link": "https://www.panvel.com/panvel/creme-dental-em-gel-close-up-carvao-ativado-menta-100g/p-88912"
   },
   {
-   "produto": "Creme Dental Em Gel Closeup Liquifresh Ice 100g",
-   "marca": "CLOSE-UP",
-   "preco": 8.49,
-   "link": "https://www.panvel.com/panvel/creme-dental-em-gel-closeup-liquifresh-ice-100g/p-339776"
-  },
-  {
    "produto": "Creme Dental Em Gel Closeup Liquifresh Red Hot 100g",
    "marca": "CLOSE-UP",
    "preco": 8.49,
    "link": "https://www.panvel.com/panvel/creme-dental-em-gel-closeup-liquifresh-red-hot-100g/p-118831"
-  },
-  {
-   "produto": "Creme Dental Em Gel Closeup Proteção 360º Fresh Eucalyptus Freeze 90g",
-   "marca": "CLOSE-UP",
-   "preco": 6.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-em-gel-closeup-protecao-360-fresh-eucalyptus-freeze-90g/p-442280"
   },
   {
    "produto": "Creme Dental Em Gel Closeup Proteção 360º Fresh Red Hot 90g",
@@ -14639,22 +14591,10 @@
    "link": "https://www.panvel.com/panvel/creme-dental-oral-b-100-70g/p-111842"
   },
   {
-   "produto": "Creme Dental Oral-b 3d White Branqueadora 140 G",
-   "marca": "ORAL-B",
-   "preco": 14.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-oral-b-3d-white-branqueadora-140-g/p-106745"
-  },
-  {
    "produto": "Creme Dental Oral-b 3d White Branqueadora 6 Unidades 70g",
    "marca": "ORAL-B",
    "preco": 35.99,
    "link": "https://www.panvel.com/panvel/creme-dental-oral-b-3d-white-branqueadora-6-unidades-70g/p-91653"
-  },
-  {
-   "produto": "Creme Dental Oral-b 3d White Branqueamento 70g",
-   "marca": "ORAL-B",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-oral-b-3d-white-branqueamento-70g/p-631490"
   },
   {
    "produto": "Creme Dental Oral-b 3d White Carvão 140g",
@@ -14709,12 +14649,6 @@
    "marca": "ORAL-B",
    "preco": 21.99,
    "link": "https://www.panvel.com/panvel/creme-dental-oral-b-mineral-clean-com-carvao-140g/p-106748"
-  },
-  {
-   "produto": "Creme Dental Oral-b Stages 100g",
-   "marca": "ORAL-B",
-   "preco": 15.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-oral-b-stages-100g/p-432200"
   },
   {
    "produto": "Creme Dental Oral-b Stages 100g",
@@ -14825,18 +14759,6 @@
    "link": "https://www.panvel.com/panvel/creme-dental-sensodyne-alivio-rapido-e-duradouro-da-sensibilidade-para-dentes-sensiveis-90g/p-659330"
   },
   {
-   "produto": "Creme Dental Sensodyne Branqueador Extra Fresh Para Dentes Sensíveis 90g",
-   "marca": "SENSODYNE",
-   "preco": 22.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-sensodyne-branqueador-extra-fresh-para-dentes-sensiveis-90g/p-611670"
-  },
-  {
-   "produto": "Creme Dental Sensodyne Branqueador Rápido Alívio 90g",
-   "marca": "SENSODYNE",
-   "preco": 27.49,
-   "link": "https://www.panvel.com/panvel/creme-dental-sensodyne-branqueador-rapido-alivio-90g/p-98039"
-  },
-  {
    "produto": "Creme Dental Sensodyne Clinical Repair Dentes Sensíveis 100g",
    "marca": "SENSODYNE",
    "preco": 35.99,
@@ -14859,12 +14781,6 @@
    "marca": "SENSODYNE",
    "preco": 27.49,
    "link": "https://www.panvel.com/panvel/creme-dental-sensodyne-protecao-completa-antitartaro-90g/p-94841"
-  },
-  {
-   "produto": "Creme Dental Sensodyne Repair  Protect Reparação Mais Forte Para Dentes Sensíveis Tecnologia 100g",
-   "marca": "SENSODYNE",
-   "preco": 32.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-sensodyne-repair-protect-reparacao-mais-forte-para-dentes-sensiveis-tecnologia-100g/p-612870"
   },
   {
    "produto": "Creme Dental Sensodyne Repair  Protect Whitening Reparação Mais Forte Para Os Dentes Sensíveis 100g",
@@ -14925,12 +14841,6 @@
    "marca": "SORRISO",
    "preco": 5.49,
    "link": "https://www.panvel.com/panvel/creme-dental-sorriso-tripla-limpeza-completa-70g/p-100538"
-  },
-  {
-   "produto": "Creme Dental Terapêutico Prevent Antiplaca 90g",
-   "marca": "COLGATE",
-   "preco": 29.99,
-   "link": "https://www.panvel.com/panvel/creme-dental-terapeutico-prevent-antiplaca-90g/p-603950"
   },
   {
    "produto": "Creme Depil D.roll Spa Shower Power 130g",
@@ -15033,6 +14943,12 @@
    "marca": "PANVEL",
    "preco": 14.99,
    "link": "https://www.panvel.com/panvel/creme-desodorante-hidratante-para-maos-panvel-cereja-e-avela-30g/p-85534"
+  },
+  {
+   "produto": "Creme Desodorante Hidratante Para Mãos Panvel Vanilla E Lavanda 30g",
+   "marca": "PANVEL",
+   "preco": 14.99,
+   "link": "https://www.panvel.com/panvel/creme-desodorante-hidratante-para-maos-panvel-vanilla-e-lavanda-30g/p-84828"
   },
   {
    "produto": "Creme Desodorante Hidratante Para Mãos Pitanga Panvel Vert 50g",
@@ -15347,12 +15263,6 @@
    "link": "https://www.panvel.com/panvel/creme-facial-nivea-antissinais-q10-power-noite-49g/p-402260"
   },
   {
-   "produto": "Creme Facial Nivea Antissinais Ultraleve 7 Em 1 100g",
-   "marca": "NIVEA",
-   "preco": 39.99,
-   "link": "https://www.panvel.com/panvel/creme-facial-nivea-antissinais-ultraleve-7-em-1-100g/p-118841"
-  },
-  {
    "produto": "Creme Facial Nivea Controle De Oleosidade 100g",
    "marca": "NIVEA",
    "preco": 39.99,
@@ -15363,12 +15273,6 @@
    "marca": "NIVEA",
    "preco": 39.99,
    "link": "https://www.panvel.com/panvel/creme-facial-nivea-noturno-ultraleve-7-em-1-100g/p-115534"
-  },
-  {
-   "produto": "Creme Facial Nivea Nutritivo Ultraleve 7 Em 1 100g",
-   "marca": "NIVEA",
-   "preco": 39.99,
-   "link": "https://www.panvel.com/panvel/creme-facial-nivea-nutritivo-ultraleve-7-em-1-100g/p-118842"
   },
   {
    "produto": "Creme Facial Nivea Q10 Energy Dia Antissinais Fps15 50g",
@@ -15387,12 +15291,6 @@
    "marca": "NIVEA",
    "preco": 58.99,
    "link": "https://www.panvel.com/panvel/creme-facial-nivea-q10-power-dia-antissinais-fps30-50g/p-386987"
-  },
-  {
-   "produto": "Creme Facial Nivea Uniformizador Beleza Radiante 7 Em 1 100g",
-   "marca": "NIVEA",
-   "preco": 39.99,
-   "link": "https://www.panvel.com/panvel/creme-facial-nivea-uniformizador-beleza-radiante-7-em-1-100g/p-103018"
   },
   {
    "produto": "Creme Facial Noturno Panvel Faces Q10 Todos Os Tipos De Pele 50g",
@@ -15785,6 +15683,12 @@
    "link": "https://www.panvel.com/panvel/creme-hidratante-facial-noturno-glicolico-panvel-faces-glow-skin-50g/p-91178"
   },
   {
+   "produto": "Creme Hidratante Facial Principia Ch-01 50g",
+   "marca": "PRINCIPIA",
+   "preco": 39.99,
+   "link": "https://www.panvel.com/panvel/creme-hidratante-facial-principia-ch-01-50g/p-88691"
+  },
+  {
    "produto": "Creme Hidratante Fisiogel Hipoalergênico A + E 200g",
    "marca": "FISIOGEL",
    "preco": 64.99,
@@ -15831,6 +15735,12 @@
    "marca": "PANVEL",
    "preco": 21.99,
    "link": "https://www.panvel.com/panvel/creme-hidratante-multifuncional-rosa-mosqueta-panvel-20g/p-85934"
+  },
+  {
+   "produto": "Creme Hidratante Multirrestaurador Bepantol Derma Pele Extrasseca 40g",
+   "marca": "BEPANTOL",
+   "preco": 74.99,
+   "link": "https://www.panvel.com/panvel/creme-hidratante-multirrestaurador-bepantol-derma-pele-extrasseca-40g/p-630230"
   },
   {
    "produto": "Creme Hidratante Multirrestaurador Para Pele Extrasseca Bepantol Derma 20g",
@@ -16103,12 +16013,6 @@
    "link": "https://www.panvel.com/panvel/creme-maos-panvel-leite-de-cabra-30g/p-101897"
   },
   {
-   "produto": "Creme Nivea Fluido Facial Protetor Cellular Luminous 630 Fps 50 40ml",
-   "marca": "NIVEA",
-   "preco": 89.99,
-   "link": "https://www.panvel.com/panvel/creme-nivea-fluido-facial-protetor-cellular-luminous-630-fps-50-40ml/p-108998"
-  },
-  {
    "produto": "Creme Noturno Anti-travesseiro L'oréal Paris Elseve Cachos Longos Dos Sonhos 200ml",
    "marca": "ELSEVE",
    "preco": 56.99,
@@ -16131,6 +16035,12 @@
    "marca": "VARICELL",
    "preco": 69.99,
    "link": "https://www.panvel.com/panvel/creme-para-as-pernas-varicell-300g/p-2800"
+  },
+  {
+   "produto": "Creme Para Assaduras Hipoglós Amêndoas 40g",
+   "marca": "HIPOGLOS",
+   "preco": 33.99,
+   "link": "https://www.panvel.com/panvel/creme-para-assaduras-hipoglos-amendoas-40g/p-119112"
   },
   {
    "produto": "Creme Para Assaduras Hipoglós Amêndoas 80g",
@@ -16397,6 +16307,12 @@
    "link": "https://www.panvel.com/panvel/creme-para-pentear-dove-uv-repair-e-glow-ferulico-240ml/p-86069"
   },
   {
+   "produto": "Creme Para Pentear Elseve Collagen Lifter 250ml",
+   "marca": "ELSEVE",
+   "preco": 33.99,
+   "link": "https://www.panvel.com/panvel/creme-para-pentear-elseve-collagen-lifter-250ml/p-87198"
+  },
+  {
    "produto": "Creme Para Pentear Elseve L'oréal Paris Liso Dos Sonhos 250ml",
    "marca": "ELSEVE",
    "preco": 33.99,
@@ -16529,10 +16445,10 @@
    "link": "https://www.panvel.com/panvel/creme-para-pentear-pantene-biotinamina-b3-antiqueda-240g/p-90352"
   },
   {
-   "produto": "Creme Para Pentear Pantene Diamond Glow 240g ",
+   "produto": "Creme Para Pentear Pantene Molecular Bond Repair 240g",
    "marca": "PANTENE",
-   "preco": 21.99,
-   "link": "https://www.panvel.com/panvel/creme-para-pentear-pantene-diamond-glow-240g/p-997353"
+   "preco": 24.99,
+   "link": "https://www.panvel.com/panvel/creme-para-pentear-pantene-molecular-bond-repair-240g/p-87565"
   },
   {
    "produto": "Creme Para Pentear Pantene Pro-v Miracles Colágeno Hidrata E Resgata 240g",
@@ -16763,6 +16679,12 @@
    "link": "https://www.panvel.com/panvel/creme-preventivo-de-assaduras-bepantol-baby-120g/p-341420"
   },
   {
+   "produto": "Creme Preventivo De Assaduras Bepantol Baby 30g",
+   "marca": "BEPANTOL",
+   "preco": 24.99,
+   "link": "https://www.panvel.com/panvel/creme-preventivo-de-assaduras-bepantol-baby-30g/p-118631"
+  },
+  {
    "produto": "Creme Preventivo De Assaduras Bepantol Baby 60g",
    "marca": "BEPANTOL",
    "preco": 41.99,
@@ -16827,6 +16749,12 @@
    "marca": "MUSTELA",
    "preco": 232.99,
    "link": "https://www.panvel.com/panvel/creme-preventivo-de-estrias-mustela-maternite-250ml/p-808410"
+  },
+  {
+   "produto": "Creme Preventivo Para Assaduras Desitin Máxima Duração Roxo 57g",
+   "marca": "DESITIN",
+   "preco": 84.99,
+   "link": "https://www.panvel.com/panvel/creme-preventivo-para-assaduras-desitin-maxima-duracao-roxo-57g/p-116316"
   },
   {
    "produto": "Creme Preventivo Para Assaduras João E Maria 40g",
@@ -17081,6 +17009,12 @@
    "link": "https://www.panvel.com/panvel/curativo-panvel-transparente-com-40-unidades/p-113062"
   },
   {
+   "produto": "Curativo Panvel Transparente Formas Variadas Com 30 Unidades",
+   "marca": "PANVEL",
+   "preco": 19.49,
+   "link": "https://www.panvel.com/panvel/curativo-panvel-transparente-formas-variadas-com-30-unidades/p-116435"
+  },
+  {
    "produto": "Curativo Panvel Transparente Redondo Com 16 Unidades",
    "marca": "PANVEL",
    "preco": 5.99,
@@ -17097,6 +17031,12 @@
    "marca": "PANVEL",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/curativo-secativo-hidrocoloide-para-acne-panvel-faces-antiacne-24-unidades/p-104482"
+  },
+  {
+   "produto": "Curativo Transparente A Prova D'água Com 20 Unidades",
+   "marca": "PANVEL",
+   "preco": 16.99,
+   "link": "https://www.panvel.com/panvel/curativo-transparente-a-prova-dagua-com-20-unidades/p-116436"
   },
   {
    "produto": "Curativo Woody Panvel Toy Story 15 Unidades",
@@ -17609,6 +17549,12 @@
    "link": "https://www.panvel.com/panvel/desodorante-aerosol-dove-men-care-protecao-total-250ml/p-105450"
   },
   {
+   "produto": "Desodorante Aerosol Dove Men+care Sem Perfume 250ml",
+   "marca": "DOVE",
+   "preco": 36.49,
+   "link": "https://www.panvel.com/panvel/desodorante-aerosol-dove-men-care-sem-perfume-250ml/p-997215"
+  },
+  {
    "produto": "Desodorante Aerosol Dove Original 150ml",
    "marca": "DOVE",
    "preco": 25.99,
@@ -17747,6 +17693,12 @@
    "link": "https://www.panvel.com/panvel/desodorante-aerosol-la-roche-posay-150ml/p-119232"
   },
   {
+   "produto": "Desodorante Aerosol Monange Flor De Lavanda 150ml",
+   "marca": "MONANGE",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/desodorante-aerosol-monange-flor-de-lavanda-150ml/p-692380"
+  },
+  {
    "produto": "Desodorante Aerosol Monange Protecao Seca 150ml",
    "marca": "MONANGE",
    "preco": 12.99,
@@ -17853,6 +17805,24 @@
    "marca": "REXONA",
    "preco": 34.49,
    "link": "https://www.panvel.com/panvel/desodorante-aerosol-rexona-men-v8-72h-250ml-leve-mais-pague-menos/p-105459"
+  },
+  {
+   "produto": "Desodorante Aerosol Rexona Thermocool Ice Fresh Mentol E Eucalipto 150ml",
+   "marca": "REXONA",
+   "preco": 22.99,
+   "link": "https://www.panvel.com/panvel/desodorante-aerosol-rexona-thermocool-ice-fresh-mentol-e-eucalipto-150ml/p-997214"
+  },
+  {
+   "produto": "Desodorante Aerosol Rexona Thermocool Ice Tea E Jasmim 150ml",
+   "marca": "REXONA",
+   "preco": 22.99,
+   "link": "https://www.panvel.com/panvel/desodorante-aerosol-rexona-thermocool-ice-tea-e-jasmim-150ml/p-997212"
+  },
+  {
+   "produto": "Desodorante Aerosol Rexona Thermocool Melão E Aloe Vera 150ml",
+   "marca": "REXONA",
+   "preco": 22.99,
+   "link": "https://www.panvel.com/panvel/desodorante-aerosol-rexona-thermocool-melao-e-aloe-vera-150ml/p-997213"
   },
   {
    "produto": "Desodorante Aerosol Super Citrus 150ml",
@@ -18033,6 +18003,12 @@
    "marca": "MONANGE",
    "preco": 12.99,
    "link": "https://www.panvel.com/panvel/desodorante-aerossol-monange-esporte-150ml/p-99962"
+  },
+  {
+   "produto": "Desodorante Aerossol Monange Frutas Vermelhas 150ml",
+   "marca": "MONANGE",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/desodorante-aerossol-monange-frutas-vermelhas-150ml/p-692390"
   },
   {
    "produto": "Desodorante Aerossol Nivea Black & White Invisible Authentic 150ml",
@@ -18323,10 +18299,22 @@
    "link": "https://www.panvel.com/panvel/desodorante-antitranspirante-aerossol-adidas-masculino-6-in-1-150ml/p-95615"
   },
   {
+   "produto": "Desodorante Antitranspirante Aerossol Masculino Bozzano Antibac E Fresh 150ml",
+   "marca": "BOZZANO",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/desodorante-antitranspirante-aerossol-masculino-bozzano-antibac-e-fresh-150ml/p-707520"
+  },
+  {
    "produto": "Desodorante Antitranspirante Aerossol Masculino Bozzano Sensitive 150ml",
    "marca": "BOZZANO",
    "preco": 12.99,
    "link": "https://www.panvel.com/panvel/desodorante-antitranspirante-aerossol-masculino-bozzano-sensitive-150ml/p-586310"
+  },
+  {
+   "produto": "Desodorante Antitranspirante Aerossol Monange Hidratação Intensiva 150ml",
+   "marca": "MONANGE",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/desodorante-antitranspirante-aerossol-monange-hidratacao-intensiva-150ml/p-692370"
   },
   {
    "produto": "Desodorante Antitranspirante Aerossol Monange Sensível 150ml",
@@ -18369,6 +18357,12 @@
    "marca": "NIVEA",
    "preco": 18.99,
    "link": "https://www.panvel.com/panvel/desodorante-antitranspirante-aerossol-nivea-men-original-protect-150ml/p-832210"
+  },
+  {
+   "produto": "Desodorante Antitranspirante Aerossol Nivea Pearl  Beauty 150ml",
+   "marca": "NIVEA",
+   "preco": 18.99,
+   "link": "https://www.panvel.com/panvel/desodorante-antitranspirante-aerossol-nivea-pearl-beauty-150ml/p-921710"
   },
   {
    "produto": "Desodorante Antitranspirante Aerossol Nivea Pearl & Beauty 200ml",
@@ -18513,6 +18507,12 @@
    "marca": "REXONA",
    "preco": 13.99,
    "link": "https://www.panvel.com/panvel/desodorante-antitranspirante-roll-on-rexona-powder-dry-50ml/p-442210"
+  },
+  {
+   "produto": "Desodorante Antitranspirante Roll-on Dove Invisible Care 50ml",
+   "marca": "DOVE",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/desodorante-antitranspirante-roll-on-dove-invisible-care-50ml/p-941730"
   },
   {
    "produto": "Desodorante Antitranspirante Roll-on Nivea Men Deep Maxxtech Carvão Ativado 50ml",
@@ -19067,6 +19067,12 @@
    "link": "https://www.panvel.com/panvel/desodorante-nivea-dry-comfort-plus-roll-on-50ml/p-308706"
   },
   {
+   "produto": "Desodorante Nivea Pearl Beauty Roll-on 50ml",
+   "marca": "NIVEA",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/desodorante-nivea-pearl-beauty-roll-on-50ml/p-921700"
+  },
+  {
    "produto": "Desodorante Para Os Pés Em Spray Tenys Pé Original 92g",
    "marca": "TENYS PE",
    "preco": 22.99,
@@ -19229,6 +19235,12 @@
    "link": "https://www.panvel.com/panvel/desodorante-roll-on-dove-lavanda-baunilha-50ml/p-89328"
   },
   {
+   "produto": "Desodorante Roll-on Dove Men+ Care Invisible Dry 50ml",
+   "marca": "DOVE",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/desodorante-roll-on-dove-men-care-invisible-dry-50ml/p-665900"
+  },
+  {
    "produto": "Desodorante Roll-on Dove Original 50ml",
    "marca": "DOVE",
    "preco": 15.99,
@@ -19239,6 +19251,12 @@
    "marca": "GIOVANNA BABY",
    "preco": 10.49,
    "link": "https://www.panvel.com/panvel/desodorante-roll-on-giovanna-baby-blue-50ml/p-903820"
+  },
+  {
+   "produto": "Desodorante Roll-on Giovanna Baby Class 50ml",
+   "marca": "GIOVANNA BABY",
+   "preco": 10.49,
+   "link": "https://www.panvel.com/panvel/desodorante-roll-on-giovanna-baby-class-50ml/p-903810"
   },
   {
    "produto": "Desodorante Roll-on Nivea Black & White Invisible Authentic 50ml",
@@ -20033,6 +20051,24 @@
    "link": "https://www.panvel.com/panvel/energetico-baly-uva-verde-sem-acucar-473ml/p-84610"
   },
   {
+   "produto": "Energético Elev Fruki Tradicional Lata 473ml",
+   "marca": "ELEV",
+   "preco": 9.99,
+   "link": "https://www.panvel.com/panvel/energetico-elev-fruki-tradicional-lata-473ml/p-87628"
+  },
+  {
+   "produto": "Energético Elev Fruki Zero Lata 473ml",
+   "marca": "ELEV",
+   "preco": 9.99,
+   "link": "https://www.panvel.com/panvel/energetico-elev-fruki-zero-lata-473ml/p-87627"
+  },
+  {
+   "produto": "Energético Fruki Elev Pink Lemonade 473ml",
+   "marca": "ELEV",
+   "preco": 9.99,
+   "link": "https://www.panvel.com/panvel/energetico-fruki-elev-pink-lemonade-473ml/p-87299"
+  },
+  {
    "produto": "Energético Locko Manga E Morango 473ml",
    "marca": "LOCKO",
    "preco": 10.99,
@@ -20043,6 +20079,12 @@
    "marca": "LOCKO",
    "preco": 11.99,
    "link": "https://www.panvel.com/panvel/energetico-locko-protein-guarana-lata-350ml/p-87674"
+  },
+  {
+   "produto": "Energético Locko Protein Manga E Abacaxi Lata 350ml",
+   "marca": "LOCKO",
+   "preco": 11.99,
+   "link": "https://www.panvel.com/panvel/energetico-locko-protein-manga-e-abacaxi-lata-350ml/p-87673"
   },
   {
    "produto": "Energético Monster Green 473ml",
@@ -20105,6 +20147,12 @@
    "link": "https://www.panvel.com/panvel/energetico-power-drink-locko-original-lata-473ml/p-87671"
   },
   {
+   "produto": "Energético Power Drink Locko Pink Lemonade Lata 473ml",
+   "marca": "LOCKO",
+   "preco": 10.99,
+   "link": "https://www.panvel.com/panvel/energetico-power-drink-locko-pink-lemonade-lata-473ml/p-87672"
+  },
+  {
    "produto": "Energético Red Bull Frutas Cítricas Sugar Free 250ml",
    "marca": "RED BULL",
    "preco": 11.99,
@@ -20117,10 +20165,28 @@
    "link": "https://www.panvel.com/panvel/energetico-red-bull-frutas-vermelhas-sugar-free-250ml/p-92034"
   },
   {
+   "produto": "Energético Red Bull Maçã Sugar Free 250ml",
+   "marca": "RED BULL",
+   "preco": 11.99,
+   "link": "https://www.panvel.com/panvel/energetico-red-bull-maca-sugar-free-250ml/p-85773"
+  },
+  {
+   "produto": "Energético Red Bull Melancia 250ml",
+   "marca": "RED BULL",
+   "preco": 11.99,
+   "link": "https://www.panvel.com/panvel/energetico-red-bull-melancia-250ml/p-85782"
+  },
+  {
    "produto": "Energético Red Bull Morango E Pêssego 250ml",
    "marca": "RED BULL",
    "preco": 11.99,
    "link": "https://www.panvel.com/panvel/energetico-red-bull-morango-e-pessego-250ml/p-92032"
+  },
+  {
+   "produto": "Energético Red Bull Nectarina Sugar Free 250ml",
+   "marca": "RED BULL",
+   "preco": 11.99,
+   "link": "https://www.panvel.com/panvel/energetico-red-bull-nectarina-sugar-free-250ml/p-87660"
   },
   {
    "produto": "Energético Red Bull Original 250ml",
@@ -20133,12 +20199,6 @@
    "marca": "RED BULL",
    "preco": 18.99,
    "link": "https://www.panvel.com/panvel/energetico-red-bull-original-473ml/p-342710"
-  },
-  {
-   "produto": "Energético Red Bull Pomelo Sugar Free 250ml",
-   "marca": "RED BULL",
-   "preco": 11.99,
-   "link": "https://www.panvel.com/panvel/energetico-red-bull-pomelo-sugar-free-250ml/p-89968"
   },
   {
    "produto": "Energético Red Bull Sugar Free 250ml",
@@ -20229,12 +20289,6 @@
    "marca": "CEPACOL",
    "preco": 17.99,
    "link": "https://www.panvel.com/panvel/enxaguante-bucal-cepacol-menta-leve-500ml-pague-350ml/p-659260"
-  },
-  {
-   "produto": "Enxaguante Bucal Clinexidin Panvel 300ml",
-   "marca": "PANVEL",
-   "preco": 29.99,
-   "link": "https://www.panvel.com/panvel/enxaguante-bucal-clinexidin-panvel-300ml/p-106210"
   },
   {
    "produto": "Enxaguante Bucal Close Up Ice Com Álcool 500ml",
@@ -20351,12 +20405,6 @@
    "link": "https://www.panvel.com/panvel/enxaguante-bucal-colgate-plax-xtra-chill-500ml/p-998002"
   },
   {
-   "produto": "Enxaguante Bucal Colgate Sensitive Pro Alívio 250ml",
-   "marca": "COLGATE",
-   "preco": 22.49,
-   "link": "https://www.panvel.com/panvel/enxaguante-bucal-colgate-sensitive-pro-alivio-250ml/p-468800"
-  },
-  {
    "produto": "Enxaguante Bucal Colgate Total 12 Carvão Ativado 500ml",
    "marca": "COLGATE",
    "preco": 22.99,
@@ -20435,40 +20483,10 @@
    "link": "https://www.panvel.com/panvel/enxaguante-bucal-listerine-cool-mint-intenso-15l/p-884490"
   },
   {
-   "produto": "Enxaguante Bucal Listerine Cool Mint Intenso 250ml",
-   "marca": "LISTERINE",
-   "preco": 20.99,
-   "link": "https://www.panvel.com/panvel/enxaguante-bucal-listerine-cool-mint-intenso-250ml/p-331066"
-  },
-  {
    "produto": "Enxaguante Bucal Listerine Cool Mint Intenso 500ml",
    "marca": "LISTERINE",
    "preco": 30.99,
    "link": "https://www.panvel.com/panvel/enxaguante-bucal-listerine-cool-mint-intenso-500ml/p-841510"
-  },
-  {
-   "produto": "Enxaguante Bucal Listerine Cool Mint Refrescância Intensa 1l",
-   "marca": "LISTERINE",
-   "preco": 44.49,
-   "link": "https://www.panvel.com/panvel/enxaguante-bucal-listerine-cool-mint-refrescancia-intensa-1l/p-102019"
-  },
-  {
-   "produto": "Enxaguante Bucal Listerine Cool Mint Suave 1l",
-   "marca": "LISTERINE",
-   "preco": 44.49,
-   "link": "https://www.panvel.com/panvel/enxaguante-bucal-listerine-cool-mint-suave-1l/p-102020"
-  },
-  {
-   "produto": "Enxaguante Bucal Listerine Cool Mint Suave 250ml",
-   "marca": "LISTERINE",
-   "preco": 20.99,
-   "link": "https://www.panvel.com/panvel/enxaguante-bucal-listerine-cool-mint-suave-250ml/p-603850"
-  },
-  {
-   "produto": "Enxaguante Bucal Listerine Cool Mint Suave 500ml",
-   "marca": "LISTERINE",
-   "preco": 30.99,
-   "link": "https://www.panvel.com/panvel/enxaguante-bucal-listerine-cool-mint-suave-500ml/p-603860"
   },
   {
    "produto": "Enxaguante Bucal Listerine Cuidado Total Extra Suave 500ml",
@@ -20885,12 +20903,6 @@
    "link": "https://www.panvel.com/panvel/escova-de-dente-bitufo-class-soft-extra-macia-com-1-protetor-de-cerdas/p-108893"
   },
   {
-   "produto": "Escova De Dente Bitufo Ortodôntica Class Orto Macia E Média Com 1 Protetor De Cerdas",
-   "marca": "BITUFO",
-   "preco": 19.49,
-   "link": "https://www.panvel.com/panvel/escova-de-dente-bitufo-ortodontica-class-orto-macia-e-media-com-1-protetor-de-cerdas/p-108878"
-  },
-  {
    "produto": "Escova De Dente Bluem Ultra Macia 1 Unidade",
    "marca": "BLUEM",
    "preco": 36.99,
@@ -20981,12 +20993,6 @@
    "link": "https://www.panvel.com/panvel/escova-dental-colgate-classic-clean-1-unidade/p-366251"
   },
   {
-   "produto": "Escova Dental Colgate Classic Clean 3 Unidades",
-   "marca": "COLGATE",
-   "preco": 16.49,
-   "link": "https://www.panvel.com/panvel/escova-dental-colgate-classic-clean-3-unidades/p-632840"
-  },
-  {
    "produto": "Escova Dental Colgate Elmex Sensitive",
    "marca": "ELMEX",
    "preco": 36.99,
@@ -21005,12 +21011,6 @@
    "link": "https://www.panvel.com/panvel/escova-dental-colgate-sensitive-2-unidades/p-89148"
   },
   {
-   "produto": "Escova Dental Colgate Slim Soft Black Premium 4 Unidades",
-   "marca": "COLGATE",
-   "preco": 42.99,
-   "link": "https://www.panvel.com/panvel/escova-dental-colgate-slim-soft-black-premium-4-unidades/p-108234"
-  },
-  {
    "produto": "Escova Dental Colgate Total Forming Clean 2 Unidades",
    "marca": "COLGATE",
    "preco": 36.99,
@@ -21021,18 +21021,6 @@
    "marca": "COLGATE",
    "preco": 36.99,
    "link": "https://www.panvel.com/panvel/escova-dental-colgate-total-whitening-2-unidades/p-92130"
-  },
-  {
-   "produto": "Escova Dental Colgate Zigzag Carvão 4 Unidades",
-   "marca": "COLGATE",
-   "preco": 33.99,
-   "link": "https://www.panvel.com/panvel/escova-dental-colgate-zigzag-carvao-4-unidades/p-102631"
-  },
-  {
-   "produto": "Escova Dental Curaprox 12460 Velvet Cerdas Ultrasoft",
-   "marca": "CURAPROX",
-   "preco": 66.49,
-   "link": "https://www.panvel.com/panvel/escova-dental-curaprox-12460-velvet-cerdas-ultrasoft/p-106542"
   },
   {
    "produto": "Escova Dental Curaprox 1560 Soft Cerdas Macias",
@@ -21329,12 +21317,6 @@
    "link": "https://www.panvel.com/panvel/escova-dental-infantil-oral-b-mickey-1-unidade/p-678650"
   },
   {
-   "produto": "Escova Dental Infantil Oral-b Mickey 4 Unidades",
-   "marca": "ORAL-B",
-   "preco": 25.99,
-   "link": "https://www.panvel.com/panvel/escova-dental-infantil-oral-b-mickey-4-unidades/p-95010"
-  },
-  {
    "produto": "Escova Dental Infantil Oral-b Stages 1 Extra Macia 4 A 24 Meses",
    "marca": "ORAL-B",
    "preco": 27.49,
@@ -21401,12 +21383,6 @@
    "link": "https://www.panvel.com/panvel/escova-dental-macia-colgate-gengiva-therapy-carvao/p-100893"
   },
   {
-   "produto": "Escova Dental Macia Colgate Whitening 2 Unidades",
-   "marca": "COLGATE",
-   "preco": 26.99,
-   "link": "https://www.panvel.com/panvel/escova-dental-macia-colgate-whitening-2-unidades/p-468820"
-  },
-  {
    "produto": "Escova Dental Mam Babys Brush Azul",
    "marca": "MAM",
    "preco": 44.99,
@@ -21459,12 +21435,6 @@
    "marca": "PANVEL",
    "preco": 19.99,
    "link": "https://www.panvel.com/panvel/escova-dental-panvel-new-classic-2-unidades/p-90818"
-  },
-  {
-   "produto": "Escova Dental Panvel Oral Ultrasoft Fun Leve 3 Pague 2",
-   "marca": "PANVEL",
-   "preco": 44.99,
-   "link": "https://www.panvel.com/panvel/escova-dental-panvel-oral-ultrasoft-fun-leve-3-pague-2/p-98114"
   },
   {
    "produto": "Escova Dental Panvel Oral White Sortida Leve 2 Pague 1",
@@ -21563,12 +21533,6 @@
    "link": "https://www.panvel.com/panvel/escova-dental-sensodyne-sensibilidade-gengivas-para-dentes-sensiveis-e-sangramentos-na-gengiva/p-111799"
   },
   {
-   "produto": "Escova Dental Ultrasoft Fun Panvel Oral",
-   "marca": "PANVEL",
-   "preco": 22.49,
-   "link": "https://www.panvel.com/panvel/escova-dental-ultrasoft-fun-panvel-oral/p-98113"
-  },
-  {
    "produto": "Escova Dentl Bitufo Dois Tufos Com 2 Protetores De Cerdas",
    "marca": "BITUFO",
    "preco": 29.99,
@@ -21627,12 +21591,6 @@
    "marca": "GUM",
    "preco": 17.99,
    "link": "https://www.panvel.com/panvel/escova-interdental-gum-soft-picks-com-15-unidades/p-109178"
-  },
-  {
-   "produto": "Escova Interdental Gum Soft Picks Com 40 Unidades",
-   "marca": "GUM",
-   "preco": 35.99,
-   "link": "https://www.panvel.com/panvel/escova-interdental-gum-soft-picks-com-40-unidades/p-449870"
   },
   {
    "produto": "Escova Interdental Gum Soft Picks Comfort Flex Mint 16 Unidades",
@@ -22955,12 +22913,6 @@
    "link": "https://www.panvel.com/panvel/esmalte-impala-cremoso-teu-cheiro-75-ml/p-104010"
   },
   {
-   "produto": "Esmalte Impala Cremoso Tomate Bl",
-   "marca": "IMPALA",
-   "preco": 7.99,
-   "link": "https://www.panvel.com/panvel/esmalte-impala-cremoso-tomate-bl/p-998710"
-  },
-  {
    "produto": "Esmalte Impala Ju Paes  Na Estrada Metal Like Confiante E Imprevísivel 7,5 Ml",
    "marca": "IMPALA",
    "preco": 8.99,
@@ -23019,12 +22971,6 @@
    "marca": "IMPALA",
    "preco": 8.99,
    "link": "https://www.panvel.com/panvel/esmalte-impala-ju-paes-virando-o-jogo-suave-cobertura-regras-do-jogo-75ml/p-87025"
-  },
-  {
-   "produto": "Esmalte Impala Lua Perolado 7,5ml",
-   "marca": "IMPALA",
-   "preco": 7.99,
-   "link": "https://www.panvel.com/panvel/esmalte-impala-lua-perolado-75ml/p-998830"
   },
   {
    "produto": "Esmalte Impala Maria Nicolly Pov Cremoso Entregou Tudo 7,5ml",
@@ -23615,12 +23561,6 @@
    "link": "https://www.panvel.com/panvel/esmalte-risque-cremoso-nude-8ml/p-954620"
   },
   {
-   "produto": "Esmalte Risqué Cremoso Paris 8ml",
-   "marca": "RISQUÉ",
-   "preco": 7.99,
-   "link": "https://www.panvel.com/panvel/esmalte-risque-cremoso-paris-8ml/p-458650"
-  },
-  {
    "produto": "Esmalte Risqué Diamond Gel Amora Negra Cremoso 9,5ml",
    "marca": "RISQUÉ",
    "preco": 14.99,
@@ -24047,12 +23987,6 @@
    "link": "https://www.panvel.com/panvel/esmalte-risque-nude-cremoso-bali-8ml/p-961770"
   },
   {
-   "produto": "Esmalte Risqué Nude Cremoso Lágrimas De Vênus 8ml",
-   "marca": "RISQUÉ",
-   "preco": 7.99,
-   "link": "https://www.panvel.com/panvel/esmalte-risque-nude-cremoso-lagrimas-de-venus-8ml/p-446030"
-  },
-  {
    "produto": "Esmalte Risqué Nudes Cremosos Cappuccino 8ml",
    "marca": "RISQUÉ",
    "preco": 7.99,
@@ -24351,12 +24285,6 @@
    "marca": "THICKEN UP",
    "preco": 101.49,
    "link": "https://www.panvel.com/panvel/espessante-e-gelificante-alimentar-resource-thicken-up-clear-125g/p-117760"
-  },
-  {
-   "produto": "Esponja Banho Adulta Amarela 1 Unidade Panvel Acessórios",
-   "marca": "PANVEL",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/esponja-banho-adulta-amarela-1-unidade-panvel-acessorios/p-105742"
   },
   {
    "produto": "Esponja Banho Colorida Panvel Acessórios",
@@ -24959,12 +24887,6 @@
    "link": "https://www.panvel.com/panvel/estimulador-de-clitoris-sex-toy-k-med-k-toys-suga-baby/p-95890"
   },
   {
-   "produto": "Estojo Porta Escova E Creme Dental Branco Panvel Acessórios",
-   "marca": "PANVEL",
-   "preco": 12.99,
-   "link": "https://www.panvel.com/panvel/estojo-porta-escova-e-creme-dental-branco-panvel-acessorios/p-106597"
-  },
-  {
    "produto": "Exercitador Respiratório Incoterm Exr 100",
    "marca": "INCOTERM",
    "preco": 47.49,
@@ -24983,10 +24905,10 @@
    "link": "https://www.panvel.com/panvel/eximia-firmalize-aox-po-env-c-30/p-106667"
   },
   {
-   "produto": "Eximia Fortalize Pro 30 Comprimidos",
+   "produto": "Eximia Fortalize Kera D Com 30 Comprimidos",
    "marca": "EXIMIA",
-   "preco": 189.99,
-   "link": "https://www.panvel.com/panvel/eximia-fortalize-pro-30-comprimidos/p-90890"
+   "preco": 179.99,
+   "link": "https://www.panvel.com/panvel/eximia-fortalize-kera-d-com-30-comprimidos/p-847410"
   },
   {
    "produto": "Eximia Fortalize S Com 30 Comprimidos",
@@ -25089,12 +25011,6 @@
    "marca": "FIGATIL",
    "preco": 25.99,
    "link": "https://www.panvel.com/panvel/figatil-com-20-drageas/p-47091"
-  },
-  {
-   "produto": "Figatil Flaconete 10ml",
-   "marca": "FIGATIL",
-   "preco": 2.49,
-   "link": "https://www.panvel.com/panvel/figatil-flaconete-10ml/p-445040"
   },
   {
    "produto": "Figatil Líquido 150 Ml",
@@ -25263,24 +25179,6 @@
    "marca": "JOHNSONS",
    "preco": 21.49,
    "link": "https://www.panvel.com/panvel/fio-dental-johnsons-reach-menta-50-metros/p-400220"
-  },
-  {
-   "produto": "Fio Dental Oral-b Pro Saúde 25m Com 2 Unidades",
-   "marca": "ORAL-B",
-   "preco": 41.49,
-   "link": "https://www.panvel.com/panvel/fio-dental-oral-b-pro-saude-25m-com-2-unidades/p-106761"
-  },
-  {
-   "produto": "Fio Dental Oral-b Pro-saúde 25 Metros",
-   "marca": "ORAL-B",
-   "preco": 29.49,
-   "link": "https://www.panvel.com/panvel/fio-dental-oral-b-pro-saude-25-metros/p-569680"
-  },
-  {
-   "produto": "Fio Dental Ortodôntico Gum 22,5m 50 Unidades",
-   "marca": "GUM",
-   "preco": 36.99,
-   "link": "https://www.panvel.com/panvel/fio-dental-ortodontico-gum-225m-50-unidades/p-477380"
   },
   {
    "produto": "Fio Dental Panvel 50m",
@@ -25497,6 +25395,12 @@
    "marca": "OI WHITE",
    "preco": 159.99,
    "link": "https://www.panvel.com/panvel/fitas-de-clareamento-dental-oi-white-14-unidades/p-89238"
+  },
+  {
+   "produto": "Fixa Cal Cálcio 625mg 90 Comprimidos",
+   "marca": "FIXA CAL",
+   "preco": 39.49,
+   "link": "https://www.panvel.com/panvel/fixa-cal-calcio-625mg-90-comprimidos/p-916610"
   },
   {
    "produto": "Fixador De Dentadura Corega Po Lc Sem Sabor 3 Em 1 22g",
@@ -25827,6 +25731,12 @@
    "marca": "KIMASTER",
    "preco": 44.99,
    "link": "https://www.panvel.com/panvel/fone-de-ouvido-kimaster-c-plug-usb-c/p-97162"
+  },
+  {
+   "produto": "Forceplex Hmb Biolab 90 Comprimidos",
+   "marca": "BIOLAB",
+   "preco": 325.49,
+   "link": "https://www.panvel.com/panvel/forceplex-hmb-biolab-90-comprimidos/p-998075"
   },
   {
    "produto": "Fortalecedor De Unha Base Forte Profuse Untralnail 7ml",
@@ -26435,10 +26345,10 @@
    "link": "https://www.panvel.com/panvel/fralda-mili-baby-giga-xg-62-unidades/p-91578"
   },
   {
-   "produto": "Fralda Mili Baby Giga Xxg 58 Unidades",
+   "produto": "Fralda Mili Baby Giga Xxg 52 Unidades",
    "marca": "MILI",
    "preco": 89.99,
-   "link": "https://www.panvel.com/panvel/fralda-mili-baby-giga-xxg-58-unidades/p-91574"
+   "link": "https://www.panvel.com/panvel/fralda-mili-baby-giga-xxg-52-unidades/p-91574"
   },
   {
    "produto": "Fralda Mili Love  Care Mega G Com 48 Unidades",
@@ -26487,6 +26397,18 @@
    "marca": "PAMPERS",
    "preco": 109.99,
    "link": "https://www.panvel.com/panvel/fralda-pampers-confort-sec-bag-p-72-unidades/p-109268"
+  },
+  {
+   "produto": "Fralda Pampers Confort Sec Bag Xg 58 Unidades",
+   "marca": "PAMPERS",
+   "preco": 109.99,
+   "link": "https://www.panvel.com/panvel/fralda-pampers-confort-sec-bag-xg-58-unidades/p-119601"
+  },
+  {
+   "produto": "Fralda Pampers Confort Sec Bag Xxg 56 Unidades",
+   "marca": "PAMPERS",
+   "preco": 109.99,
+   "link": "https://www.panvel.com/panvel/fralda-pampers-confort-sec-bag-xxg-56-unidades/p-119602"
   },
   {
    "produto": "Fralda Pampers Confort Sec Bag Xxxg 44 Unidades",
@@ -26591,6 +26513,12 @@
    "link": "https://www.panvel.com/panvel/fralda-pampers-pants-ajuste-total-m-108-unidades/p-85973"
   },
   {
+   "produto": "Fralda Pampers Pants Ajuste Total Tamanho G 72 Unidades",
+   "marca": "PAMPERS",
+   "preco": 142.99,
+   "link": "https://www.panvel.com/panvel/fralda-pampers-pants-ajuste-total-tamanho-g-72-unidades/p-115482"
+  },
+  {
    "produto": "Fralda Pampers Pants Ajuste Total Tamanho M 84 Unidades",
    "marca": "PAMPERS",
    "preco": 142.99,
@@ -26601,6 +26529,12 @@
    "marca": "PAMPERS",
    "preco": 59.99,
    "link": "https://www.panvel.com/panvel/fralda-pampers-pants-ajuste-total-tamanho-xg-22-unidades/p-88201"
+  },
+  {
+   "produto": "Fralda Pampers Pants Ajuste Total Tamanho Xg 66 Unidades",
+   "marca": "PAMPERS",
+   "preco": 142.99,
+   "link": "https://www.panvel.com/panvel/fralda-pampers-pants-ajuste-total-tamanho-xg-66-unidades/p-115483"
   },
   {
    "produto": "Fralda Pampers Pants Ajuste Total Tamanho Xxg 20 Unidades",
@@ -26741,6 +26675,12 @@
    "link": "https://www.panvel.com/panvel/fralda-pampers-premium-care-m-160-unidades/p-85964"
   },
   {
+   "produto": "Fralda Pampers Premium Care Mega P Com 40 Unidades",
+   "marca": "PAMPERS",
+   "preco": 77.99,
+   "link": "https://www.panvel.com/panvel/fralda-pampers-premium-care-mega-p-com-40-unidades/p-119591"
+  },
+  {
    "produto": "Fralda Pampers Premium Care Pants G 112 Unidades",
    "marca": "PAMPERS",
    "preco": 232.99,
@@ -26775,6 +26715,12 @@
    "marca": "PAMPERS",
    "preco": 232.99,
    "link": "https://www.panvel.com/panvel/fralda-pampers-premium-care-pants-xxxg-80-unidades/p-92744"
+  },
+  {
+   "produto": "Fralda Pampers Premium Care Recém-nascido Rn Com 36 Unidades",
+   "marca": "PAMPERS",
+   "preco": 66.99,
+   "link": "https://www.panvel.com/panvel/fralda-pampers-premium-care-recem-nascido-rn-com-36-unidades/p-119597"
   },
   {
    "produto": "Fralda Pampers Premium Care Xg 120 Unidades",
@@ -27045,6 +26991,48 @@
    "marca": "TURMA DA MONICA",
    "preco": 64.99,
    "link": "https://www.panvel.com/panvel/fralda-turma-monica-baby-premium-tamanho-xxg-com-22-unidades/p-90503"
+  },
+  {
+   "produto": "Fraldas Pampers Pants Ajuste Total Tamanho Xxg 60 Unidades",
+   "marca": "PAMPERS",
+   "preco": 142.99,
+   "link": "https://www.panvel.com/panvel/fraldas-pampers-pants-ajuste-total-tamanho-xxg-60-unidades/p-115484"
+  },
+  {
+   "produto": "Fraldas Pampers Premium Care G 30 Unidades",
+   "marca": "PAMPERS",
+   "preco": 77.99,
+   "link": "https://www.panvel.com/panvel/fraldas-pampers-premium-care-g-30-unidades/p-119593"
+  },
+  {
+   "produto": "Fraldas Pampers Premium Care M 34 Unidades",
+   "marca": "PAMPERS",
+   "preco": 77.99,
+   "link": "https://www.panvel.com/panvel/fraldas-pampers-premium-care-m-34-unidades/p-119592"
+  },
+  {
+   "produto": "Fraldas Pampers Premium Care Tamanho G 68 Unidades",
+   "marca": "PAMPERS",
+   "preco": 156.99,
+   "link": "https://www.panvel.com/panvel/fraldas-pampers-premium-care-tamanho-g-68-unidades/p-116403"
+  },
+  {
+   "produto": "Fraldas Pampers Premium Care Tamanho M 80 Unidades",
+   "marca": "PAMPERS",
+   "preco": 156.99,
+   "link": "https://www.panvel.com/panvel/fraldas-pampers-premium-care-tamanho-m-80-unidades/p-116402"
+  },
+  {
+   "produto": "Fraldas Pampers Premium Care Tamanho Xg 60 Unidades",
+   "marca": "PAMPERS",
+   "preco": 156.99,
+   "link": "https://www.panvel.com/panvel/fraldas-pampers-premium-care-tamanho-xg-60-unidades/p-116404"
+  },
+  {
+   "produto": "Fraldas Pampers Premium Care Tamanho Xxg 56 Unidades",
+   "marca": "PAMPERS",
+   "preco": 156.99,
+   "link": "https://www.panvel.com/panvel/fraldas-pampers-premium-care-tamanho-xxg-56-unidades/p-116405"
   },
   {
    "produto": "Fraldas Pampers Premium Care Xg 26 Unidades",
@@ -27411,6 +27399,12 @@
    "marca": "ACNEZIL",
    "preco": 17.99,
    "link": "https://www.panvel.com/panvel/gel-antiacne-acnezil-peroxido-de-benzoila-5-20g/p-93095"
+  },
+  {
+   "produto": "Gel Antisséptico Giovanna Baby Blue 500ml",
+   "marca": "GIOVANNA BABY",
+   "preco": 27.99,
+   "link": "https://www.panvel.com/panvel/gel-antisseptico-giovanna-baby-blue-500ml/p-455060"
   },
   {
    "produto": "Gel Antisséptico Giovanna Baby Classic 500ml",
@@ -28151,10 +28145,10 @@
    "link": "https://www.panvel.com/panvel/gel-de-limpeza-facial-panvel-dermativ-acido-salicilico-03-zinco-06-110ml/p-94608"
   },
   {
-   "produto": "Gel De Limpeza Facial Panvel Dermativ Ácido Salicílico 0,3% + Zinco 0,6% 300ml",
-   "marca": "PANVEL",
+   "produto": "Gel De Limpeza Facial Principia Gl-01 200g",
+   "marca": "PRINCIPIA",
    "preco": 44.99,
-   "link": "https://www.panvel.com/panvel/gel-de-limpeza-facial-panvel-dermativ-acido-salicilico-03-zinco-06-300ml/p-102783"
+   "link": "https://www.panvel.com/panvel/gel-de-limpeza-facial-principia-gl-01-200g/p-88076"
   },
   {
    "produto": "Gel De Limpeza Facial Principia Gl-01 350g",
@@ -28163,10 +28157,28 @@
    "link": "https://www.panvel.com/panvel/gel-de-limpeza-facial-principia-gl-01-350g/p-97700"
   },
   {
+   "produto": "Gel De Limpeza Facial Principia Gl-01 500g",
+   "marca": "PRINCIPIA",
+   "preco": 69.99,
+   "link": "https://www.panvel.com/panvel/gel-de-limpeza-facial-principia-gl-01-500g/p-88075"
+  },
+  {
+   "produto": "Gel De Limpeza Facial Principia Gl-02 200g",
+   "marca": "PRINCIPIA",
+   "preco": 39.99,
+   "link": "https://www.panvel.com/panvel/gel-de-limpeza-facial-principia-gl-02-200g/p-88078"
+  },
+  {
    "produto": "Gel De Limpeza Facial Principia Gl-02 350g",
    "marca": "PRINCIPIA",
    "preco": 49.99,
    "link": "https://www.panvel.com/panvel/gel-de-limpeza-facial-principia-gl-02-350g/p-94718"
+  },
+  {
+   "produto": "Gel De Limpeza Facial Principia Gl-02 500g",
+   "marca": "PRINCIPIA",
+   "preco": 64.99,
+   "link": "https://www.panvel.com/panvel/gel-de-limpeza-facial-principia-gl-02-500g/p-88077"
   },
   {
    "produto": "Gel De Limpeza Facial Principia Gl-03 200g",
@@ -28781,6 +28793,12 @@
    "link": "https://www.panvel.com/panvel/gel-hidratante-facial-matte-sorbet-vichy-mineral-89-48h-50ml/p-91344"
   },
   {
+   "produto": "Gel Hidratante Facial Principia Gh-01 50g",
+   "marca": "PRINCIPIA",
+   "preco": 54.99,
+   "link": "https://www.panvel.com/panvel/gel-hidratante-facial-principia-gh-01-50g/p-89573"
+  },
+  {
    "produto": "Gel Hidratante Facial Skin1004 Centella Poremizing Light Gel Cream 75ml",
    "marca": "SKIN1004",
    "preco": 189.9,
@@ -29117,6 +29135,12 @@
    "link": "https://www.panvel.com/panvel/geleia-de-vaselina-panvel-100g/p-87841"
   },
   {
+   "produto": "Geleia De Vaselina Vasenol Original 100g",
+   "marca": "VASENOL",
+   "preco": 39.99,
+   "link": "https://www.panvel.com/panvel/geleia-de-vaselina-vasenol-original-100g/p-659580"
+  },
+  {
    "produto": "Geleia Esfoliante Corporal Loccitane Au Brésil Romã 200ml",
    "marca": "LOCCITANE",
    "preco": 76.99,
@@ -29193,6 +29217,12 @@
    "marca": "BOCA ROSA BEAUTY",
    "preco": 49.9,
    "link": "https://www.panvel.com/panvel/gloss-labial-boca-rosa-beauty-hidra-labios-castanho-3g/p-88120"
+  },
+  {
+   "produto": "Gloss Labial Boca Rosa Beauty Hidra Lábios Coral 3g",
+   "marca": "BOCA ROSA BEAUTY",
+   "preco": 49.9,
+   "link": "https://www.panvel.com/panvel/gloss-labial-boca-rosa-beauty-hidra-labios-coral-3g/p-88119"
   },
   {
    "produto": "Gloss Labial Boca Rosa Beauty Hidra Lábios Marrom 3g",
@@ -29681,12 +29711,6 @@
    "link": "https://www.panvel.com/panvel/glutamina-growth-250g/p-996849"
   },
   {
-   "produto": "Goma De Mascar Mentos Cool White Tutti Fresh 8,5g",
-   "marca": "MENTOS",
-   "preco": 3.99,
-   "link": "https://www.panvel.com/panvel/goma-de-mascar-mentos-cool-white-tutti-fresh-85g/p-86658"
-  },
-  {
    "produto": "Goma De Mascar Mentos Pure Fresh Melancia 56g",
    "marca": "MENTOS",
    "preco": 22.99,
@@ -29723,10 +29747,22 @@
    "link": "https://www.panvel.com/panvel/goma-de-mascar-mentos-pure-fruit-3-camadas-85g/p-434830"
   },
   {
+   "produto": "Goma De Mascar Mentos Up2u 56g",
+   "marca": "MENTOS",
+   "preco": 22.99,
+   "link": "https://www.panvel.com/panvel/goma-de-mascar-mentos-up2u-56g/p-120394"
+  },
+  {
    "produto": "Goma De Mascar Spearmint 3 Mentos 8,5g",
    "marca": "MENTOS",
    "preco": 4.73,
    "link": "https://www.panvel.com/panvel/goma-de-mascar-spearmint-3-mentos-85g/p-434930"
+  },
+  {
+   "produto": "Goma De Mascar Trident Canela",
+   "marca": "TRIDENT",
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-canela/p-356557"
   },
   {
    "produto": "Goma De Mascar Trident Fresh Intense 14 Unidades",
@@ -29735,10 +29771,46 @@
    "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-fresh-intense-14-unidades/p-487640"
   },
   {
+   "produto": "Goma De Mascar Trident Hortelã",
+   "marca": "TRIDENT",
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-hortela/p-356531"
+  },
+  {
+   "produto": "Goma De Mascar Trident Max Hortelã Fresca 16g",
+   "marca": "TRIDENT",
+   "preco": 6.49,
+   "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-max-hortela-fresca-16g/p-104719"
+  },
+  {
+   "produto": "Goma De Mascar Trident Max Menta Blueberry 16,5g",
+   "marca": "TRIDENT",
+   "preco": 6.49,
+   "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-max-menta-blueberry-165g/p-104717"
+  },
+  {
+   "produto": "Goma De Mascar Trident Melancia",
+   "marca": "TRIDENT",
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-melancia/p-942290"
+  },
+  {
    "produto": "Goma De Mascar Trident Melancia 14 Unidades",
    "marca": "TRIDENT",
    "preco": 9.49,
    "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-melancia-14-unidades/p-487620"
+  },
+  {
+   "produto": "Goma De Mascar Trident Menta",
+   "marca": "TRIDENT",
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-menta/p-356549"
+  },
+  {
+   "produto": "Goma De Mascar Trident Menta 14 Unidades",
+   "marca": "TRIDENT",
+   "preco": 9.49,
+   "link": "https://www.panvel.com/panvel/goma-de-mascar-trident-menta-14-unidades/p-120600"
   },
   {
    "produto": "Goma De Mascar Trident Tutti Fruti",
@@ -29801,6 +29873,12 @@
    "link": "https://www.panvel.com/panvel/gotas-preciosas-30ml/p-15059"
   },
   {
+   "produto": "Grampo De Cabelo Panvel Marrom Com 50 Unidades",
+   "marca": "PANVEL",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/grampo-de-cabelo-panvel-marrom-com-50-unidades/p-85501"
+  },
+  {
    "produto": "Grampo De Cabelo Ricca Nº5 Preto Caixa Pvc Com 50 Unidades",
    "marca": "RICCA",
    "preco": 12.99,
@@ -29835,12 +29913,6 @@
    "marca": "PANVEL",
    "preco": 12.99,
    "link": "https://www.panvel.com/panvel/grampos-para-cabelo-panvel-acessorios-com-50-unidades/p-113791"
-  },
-  {
-   "produto": "Granola Premium Tradicional Panvel Nutrabem 40g",
-   "marca": "PANVEL",
-   "preco": 6.99,
-   "link": "https://www.panvel.com/panvel/granola-premium-tradicional-panvel-nutrabem-40g/p-100075"
   },
   {
    "produto": "Grecin 5 Barba E Bigode Castanho Escuro",
@@ -30057,6 +30129,12 @@
    "marca": "PANVEL",
    "preco": 21.99,
    "link": "https://www.panvel.com/panvel/hidratante-baunilha-e-frutas-vermelhas-panvel-500ml/p-99322"
+  },
+  {
+   "produto": "Hidratante Bepantriz Tattoo Dexpantenol Bisnaga 20g",
+   "marca": "BEPANTRIZ",
+   "preco": 22.99,
+   "link": "https://www.panvel.com/panvel/hidratante-bepantriz-tattoo-dexpantenol-bisnaga-20g/p-114518"
   },
   {
    "produto": "Hidratante Bálsamo La Roche-posay Lipikar Baume Ap+max 75ml",
@@ -30581,12 +30659,6 @@
    "link": "https://www.panvel.com/panvel/hidratante-facial-antioxidante-sallve-pele-sensivel-35g/p-94729"
   },
   {
-   "produto": "Hidratante Facial Antissinais Panvel Faces Todos Os Tipos De Pele 5 Em 1 90g",
-   "marca": "PANVEL",
-   "preco": 29.99,
-   "link": "https://www.panvel.com/panvel/hidratante-facial-antissinais-panvel-faces-todos-os-tipos-de-pele-5-em-1-90g/p-103722"
-  },
-  {
    "produto": "Hidratante Facial Avon Renew Ácido Hialurônico 50g",
    "marca": "AVON",
    "preco": 62.99,
@@ -30639,12 +30711,6 @@
    "marca": "PANVEL",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/hidratante-facial-docile-maxmellow-panvel-50g/p-85234"
-  },
-  {
-   "produto": "Hidratante Facial Em Gel  5 Em 1 Panvel Faces Todos Os Tipos De Pele 90g",
-   "marca": "PANVEL",
-   "preco": 29.99,
-   "link": "https://www.panvel.com/panvel/hidratante-facial-em-gel-5-em-1-panvel-faces-todos-os-tipos-de-pele-90g/p-103721"
   },
   {
    "produto": "Hidratante Facial Em Gel Nivea Ultraleve 100g",
@@ -30761,24 +30827,6 @@
    "link": "https://www.panvel.com/panvel/hidratante-facial-monange-multibeneficios-fps-25-com-vitamina-c-e-niacinamida-50g/p-85474"
   },
   {
-   "produto": "Hidratante Facial Neutrogena Face Care Intensive Antissinais Fpss 22 100g",
-   "marca": "NEUTROGENA",
-   "preco": 46.99,
-   "link": "https://www.panvel.com/panvel/hidratante-facial-neutrogena-face-care-intensive-antissinais-fpss-22-100g/p-108870"
-  },
-  {
-   "produto": "Hidratante Facial Neutrogena Face Care Intensive Antissinais Reparador 100g",
-   "marca": "NEUTROGENA",
-   "preco": 46.99,
-   "link": "https://www.panvel.com/panvel/hidratante-facial-neutrogena-face-care-intensive-antissinais-reparador-100g/p-108875"
-  },
-  {
-   "produto": "Hidratante Facial Neutrogena Face Care Intensive Matte 3 Em 1 100g",
-   "marca": "NEUTROGENA",
-   "preco": 46.99,
-   "link": "https://www.panvel.com/panvel/hidratante-facial-neutrogena-face-care-intensive-matte-3-em-1-100g/p-108876"
-  },
-  {
    "produto": "Hidratante Facial Neutrogena Hydro Boost Water Gel 50g",
    "marca": "NEUTROGENA",
    "preco": 90.99,
@@ -30795,12 +30843,6 @@
    "marca": "PANVEL",
    "preco": 64.99,
    "link": "https://www.panvel.com/panvel/hidratante-facial-noturno-panvel-dermativ-retinol-30g/p-90087"
-  },
-  {
-   "produto": "Hidratante Facial Nutritivo 5 Em 1 Panvel Faces Todos Os Tipos De Pele 90g",
-   "marca": "PANVEL",
-   "preco": 29.99,
-   "link": "https://www.panvel.com/panvel/hidratante-facial-nutritivo-5-em-1-panvel-faces-todos-os-tipos-de-pele-90g/p-103720"
   },
   {
    "produto": "Hidratante Facial Ollie Glow Dourado Fps50 30ml",
@@ -30939,6 +30981,12 @@
    "marca": "CARMED",
    "preco": 24.99,
    "link": "https://www.panvel.com/panvel/hidratante-labial-carmed-coca-cola-marrom-10g/p-88559"
+  },
+  {
+   "produto": "Hidratante Labial Carmed Coca-cola Vermelho 10g",
+   "marca": "CARMED",
+   "preco": 24.99,
+   "link": "https://www.panvel.com/panvel/hidratante-labial-carmed-coca-cola-vermelho-10g/p-88562"
   },
   {
    "produto": "Hidratante Labial Carmed Fini Beijos Cor Rosa 10g",
@@ -31295,12 +31343,6 @@
    "link": "https://www.panvel.com/panvel/hidratante-monange-hidratacao-intensiva-leite-de-amendoas-pele-seca-com-acao-desodorante-400ml/p-86905"
   },
   {
-   "produto": "Hidratante Nivea Desodorante Soft Milk 200ml",
-   "marca": "NIVEA",
-   "preco": 19.99,
-   "link": "https://www.panvel.com/panvel/hidratante-nivea-desodorante-soft-milk-200ml/p-806840"
-  },
-  {
    "produto": "Hidratante Nutritivo Derma Protect Johnsons Baby 200ml",
    "marca": "JOHNSONS BABY",
    "preco": 83.99,
@@ -31323,6 +31365,12 @@
    "marca": "UREADIN",
    "preco": 79.99,
    "link": "https://www.panvel.com/panvel/hidratante-para-as-maos-isdin-ureadin-manos-plus-5225-g/p-426170"
+  },
+  {
+   "produto": "Hidratante Para Banho Nivea Milk 250ml",
+   "marca": "NIVEA",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/hidratante-para-banho-nivea-milk-250ml/p-666490"
   },
   {
    "produto": "Hidratante Para Calcanhar Tenys Pé Sabrina Sato 60g",
@@ -31383,12 +31431,6 @@
    "marca": "CICATRICURE",
    "preco": 39.99,
    "link": "https://www.panvel.com/panvel/hidratante-reparador-cicatricure-regene-plast-30g/p-87049"
-  },
-  {
-   "produto": "Hidratante Reparador Epidrat Calm B5 Pele Sensivel 20ml",
-   "marca": "MANTECORP SKINCARE",
-   "preco": 54.99,
-   "link": "https://www.panvel.com/panvel/hidratante-reparador-epidrat-calm-b5-pele-sensivel-20ml/p-106097"
   },
   {
    "produto": "Hidratante Reparador Epidrat Calm B5 Pele Sensivel 50ml",
@@ -31775,6 +31817,18 @@
    "link": "https://www.panvel.com/panvel/isotonico-rehidrat-uva-625ml/p-86340"
   },
   {
+   "produto": "Isotônico Sorox Frutas Vermelhas 550ml",
+   "marca": "SOROX",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/isotonico-sorox-frutas-vermelhas-550ml/p-87111"
+  },
+  {
+   "produto": "Isotônico Sorox Morango Com Laranja 550ml",
+   "marca": "SOROX",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/isotonico-sorox-morango-com-laranja-550ml/p-87112"
+  },
+  {
    "produto": "Isotônico Sorox Tangerina 550ml",
    "marca": "SOROX",
    "preco": 13.99,
@@ -31973,6 +32027,24 @@
    "link": "https://www.panvel.com/panvel/kit-2-passadores-presilhas-tictac-para-cabelo-panvel-24e7-preto-pu/p-87097"
   },
   {
+   "produto": "Kit 2 Prendedores De Cabelo Médio Panvel Fosco Marrom E Tartaruga",
+   "marca": "PANVEL",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/kit-2-prendedores-de-cabelo-medio-panvel-fosco-marrom-e-tartaruga/p-88699"
+  },
+  {
+   "produto": "Kit 2 Prendedores De Cabelo Médio Panvel Fosco Preto E Bege",
+   "marca": "PANVEL",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/kit-2-prendedores-de-cabelo-medio-panvel-fosco-preto-e-bege/p-88700"
+  },
+  {
+   "produto": "Kit 2 Prendedores De Cabelo Panvel Tamanho Grande",
+   "marca": "PANVEL",
+   "preco": 32.99,
+   "link": "https://www.panvel.com/panvel/kit-2-prendedores-de-cabelo-panvel-tamanho-grande/p-88702"
+  },
+  {
    "produto": "Kit 2 Prendedores Para Cabelo Panvel Milkshake Bege",
    "marca": "PANVEL",
    "preco": 14.99,
@@ -31995,6 +32067,12 @@
    "marca": "PANVEL",
    "preco": 19.99,
    "link": "https://www.panvel.com/panvel/kit-2-presilha-de-acrilico-e-metal-com-detalhe-de-limao-panvel-fresh-twist/p-84599"
+  },
+  {
+   "produto": "Kit 3 Elásticos Scrunchies Para Cabelo Panvel Terrosos",
+   "marca": "PANVEL",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/kit-3-elasticos-scrunchies-para-cabelo-panvel-terrosos/p-88698"
   },
   {
    "produto": "Kit 3 Passadores De Metal De Cabelo Panvel Shiny Dream Strass Prata",
@@ -32133,6 +32211,12 @@
    "marca": "AURA BEAUTY",
    "preco": 129.99,
    "link": "https://www.panvel.com/panvel/kit-aura-beauty-mini-afrodite-garden-body-splash-60ml-manteiga-corporal-50g/p-86732"
+  },
+  {
+   "produto": "Kit Aussie Btx Effect Shampoo 360ml + 3 Minutos Milagrosos 236ml",
+   "marca": "AUSSIE",
+   "preco": 69.99,
+   "link": "https://www.panvel.com/panvel/kit-aussie-btx-effect-shampoo-360ml-3-minutos-milagrosos-236ml/p-104819"
   },
   {
    "produto": "Kit Aussie Bye Bye Frizz Shampoo 180ml + Creme De Tratamento 3 Minutos Milagrosos 236ml",
@@ -32999,6 +33083,12 @@
    "link": "https://www.panvel.com/panvel/kit-com-4-elastico-de-cabelos-vichy-panvel-fresh-twist/p-84576"
   },
   {
+   "produto": "Kit Com Dois Passadores De Metal Panvel Dourado",
+   "marca": "PANVEL",
+   "preco": 24.99,
+   "link": "https://www.panvel.com/panvel/kit-com-dois-passadores-de-metal-panvel-dourado/p-87961"
+  },
+  {
    "produto": "Kit Complemento Alimentar Nutren Senior Baunilha 2 Unidades 740g Cada",
    "marca": "NUTREN",
    "preco": 275.99,
@@ -33051,12 +33141,6 @@
    "marca": "COLGATE",
    "preco": 42.99,
    "link": "https://www.panvel.com/panvel/kit-creme-dental-colgate-clareador-natural-extracts-carvao-ativado-4-unidades-90g-cada/p-88749"
-  },
-  {
-   "produto": "Kit Creme Dental Colgate Luminous White Brilliant Mint 3 Unidades 70g Cada + Enxaguante Bucal 250ml",
-   "marca": "COLGATE",
-   "preco": 36.99,
-   "link": "https://www.panvel.com/panvel/kit-creme-dental-colgate-luminous-white-brilliant-mint-3-unidades-70g-cada-enxaguante-bucal-250ml/p-442090"
   },
   {
    "produto": "Kit Creme Dental Colgate Luminous White Carvão Ativado 70g Com 3 Unidades",
@@ -33147,12 +33231,6 @@
    "marca": "ORAL-B",
    "preco": 19.99,
    "link": "https://www.panvel.com/panvel/kit-creme-dental-oral-b-100-3-unidades-70g-cada/p-92782"
-  },
-  {
-   "produto": "Kit Creme Dental Oral-b 3d White Branqueamento 3 Unidades 70g Cada",
-   "marca": "ORAL-B",
-   "preco": 20.49,
-   "link": "https://www.panvel.com/panvel/kit-creme-dental-oral-b-3d-white-branqueamento-3-unidades-70g-cada/p-123130"
   },
   {
    "produto": "Kit Creme Dental Oral-b 3d White Carvão 3 Unidades 70g Cada",
@@ -33461,10 +33539,34 @@
    "link": "https://www.panvel.com/panvel/kit-dove-bond-intense-repair-shampoo-350ml-condicionador-150ml/p-92720"
   },
   {
+   "produto": "Kit Dove Cachos Ativos + Biotina Expert Em Danos Shampoo 350ml + Condicionador 175ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/kit-dove-cachos-ativos-biotina-expert-em-danos-shampoo-350ml-condicionador-175ml/p-88835"
+  },
+  {
    "produto": "Kit Dove Cachos Esculturais + Ácido Linoleico Shampoo 350ml + Condicionador 150ml",
    "marca": "DOVE",
    "preco": 36.99,
    "link": "https://www.panvel.com/panvel/kit-dove-cachos-esculturais-acido-linoleico-shampoo-350ml-condicionador-150ml/p-997165"
+  },
+  {
+   "produto": "Kit Dove Hidratação Expert Em Danos Shampoo 350ml + Condicionador 175ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/kit-dove-hidratacao-expert-em-danos-shampoo-350ml-condicionador-175ml/p-88811"
+  },
+  {
+   "produto": "Kit Dove Nutrição + Tri-óleos Shampoo 350ml + Condicionador Expert Em Danos 175ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/kit-dove-nutricao-tri-oleos-shampoo-350ml-condicionador-expert-em-danos-175ml/p-88822"
+  },
+  {
+   "produto": "Kit Dove Reconstrução+aminoácido Shampoo 350ml + Condicionador 175ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/kit-dove-reconstrucao-aminoacido-shampoo-350ml-condicionador-175ml/p-88809"
   },
   {
    "produto": "Kit Dove Sabonete Em Barra Original 6 Unidades 90g Cada + Desodorante Aerosol Original 150ml",
@@ -33503,6 +33605,18 @@
    "link": "https://www.panvel.com/panvel/kit-dove-serum-hidratante-corporal-niacinamida-uniformizador-380ml-sabonete-esfoliante-corporal-beauty-scrub-roma-e-manteiga-de-karite-280g/p-800072581001"
   },
   {
+   "produto": "Kit Dove Umectação Shampoo 350ml + Condicionador 175ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/kit-dove-umectacao-shampoo-350ml-condicionador-175ml/p-88817"
+  },
+  {
+   "produto": "Kit Dove Uv Repair  Glow Ferúlico Shampoo 350ml + Condicionador 150ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/kit-dove-uv-repair-glow-ferulico-shampoo-350ml-condicionador-150ml/p-88247"
+  },
+  {
    "produto": "Kit Duo Corporal Creme Mãos 30g + Body Splash  100ml Cereja E Avelã - Presente De Natal",
    "marca": "PANVEL",
    "preco": 34.99,
@@ -33519,6 +33633,12 @@
    "marca": "ELSEVE",
    "preco": 45.99,
    "link": "https://www.panvel.com/panvel/kit-elseve-cachos-longos-dos-sonhos-shampoo-375ml-condicionador-170ml/p-102875"
+  },
+  {
+   "produto": "Kit Elseve Collagen Lifter Shampoo 385ml + Condicionador 170ml",
+   "marca": "ELSEVE",
+   "preco": 45.99,
+   "link": "https://www.panvel.com/panvel/kit-elseve-collagen-lifter-shampoo-385ml-condicionador-170ml/p-87199"
   },
   {
    "produto": "Kit Elseve Glycolic Gloss Shampoo 375ml + Condicionador 170ml",
@@ -33683,12 +33803,6 @@
    "link": "https://www.panvel.com/panvel/kit-escova-dental-curaprox-ultrasoft-5460-especial-edition-sortida-2-unidades/p-429980"
   },
   {
-   "produto": "Kit Escova Dental Curaprox Ultrasoft 5460 Sortida - 3 Unidades",
-   "marca": "CURAPROX",
-   "preco": 137.99,
-   "link": "https://www.panvel.com/panvel/kit-escova-dental-curaprox-ultrasoft-5460-sortida-3-unidades/p-429990"
-  },
-  {
    "produto": "Kit Escova Dental Elétrica Philips Colgate Series 35 2 Unidades",
    "marca": "COLGATE",
    "preco": 765.49,
@@ -33789,12 +33903,6 @@
    "marca": "ORAL-B",
    "preco": 25.49,
    "link": "https://www.panvel.com/panvel/kit-escova-dental-macia-oral-b-5-acoes-de-limpeza-advanced-2-unidades/p-704680"
-  },
-  {
-   "produto": "Kit Escova Dental Macia Oral-b Indicator Clean 2 Unidades",
-   "marca": "ORAL-B",
-   "preco": 20.9,
-   "link": "https://www.panvel.com/panvel/kit-escova-dental-macia-oral-b-indicator-clean-2-unidades/p-480870"
   },
   {
    "produto": "Kit Escova Dental Média Colgate Extra Clean - 3 Unidades",
@@ -33999,12 +34107,6 @@
    "marca": "GARNIER",
    "preco": 151.98,
    "link": "https://www.panvel.com/panvel/kit-garnier-gel-de-limpeza-antiacne-3-em-1-uniform-matte-120g-serum-facial-antiacne-uniform-matte-15ml/p-800073159001"
-  },
-  {
-   "produto": "Kit Gel De Limpeza Facial Darrow Actine 140g + 40g",
-   "marca": "DARROW",
-   "preco": 49.99,
-   "link": "https://www.panvel.com/panvel/kit-gel-de-limpeza-facial-darrow-actine-140g-40g/p-102321"
   },
   {
    "produto": "Kit Gel De Limpeza Facial Darrow Actine Oil Control 140g + 40g",
@@ -34385,6 +34487,12 @@
    "link": "https://www.panvel.com/panvel/kit-johnsons-baby-sabonete-liquido-glicerina-camomila-750ml-locao-hidratante-uso-diario-200ml-oleo-hidratante-johnsons-baby-200ml/p-800073663001"
   },
   {
+   "produto": "Kit L'oréal Paris Elseve Bond Repair Shampoo 250ml + Condicionador 200ml Grátis Pré-shampoo 7ml",
+   "marca": "ELSEVE",
+   "preco": 109.99,
+   "link": "https://www.panvel.com/panvel/kit-loreal-paris-elseve-bond-repair-shampoo-250ml-condicionador-200ml-gratis-pre-shampoo-7ml/p-88675"
+  },
+  {
    "produto": "Kit La Roche Posay Anthelios Xl Protect Protetor Solar Corporal Fps50 200ml + Protetor Facial Fps60",
    "marca": "LA ROCHE-POSAY",
    "preco": 154.99,
@@ -34419,6 +34527,18 @@
    "marca": "HIPOGLOS",
    "preco": 112.98,
    "link": "https://www.panvel.com/panvel/kit-lencos-umedecidos-johnsons-baby-recem-nascido-96-unidades-hipoglos-creme-preventivo-de-assaduras-120g/p-800073259001"
+  },
+  {
+   "produto": "Kit Lenços Umedecidos João E Maria Glicerina Com Fragrância Leve 4 Pague 3 180 Unidades",
+   "marca": "JOÃO E MARIA",
+   "preco": 41.99,
+   "link": "https://www.panvel.com/panvel/kit-lencos-umedecidos-joao-e-maria-glicerina-com-fragrancia-leve-4-pague-3-180-unidades/p-87690"
+  },
+  {
+   "produto": "Kit Lenços Umedecidos João E Maria Sem Fragrância Leve 4 Pague 3 180 Unidades",
+   "marca": "JOÃO E MARIA",
+   "preco": 41.99,
+   "link": "https://www.panvel.com/panvel/kit-lencos-umedecidos-joao-e-maria-sem-fragrancia-leve-4-pague-3-180-unidades/p-87691"
   },
   {
    "produto": "Kit Lenços Umedecidos Íntimos Feminino Panvel Essencial Com 48 Unidades",
@@ -34503,12 +34623,6 @@
    "marca": "PANVEL",
    "preco": 16.99,
    "link": "https://www.panvel.com/panvel/kit-mini-sabonetes-panvel-leite-de-cabra-18-unidades-9g-cada-presenteavel/p-87171"
-  },
-  {
-   "produto": "Kit Mini Sabonetes Panvel Leite De Cabra 18 Unidades De 90g Em Cada - Presenteável",
-   "marca": "PANVEL",
-   "preco": 33.98,
-   "link": "https://www.panvel.com/panvel/kit-mini-sabonetes-panvel-leite-de-cabra-18-unidades-de-90g-em-cada-presenteavel/p-800079794003"
   },
   {
    "produto": "Kit Mise En Scène Perfect Serum Original Shampoo 530ml + Condicionador 530ml + Máscara De Tratamento Capilar 180ml",
@@ -34739,6 +34853,12 @@
    "link": "https://www.panvel.com/panvel/kit-pantene-liso-extremo-shampoo-350ml-condicionador-175ml/p-111505"
   },
   {
+   "produto": "Kit Pantene Molecular Bond Repair Shampoo 300ml + Condicionador 150ml",
+   "marca": "PANTENE",
+   "preco": 41.99,
+   "link": "https://www.panvel.com/panvel/kit-pantene-molecular-bond-repair-shampoo-300ml-condicionador-150ml/p-87564"
+  },
+  {
    "produto": "Kit Pantene Nutrição + Hidratação Máscara De Tratamento Intensiva 270 Ml + Condicionador 400ml + Shampoo 400ml",
    "marca": "PANTENE",
    "preco": 112.97,
@@ -34749,6 +34869,12 @@
    "marca": "PANTENE",
    "preco": 41.99,
    "link": "https://www.panvel.com/panvel/kit-pantene-pro-v-brilho-extremo-shampoo-400ml-e-condicionador-175ml/p-105868"
+  },
+  {
+   "produto": "Kit Pantene Pro-v Miracles Colágeno Hidrata  Resgata Shampoo 300 Ml + Condicionador 150 Ml",
+   "marca": "PANTENE",
+   "preco": 41.99,
+   "link": "https://www.panvel.com/panvel/kit-pantene-pro-v-miracles-colageno-hidrata-resgata-shampoo-300-ml-condicionador-150-ml/p-104823"
   },
   {
    "produto": "Kit Pantene Pro-v Miracles Equilíbrio Shampoo 300ml + Condicionador 150ml",
@@ -34991,22 +35117,10 @@
    "link": "https://www.panvel.com/panvel/kit-panvel-shampoo-nutri-boost-lume-300ml-mascara-capilar-nutri-boost-lume-270g-condicionador-nutri-boost-lume-300ml/p-800077459001"
   },
   {
-   "produto": "Kit Panvel Vela Aromática Pessego E Vanilla Presente De Natal + Vela Aromática Limão Siciliano E Verbena Presente De Natal",
-   "marca": "PANVEL",
-   "preco": 59.98,
-   "link": "https://www.panvel.com/panvel/kit-panvel-vela-aromatica-pessego-e-vanilla-presente-de-natal-vela-aromatica-limao-siciliano-e-verbena-presente-de-natal/p-800079794005"
-  },
-  {
    "produto": "Kit Panvel Vert Sabonetes Em Barra Maracujá 3 Unidades 90g Lata",
    "marca": "PANVEL",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/kit-panvel-vert-sabonetes-em-barra-maracuja-3-unidades-90g-lata/p-86337"
-  },
-  {
-   "produto": "Kit Panvel Vert Sabonetes Em Barra Maracujá 6 Unidades 90g Lata",
-   "marca": "PANVEL",
-   "preco": 59.98,
-   "link": "https://www.panvel.com/panvel/kit-panvel-vert-sabonetes-em-barra-maracuja-6-unidades-90g-lata/p-800079794002"
   },
   {
    "produto": "Kit Panvel Óleo Desodorante Hidratante Corporal Ameixa E Algodão 200ml + Body Splash Desodorante Corporal Ameixa E Algodão 200ml + Loção Desodorante Hidratante Ameixa E Algodão 180g",
@@ -35339,6 +35453,12 @@
    "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-dove-pele-sensivel-6-unidades-90g-cada/p-94558"
   },
   {
+   "produto": "Kit Sabonete Em Barra Francis Brasilidades Manga Rosa 6 Unidades 80g Cada",
+   "marca": "FRANCIS",
+   "preco": 21.99,
+   "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-francis-brasilidades-manga-rosa-6-unidades-80g-cada/p-90811"
+  },
+  {
    "produto": "Kit Sabonete Em Barra Francis Brasilidades Água De Coco 6 Unidades 80g Cada",
    "marca": "FRANCIS",
    "preco": 21.99,
@@ -35355,6 +35475,18 @@
    "marca": "GIORNO BAGNO",
    "preco": 61.99,
    "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-giorno-bagno-lavanda-e-vanilla-3-unidades-100g/p-100597"
+  },
+  {
+   "produto": "Kit Sabonete Em Barra Giovanna Baby Blue 6 Unidades 90g Cada",
+   "marca": "GIOVANNA BABY",
+   "preco": 24.49,
+   "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-giovanna-baby-blue-6-unidades-90g-cada/p-85769"
+  },
+  {
+   "produto": "Kit Sabonete Em Barra Giovanna Baby Classic 6 Unidades 90g Cada",
+   "marca": "GIOVANNA BABY",
+   "preco": 24.49,
+   "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-giovanna-baby-classic-6-unidades-90g-cada/p-85770"
   },
   {
    "produto": "Kit Sabonete Em Barra Hidratante Leite Promo Nivea 85g Com 6 Unidades Cada",
@@ -35385,6 +35517,12 @@
    "marca": "LUX",
    "preco": 16.99,
    "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-lux-botanicals-rosas-francesas-6-unidades-85g/p-90567"
+  },
+  {
+   "produto": "Kit Sabonete Em Barra Nivea Creme Care Promo 6 Unidades 90g Cada",
+   "marca": "NIVEA",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-nivea-creme-care-promo-6-unidades-90g-cada/p-115454"
   },
   {
    "produto": "Kit Sabonete Em Barra Nivea Pure Milk Sensitive Promo 6 Unidades 90g Cada",
@@ -35471,12 +35609,6 @@
    "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-rexona-antibacterial-fresh-6-unidades-84g-cada/p-114288"
   },
   {
-   "produto": "Kit Sabonete Em Barra Rexona Antibacterial Limpeza Profunda 6 Unidades - 84g Cada",
-   "marca": "REXONA",
-   "preco": 19.99,
-   "link": "https://www.panvel.com/panvel/kit-sabonete-em-barra-rexona-antibacterial-limpeza-profunda-6-unidades-84g-cada/p-102021"
-  },
-  {
    "produto": "Kit Sabonete Em Barra Vegetal Nivea Nutrição Da Natureza Manteiga De Karité E Lima 6 Unidades De 80g",
    "marca": "NIVEA",
    "preco": 29.99,
@@ -35549,6 +35681,18 @@
    "link": "https://www.panvel.com/panvel/kit-sabonete-phebo-amarelo-8-unidades-com-90g-cada/p-93690"
   },
   {
+   "produto": "Kit Sabonete Íntimo Dermacyd Delicata 24h 200ml + 100ml - Portinari",
+   "marca": "DERMACYD",
+   "preco": 43.99,
+   "link": "https://www.panvel.com/panvel/kit-sabonete-intimo-dermacyd-delicata-24h-200ml-100ml-portinari/p-666930"
+  },
+  {
+   "produto": "Kit Sabonete Íntimo Dermacyd Femina 24h 200ml + 100ml - Portinari",
+   "marca": "DERMACYD",
+   "preco": 43.99,
+   "link": "https://www.panvel.com/panvel/kit-sabonete-intimo-dermacyd-femina-24h-200ml-100ml-portinari/p-666910"
+  },
+  {
    "produto": "Kit Sabonete Íntimo Panvel Essencial Delicada 200ml Com Duas Unidades",
    "marca": "PANVEL",
    "preco": 22.99,
@@ -35585,12 +35729,6 @@
    "link": "https://www.panvel.com/panvel/kit-sabonetes-panvel-roma-e-cereja-3-unidades-de-80g-cada/p-88916"
   },
   {
-   "produto": "Kit Sabonetes Romã E Cereja 3 Unidades De 80g Cada + Sabonetes Limão Siciliano E Arruda 3 Unidades De 80g Cada",
-   "marca": "PANVEL",
-   "preco": 39.98,
-   "link": "https://www.panvel.com/panvel/kit-sabonetes-roma-e-cereja-3-unidades-de-80g-cada-sabonetes-limao-siciliano-e-arruda-3-unidades-de-80g-cada/p-800079794001"
-  },
-  {
    "produto": "Kit Seda By Niina Secrets Colágeno + Vitamina C Shampoo 300ml + Condicionador 190ml",
    "marca": "SEDA",
    "preco": 25.99,
@@ -35619,6 +35757,18 @@
    "marca": "SEDA",
    "preco": 25.99,
    "link": "https://www.panvel.com/panvel/kit-seda-luminous-uv-shampoo-300ml-condicionador-glycol-com-vita-c-complex-190ml/p-92628"
+  },
+  {
+   "produto": "Kit Seda Mega Crescimento Shampoo 300ml + Condicionador 190ml",
+   "marca": "SEDA",
+   "preco": 25.99,
+   "link": "https://www.panvel.com/panvel/kit-seda-mega-crescimento-shampoo-300ml-condicionador-190ml/p-85281"
+  },
+  {
+   "produto": "Kit Seda Toque De Seda Shampoo 300ml + Condicionador 190ml",
+   "marca": "SEDA",
+   "preco": 25.99,
+   "link": "https://www.panvel.com/panvel/kit-seda-toque-de-seda-shampoo-300ml-condicionador-190ml/p-89519"
   },
   {
    "produto": "Kit Sensodyne Creme Dental Repair  Protect 100g Com 2 Unidades",
@@ -35765,12 +35915,6 @@
    "link": "https://www.panvel.com/panvel/kit-tio-nacho-antigrisalho-shampoo-415ml-condicionador-200ml/p-87085"
   },
   {
-   "produto": "Kit Vela Panvel Vanilla & Musk 90g 2 Unidades - Presenteável",
-   "marca": "PANVEL",
-   "preco": 79.98,
-   "link": "https://www.panvel.com/panvel/kit-vela-panvel-vanilla-e-musk-90g-2-unidades-presenteavel/p-800079794004"
-  },
-  {
    "produto": "Kit Viagem Bluem Escova Dental + Creme Dental 15ml",
    "marca": "BLUEM",
    "preco": 89.9,
@@ -35817,12 +35961,6 @@
    "marca": "PANVEL",
    "preco": 31.99,
    "link": "https://www.panvel.com/panvel/kit-viagem-panvel-acessorios-com-3-frascos-e-necessaire/p-693370"
-  },
-  {
-   "produto": "Kit Viagem Panvel Oral Gel Dental 50g + Escova Dental + Enxaguante Bucal 60ml + Fio Dental 25m",
-   "marca": "PANVEL",
-   "preco": 29.99,
-   "link": "https://www.panvel.com/panvel/kit-viagem-panvel-oral-gel-dental-50g-escova-dental-enxaguante-bucal-60ml-fio-dental-25m/p-101437"
   },
   {
    "produto": "Kit Viagem Ricca 3 Frascos Coloridos 100ml",
@@ -35987,12 +36125,6 @@
    "link": "https://www.panvel.com/panvel/lavitan-mais-cafe-chocolate-220g/p-997175"
   },
   {
-   "produto": "Lavitan Omega 3 1000mg Com 60 Cápsulas",
-   "marca": "LAVITAN",
-   "preco": 58.49,
-   "link": "https://www.panvel.com/panvel/lavitan-omega-3-1000mg-com-60-capsulas/p-99595"
-  },
-  {
    "produto": "Lavitan Primula Femme 60 Cápsulas Gelatinosas",
    "marca": "LAVITAN",
    "preco": 54.99,
@@ -36009,12 +36141,6 @@
    "marca": "LAVITAN",
    "preco": 115.49,
    "link": "https://www.panvel.com/panvel/lavitan-omega-3-com-120-capsulas-gelatinosas/p-863780"
-  },
-  {
-   "produto": "Laxante Fitoterápico Naturetti 16 Cápsulas",
-   "marca": "NATURETTI",
-   "preco": 75.04,
-   "link": "https://www.panvel.com/panvel/laxante-fitoterapico-naturetti-16-capsulas/p-190896"
   },
   {
    "produto": "Leave In Capilar Dove Nutrição + Tri-óleos 110ml",
@@ -36081,6 +36207,12 @@
    "marca": "CADIVEU",
    "preco": 78.99,
    "link": "https://www.panvel.com/panvel/leave-in-cadiveu-essentials-maxi-ondas-200ml/p-96773"
+  },
+  {
+   "produto": "Leave-in Capilar Amend Essencial Seca Sem Frizz 180ml",
+   "marca": "AMEND",
+   "preco": 53.99,
+   "link": "https://www.panvel.com/panvel/leave-in-capilar-amend-essencial-seca-sem-frizz-180ml/p-89521"
   },
   {
    "produto": "Leave-in Capilar Cadiveu Essentials Glamour Fluído Precioso 200ml",
@@ -36167,6 +36299,12 @@
    "link": "https://www.panvel.com/panvel/leave-in-e-serum-capilar-seda-toque-de-seda-100ml/p-90016"
   },
   {
+   "produto": "Leave-in E Óleo Finalizador Capilar Pantene Pro-v Miracles Queratina 95ml",
+   "marca": "PANTENE",
+   "preco": 52.99,
+   "link": "https://www.panvel.com/panvel/leave-in-e-oleo-finalizador-capilar-pantene-pro-v-miracles-queratina-95ml/p-94398"
+  },
+  {
    "produto": "Leave-in Eudora Siàge Resgate Imediato 100ml",
    "marca": "EUDORA SIAGE",
    "preco": 69.99,
@@ -36183,12 +36321,6 @@
    "marca": "OLLIE",
    "preco": 108.99,
    "link": "https://www.panvel.com/panvel/leave-in-ollie-protetor-capilar-spray-100ml/p-996803"
-  },
-  {
-   "produto": "Leave-in Pantene Diamond Glow 60ml",
-   "marca": "PANTENE",
-   "preco": 52.99,
-   "link": "https://www.panvel.com/panvel/leave-in-pantene-diamond-glow-60ml/p-997486"
   },
   {
    "produto": "Leave-in Protetor Térmico Panvel Beach Hair 120ml",
@@ -36479,6 +36611,12 @@
    "link": "https://www.panvel.com/panvel/lencos-huggies-hidratacao-e-nutricao-contra-assaduras-48-unidades/p-570790"
   },
   {
+   "produto": "Lenços Umedecido Íntimo Intimus Defesas Naturais Com 16 Unidades",
+   "marca": "INTIMUS",
+   "preco": 11.99,
+   "link": "https://www.panvel.com/panvel/lencos-umedecido-intimo-intimus-defesas-naturais-com-16-unidades/p-929570"
+  },
+  {
    "produto": "Lenços Umedecidos Bepantol Baby Leve 96 Pague 80 Unidades",
    "marca": "BEPANTOL",
    "preco": 28.99,
@@ -36509,6 +36647,12 @@
    "link": "https://www.panvel.com/panvel/lencos-umedecidos-hipoalergenicos-bepantol-baby-com-48-unidades/p-110139"
   },
   {
+   "produto": "Lenços Umedecidos Huggies Hidratação E Nutrição Contra Assaduras Leve 4 Pague 3 - 192 Unidades",
+   "marca": "HUGGIES",
+   "preco": 49.99,
+   "link": "https://www.panvel.com/panvel/lencos-umedecidos-huggies-hidratacao-e-nutricao-contra-assaduras-leve-4-pague-3-192-unidades/p-116050"
+  },
+  {
    "produto": "Lenços Umedecidos Huggies Higiene Superior Limpa 2x Mais Leve 4 Pague 3 - 192 Unidades",
    "marca": "HUGGIES",
    "preco": 49.99,
@@ -36533,10 +36677,22 @@
    "link": "https://www.panvel.com/panvel/lencos-umedecidos-huggies-recem-nascido-sem-fragrancia-48-unidades/p-647880"
   },
   {
+   "produto": "Lenços Umedecidos Huggies Recém-nascido Sem Fragrância Leve 4 Pague 3 - 192 Unidades",
+   "marca": "HUGGIES",
+   "preco": 49.99,
+   "link": "https://www.panvel.com/panvel/lencos-umedecidos-huggies-recem-nascido-sem-fragrancia-leve-4-pague-3-192-unidades/p-119352"
+  },
+  {
    "produto": "Lenços Umedecidos Huggies Rosto E Corpo Hipoalergênico 48 Unidades",
    "marca": "HUGGIES",
    "preco": 14.99,
    "link": "https://www.panvel.com/panvel/lencos-umedecidos-huggies-rosto-e-corpo-hipoalergenico-48-unidades/p-805540"
+  },
+  {
+   "produto": "Lenços Umedecidos Huggies Rosto E Corpo Limpeza Leve 4 Pague 3 - 192 Unidades",
+   "marca": "HUGGIES",
+   "preco": 40.99,
+   "link": "https://www.panvel.com/panvel/lencos-umedecidos-huggies-rosto-e-corpo-limpeza-leve-4-pague-3-192-unidades/p-119353"
   },
   {
    "produto": "Lenços Umedecidos Johnson's Baby Limpeza E Suavidade Com 44 Unidades",
@@ -36857,6 +37013,18 @@
    "link": "https://www.panvel.com/panvel/lip-oil-bauny-avela-6g/p-87266"
   },
   {
+   "produto": "Lip Oil Bauny Cereja 6g",
+   "marca": "BAUNY",
+   "preco": 32.99,
+   "link": "https://www.panvel.com/panvel/lip-oil-bauny-cereja-6g/p-87267"
+  },
+  {
+   "produto": "Lip Oil Labial Ruby Rose Natalia Beauty Flowing 4ml",
+   "marca": "RUBY ROSE",
+   "preco": 23.49,
+   "link": "https://www.panvel.com/panvel/lip-oil-labial-ruby-rose-natalia-beauty-flowing-4ml/p-87916"
+  },
+  {
    "produto": "Lip Oil Oceane Blossom",
    "marca": "OCEANE",
    "preco": 66.99,
@@ -37161,12 +37329,6 @@
    "marca": "RASKALO",
    "preco": 0.49,
    "link": "https://www.panvel.com/panvel/lixa-para-unhas-raskalo-r-b1/p-127191"
-  },
-  {
-   "produto": "Lixa Polidora Em Bloco Panvel Acessórios",
-   "marca": "PANVEL",
-   "preco": 11.99,
-   "link": "https://www.panvel.com/panvel/lixa-polidora-em-bloco-panvel-acessorios/p-468450"
   },
   {
    "produto": "Lixa Polidora Panvel",
@@ -38115,12 +38277,6 @@
    "marca": "NIVEA",
    "preco": 31.99,
    "link": "https://www.panvel.com/panvel/locao-hidratante-nivea-firmador-q10-vitamina-c-todos-os-tipos-de-pele-200ml/p-805630"
-  },
-  {
-   "produto": "Loção Hidratante Nivea Firmador Q10 + Vitamina C Todos Os Tipos De Pele 400ml",
-   "marca": "NIVEA",
-   "preco": 49.99,
-   "link": "https://www.panvel.com/panvel/locao-hidratante-nivea-firmador-q10-vitamina-c-todos-os-tipos-de-pele-400ml/p-706260"
   },
   {
    "produto": "Loção Hidratante Nivea Lotion Express 200ml",
@@ -39311,6 +39467,12 @@
    "link": "https://www.panvel.com/panvel/mascara-de-cilios-oceane-drama-lash-edition/p-97648"
   },
   {
+   "produto": "Mascara De Cilios Oceane Long Lash Edition",
+   "marca": "OCEANE",
+   "preco": 79.99,
+   "link": "https://www.panvel.com/panvel/mascara-de-cilios-oceane-long-lash-edition/p-97649"
+  },
+  {
    "produto": "Mascara De Cilios Payot 5 Em 1 Volume 5ml",
    "marca": "PAYOT",
    "preco": 65.99,
@@ -39623,10 +39785,16 @@
    "link": "https://www.panvel.com/panvel/melatonina-dr-good-fini-morango-120-unidades/p-997671"
   },
   {
-   "produto": "Melatonina Essential Nutrition  Melatonin Duo Menta 120 Comprimidos",
-   "marca": "ESSENTIAL NUTRITION",
-   "preco": 77.99,
-   "link": "https://www.panvel.com/panvel/melatonina-essential-nutrition-melatonin-duo-menta-120-comprimidos/p-96637"
+   "produto": "Melatonina Equaliv 0,21mg 120 Comprimidos Sublinguais",
+   "marca": "EQUALIV",
+   "preco": 55.99,
+   "link": "https://www.panvel.com/panvel/melatonina-equaliv-021mg-120-comprimidos-sublinguais/p-105572"
+  },
+  {
+   "produto": "Melatonina Equaliv 210mcg 30ml",
+   "marca": "EQUALIV",
+   "preco": 55.99,
+   "link": "https://www.panvel.com/panvel/melatonina-equaliv-210mcg-30ml/p-105573"
   },
   {
    "produto": "Melatonina Essential Nutrition Duo Harmony 120 Cápsulas",
@@ -39665,12 +39833,6 @@
    "link": "https://www.panvel.com/panvel/melatonina-lavitan-morango-90-comprimidos/p-997669"
   },
   {
-   "produto": "Melatonina Maracugina Me Maracujá 30ml",
-   "marca": "MARACUGINA",
-   "preco": 35.3,
-   "link": "https://www.panvel.com/panvel/melatonina-maracugina-me-maracuja-30ml/p-100123"
-  },
-  {
    "produto": "Melatonina Maracuja Panvel Vita 0,21mg 20ml",
    "marca": "PANVEL",
    "preco": 29.99,
@@ -39687,6 +39849,12 @@
    "marca": "NEO QUIMICA",
    "preco": 106.38,
    "link": "https://www.panvel.com/panvel/melatonina-neo-quimica-maracuja-30ml/p-98992"
+  },
+  {
+   "produto": "Melatonina Panvel Vita 0,21mg 20ml",
+   "marca": "PANVEL",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/melatonina-panvel-vita-021mg-20ml/p-105576"
   },
   {
    "produto": "Melatonina Spray Catarinense Maracujá 20ml",
@@ -39723,6 +39891,12 @@
    "marca": "PANVEL",
    "preco": 7.99,
    "link": "https://www.panvel.com/panvel/milho-mostarda-e-mel-panvel-nutrabem-25g/p-105178"
+  },
+  {
+   "produto": "Milho Torrado Panvel Nutrabem 25g",
+   "marca": "PANVEL",
+   "preco": 6.99,
+   "link": "https://www.panvel.com/panvel/milho-torrado-panvel-nutrabem-25g/p-105816"
   },
   {
    "produto": "Mini Demaquilante Bifásico Panvel Faces Todos Os Tipos De Pele 60ml",
@@ -39843,6 +40017,12 @@
    "marca": "GAMA ITALY",
    "preco": 139.99,
    "link": "https://www.panvel.com/panvel/modelador-de-cabelo-gama-spirale-lichia-bivolt/p-86239"
+  },
+  {
+   "produto": "Modelador De Cachos Gelatina Curl Balance Panvel Lume 270g",
+   "marca": "PANVEL",
+   "preco": 32.99,
+   "link": "https://www.panvel.com/panvel/modelador-de-cachos-gelatina-curl-balance-panvel-lume-270g/p-88273"
   },
   {
    "produto": "Modelador De Cílios Panvel Make Up",
@@ -40097,16 +40277,22 @@
    "link": "https://www.panvel.com/panvel/multivitaminico-femibion-3-para-amamentacao-28-comprimidos-e-28-capsulas/p-105403"
   },
   {
-   "produto": "Multivitamínico Lavitan 50+ Com 60 Comprimidos",
+   "produto": "Multivitamínico Lavitan Az Mulher Com 60 Comprimidos",
    "marca": "LAVITAN",
-   "preco": 35.49,
-   "link": "https://www.panvel.com/panvel/multivitaminico-lavitan-50-com-60-comprimidos/p-99594"
+   "preco": 28.99,
+   "link": "https://www.panvel.com/panvel/multivitaminico-lavitan-az-mulher-com-60-comprimidos/p-666110"
   },
   {
-   "produto": "Multivitamínico Lavitan 50+ Mulher Com 60 Comprimidos",
+   "produto": "Multivitamínico Lavitan Az Mulher Com 90 Comprimidos",
    "marca": "LAVITAN",
-   "preco": 35.99,
-   "link": "https://www.panvel.com/panvel/multivitaminico-lavitan-50-mulher-com-60-comprimidos/p-99596"
+   "preco": 48.49,
+   "link": "https://www.panvel.com/panvel/multivitaminico-lavitan-az-mulher-com-90-comprimidos/p-804830"
+  },
+  {
+   "produto": "Multivitamínico Lavitan Az Original Com 60 Comprimidos",
+   "marca": "LAVITAN",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/multivitaminico-lavitan-az-original-com-60-comprimidos/p-666080"
   },
   {
    "produto": "Multivitamínico Lavitan Az Original Com 90 Comprimidos",
@@ -40307,6 +40493,12 @@
    "link": "https://www.panvel.com/panvel/mascara-borbulhante-ricca-para-desintoxicar-a-pele-1-unidade/p-883810"
   },
   {
+   "produto": "Máscara Capilar Amend Essencial Acidificante 250g",
+   "marca": "AMEND",
+   "preco": 53.99,
+   "link": "https://www.panvel.com/panvel/mascara-capilar-amend-essencial-acidificante-250g/p-87109"
+  },
+  {
    "produto": "Máscara Capilar Amend Essencial Teia Nutritiva 250g",
    "marca": "AMEND",
    "preco": 64.9,
@@ -40383,6 +40575,12 @@
    "marca": "DOVE",
    "preco": 35.99,
    "link": "https://www.panvel.com/panvel/mascara-capilar-dove-umectacao-coco-antioxi-500g/p-103607"
+  },
+  {
+   "produto": "Máscara Capilar Dove Uv Repair  Glow Ferúlico 250g",
+   "marca": "DOVE",
+   "preco": 42.99,
+   "link": "https://www.panvel.com/panvel/mascara-capilar-dove-uv-repair-glow-ferulico-250g/p-88248"
   },
   {
    "produto": "Máscara Capilar Elizavecca Cer-100 Revestimento De Colágeno Com Injeção De Proteína E Íons 50ml",
@@ -40877,6 +41075,12 @@
    "link": "https://www.panvel.com/panvel/mascara-de-cilios-wow-panvel-make-up-marrom-6g/p-94740"
   },
   {
+   "produto": "Máscara De Hidrogel Para Olhos Panvel Faces 3 Pares",
+   "marca": "PANVEL",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/mascara-de-hidrogel-para-olhos-panvel-faces-3-pares/p-89075"
+  },
+  {
    "produto": "Máscara De Sobrancelhas Brow Power Cor Claro Panvel Make Up 4g",
    "marca": "PANVEL",
    "preco": 34.99,
@@ -40991,10 +41195,22 @@
    "link": "https://www.panvel.com/panvel/mascara-de-tratamento-cadiveu-essentials-quartzo-shine-by-boca-rosa-200ml/p-104557"
   },
   {
+   "produto": "Máscara De Tratamento Capilar 10 Em 1 Dove Bond Repair + Peptídeo Expert Em Danos 250g",
+   "marca": "DOVE",
+   "preco": 42.99,
+   "link": "https://www.panvel.com/panvel/mascara-de-tratamento-capilar-10-em-1-dove-bond-repair-peptideo-expert-em-danos-250g/p-94523"
+  },
+  {
    "produto": "Máscara De Tratamento Capilar 10 Em 1 Dove Reconstrução + Aminoácido Expert Em Danos 270g",
    "marca": "DOVE",
    "preco": 39.99,
    "link": "https://www.panvel.com/panvel/mascara-de-tratamento-capilar-10-em-1-dove-reconstrucao-aminoacido-expert-em-danos-270g/p-95882"
+  },
+  {
+   "produto": "Máscara De Tratamento Capilar 10 Em 1 Dove Reconstrução + Aminoácido Expert Em Danos 320g",
+   "marca": "DOVE",
+   "preco": 27.99,
+   "link": "https://www.panvel.com/panvel/mascara-de-tratamento-capilar-10-em-1-dove-reconstrucao-aminoacido-expert-em-danos-320g/p-85746"
   },
   {
    "produto": "Máscara De Tratamento Capilar 2 Em 1 Dove Cachos Ativos + Biotina Expert Em Danos 500g",
@@ -41135,6 +41351,12 @@
    "link": "https://www.panvel.com/panvel/mascara-de-tratamento-capilar-ox-peptideos-500g/p-89824"
   },
   {
+   "produto": "Máscara De Tratamento Capilar Pantene Molecular Bond Repair 270ml",
+   "marca": "PANTENE",
+   "preco": 42.99,
+   "link": "https://www.panvel.com/panvel/mascara-de-tratamento-capilar-pantene-molecular-bond-repair-270ml/p-87561"
+  },
+  {
    "produto": "Máscara De Tratamento Capilar Seda Babosa-prebiotic 300g",
    "marca": "SEDA",
    "preco": 22.99,
@@ -41175,6 +41397,12 @@
    "marca": "TRESEMME",
    "preco": 28.99,
    "link": "https://www.panvel.com/panvel/mascara-de-tratamento-capilar-tresemme-blindagem-antiumidade-400g/p-90643"
+  },
+  {
+   "produto": "Máscara De Tratamento Elseve Collagen Lifter 300g",
+   "marca": "ELSEVE",
+   "preco": 46.99,
+   "link": "https://www.panvel.com/panvel/mascara-de-tratamento-elseve-collagen-lifter-300g/p-87197"
   },
   {
    "produto": "Máscara De Tratamento Eudora Siàge  Nutri Rose 250g",
@@ -41339,6 +41567,12 @@
    "link": "https://www.panvel.com/panvel/mascara-descartavel-panvel-50-unidades/p-92533"
   },
   {
+   "produto": "Máscara Disciplinante Lola Cosmetics Xapadinha 450g",
+   "marca": "LOLA COSMETICS",
+   "preco": 69.99,
+   "link": "https://www.panvel.com/panvel/mascara-disciplinante-lola-cosmetics-xapadinha-450g/p-94123"
+  },
+  {
    "produto": "Máscara Dr Scholls Para Pés Cansados Com Aquecimento 1 Par 44ml",
    "marca": "DR. SCHOLLS",
    "preco": 54.99,
@@ -41373,6 +41607,18 @@
    "marca": "BIODANCE",
    "preco": 59.99,
    "link": "https://www.panvel.com/panvel/mascara-facial-biodance-rejuvenating-caviar-pdrn-34g/p-997631"
+  },
+  {
+   "produto": "Máscara Facial Hidrogel Vitamina B3 Panvel Faces 1 Unidade",
+   "marca": "PANVEL",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/mascara-facial-hidrogel-vitamina-b3-panvel-faces-1-unidade/p-88928"
+  },
+  {
+   "produto": "Máscara Facial Hidrogel Vitamina E Panvel Faces 1 Unidade",
+   "marca": "PANVEL",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/mascara-facial-hidrogel-vitamina-e-panvel-faces-1-unidade/p-88926"
   },
   {
    "produto": "Máscara Facial Isdin Acniben Purificante Antioleosidade 75ml",
@@ -41415,6 +41661,12 @@
    "marca": "SKIN1004",
    "preco": 199.9,
    "link": "https://www.panvel.com/panvel/mascara-facial-skin1004-centella-poremizing-quick-clay-stick-mask-27g/p-87179"
+  },
+  {
+   "produto": "Máscara Fortificante Lola Cosmetics Rapunzel 450g",
+   "marca": "LOLA COSMETICS",
+   "preco": 72.99,
+   "link": "https://www.panvel.com/panvel/mascara-fortificante-lola-cosmetics-rapunzel-450g/p-94120"
   },
   {
    "produto": "Máscara Infantil Inalador Omron Ne-c803",
@@ -41529,6 +41781,12 @@
    "marca": "EQUALIV",
    "preco": 103.99,
    "link": "https://www.panvel.com/panvel/nac-acetilcisteina-equaliv-600mg-60-capsulas/p-85567"
+  },
+  {
+   "produto": "Nan Althéra Lata 400g",
+   "marca": "NAN",
+   "preco": 128.99,
+   "link": "https://www.panvel.com/panvel/nan-althera-lata-400g/p-998216"
   },
   {
    "produto": "Nebulizador De Ar Comprimido G-tech Modelo Compact Dc1",
@@ -41925,12 +42183,6 @@
    "marca": "MUSTELA",
    "preco": 139.99,
    "link": "https://www.panvel.com/panvel/oleo-preventivo-de-estrias-mustela-maternite-105ml/p-808090"
-  },
-  {
-   "produto": "Oleo Secante Impala Melaleuca Ação Antisseptica",
-   "marca": "IMPALA",
-   "preco": 8.99,
-   "link": "https://www.panvel.com/panvel/oleo-secante-impala-melaleuca-acao-antisseptica/p-436330"
   },
   {
    "produto": "Oleo Secante Risque Care Express 8ml",
@@ -42689,6 +42941,12 @@
    "link": "https://www.panvel.com/panvel/papuless-gel-25g/p-440220"
   },
   {
+   "produto": "Par De Luvas Esfoliantes Panvel Acessórios Sortidos",
+   "marca": "PANVEL",
+   "preco": 19.99,
+   "link": "https://www.panvel.com/panvel/par-de-luvas-esfoliantes-panvel-acessorios-sortidos/p-118416"
+  },
+  {
    "produto": "Pasalix Pi 500mg 60 Comprimidos Revestidos",
    "marca": "PASALIX",
    "preco": 171.14,
@@ -42765,12 +43023,6 @@
    "marca": "ORAL-B",
    "preco": 11.49,
    "link": "https://www.panvel.com/panvel/pasta-de-dente-oral-b-3d-white-com-carvao-1-unidade-53-ml/p-94574"
-  },
-  {
-   "produto": "Pasta De Dente Oral-b 3d White Perfection 1 Unidade 102 G",
-   "marca": "ORAL-B",
-   "preco": 15.99,
-   "link": "https://www.panvel.com/panvel/pasta-de-dente-oral-b-3d-white-perfection-1-unidade-102-g/p-480900"
   },
   {
    "produto": "Pasta De Dente Oral-b Detox Proteção Completa 102g, 1 Unidade",
@@ -43131,6 +43383,12 @@
    "marca": "PANVEL",
    "preco": 19.99,
    "link": "https://www.panvel.com/panvel/pente-amarelo-sem-cabo-panvel-acessorios-colecao-neon-tropical/p-959650"
+  },
+  {
+   "produto": "Pente De Cabelo Ionizado Glitter Com Dentes Médios Panvel",
+   "marca": "PANVEL",
+   "preco": 7.99,
+   "link": "https://www.panvel.com/panvel/pente-de-cabelo-ionizado-glitter-com-dentes-medios-panvel/p-88760"
   },
   {
    "produto": "Pente Fino De Aço Removedor De Lêndeas E Piolho Panvel",
@@ -43595,6 +43853,18 @@
    "link": "https://www.panvel.com/panvel/pincel-ricca-rose-gold-para-po/p-113876"
   },
   {
+   "produto": "Pinça Panvel Acessórios Ponta Inclinada",
+   "marca": "PANVEL",
+   "preco": 8.99,
+   "link": "https://www.panvel.com/panvel/pinca-panvel-acessorios-ponta-inclinada/p-682220"
+  },
+  {
+   "produto": "Pinça Panvel Acessórios Ponta Reta",
+   "marca": "PANVEL",
+   "preco": 8.99,
+   "link": "https://www.panvel.com/panvel/pinca-panvel-acessorios-ponta-reta/p-682210"
+  },
+  {
    "produto": "Pinça Para Cílios Postiços That Girl 1 Unidade",
    "marca": "THAT GIRL",
    "preco": 29.99,
@@ -43607,22 +43877,22 @@
    "link": "https://www.panvel.com/panvel/pinca-para-sobrancelhas-ponta-fina-e-ponta-chanfrada-panvel-fresh-twist-2-unidades/p-84562"
   },
   {
+   "produto": "Pinça Ponta Diagonal Dourada Profissional Panvel Acessórios",
+   "marca": "PANVEL",
+   "preco": 16.99,
+   "link": "https://www.panvel.com/panvel/pinca-ponta-diagonal-dourada-profissional-panvel-acessorios/p-104384"
+  },
+  {
    "produto": "Pinça Ponta Reta 2 Unidades Panvel Acessórios",
    "marca": "PANVEL",
    "preco": 4.99,
    "link": "https://www.panvel.com/panvel/pinca-ponta-reta-2-unidades-panvel-acessorios/p-107157"
   },
   {
-   "produto": "Pipoca Artesanal Mais Pura Cacau Original 50g",
-   "marca": "MAIS PURA",
-   "preco": 13.99,
-   "link": "https://www.panvel.com/panvel/pipoca-artesanal-mais-pura-cacau-original-50g/p-100854"
-  },
-  {
-   "produto": "Pipoca Artesanal Mais Pura Caramelo  Coco 50g",
-   "marca": "MAIS PURA",
-   "preco": 13.99,
-   "link": "https://www.panvel.com/panvel/pipoca-artesanal-mais-pura-caramelo-coco-50g/p-100856"
+   "produto": "Pinça Ponta Reta Dourada Profissional Panvel Acessórios",
+   "marca": "PANVEL",
+   "preco": 16.99,
+   "link": "https://www.panvel.com/panvel/pinca-ponta-reta-dourada-profissional-panvel-acessorios/p-104383"
   },
   {
    "produto": "Pipoca Artesanal Mais Pura Caramelo  Flor-de-sal 50g",
@@ -44261,6 +44531,12 @@
    "link": "https://www.panvel.com/panvel/prendedor-de-chupeta-estampa-bolinhas-panvel-baby/p-99030"
   },
   {
+   "produto": "Prendedor Flat De Cabelo Plastico Panvel Tartaruga",
+   "marca": "PANVEL",
+   "preco": 19.99,
+   "link": "https://www.panvel.com/panvel/prendedor-flat-de-cabelo-plastico-panvel-tartaruga/p-85734"
+  },
+  {
    "produto": "Prendedor Grande Para Cabelo Plastico Panvel Milkshake Cereja",
    "marca": "PANVEL",
    "preco": 29.99,
@@ -44867,12 +45143,6 @@
    "link": "https://www.panvel.com/panvel/prosso-d-km-1000ui-com-30-comprimidos/p-99827"
   },
   {
-   "produto": "Prosso D+ Km 2000ui Com 30 Comprimidos",
-   "marca": "PROSSO",
-   "preco": 164.99,
-   "link": "https://www.panvel.com/panvel/prosso-d-km-2000ui-com-30-comprimidos/p-99826"
-  },
-  {
    "produto": "Prosso Km 30 Tabletes Mastigáveis",
    "marca": "PROSSO",
    "preco": 180.99,
@@ -44901,12 +45171,6 @@
    "marca": "PROTENA",
    "preco": 272.99,
    "link": "https://www.panvel.com/panvel/protena-hialu-d-colageno-tipo-ii-acido-hialuronico-vitamina-d-60-capsulas/p-100188"
-  },
-  {
-   "produto": "Protetor  Bucal Anti Bruxismo Protect It Com Estojo 1un",
-   "marca": "PROTECT IT",
-   "preco": 49.99,
-   "link": "https://www.panvel.com/panvel/protetor-bucal-anti-bruxismo-protect-it-com-estojo-1un/p-97858"
   },
   {
    "produto": "Protetor Capilar Dermage Photoage Kpf50+ 120ml",
@@ -45161,6 +45425,12 @@
    "link": "https://www.panvel.com/panvel/protetor-diario-intimus-tecnologia-antibacteriana-leve-mais-por-menos-80-unidades/p-116360"
   },
   {
+   "produto": "Protetor Diário Panvel Essencial Com 120 Unidades",
+   "marca": "PANVEL",
+   "preco": 27.99,
+   "link": "https://www.panvel.com/panvel/protetor-diario-panvel-essencial-com-120-unidades/p-110940"
+  },
+  {
    "produto": "Protetor Diário Para Escapes De Urina Poise Longo Leve 14 Unidades",
    "marca": "POISE",
    "preco": 13.99,
@@ -45185,12 +45455,6 @@
    "link": "https://www.panvel.com/panvel/protetor-labial-bepantol-derma-fps50-45g/p-111396"
   },
   {
-   "produto": "Protetor Labial Fps15 Panvel",
-   "marca": "PANVEL",
-   "preco": 15.99,
-   "link": "https://www.panvel.com/panvel/protetor-labial-fps15-panvel/p-102558"
-  },
-  {
    "produto": "Protetor Labial Helioderm Fps30 4,5g",
    "marca": "HELIODERM",
    "preco": 21.99,
@@ -45213,12 +45477,6 @@
    "marca": "NIVEA",
    "preco": 32.49,
    "link": "https://www.panvel.com/panvel/protetor-labial-nivea-med-repair-fps15-48g/p-576920"
-  },
-  {
-   "produto": "Protetor Labial Panvel Solar Fps30 22",
-   "marca": "PANVEL",
-   "preco": 17.99,
-   "link": "https://www.panvel.com/panvel/protetor-labial-panvel-solar-fps30-22/p-102794"
   },
   {
    "produto": "Protetor Labial Sallve Fps30 5,7g",
@@ -45333,12 +45591,6 @@
    "marca": "CICATRICURE",
    "preco": 69.99,
    "link": "https://www.panvel.com/panvel/protetor-solar-cicatricure-antissinais-efeito-matte-fps-50-40g/p-106025"
-  },
-  {
-   "produto": "Protetor Solar Com Acelerador De Bronzeado Panvel Fps 15 200g",
-   "marca": "PANVEL",
-   "preco": 49.99,
-   "link": "https://www.panvel.com/panvel/protetor-solar-com-acelerador-de-bronzeado-panvel-fps-15-200g/p-105487"
   },
   {
    "produto": "Protetor Solar Com Acelerador De Bronzeado Panvel Fps 30 200g",
@@ -46235,6 +46487,12 @@
    "link": "https://www.panvel.com/panvel/protetor-solar-facial-darrow-actine-one-colors-tom-3-fps50-40g/p-88976"
   },
   {
+   "produto": "Protetor Solar Facial Darrow Actine One Fps50 Sem Cor 40g",
+   "marca": "DARROW",
+   "preco": 79.99,
+   "link": "https://www.panvel.com/panvel/protetor-solar-facial-darrow-actine-one-fps50-sem-cor-40g/p-93420"
+  },
+  {
    "produto": "Protetor Solar Facial Darrow Actine One Stick Sem Cor Fps50 13g",
    "marca": "DARROW",
    "preco": 139.99,
@@ -46353,6 +46611,12 @@
    "marca": "PANVEL",
    "preco": 89.99,
    "link": "https://www.panvel.com/panvel/protetor-solar-facial-em-bastao-stick-fps80-panvel-dermativ-cor-15-13g/p-86592"
+  },
+  {
+   "produto": "Protetor Solar Facial Em Bastão (stick) Fps80 Panvel Dermativ Cor 20 13g",
+   "marca": "PANVEL",
+   "preco": 89.99,
+   "link": "https://www.panvel.com/panvel/protetor-solar-facial-em-bastao-stick-fps80-panvel-dermativ-cor-20-13g/p-93239"
   },
   {
    "produto": "Protetor Solar Facial Em Bastão (stick) Fps80 Panvel Dermativ Cor 30 13g",
@@ -47343,12 +47607,6 @@
    "marca": "NIVEA",
    "preco": 46.99,
    "link": "https://www.panvel.com/panvel/protetor-solar-facial-nivea-sun-toque-seco-antissinais-fps30-40ml/p-372830"
-  },
-  {
-   "produto": "Protetor Solar Facial Nivea Sun Toque Seco Antissinais Fps70 40ml",
-   "marca": "NIVEA",
-   "preco": 54.99,
-   "link": "https://www.panvel.com/panvel/protetor-solar-facial-nivea-sun-toque-seco-antissinais-fps70-40ml/p-101839"
   },
   {
    "produto": "Protetor Solar Facial Nivea Sun Uv Face Controle De Oleosidade Cor Clara Fps 60 50ml",
@@ -48389,6 +48647,12 @@
    "link": "https://www.panvel.com/panvel/po-compacto-matte-vult-ultra-fino-v440-9g/p-95204"
   },
   {
+   "produto": "Pó Compacto Matte Vult Ultra Fino V450 9g",
+   "marca": "VULT",
+   "preco": 39.99,
+   "link": "https://www.panvel.com/panvel/po-compacto-matte-vult-ultra-fino-v450-9g/p-95205"
+  },
+  {
    "produto": "Pó Compacto Matte Vult Ultra Fino V490 9g",
    "marca": "VULT",
    "preco": 32.99,
@@ -48935,12 +49199,6 @@
    "link": "https://www.panvel.com/panvel/quero-imunidade-vitamine-se-pote-30-capsulas/p-96441"
   },
   {
-   "produto": "Raspador De Lingua Em Cobre Panvel",
-   "marca": "PANVEL",
-   "preco": 45.99,
-   "link": "https://www.panvel.com/panvel/raspador-de-lingua-em-cobre-panvel/p-101717"
-  },
-  {
    "produto": "Raspador De Língua Em Cobre Alva 1 Unidade",
    "marca": "ALVA",
    "preco": 60.99,
@@ -49071,6 +49329,12 @@
    "marca": "PANVEL",
    "preco": 56.99,
    "link": "https://www.panvel.com/panvel/refil-difusor-de-aromas-verbena-panvel-casa-250ml/p-107519"
+  },
+  {
+   "produto": "Refil Hidratante Facial Neutrogena Hydro Boost Water Gel 50g",
+   "marca": "NEUTROGENA",
+   "preco": 72.99,
+   "link": "https://www.panvel.com/panvel/refil-hidratante-facial-neutrogena-hydro-boost-water-gel-50g/p-96395"
   },
   {
    "produto": "Refil Limpador Facial Antioleosidade Sallve 240ml",
@@ -49349,6 +49613,12 @@
    "link": "https://www.panvel.com/panvel/reparador-calcanhares-granado-pink-20g/p-620170"
   },
   {
+   "produto": "Reparador De Pontas Amend Gold Black Nutritivo 30ml",
+   "marca": "AMEND",
+   "preco": 19.99,
+   "link": "https://www.panvel.com/panvel/reparador-de-pontas-amend-gold-black-nutritivo-30ml/p-89507"
+  },
+  {
    "produto": "Reparador De Pontas Niely Gold Reconstrução Queratina 42ml",
    "marca": "NIELY GOLD",
    "preco": 32.99,
@@ -49371,6 +49641,12 @@
    "marca": "EUCERIN",
    "preco": 69.99,
    "link": "https://www.panvel.com/panvel/reparador-labial-eucerin-aquaphor-10ml/p-88939"
+  },
+  {
+   "produto": "Reparador Labial Isdin 4g",
+   "marca": "ISDIN",
+   "preco": 52.99,
+   "link": "https://www.panvel.com/panvel/reparador-labial-isdin-4g/p-89309"
   },
   {
    "produto": "Reparador Labial Isdin Fluido 10ml",
@@ -49701,6 +49977,12 @@
    "marca": "RITMONEURAN RTM",
    "preco": 30.49,
    "link": "https://www.panvel.com/panvel/ritmoneuran-rtm-20-capsulas/p-540020"
+  },
+  {
+   "produto": "Ritmoneuran Rtm 40 Cápsulas",
+   "marca": "RITMONEURAN RTM",
+   "preco": 48.49,
+   "link": "https://www.panvel.com/panvel/ritmoneuran-rtm-40-capsulas/p-665270"
   },
   {
    "produto": "Ritmoneuran Rtm 600mg 20 Comprimidos Revestidos",
@@ -50075,6 +50357,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-antisseptico-em-barra-granado-90g/p-481360"
   },
   {
+   "produto": "Sabonete Barra  Lux Botanicals Lavanda 85g",
+   "marca": "LUX",
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/sabonete-barra-lux-botanicals-lavanda-85g/p-119874"
+  },
+  {
    "produto": "Sabonete Barra Asepxia Ação Adstringente Pele Oleosa 80g",
    "marca": "ASEPXIA",
    "preco": 15.99,
@@ -50091,12 +50379,6 @@
    "marca": "ASEPXIA",
    "preco": 15.99,
    "link": "https://www.panvel.com/panvel/sabonete-barra-asepxia-esfoliante-acao-anticravos-pele-mista-e-oleosa-80g/p-549720"
-  },
-  {
-   "produto": "Sabonete Barra Esfoliante Panvel Faces Mista A Oleosa 90g",
-   "marca": "PANVEL",
-   "preco": 12.99,
-   "link": "https://www.panvel.com/panvel/sabonete-barra-esfoliante-panvel-faces-mista-a-oleosa-90g/p-103730"
   },
   {
    "produto": "Sabonete Barra Francis Brasilidades Amora 80g",
@@ -50141,6 +50423,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-barra-loccitane-karite-lavanda-100g/p-115421"
   },
   {
+   "produto": "Sabonete Barra Nivea Hidratante Aveia 85g",
+   "marca": "NIVEA",
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/sabonete-barra-nivea-hidratante-aveia-85g/p-120107"
+  },
+  {
    "produto": "Sabonete Barra Nivea Hidratante Orquideas 85g",
    "marca": "NIVEA",
    "preco": 3.99,
@@ -50151,6 +50439,12 @@
    "marca": "NIVEA",
    "preco": 3.99,
    "link": "https://www.panvel.com/panvel/sabonete-barra-nivea-hidratante-proteinas-do-leite-85g/p-120109"
+  },
+  {
+   "produto": "Sabonete Barra Nivea Hidratação Toque De Baunilha 85g",
+   "marca": "NIVEA",
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/sabonete-barra-nivea-hidratacao-toque-de-baunilha-85g/p-117029"
   },
   {
    "produto": "Sabonete Barra Panvel Ameixa E Algodão 100g ",
@@ -50295,6 +50589,12 @@
    "marca": "GRANADO",
    "preco": 7.39,
    "link": "https://www.panvel.com/panvel/sabonete-de-glicerina-em-barra-granado-terrapeutics-castanha-do-brasil-90g/p-916440"
+  },
+  {
+   "produto": "Sabonete De Glicerina Em Barra Granado Terrapeutics Chá Branco 90g",
+   "marca": "GRANADO",
+   "preco": 7.39,
+   "link": "https://www.panvel.com/panvel/sabonete-de-glicerina-em-barra-granado-terrapeutics-cha-branco-90g/p-118194"
   },
   {
    "produto": "Sabonete De Glicerina Em Barra Granado Terrapeutics Gengibre 90g",
@@ -50525,6 +50825,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-dove-cuidado-antibac-90g/p-111587"
   },
   {
+   "produto": "Sabonete Em Barra Dove Cuidado Indulgente 90g",
+   "marca": "DOVE",
+   "preco": 6.99,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-dove-cuidado-indulgente-90g/p-683410"
+  },
+  {
    "produto": "Sabonete Em Barra Dove Erva Doce 90g",
    "marca": "DOVE",
    "preco": 6.99,
@@ -50549,6 +50855,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-dove-karite-baunilha-90g/p-622500"
   },
   {
+   "produto": "Sabonete Em Barra Dove Micelar Anti-stress 90g",
+   "marca": "DOVE",
+   "preco": 6.99,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-dove-micelar-anti-stress-90g/p-119136"
+  },
+  {
    "produto": "Sabonete Em Barra Dove Original 90g",
    "marca": "DOVE",
    "preco": 6.99,
@@ -50561,6 +50873,18 @@
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-dove-pele-sensivel-90g/p-94549"
   },
   {
+   "produto": "Sabonete Em Barra Dove Radiant Glow 135g",
+   "marca": "DOVE",
+   "preco": 13.49,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-dove-radiant-glow-135g/p-85762"
+  },
+  {
+   "produto": "Sabonete Em Barra Dove Uniform Skin 135g",
+   "marca": "DOVE",
+   "preco": 13.49,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-dove-uniform-skin-135g/p-85763"
+  },
+  {
    "produto": "Sabonete Em Barra Enxofre Asépxia Antioleosidade 80g",
    "marca": "ASEPXIA",
    "preco": 15.99,
@@ -50571,6 +50895,12 @@
    "marca": "PANVEL",
    "preco": 9.99,
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-esfoliante-panvel-vert-ameixa-120g/p-88723"
+  },
+  {
+   "produto": "Sabonete Em Barra Facial Acnezil Pele Acneica 70g",
+   "marca": "ACNEZIL",
+   "preco": 10.99,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-facial-acnezil-pele-acneica-70g/p-88868"
   },
   {
    "produto": "Sabonete Em Barra Facial Neutrogena Deep Clean 80g",
@@ -50729,28 +51059,22 @@
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-loccitane-au-bresil-capim-limao-100gr/p-97984"
   },
   {
+   "produto": "Sabonete Em Barra Lux Botanicals Buque De Jasmim 85gr",
+   "marca": "LUX",
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-lux-botanicals-buque-de-jasmim-85gr/p-119875"
+  },
+  {
    "produto": "Sabonete Em Barra Lux Botanicals Gardênia E Óleo De Amêndoas 85g",
    "marca": "LUX",
    "preco": 3.99,
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-lux-botanicals-gardenia-e-oleo-de-amendoas-85g/p-93937"
   },
   {
-   "produto": "Sabonete Em Barra Lux Essências Do Brasil Bromélia 100g",
+   "produto": "Sabonete Em Barra Lux Botanicals Rosas Francesas 85g",
    "marca": "LUX",
-   "preco": 5.99,
-   "link": "https://www.panvel.com/panvel/sabonete-em-barra-lux-essencias-do-brasil-bromelia-100g/p-96810"
-  },
-  {
-   "produto": "Sabonete Em Barra Lux Essências Do Brasil Dama Da Noite 100g",
-   "marca": "LUX",
-   "preco": 5.99,
-   "link": "https://www.panvel.com/panvel/sabonete-em-barra-lux-essencias-do-brasil-dama-da-noite-100g/p-96811"
-  },
-  {
-   "produto": "Sabonete Em Barra Lux Essências Do Brasil Flor Do Cajueiro 100g",
-   "marca": "LUX",
-   "preco": 5.99,
-   "link": "https://www.panvel.com/panvel/sabonete-em-barra-lux-essencias-do-brasil-flor-do-cajueiro-100g/p-96812"
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-lux-botanicals-rosas-francesas-85g/p-119876"
   },
   {
    "produto": "Sabonete Em Barra Lux Essências Do Brasil Vitória Régia 100g",
@@ -50903,6 +51227,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-phebo-naturelle-90g/p-150711"
   },
   {
+   "produto": "Sabonete Em Barra Phebo Nectarina Da Andaluzia 100g",
+   "marca": "PHEBO",
+   "preco": 7.49,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-phebo-nectarina-da-andaluzia-100g/p-119237"
+  },
+  {
    "produto": "Sabonete Em Barra Phebo Odor De Rosas 90g",
    "marca": "PHEBO",
    "preco": 6.29,
@@ -50925,6 +51255,12 @@
    "marca": "PHEBO",
    "preco": 7.49,
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-phebo-origens-limao-siciliano-100g/p-604710"
+  },
+  {
+   "produto": "Sabonete Em Barra Phebo Patchouly 90g",
+   "marca": "PHEBO",
+   "preco": 6.29,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-phebo-patchouly-90g/p-116914"
   },
   {
    "produto": "Sabonete Em Barra Phebo Toque De Lavanda 90g",
@@ -50969,10 +51305,10 @@
    "link": "https://www.panvel.com/panvel/sabonete-em-barra-rexona-antibacterial-fresh-84g/p-695660"
   },
   {
-   "produto": "Sabonete Em Barra Rexona Antibacterial Multivitaminas 6 Unidades 84g Cada",
+   "produto": "Sabonete Em Barra Rexona Antibacterial Limpeza Profunda 84g",
    "marca": "REXONA",
-   "preco": 16.99,
-   "link": "https://www.panvel.com/panvel/sabonete-em-barra-rexona-antibacterial-multivitaminas-6-unidades-84g-cada/p-102586"
+   "preco": 3.99,
+   "link": "https://www.panvel.com/panvel/sabonete-em-barra-rexona-antibacterial-limpeza-profunda-84g/p-115485"
   },
   {
    "produto": "Sabonete Em Barra Rexona Antibacterial Orchid Fresh 84g",
@@ -51239,18 +51575,6 @@
    "link": "https://www.panvel.com/panvel/sabonete-liquido-em-oleo-loccitane-au-bresil-caju-250ml/p-97941"
   },
   {
-   "produto": "Sabonete Liquido Glicerinado Refil Panvel 1 Litro",
-   "marca": "PANVEL",
-   "preco": 29.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-glicerinado-refil-panvel-1-litro/p-97258"
-  },
-  {
-   "produto": "Sabonete Liquido Glicerinado Refil Panvel 200ml",
-   "marca": "PANVEL",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-glicerinado-refil-panvel-200ml/p-97257"
-  },
-  {
    "produto": "Sabonete Liquido Hidratante Antibacteriano Pump Panvel 250ml",
    "marca": "PANVEL",
    "preco": 14.99,
@@ -51261,12 +51585,6 @@
    "marca": "PANVEL",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-hidratante-antibacteriano-refil-panvel-1-litro/p-105415"
-  },
-  {
-   "produto": "Sabonete Liquido Hidratante Antibacteriano Refil Panvel 200ml",
-   "marca": "PANVEL",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-hidratante-antibacteriano-refil-panvel-200ml/p-105424"
   },
   {
    "produto": "Sabonete Liquido Intimo Dermafeme Tutti-frutti 200ml Com 2 Unidades",
@@ -51401,6 +51719,18 @@
    "link": "https://www.panvel.com/panvel/sabonete-liquido-corporal-cetaphil-pro-ad-restoraderm-para-pele-extra-seca-e-irritada-236ml/p-90207"
   },
   {
+   "produto": "Sabonete Líquido Corporal Dove Acne Control 547ml",
+   "marca": "DOVE",
+   "preco": 59.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-corporal-dove-acne-control-547ml/p-85757"
+  },
+  {
+   "produto": "Sabonete Líquido Corporal Dove Intense Hydration 547ml",
+   "marca": "DOVE",
+   "preco": 59.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-corporal-dove-intense-hydration-547ml/p-85758"
+  },
+  {
    "produto": "Sabonete Líquido Corporal Dove Radiant Glow 547ml",
    "marca": "DOVE",
    "preco": 59.99,
@@ -51411,6 +51741,12 @@
    "marca": "DOVE",
    "preco": 59.99,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-corporal-dove-skin-firming-547ml/p-85760"
+  },
+  {
+   "produto": "Sabonete Líquido Corporal Dove Uniform Skin 547ml",
+   "marca": "DOVE",
+   "preco": 59.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-corporal-dove-uniform-skin-547ml/p-85761"
   },
   {
    "produto": "Sabonete Líquido Corporal E Óleo De Banho Panvel 200ml",
@@ -51447,6 +51783,12 @@
    "marca": "LUX",
    "preco": 26.49,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-corporal-lux-botanicals-orquidea-negra-650ml/p-90054"
+  },
+  {
+   "produto": "Sabonete Líquido Corporal Lux Botanicals Rosas Francesas 250ml",
+   "marca": "LUX",
+   "preco": 14.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-corporal-lux-botanicals-rosas-francesas-250ml/p-119774"
   },
   {
    "produto": "Sabonete Líquido Corporal Lux Essências Do Brasil Bromélia 300ml",
@@ -51743,6 +52085,18 @@
    "link": "https://www.panvel.com/panvel/sabonete-liquido-dove-delicious-care-karite-e-baunilha-250-ml/p-683430"
   },
   {
+   "produto": "Sabonete Líquido Dove Karité  Baunilha Refil 200ml",
+   "marca": "DOVE",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-dove-karite-baunilha-refil-200ml/p-119140"
+  },
+  {
+   "produto": "Sabonete Líquido Dove Leite De Coco 250ml",
+   "marca": "DOVE",
+   "preco": 20.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-dove-leite-de-coco-250ml/p-683450"
+  },
+  {
    "produto": "Sabonete Líquido Dove Mãos Nutrição Profunda Refil 500ml",
    "marca": "DOVE",
    "preco": 26.49,
@@ -51753,6 +52107,12 @@
    "marca": "DOVE",
    "preco": 20.99,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-dove-nutricao-profunda-250ml/p-968020"
+  },
+  {
+   "produto": "Sabonete Líquido Dove Nutrição Profunda Refil 200ml",
+   "marca": "DOVE",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-dove-nutricao-profunda-refil-200ml/p-119139"
   },
   {
    "produto": "Sabonete Líquido Dove Pele Sensível 250ml",
@@ -51837,6 +52197,12 @@
    "marca": "ISDIN",
    "preco": 119.99,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-facial-isdin-acniben-antioleosidade-416g/p-96347"
+  },
+  {
+   "produto": "Sabonete Líquido Facial Panvel Faces Vitamina C 75ml",
+   "marca": "PANVEL",
+   "preco": 24.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-facial-panvel-faces-vitamina-c-75ml/p-92496"
   },
   {
    "produto": "Sabonete Líquido Facial Skin1004 Centella Ampoule Foam 125ml",
@@ -52091,6 +52457,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-liquido-loccitane-flor-de-cerejeira-250ml/p-115436"
   },
   {
+   "produto": "Sabonete Líquido Lux Botanicals Buquê De Jasmim 200ml - Refil",
+   "marca": "LUX",
+   "preco": 10.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-lux-botanicals-buque-de-jasmim-200ml-refil/p-119844"
+  },
+  {
    "produto": "Sabonete Líquido Lux Botanicals Buquê De Jasmim 250ml",
    "marca": "LUX",
    "preco": 14.99,
@@ -52121,6 +52493,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-liquido-lux-botanicals-gardenia-e-oleo-de-amendoa-refil-200ml/p-93936"
   },
   {
+   "produto": "Sabonete Líquido Lux Botanicals Orquídea Negra 200ml - Refil",
+   "marca": "LUX",
+   "preco": 10.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-lux-botanicals-orquidea-negra-200ml-refil/p-119847"
+  },
+  {
    "produto": "Sabonete Líquido Lux Botanicals Orquídea Negra 250ml",
    "marca": "LUX",
    "preco": 9.49,
@@ -52133,6 +52511,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-liquido-lux-botanicals-orquidea-negra-refil-900ml/p-90055"
   },
   {
+   "produto": "Sabonete Líquido Lux Botanicals Rosas Francesas 200ml - Refil",
+   "marca": "LUX",
+   "preco": 10.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-lux-botanicals-rosas-francesas-200ml-refil/p-119845"
+  },
+  {
    "produto": "Sabonete Líquido Lux Botanicals Rosas Francesas 650ml",
    "marca": "LUX",
    "preco": 26.49,
@@ -52143,12 +52527,6 @@
    "marca": "LUX",
    "preco": 12.99,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-lux-essencias-do-brasil-bromelia-240ml-refil/p-96813"
-  },
-  {
-   "produto": "Sabonete Líquido Lux Essências Do Brasil Dama Da Noite 240ml - Refil",
-   "marca": "LUX",
-   "preco": 12.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-lux-essencias-do-brasil-dama-da-noite-240ml-refil/p-105686"
   },
   {
    "produto": "Sabonete Líquido Lux Essências Do Brasil Dama Da Noite 300ml",
@@ -52253,6 +52631,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-liquido-nivea-waterlily-oil-250ml/p-582080"
   },
   {
+   "produto": "Sabonete Líquido Nivea Íntimo Natural 250ml",
+   "marca": "NIVEA",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-nivea-intimo-natural-250ml/p-960980"
+  },
+  {
    "produto": "Sabonete Líquido Palmolive Naturals Melancia E Lichia Refil 200ml",
    "marca": "PALMOLIVE",
    "preco": 9.99,
@@ -52269,12 +52653,6 @@
    "marca": "PANVEL",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-panvel-amora-refil-1-litro/p-105411"
-  },
-  {
-   "produto": "Sabonete Líquido Panvel Amoral Refil 200ml",
-   "marca": "PANVEL",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-panvel-amoral-refil-200ml/p-105416"
   },
   {
    "produto": "Sabonete Líquido Panvel Amêndoas  200ml",
@@ -52299,18 +52677,6 @@
    "marca": "PANVEL",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-panvel-aqua-refil-1-litro/p-105412"
-  },
-  {
-   "produto": "Sabonete Líquido Panvel Aqua Refil 200ml",
-   "marca": "PANVEL",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-panvel-aqua-refil-200ml/p-105417"
-  },
-  {
-   "produto": "Sabonete Líquido Panvel Calendula Refil 200ml",
-   "marca": "PANVEL",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-panvel-calendula-refil-200ml/p-105418"
   },
   {
    "produto": "Sabonete Líquido Panvel Calêndula 250 Ml",
@@ -52347,18 +52713,6 @@
    "marca": "PANVEL",
    "preco": 14.99,
    "link": "https://www.panvel.com/panvel/sabonete-liquido-panvel-erva-doce-250-ml/p-105407"
-  },
-  {
-   "produto": "Sabonete Líquido Panvel Erva Doce Refil 1 Litro",
-   "marca": "PANVEL",
-   "preco": 29.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-panvel-erva-doce-refil-1-litro/p-105414"
-  },
-  {
-   "produto": "Sabonete Líquido Panvel Erva Doce Refil 200ml",
-   "marca": "PANVEL",
-   "preco": 9.99,
-   "link": "https://www.panvel.com/panvel/sabonete-liquido-panvel-erva-doce-refil-200ml/p-105423"
   },
   {
    "produto": "Sabonete Líquido Panvel Faces  Vitamina C 130ml",
@@ -52631,6 +52985,12 @@
    "link": "https://www.panvel.com/panvel/sabonete-liquido-intimo-nivea-fresh-250ml/p-997681"
   },
   {
+   "produto": "Sabonete Líquido Íntimo Nivea Suave 250ml",
+   "marca": "NIVEA",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/sabonete-liquido-intimo-nivea-suave-250ml/p-960440"
+  },
+  {
    "produto": "Sabonete Nesti Dante Chic Red Pyton 250g",
    "marca": "NESTI DANTE",
    "preco": 65.49,
@@ -52701,6 +53061,12 @@
    "marca": "DERMACYD",
    "preco": 34.99,
    "link": "https://www.panvel.com/panvel/sabonete-intimo-dermacyd-femina-24h-200ml/p-65188"
+  },
+  {
+   "produto": "Sabonete Íntimo Dermacyd Neutralize 200ml Portinari",
+   "marca": "DERMACYD",
+   "preco": 34.99,
+   "link": "https://www.panvel.com/panvel/sabonete-intimo-dermacyd-neutralize-200ml-portinari/p-670500"
   },
   {
    "produto": "Sabonete Íntimo Panvel Essencial Delicada 200ml",
@@ -53141,6 +53507,18 @@
    "link": "https://www.panvel.com/panvel/shampoo-a-seco-panvel-floral-150ml/p-115955"
   },
   {
+   "produto": "Shampoo A Seco Panvel Frutas Vermelhas 150ml",
+   "marca": "PANVEL",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/shampoo-a-seco-panvel-frutas-vermelhas-150ml/p-94271"
+  },
+  {
+   "produto": "Shampoo A Seco Panvel Frutas Vermelhas 50ml",
+   "marca": "PANVEL",
+   "preco": 15.99,
+   "link": "https://www.panvel.com/panvel/shampoo-a-seco-panvel-frutas-vermelhas-50ml/p-94272"
+  },
+  {
    "produto": "Shampoo A Seco Ricca Berry 150ml",
    "marca": "RICCA",
    "preco": 34.99,
@@ -53405,6 +53783,12 @@
    "link": "https://www.panvel.com/panvel/shampoo-anticaspa-head-shoulders-antiqueda-400-ml/p-564330"
   },
   {
+   "produto": "Shampoo Anticaspa Head  Shoulders Antiqueda 650ml",
+   "marca": "HEAD&SHOULDERS",
+   "preco": 46.99,
+   "link": "https://www.panvel.com/panvel/shampoo-anticaspa-head-shoulders-antiqueda-650ml/p-93551"
+  },
+  {
    "produto": "Shampoo Anticaspa Head  Shoulders Fragrância Poderosa Old Spice 200ml",
    "marca": "HEAD&SHOULDERS",
    "preco": 22.99,
@@ -53415,6 +53799,24 @@
    "marca": "HEAD&SHOULDERS",
    "preco": 46.99,
    "link": "https://www.panvel.com/panvel/shampoo-anticaspa-head-shoulders-fragrancia-poderosa-old-spice-650-ml/p-96879"
+  },
+  {
+   "produto": "Shampoo Anticaspa Head  Shoulders Limpeza Refrescante 200 Ml",
+   "marca": "HEAD&SHOULDERS",
+   "preco": 22.99,
+   "link": "https://www.panvel.com/panvel/shampoo-anticaspa-head-shoulders-limpeza-refrescante-200-ml/p-94396"
+  },
+  {
+   "produto": "Shampoo Anticaspa Head  Shoulders Limpeza Refrescante 400 Ml",
+   "marca": "HEAD&SHOULDERS",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/shampoo-anticaspa-head-shoulders-limpeza-refrescante-400-ml/p-94397"
+  },
+  {
+   "produto": "Shampoo Anticaspa Head  Shoulders Limpeza Refrescante 650 Ml",
+   "marca": "HEAD&SHOULDERS",
+   "preco": 46.99,
+   "link": "https://www.panvel.com/panvel/shampoo-anticaspa-head-shoulders-limpeza-refrescante-650-ml/p-93552"
   },
   {
    "produto": "Shampoo Anticaspa Head  Shoulders Men 3 Em 1 650ml",
@@ -53475,6 +53877,12 @@
    "marca": "MANTECORP SKINCARE",
    "preco": 159.99,
    "link": "https://www.panvel.com/panvel/shampoo-anticaspa-pielus-di-400ml/p-99709"
+  },
+  {
+   "produto": "Shampoo Anticaspa Principia Ac-01 250ml",
+   "marca": "PRINCIPIA",
+   "preco": 69.99,
+   "link": "https://www.panvel.com/panvel/shampoo-anticaspa-principia-ac-01-250ml/p-93482"
   },
   {
    "produto": "Shampoo Antiqueda Darrow Doctar Force 400ml",
@@ -53717,6 +54125,12 @@
    "link": "https://www.panvel.com/panvel/shampoo-clear-women-derma-solution-antiqueda-com-300ml/p-98972"
   },
   {
+   "produto": "Shampoo Curl Balance Panvel Lume 300ml",
+   "marca": "PANVEL",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/shampoo-curl-balance-panvel-lume-300ml/p-88274"
+  },
+  {
    "produto": "Shampoo De Barba Grecin Control Gx Redutor De Grisalho 120g",
    "marca": "GRECIN",
    "preco": 132.33,
@@ -53765,6 +54179,12 @@
    "link": "https://www.panvel.com/panvel/shampoo-dove-bond-intense-repair-350ml/p-94522"
   },
   {
+   "produto": "Shampoo Dove Bond Repair + Peptídeos 600ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/shampoo-dove-bond-repair-peptideos-600ml/p-88836"
+  },
+  {
    "produto": "Shampoo Dove Cachos Ativos + Biotina Expert Em Danos 370ml",
    "marca": "DOVE",
    "preco": 27.99,
@@ -53795,6 +54215,18 @@
    "link": "https://www.panvel.com/panvel/shampoo-dove-cachos-esculturais-acido-linoleico-pure-600ml/p-998341"
   },
   {
+   "produto": "Shampoo Dove Hidratação + Hialuron-vit Expert Em Danos 600ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/shampoo-dove-hidratacao-hialuron-vit-expert-em-danos-600ml/p-88812"
+  },
+  {
+   "produto": "Shampoo Dove Hidratação Hialuron-vit Expert Em Danos 370ml",
+   "marca": "DOVE",
+   "preco": 27.99,
+   "link": "https://www.panvel.com/panvel/shampoo-dove-hidratacao-hialuron-vit-expert-em-danos-370ml/p-88815"
+  },
+  {
    "produto": "Shampoo Dove Nutrição + Tri-óleos Expert Em Danos 370ml",
    "marca": "DOVE",
    "preco": 27.99,
@@ -53807,6 +54239,12 @@
    "link": "https://www.panvel.com/panvel/shampoo-dove-reconstrucao-aminoacido-370ml/p-88805"
   },
   {
+   "produto": "Shampoo Dove Reconstrução+aminoácido 600ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/shampoo-dove-reconstrucao-aminoacido-600ml/p-88806"
+  },
+  {
    "produto": "Shampoo Dove Umectação + Coco Antioxi Expert Em Danos 370ml",
    "marca": "DOVE",
    "preco": 27.99,
@@ -53817,6 +54255,12 @@
    "marca": "DOVE",
    "preco": 27.99,
    "link": "https://www.panvel.com/panvel/shampoo-dove-uv-repair-glow-ferulico-370ml/p-88243"
+  },
+  {
+   "produto": "Shampoo Dove Uv Repair  Glow Ferúlico 600ml",
+   "marca": "DOVE",
+   "preco": 36.99,
+   "link": "https://www.panvel.com/panvel/shampoo-dove-uv-repair-glow-ferulico-600ml/p-88244"
   },
   {
    "produto": "Shampoo E Condicionador Johnson's Kids 2 Em 1 180ml - Refil",
@@ -53847,6 +54291,18 @@
    "marca": "ELIZAVECCA",
    "preco": 299.99,
    "link": "https://www.panvel.com/panvel/shampoo-elizavecca-cer-100-revestimento-de-colageno-capilar-a-muscle-collagen-coating-hair-500ml/p-86739"
+  },
+  {
+   "produto": "Shampoo Elseve Collagen Lifter 200ml",
+   "marca": "ELSEVE",
+   "preco": 25.99,
+   "link": "https://www.panvel.com/panvel/shampoo-elseve-collagen-lifter-200ml/p-87200"
+  },
+  {
+   "produto": "Shampoo Elseve Collagen Lifter 400ml",
+   "marca": "ELSEVE",
+   "preco": 41.99,
+   "link": "https://www.panvel.com/panvel/shampoo-elseve-collagen-lifter-400ml/p-87196"
   },
   {
    "produto": "Shampoo Elseve L'oréal Paris Liso Dos Sonhos 200ml",
@@ -53915,6 +54371,12 @@
    "link": "https://www.panvel.com/panvel/shampoo-eudora-siage-liso-intenso-250ml/p-117923"
   },
   {
+   "produto": "Shampoo Eudora Siàge Nutri Acid Complex 250ml",
+   "marca": "EUDORA SIAGE",
+   "preco": 55.99,
+   "link": "https://www.panvel.com/panvel/shampoo-eudora-siage-nutri-acid-complex-250ml/p-89352"
+  },
+  {
    "produto": "Shampoo Eudora Siàge Pro Cronology 250ml",
    "marca": "EUDORA SIAGE",
    "preco": 52.99,
@@ -53931,6 +54393,12 @@
    "marca": "EUDORA SIAGE",
    "preco": 52.99,
    "link": "https://www.panvel.com/panvel/shampoo-eudora-siage-reconstroi-os-fios-250ml/p-117920"
+  },
+  {
+   "produto": "Shampoo Eudora Siàge Resgate Imediato 250ml",
+   "marca": "EUDORA SIAGE",
+   "preco": 55.99,
+   "link": "https://www.panvel.com/panvel/shampoo-eudora-siage-resgate-imediato-250ml/p-93928"
   },
   {
    "produto": "Shampoo Eudora Siàge Ultra Bond Reset 250ml",
@@ -54749,6 +55217,12 @@
    "link": "https://www.panvel.com/panvel/shampoo-pantene-bambu-400-ml/p-112342"
   },
   {
+   "produto": "Shampoo Pantene Bambu 510ml",
+   "marca": "PANTENE",
+   "preco": 49.99,
+   "link": "https://www.panvel.com/panvel/shampoo-pantene-bambu-510ml/p-87566"
+  },
+  {
    "produto": "Shampoo Pantene Biotinamina B3 Antiqueda 175ml",
    "marca": "PANTENE",
    "preco": 19.99,
@@ -54765,18 +55239,6 @@
    "marca": "PANTENE",
    "preco": 32.99,
    "link": "https://www.panvel.com/panvel/shampoo-pantene-colageno-300ml/p-104820"
-  },
-  {
-   "produto": "Shampoo Pantene Diamond Glow 1l",
-   "marca": "PANTENE",
-   "preco": 79.99,
-   "link": "https://www.panvel.com/panvel/shampoo-pantene-diamond-glow-1l/p-997485"
-  },
-  {
-   "produto": "Shampoo Pantene Diamond Glow 300ml",
-   "marca": "PANTENE",
-   "preco": 32.99,
-   "link": "https://www.panvel.com/panvel/shampoo-pantene-diamond-glow-300ml/p-997483"
   },
   {
    "produto": "Shampoo Pantene Diamond Glow 510ml",
@@ -54803,10 +55265,28 @@
    "link": "https://www.panvel.com/panvel/shampoo-pantene-liso-extremo-400ml/p-957640"
   },
   {
+   "produto": "Shampoo Pantene Molecular Bond Repair 1l",
+   "marca": "PANTENE",
+   "preco": 79.99,
+   "link": "https://www.panvel.com/panvel/shampoo-pantene-molecular-bond-repair-1l/p-87560"
+  },
+  {
    "produto": "Shampoo Pantene Molecular Bond Repair 300ml",
    "marca": "PANTENE",
    "preco": 34.99,
    "link": "https://www.panvel.com/panvel/shampoo-pantene-molecular-bond-repair-300ml/p-87556"
+  },
+  {
+   "produto": "Shampoo Pantene Molecular Bond Repair 510ml",
+   "marca": "PANTENE",
+   "preco": 49.99,
+   "link": "https://www.panvel.com/panvel/shampoo-pantene-molecular-bond-repair-510ml/p-87557"
+  },
+  {
+   "produto": "Shampoo Pantene Pro-v Miracles Antiqueda & Nutrição Biotinamina B3 1l",
+   "marca": "PANTENE",
+   "preco": 79.99,
+   "link": "https://www.panvel.com/panvel/shampoo-pantene-pro-v-miracles-antiqueda-e-nutricao-biotinamina-b3-1l/p-87568"
   },
   {
    "produto": "Shampoo Pantene Pro-v Miracles Colágeno Hidrata  Resgata 510 Ml",
@@ -54987,6 +55467,12 @@
    "marca": "SEDA",
    "preco": 18.99,
    "link": "https://www.panvel.com/panvel/shampoo-seda-luminous-uv-2-glycol-vita-c-complex-300ml/p-92627"
+  },
+  {
+   "produto": "Shampoo Seda Mega Crescimento 300ml",
+   "marca": "SEDA",
+   "preco": 18.99,
+   "link": "https://www.panvel.com/panvel/shampoo-seda-mega-crescimento-300ml/p-85280"
   },
   {
    "produto": "Shampoo Seda Toque De Seda 300ml",
@@ -55349,22 +55835,10 @@
    "link": "https://www.panvel.com/panvel/sintocalmy-noite-30cp/p-85160"
   },
   {
-   "produto": "Snack Club Social Barbecue 68g",
-   "marca": "CLUB SOCIAL",
-   "preco": 9.49,
-   "link": "https://www.panvel.com/panvel/snack-club-social-barbecue-68g/p-94173"
-  },
-  {
    "produto": "Snack Club Social Pizza Marguerita 68g",
    "marca": "CLUB SOCIAL",
    "preco": 9.49,
    "link": "https://www.panvel.com/panvel/snack-club-social-pizza-marguerita-68g/p-94175"
-  },
-  {
-   "produto": "Snack Club Social Queijo Parmesão 68g",
-   "marca": "CLUB SOCIAL",
-   "preco": 9.49,
-   "link": "https://www.panvel.com/panvel/snack-club-social-queijo-parmesao-68g/p-94174"
   },
   {
    "produto": "Snack Integral Cream Cheese E Cebolinha 23g",
@@ -55503,6 +55977,18 @@
    "marca": "OCEANE",
    "preco": 62.99,
    "link": "https://www.panvel.com/panvel/sombra-liquida-oceane-edition-liquid-eyeshadow-cork-4g/p-89682"
+  },
+  {
+   "produto": "Sombra Líquida Océane Edition Liquid Eyeshadow Hatch 4g",
+   "marca": "OCEANE",
+   "preco": 62.99,
+   "link": "https://www.panvel.com/panvel/sombra-liquida-oceane-edition-liquid-eyeshadow-hatch-4g/p-89686"
+  },
+  {
+   "produto": "Sombra Líquida Océane Edition Liquid Eyeshadow Sheen 4g",
+   "marca": "OCEANE",
+   "preco": 62.99,
+   "link": "https://www.panvel.com/panvel/sombra-liquida-oceane-edition-liquid-eyeshadow-sheen-4g/p-89683"
   },
   {
    "produto": "Sombra Líquida Océane Edition Liquid Eyeshadow Sparkle 4g",
@@ -55679,6 +56165,12 @@
    "link": "https://www.panvel.com/panvel/spray-capilar-multifuncional-panvel-250ml/p-91657"
   },
   {
+   "produto": "Spray Capilar Pantene Molecular Bond Repair 170ml",
+   "marca": "PANTENE",
+   "preco": 71.99,
+   "link": "https://www.panvel.com/panvel/spray-capilar-pantene-molecular-bond-repair-170ml/p-87563"
+  },
+  {
    "produto": "Spray Capilar Pantene Pro-v Miracles Queratina 160ml",
    "marca": "PANTENE",
    "preco": 51.99,
@@ -55803,6 +56295,12 @@
    "marca": "PANVEL",
    "preco": 34.99,
    "link": "https://www.panvel.com/panvel/spray-desodorante-radical-perfumado-panvel-tigor-120ml/p-85217"
+  },
+  {
+   "produto": "Spray Fixador De Maquiagem Neez 60ml",
+   "marca": "NEEZ",
+   "preco": 21.99,
+   "link": "https://www.panvel.com/panvel/spray-fixador-de-maquiagem-neez-60ml/p-598480"
   },
   {
    "produto": "Spray Fixador De Maquiagem Neez Spray 300ml",
@@ -56049,6 +56547,24 @@
    "marca": "SUPERCOFFEE",
    "preco": 154.99,
    "link": "https://www.panvel.com/panvel/supercoffee-caffeine-army-chocolate-lajotinha-220g/p-997345"
+  },
+  {
+   "produto": "Supercoffee Caffeine Army Chocolate Língua De Gato 10g",
+   "marca": "SUPERCOFFEE",
+   "preco": 9.99,
+   "link": "https://www.panvel.com/panvel/supercoffee-caffeine-army-chocolate-lingua-de-gato-10g/p-85386"
+  },
+  {
+   "produto": "Supercoffee Caffeine Army Chocolate Língua De Gato 220g",
+   "marca": "SUPERCOFFEE",
+   "preco": 154.99,
+   "link": "https://www.panvel.com/panvel/supercoffee-caffeine-army-chocolate-lingua-de-gato-220g/p-85329"
+  },
+  {
+   "produto": "Supercoffee Caffeine Army Vanilla Latte 10g",
+   "marca": "SUPERCOFFEE",
+   "preco": 8.99,
+   "link": "https://www.panvel.com/panvel/supercoffee-caffeine-army-vanilla-latte-10g/p-85383"
   },
   {
    "produto": "Supercoffee Caffeine Army Vanilla Latte 220g",
@@ -56507,12 +57023,6 @@
    "link": "https://www.panvel.com/panvel/suplemento-alimentar-ginobiotta-15-capsulas/p-89978"
   },
   {
-   "produto": "Suplemento Alimentar Ginobiotta 30 Cápsulas",
-   "marca": "MARJAN",
-   "preco": 178.99,
-   "link": "https://www.panvel.com/panvel/suplemento-alimentar-ginobiotta-30-capsulas/p-89979"
-  },
-  {
    "produto": "Suplemento Alimentar Glutamina L-g Max Titanium 300g",
    "marca": "MAX TITANIUM",
    "preco": 101.49,
@@ -56597,6 +57107,12 @@
    "link": "https://www.panvel.com/panvel/suplemento-alimentar-lavitan-luteina-com-60-comprimidos/p-94853"
   },
   {
+   "produto": "Suplemento Alimentar Lavitan Memo Neuro Com 60 Comprimidos",
+   "marca": "LAVITAN",
+   "preco": 49.99,
+   "link": "https://www.panvel.com/panvel/suplemento-alimentar-lavitan-memo-neuro-com-60-comprimidos/p-864070"
+  },
+  {
    "produto": "Suplemento Alimentar Lavitan Super Fórmula Lipomoro Hd Com 60 Cápsulas",
    "marca": "LAVITAN",
    "preco": 107.49,
@@ -56655,6 +57171,12 @@
    "marca": "VELUS",
    "preco": 130.99,
    "link": "https://www.panvel.com/panvel/suplemento-alimentar-magnesio-velus-com-30-comprimidos-apsen/p-115945"
+  },
+  {
+   "produto": "Suplemento Alimentar Materna 30 Comprimidos",
+   "marca": "NESTLE MATERNA",
+   "preco": 96.99,
+   "link": "https://www.panvel.com/panvel/suplemento-alimentar-materna-30-comprimidos/p-859580"
   },
   {
    "produto": "Suplemento Alimentar Materna Dha 30 Unidades",
@@ -56973,6 +57495,12 @@
    "marca": "ARESE",
    "preco": 139.99,
    "link": "https://www.panvel.com/panvel/suplemento-alimentar-posvir-30-comprimidos/p-87362"
+  },
+  {
+   "produto": "Suplemento Alimentar Probians Probiótico Com 30 Cápsulas Apsen",
+   "marca": "PROBIANS",
+   "preco": 112.99,
+   "link": "https://www.panvel.com/panvel/suplemento-alimentar-probians-probiotico-com-30-capsulas-apsen/p-111013"
   },
   {
    "produto": "Suplemento Alimentar Prolive Femme 10 Cápsulas",
@@ -57419,12 +57947,6 @@
    "link": "https://www.panvel.com/panvel/suplemento-infantil-fortini-plus-sem-sabor-400g/p-566650"
   },
   {
-   "produto": "Suplemento Lavitan Super Fórmula Ômega + Q10 60 Cápsulas",
-   "marca": "LAVITAN",
-   "preco": 59.99,
-   "link": "https://www.panvel.com/panvel/suplemento-lavitan-super-formula-omega-q10-60-capsulas/p-90146"
-  },
-  {
    "produto": "Suplemento Multivitaminico Genova Cabelos E Unhas 60 Comprimidos",
    "marca": "GENOVA",
    "preco": 194.99,
@@ -57603,12 +58125,6 @@
    "marca": "MAG B",
    "preco": 106.23,
    "link": "https://www.panvel.com/panvel/suplementos-alimentar-mag-b-30-comprimidos-revestidos/p-106464"
-  },
-  {
-   "produto": "Suplementos Alimentar Regenesis Premium Lipinova 60 Capsulas",
-   "marca": "REGENESIS",
-   "preco": 214.99,
-   "link": "https://www.panvel.com/panvel/suplementos-alimentar-regenesis-premium-lipinova-60-capsulas/p-96184"
   },
   {
    "produto": "Suporte Para Bolsa Térmica Gel Mercur Costas E Ombros",
@@ -58125,12 +58641,6 @@
    "marca": "PROFUSE",
    "preco": 189.99,
    "link": "https://www.panvel.com/panvel/serum-facial-anti-idade-profuse-essencele-filler-complex-c20-30g/p-100280"
-  },
-  {
-   "produto": "Sérum Facial Anti-idade Retinol 2% Panvel Dermativ 30ml",
-   "marca": "PANVEL",
-   "preco": 59.99,
-   "link": "https://www.panvel.com/panvel/serum-facial-anti-idade-retinol-2-panvel-dermativ-30ml/p-109440"
   },
   {
    "produto": "Sérum Facial Anti-idade Super Niacinamida 20% Sallve 30ml",
@@ -58751,10 +59261,16 @@
    "link": "https://www.panvel.com/panvel/serum-facial-nivea-cellular-epigenetics-30ml/p-997065"
   },
   {
-   "produto": "Sérum Facial Nivea Cellular Luminous 630 Antimarcas 30ml",
+   "produto": "Sérum Facial Nivea Luminous630 Skin Glow 15ml",
+   "marca": "NIVEA",
+   "preco": 59.99,
+   "link": "https://www.panvel.com/panvel/serum-facial-nivea-luminous630-skin-glow-15ml/p-89084"
+  },
+  {
+   "produto": "Sérum Facial Nivea Luminous630 Skin Glow 30ml",
    "marca": "NIVEA",
    "preco": 99.99,
-   "link": "https://www.panvel.com/panvel/serum-facial-nivea-cellular-luminous-630-antimarcas-30ml/p-108999"
+   "link": "https://www.panvel.com/panvel/serum-facial-nivea-luminous630-skin-glow-30ml/p-89085"
   },
   {
    "produto": "Sérum Facial Nivea Q10 Antissinais 30ml",
@@ -59837,6 +60353,12 @@
    "link": "https://www.panvel.com/panvel/tiara-para-cabelo-micangas-coloridas-panvel-acessorios-colecao-dream/p-102760"
   },
   {
+   "produto": "Tiara Para Cabelo Skincare Docile Maxmallows Panvel",
+   "marca": "PANVEL",
+   "preco": 39.99,
+   "link": "https://www.panvel.com/panvel/tiara-para-cabelo-skincare-docile-maxmallows-panvel/p-85236"
+  },
+  {
    "produto": "Tiara Para Cabelo Tecido Manteiga Entrelaçada Panvel Acessórios Verão Romântico Vibrante",
    "marca": "PANVEL",
    "preco": 26.99,
@@ -60243,12 +60765,6 @@
    "marca": "KOLESTON",
    "preco": 43.99,
    "link": "https://www.panvel.com/panvel/tintura-koleston-deluxepreto-20/p-87456"
-  },
-  {
-   "produto": "Tintura Loreal Paris Excellence Sem Amônia 366",
-   "marca": "IMEDIA",
-   "preco": 44.99,
-   "link": "https://www.panvel.com/panvel/tintura-loreal-paris-excellence-sem-amonia-366/p-997237"
   },
   {
    "produto": "Tintura Loreal Paris Excellence Sem Amônia 6646 ",
@@ -60983,6 +61499,12 @@
    "link": "https://www.panvel.com/panvel/tratamento-capilar-mise-en-scene-perfect-serum-magic-straight-230ml/p-88287"
   },
   {
+   "produto": "Trifor Cúrcuma Biolab 60 Comprimidos",
+   "marca": "TRIFOR",
+   "preco": 256.99,
+   "link": "https://www.panvel.com/panvel/trifor-curcuma-biolab-60-comprimidos/p-998325"
+  },
+  {
    "produto": "Triptofano 860mg Panvel Vita 60 Cápsulas",
    "marca": "PANVEL",
    "preco": 69.99,
@@ -61691,6 +62213,12 @@
    "link": "https://www.panvel.com/panvel/vitamina-c-infantil-lavitan-turma-da-monica-sabor-melancia-60-comprimidos-mastigaveis/p-90152"
   },
   {
+   "produto": "Vitamina C Kids Panvel Vita 30 Gomas",
+   "marca": "PANVEL",
+   "preco": 21.99,
+   "link": "https://www.panvel.com/panvel/vitamina-c-kids-panvel-vita-30-gomas/p-878990"
+  },
+  {
    "produto": "Vitamina C Panvel Vita 200mlg/ml  20ml",
    "marca": "PANVEL",
    "preco": 19.99,
@@ -61787,6 +62315,12 @@
    "link": "https://www.panvel.com/panvel/vitamina-d-1000ui-sany-d-30-capsulas/p-85074"
   },
   {
+   "produto": "Vitamina D 10.000ui Addera D3 10 Cápsulas",
+   "marca": "ADDERA",
+   "preco": 123.36,
+   "link": "https://www.panvel.com/panvel/vitamina-d-10000ui-addera-d3-10-capsulas/p-858760"
+  },
+  {
    "produto": "Vitamina D 10.000ui Addera D3 4 Comprimidos Revestidos",
    "marca": "ADDERA",
    "preco": 70.08,
@@ -61809,12 +62343,6 @@
    "marca": "ALTHAIA",
    "preco": 27.07,
    "link": "https://www.panvel.com/panvel/vitamina-d-10000ui-althaia-d3-4-capsulas-moles/p-96197"
-  },
-  {
-   "produto": "Vitamina D 10.000ui Althaia D3 8 Cápsulas Moles",
-   "marca": "ALTHAIA",
-   "preco": 39.98,
-   "link": "https://www.panvel.com/panvel/vitamina-d-10000ui-althaia-d3-8-capsulas-moles/p-96194"
   },
   {
    "produto": "Vitamina D 10.000ui D3caps 8 Cápsulas Moles",
@@ -62039,6 +62567,12 @@
    "link": "https://www.panvel.com/panvel/vitamina-d-2000ui-doss-d3-30-capsulas-biolab/p-111324"
   },
   {
+   "produto": "Vitamina D 2.000ui Dprev D3 30 Comprimidos Revestidos",
+   "marca": " DPREV",
+   "preco": 56.31,
+   "link": "https://www.panvel.com/panvel/vitamina-d-2000ui-dprev-d3-30-comprimidos-revestidos/p-695010"
+  },
+  {
    "produto": "Vitamina D 2.000ui Dprev D3 60 Comprimidos Revestidos",
    "marca": " DPREV",
    "preco": 76.81,
@@ -62049,6 +62583,12 @@
    "marca": "GUMMY",
    "preco": 79.99,
    "link": "https://www.panvel.com/panvel/vitamina-d-2000ui-gummy-sabor-abacaxi-30-gomas/p-86259"
+  },
+  {
+   "produto": "Vitamina D 2.000ui Neo Química 30 Comprimidos",
+   "marca": "NEO QUIMICA",
+   "preco": 29.99,
+   "link": "https://www.panvel.com/panvel/vitamina-d-2000ui-neo-quimica-30-comprimidos/p-997068"
   },
   {
    "produto": "Vitamina D 2.000ui Sany D3 60 Comprimidos Revestidos",
@@ -62073,6 +62613,12 @@
    "marca": "SANY D",
    "preco": 57.45,
    "link": "https://www.panvel.com/panvel/vitamina-d-4000ui-sany-d3-30-comprimidos-revestidos/p-97813"
+  },
+  {
+   "produto": "Vitamina D 400ui Addera D3 Solução Gotas 10ml",
+   "marca": "ADDERA",
+   "preco": 129.49,
+   "link": "https://www.panvel.com/panvel/vitamina-d-400ui-addera-d3-solucao-gotas-10ml/p-620040"
   },
   {
    "produto": "Vitamina D 5.000ui Addera D3 30 Cápsulas ",
@@ -62363,6 +62909,12 @@
    "link": "https://www.panvel.com/panvel/vitamina-d-7000ui-doss-d3-30-capsulas-biolab/p-114868"
   },
   {
+   "produto": "Vitamina D 7.000ui Dprev D3 30 Comprimidos Revestidos",
+   "marca": " DPREV",
+   "preco": 75.75,
+   "link": "https://www.panvel.com/panvel/vitamina-d-7000ui-dprev-d3-30-comprimidos-revestidos/p-695000"
+  },
+  {
    "produto": "Vitamina D 7.000ui Dprev D3 4 Comprimidos Revestidos",
    "marca": "DPREV",
    "preco": 19.36,
@@ -62573,12 +63125,6 @@
    "link": "https://www.panvel.com/panvel/vitamina-d3k2-bioroots-20ml/p-997069"
   },
   {
-   "produto": "Vitamina E Lavitan 30 Cápsulas",
-   "marca": "LAVITAN",
-   "preco": 37.49,
-   "link": "https://www.panvel.com/panvel/vitamina-e-lavitan-30-capsulas/p-90147"
-  },
-  {
    "produto": "Vitamina E Vita E Ciclos Ache 60 Capsulas",
    "marca": "VITA E",
    "preco": 67.99,
@@ -62709,6 +63255,18 @@
    "marca": "VULT",
    "preco": 29.99,
    "link": "https://www.panvel.com/panvel/vult-lapis-sobrancelhas-cor-02-12g/p-867890"
+  },
+  {
+   "produto": "Wafer Bold Chocolate Ao Leite 40g",
+   "marca": "BOLD",
+   "preco": 13.99,
+   "link": "https://www.panvel.com/panvel/wafer-bold-chocolate-ao-leite-40g/p-85627"
+  },
+  {
+   "produto": "Wafer Bold Chocolate Branco 40g",
+   "marca": "BOLD",
+   "preco": 12.99,
+   "link": "https://www.panvel.com/panvel/wafer-bold-chocolate-branco-40g/p-85629"
   },
   {
    "produto": "Whey 100% Concentrado Max Titanium Chocolate 900g",
@@ -63347,6 +63905,12 @@
    "link": "https://www.panvel.com/panvel/agua-micelar-panvel-faces-todos-os-tipos-de-pele-200ml/p-104325"
   },
   {
+   "produto": "Água Micelar Principia Am-01 200ml",
+   "marca": "PRINCIPIA",
+   "preco": 44.99,
+   "link": "https://www.panvel.com/panvel/agua-micelar-principia-am-01-200ml/p-89097"
+  },
+  {
    "produto": "Água Mineral Crystal 500ml Com Gás",
    "marca": "CRYSTAL",
    "preco": 4.99,
@@ -63681,6 +64245,12 @@
    "marca": "KOLESTON",
    "preco": 49.99,
    "link": "https://www.panvel.com/panvel/oleo-capilar-koleston-poderoso-9-em-1-100ml/p-87865"
+  },
+  {
+   "produto": "Óleo Capilar Lola Cosmetics Morte Súbita 50ml",
+   "marca": "LOLA COSMETICS",
+   "preco": 39.9,
+   "link": "https://www.panvel.com/panvel/oleo-capilar-lola-cosmetics-morte-subita-50ml/p-84903"
   },
   {
    "produto": "Óleo Capilar Ox Mari Maria Science Gloss Repair 55ml",
@@ -64079,6 +64649,18 @@
    "link": "https://www.panvel.com/panvel/oleo-disciplinante-lola-cosmetics-xapadinha-50ml/p-94124"
   },
   {
+   "produto": "Óleo E Sérum Capilar Bifásico Dove Bond Repair + Peptídeo 110ml",
+   "marca": "DOVE",
+   "preco": 44.99,
+   "link": "https://www.panvel.com/panvel/oleo-e-serum-capilar-bifasico-dove-bond-repair-peptideo-110ml/p-94525"
+  },
+  {
+   "produto": "Óleo E Sérum Capilar Bifásico Dove Uv Repair  Glow Ferúlico 110ml",
+   "marca": "DOVE",
+   "preco": 44.99,
+   "link": "https://www.panvel.com/panvel/oleo-e-serum-capilar-bifasico-dove-uv-repair-glow-ferulico-110ml/p-88249"
+  },
+  {
    "produto": "Óleo Esfoliante Corporal Ameixa Panvel Vert 190g",
    "marca": "PANVEL",
    "preco": 54.99,
@@ -64323,6 +64905,12 @@
    "marca": "PANVEL",
    "preco": 74.99,
    "link": "https://www.panvel.com/panvel/omega-3-1000mg-panvel-vita-120-capsulas/p-117171"
+  },
+  {
+   "produto": "Ômega 3 1000mg Catarinense 120 Cápsulas",
+   "marca": "OMEGA",
+   "preco": 69.99,
+   "link": "https://www.panvel.com/panvel/omega-3-1000mg-catarinense-120-capsulas/p-637070"
   },
   {
    "produto": "Ômega 3 1000mg Fdc 60 Cápsulas",
